@@ -173,6 +173,7 @@ const TG="https://t.me/bunnytapas";
 /* ================= TEST SERIES (ନୂଆ HTML ଏଠି ଯୋଡ଼ନ୍ତୁ) =================
    link: HTML file ର URL (website ରେ upload ପରେ). ଖାଲି ଥିଲେ Telegram unlock. */
 const P=[
+ {id:"comp",n:"Computer Knowledge — 4007 MCQ",o:"କମ୍ପ୍ୟୁଟର ଜ୍ଞାନ · Mock Test + Quiz",ex:["Police","ASO","RI","SSB"],mcq:4007,st:"New",link:"computer-knowledge.html",f:["4,007 Computer MCQs — topic-wise quiz + full mock tests","Answers with explanation","Password unlock via Telegram @bunnytapas"]},
  {id:"mega",n:"OVL Mega MCQ Test Series",o:"ମେଗା MCQ ଟେଷ୍ଟ ସିରିଜ୍ (3 HTML pack)",ex:["Police","ASO"],price:"₹59",mcq:7500,st:"Available",f:["Odia Grammar — 5 sets","Maths & Reasoning Maha Practice Bank — 4,000+ MCQ","GK Maha Practice Bank — 2,800 MCQ"]},
  {id:"si",n:"Odisha Police SI Premium Batch",o:"ପୋଲିସ SI ପ୍ରିମିୟମ୍ Mock & Daily Practice",ex:["Police"],price:"₹159",st:"Available",f:["Premium mocks + weekly full-length mock","Daily PDF, quiz, PYQ, current affairs","English + Odia, timer & palette"]},
  {id:"ssb",n:"SSB Junior Assistant & Clerk Batch",o:"SSB JA ଓ Clerk ବ୍ୟାଚ୍",ex:["SSB"],price:"₹99",st:"Available",f:["SSB syllabus mock tests","General Mathematics sectional tests"]},
@@ -380,7 +381,7 @@ function play(st){
 function card(p){return `<article class="card"><div class="row"><h3>${esc(p.n)}</h3>${p.price?`<span class="price">${esc(p.price)}</span>`:""}</div><p class="od">${esc(p.o)}</p>
  <div class="badges">${p.ex.map(e=>`<span class="badge">${esc(e)}</span>`).join("")}<span class="badge y">${esc(p.st)}</span>${p.mcq?`<span class="badge">${p.mcq.toLocaleString("en-IN")} MCQ</span>`:""}</div>
  <ul>${p.f.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
- <div class="act">${p.link?`<a class="btn" href="${esc(p.link)}">Open</a>`:p.st==="Coming soon"?`<a class="btn o" href="${TG}">Notify me</a>`:`<a class="btn" href="${TG}">Unlock</a>`}</div></article>`}
+ <div class="act">${p.link?`<a class="btn" href="${esc(p.link)}">Open</a>${p.st==="New"?`<a class="btn o" href="${TG}">Password ମାଗନ୍ତୁ</a>`:""}`:p.st==="Coming soon"?`<a class="btn o" href="${TG}">Notify me</a>`:`<a class="btn" href="${TG}">Unlock</a>`}</div></article>`}
 document.addEventListener("click",e=>{const g=e.target.closest("[data-go]");if(g&&user)go(g.dataset.go)});
 if("serviceWorker" in navigator&&location.protocol==="https:")navigator.serviceWorker.register("sw.js").catch(()=>{});
 }
