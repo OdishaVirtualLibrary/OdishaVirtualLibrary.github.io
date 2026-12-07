@@ -173,7 +173,7 @@ const TG="https://t.me/bunnytapas";
 /* ================= TEST SERIES (ନୂଆ HTML ଏଠି ଯୋଡ଼ନ୍ତୁ) =================
    link: HTML file ର URL (website ରେ upload ପରେ). ଖାଲି ଥିଲେ Telegram unlock. */
 const P=[
- {id:"odia",n:"ଓଡ଼ିଆ ବ୍ୟାକରଣ All in One",o:"Odia Grammar MCQ Quiz · OVL",ex:["Police","ASO","OAV","RI","SSB"],mcq:1754,st:"New",link:"odia-grammar.html",f:["1,754 Odia grammar MCQs — topic-wise quiz","Answers with explanation","Odisha Police, ASO, OAV, RI, SSB ପାଇଁ"]},
+ {id:"odia",n:"ଓଡ଼ିଆ ବ୍ୟାକରଣ All in One",o:"Odia Grammar MCQ Quiz · OVL",ex:["Police","ASO","OAV","RI","SSB"],mcq:1754,price:"Free",st:"New",link:"odia-grammar.html",f:["1,754 Odia grammar MCQs — topic-wise quiz","Answers with explanation","Odisha Police, ASO, OAV, RI, SSB ପାଇଁ"]},
  {id:"comp",n:"Computer Knowledge — 4007 MCQ",o:"କମ୍ପ୍ୟୁଟର ଜ୍ଞାନ · Mock Test + Quiz",ex:["Police","ASO","RI","SSB"],mcq:4007,st:"New",pw:1,link:"computer-knowledge.html",f:["4,007 Computer MCQs — topic-wise quiz + full mock tests","Answers with explanation","Password unlock via Telegram @bunnytapas"]},
  {id:"mega",n:"OVL Mega MCQ Test Series",o:"ମେଗା MCQ ଟେଷ୍ଟ ସିରିଜ୍ (3 HTML pack)",ex:["Police","ASO"],price:"₹59",mcq:7500,st:"Available",f:["Odia Grammar — 5 sets","Maths & Reasoning Maha Practice Bank — 4,000+ MCQ","GK Maha Practice Bank — 2,800 MCQ"]},
  {id:"si",n:"Odisha Police SI Premium Batch",o:"ପୋଲିସ SI ପ୍ରିମିୟମ୍ Mock & Daily Practice",ex:["Police"],price:"₹159",st:"Available",f:["Premium mocks + weekly full-length mock","Daily PDF, quiz, PYQ, current affairs","English + Odia, timer & palette"]},
@@ -334,7 +334,8 @@ const VIEWS={
   <div class="grid">${all.map(st=>{const tp=[...new Set(st.qs.map(q=>q.t))];return `<article class="card"><div class="row"><h3>${esc(st.n)}</h3><span class="price">Free</span></div>
    <p class="od">${esc(st.d||"")}</p><div class="badges"><span class="badge">${st.qs.length} Q</span><span class="badge">${Math.ceil(st.qs.length*36/60)} min</span>${sc[st.id]!=null?`<span class="badge y">Best ${sc[st.id]}/${st.qs.length}</span>`:""}</div>
    ${tp.length>1?`<div class="badges" style="margin-top:4px">${tp.map(t=>`<button class="chip" style="min-height:32px;font-size:13px" data-set="${st.id}" data-tp="${esc(t)}">${esc(t)} · ${st.qs.filter(q=>q.t===t).length}</button>`).join("")}</div>`:""}
-   <div class="act"><button class="btn" data-set="${st.id}">Full Test ଆରମ୍ଭ</button></div></article>`}).join("")}</div>
+   <div class="act"><button class="btn" data-set="${st.id}">Full Test ଆରମ୍ଭ</button></div></article>`}).join("")}
+   ${P.filter(p=>p.price==="Free"&&p.link&&p.mcq).map(p=>`<article class="card"><div class="row"><h3>${esc(p.n)}</h3><span class="price">Free</span></div><p class="od">${esc(p.o)}</p><div class="badges"><span class="badge">${p.mcq.toLocaleString("en-IN")} Q</span><span class="badge y">Full app</span></div><ul>${p.f.map(x=>`<li>${esc(x)}</li>`).join("")}</ul><div class="act"><a class="btn" href="${esc(p.link)}">Quiz ଖୋଲନ୍ତୁ</a></div></article>`).join("")}</div>
    ${SETS.length?"":`<p class="od" style="margin-top:12px">ଅଧିକ quiz load ହେଉଛି…</p>`}`;
   $("view").onclick=e=>{const b=e.target.closest("[data-set]");if(!b)return;const st=all.find(x=>x.id===b.dataset.set);const tp=b.dataset.tp;
    play(tp?{id:st.id+"-"+tp,n:st.n+" · "+tp,qs:st.qs.filter(q=>q.t===tp)}:st)};
