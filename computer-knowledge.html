@@ -416,5 +416,50 @@ function goHome(){stopFx();if(S&&!S.done&&S.mode==='mock')save();clearInterval(t
 document.addEventListener('keydown',e=>{if($('exam').classList.contains('hide'))return;const k=e.key.toUpperCase();if(k.length===1&&'ABCDE'.includes(k)&&'ABCDE'.indexOf(k)<Q(S.cur)[5].length)pick('ABCDE'.indexOf(k));if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)});
 init();
 </script>
+<!-- OVL mobile fit -->
+<style id="ovl-mfix">
+@media (max-width:760px){
+ html{-webkit-text-size-adjust:100%}
+ .tbtop{gap:8px!important;padding:8px 10px!important;flex-wrap:nowrap!important}
+ .tbtop .tlogo{width:30px!important;height:30px!important;flex:none}
+ .tbtop>div:not(.tbtime){min-width:0;flex:1 1 auto;overflow:hidden}
+ .tbtop .tname{font-size:13px!important;line-height:1.25!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ .tbtop .tsub{display:none!important}
+ .tbtime{margin-left:0!important;padding:4px 8px!important;font-size:13px!important;flex:none;white-space:nowrap}
+ .tbbtn{padding:5px 8px!important;font-size:12px!important;flex:none;white-space:nowrap}
+ .tbtop .tbbtn[onclick*="toggleFull"]{display:none!important}
+ #ovlPalBtn{display:inline-flex!important}
+ .tbsec{padding:6px 10px!important}
+ .tbwrap{display:block!important;min-height:0!important}
+ .tbside{display:none!important}
+ body.ovl-pal .tbside{display:block!important;position:fixed!important;top:0;right:0;bottom:0;width:min(330px,88vw);z-index:999;overflow:auto;box-shadow:0 0 0 100vmax rgba(10,15,30,.45);background:#fff!important;padding:14px!important;border:0!important}
+ .tbmain{padding:12px 12px 130px!important}
+ .tbqh{font-size:13px!important;margin-bottom:6px!important}
+ .qtext{font-size:15px!important;line-height:1.5!important}
+ .opt{padding:9px 11px!important;font-size:14px!important;margin:7px 0!important;gap:10px!important}
+ .opt .l{width:20px!important;height:20px!important}
+ .tbbar{display:grid!important;grid-template-columns:repeat(6,1fr);gap:6px!important;padding:8px 8px calc(8px + env(safe-area-inset-bottom))!important}
+ .tbbar .sp{display:none!important}
+ .tbbar .tb-b{padding:8px 4px!important;font-size:12px!important;min-height:40px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ .tbbar .tb-b.mr{grid-column:span 3}
+ .tbbar .tb-b[onclick*="clearAns"]{grid-column:span 3}
+ .tbbar .tb-b[onclick*="go(-1)"]{grid-column:span 2}
+ .tbbar .tb-b.sv{grid-column:span 2}
+ .tbbar .tb-b.sb{grid-column:span 2}
+ .tbbar:not(:has(.mockonly:not(.hide))) .tb-b[onclick*="go(-1)"],.tbbar:not(:has(.mockonly:not(.hide))) .tb-b.sv,.tbbar:not(:has(.mockonly:not(.hide))) .tb-b.sb{grid-column:span 2}
+}
+#ovlPalBtn{display:none}
+</style>
+<script>
+(function(){try{var t=document.querySelector('.tbtop');if(!t)return;var b=document.createElement('button');b.id='ovlPalBtn';b.className='tbbtn';b.type='button';b.textContent='☰';b.title='Question palette';
+var ex=t.querySelector('.tbbtn[onclick*="confirmExit"]');t.insertBefore(b,ex||null);
+b.addEventListener('click',function(e){e.stopPropagation();document.body.classList.toggle('ovl-pal')});
+document.addEventListener('click',function(e){if(!document.body.classList.contains('ovl-pal'))return;var s=document.querySelector('.tbside');if(s&&s.contains(e.target)){if(e.target.closest('.pal button,.pal div,.pal span'))setTimeout(function(){document.body.classList.remove('ovl-pal')},120);return}if(e.target!==b)document.body.classList.remove('ovl-pal')},true);
+var mr=document.querySelector('.tb-b.mr');if(mr&&window.matchMedia('(max-width:760px)').matches){mr.innerHTML='🔖 Mark & Next'}
+var cl=document.querySelector('.tb-b[onclick*="clearAns"]');if(cl&&window.matchMedia('(max-width:760px)').matches){cl.textContent='Clear'}
+var sb=document.getElementById('subBtn');if(sb&&window.matchMedia('(max-width:760px)').matches){sb.textContent='Submit'}
+var nb=document.getElementById('nextBtn');if(nb&&window.matchMedia('(max-width:760px)').matches){nb.innerHTML='Save & Next'}
+}catch(e){}})();
+</script>
 </body>
 </html>

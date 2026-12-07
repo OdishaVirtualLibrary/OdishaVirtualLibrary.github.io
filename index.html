@@ -384,7 +384,7 @@ function go(t,fromHash){
 const best=()=>store.get("ovl_best",null);
 let NEXT={};
 const EXAMS=[["SI","Police SI","Police"],["PC","Constable","Police"],["ASO","OPSC ASO","ASO"],["RI","RI / Amin","RI"],["SSB","SSB JA","SSB"],["OAV","OAV","OAV"],["CGL","OSSC CGL",""],["OT","OTET",""]];
-const allSets=()=>[{id:"daily",n:"Odisha GK Daily",d:"Odisha special",qs:QZ.map(x=>({...x,t:"Odisha GK"}))},...SETS];
+const allSets=()=>[...SETS];
 const freeApps=()=>P.filter(p=>p.price==="Free"&&p.link&&p.mcq);
 function setCard(st,sc){const n=st.qs.length,tp=[...new Set(st.qs.map(q=>q.t))];
  return `<article class="card"><div class="top"><span class="ico">Q</span><div style="flex:1"><div class="row"><h3>${esc(st.n)}</h3><span class="tag">FREE</span></div><div class="meta"><span>${n} Questions</span><span>${n} Marks</span><span>${Math.ceil(n*36/60)} Mins</span></div></div></div>
