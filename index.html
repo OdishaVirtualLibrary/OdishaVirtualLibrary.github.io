@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="or">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#b3121b">
+<title>OVL Student App · Odisha Virtual Library</title>
+<meta name="description" content="Odisha Virtual Library – Odisha Police, ASO, OSSC, OSSSC, RI, SSB, OAV test series, previous year papers and daily quiz.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="OVL">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='31' fill='%23b3121b'/%3E%3Cpath d='M12 22c7-3 14-2 20 3v24c-6-5-13-6-20-3z' fill='%23fff'/%3E%3Cpath d='M52 22c-7-3-14-2-20 3v24c6-5 13-6 20-3z' fill='%23f2b705'/%3E%3C/svg%3E">
+<link rel="manifest" href="manifest.json">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaina+2:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--ink:#1b1010;--soft:#6b5653;--red:#b3121b;--red2:#7e0c13;--yel:#f2b705;--card:#fff7f2;--line:#ecd9d2}
+@media(prefers-color-scheme:dark){:root{--bg:#150c0c;--ink:#f6ece6;--soft:#bfaaa5;--red:#e5484d;--red2:#ff8a8e;--card:#211414;--line:#3a2626}}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Baloo Bhaina 2","Noto Sans Oriya",system-ui,sans-serif}
+a{color:inherit}
+button{font:inherit;cursor:pointer}
+[hidden]{display:none!important}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:12px;padding:11px 18px;min-height:48px;background:var(--red);color:#fff;font-weight:700;text-decoration:none}
+.btn.o{background:transparent;color:var(--red);border:1.5px solid var(--red)}
+.btn.w{background:#fff;color:#1b1010;border:1.5px solid var(--line)}
+.btn:disabled{opacity:.5}
+input{font:inherit;font-size:16px;width:100%;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);min-height:48px}
+input:focus{outline:none;border-color:var(--red)}
+/* login */
+#login{min-height:100%;display:grid;place-items:center;padding:24px max(16px,env(safe-area-inset-left));background:linear-gradient(160deg,var(--red),var(--red2))}
+.lbox{background:var(--bg);border-radius:20px;padding:26px;width:min(420px,100%);box-shadow:0 20px 50px rgba(0,0,0,.25)}
+.logo{display:flex;gap:12px;align-items:center;margin-bottom:16px}
+.logo svg{width:56px;height:56px;flex:none}
+.logo h1{margin:0;font-size:26px;line-height:1.05;font-weight:800}
+.logo p{margin:0;color:var(--soft);font-size:14px}
+.tabs{display:grid;grid-template-columns:1fr 1fr;background:var(--card);border-radius:12px;padding:4px;margin:10px 0 16px}
+.tabs button{border:0;background:transparent;padding:9px;border-radius:9px;font-weight:700;color:var(--soft)}
+.tabs button[aria-selected=true]{background:var(--red);color:#fff}
+.lbox label{display:block;font-weight:600;margin:10px 0 4px}
+.ph{display:flex;gap:8px}.ph span{display:grid;place-items:center;padding:0 12px;border:1.5px solid var(--line);border-radius:12px;font-weight:700}
+.msg{font-size:14px;margin:10px 0 0;color:var(--soft)}.msg.err{color:var(--red)}
+.demo{background:#fff4cc;color:#5a4300;border-radius:10px;padding:8px 12px;font-size:14px;margin-top:12px}
+.or{display:flex;align-items:center;gap:10px;color:var(--soft);font-size:14px;margin:14px 0}.or::before,.or::after{content:"";flex:1;height:1px;background:var(--line)}
+/* app */
+#app{min-height:100%;padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+.bar{position:sticky;top:0;z-index:5;background:var(--red);color:#fff;padding:calc(10px + env(safe-area-inset-top)) max(16px,4vw) 10px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.bar b{font-size:19px;font-weight:800}
+.bar .who{font-size:13px;opacity:.9;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:50vw}
+main{max-width:1100px;margin:0 auto;padding:18px max(16px,4vw)}
+h2{font-size:clamp(24px,4vw,32px);line-height:1.1;margin:4px 0 6px;font-weight:800}
+.sub{color:var(--soft);margin:0 0 16px}
+.hero{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;display:grid;gap:14px;grid-template-columns:1fr auto;align-items:center}
+.hero h2{margin:0}
+.ring{width:96px;height:96px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5em,1fr));gap:10px;margin:14px 0 22px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
+.stat b{display:block;font-size:26px;line-height:1;color:var(--red);font-weight:800}
+.stat span{font-size:14px;color:var(--soft)}
+.quick{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:10px;margin-bottom:22px}
+.q{border:1px solid var(--line);background:var(--bg);border-radius:14px;padding:14px;text-align:left;color:var(--ink)}
+.q b{display:block;font-size:17px}.q span{font-size:13px;color:var(--soft)}
+.q i{font-style:normal;display:grid;place-items:center;width:40px;height:40px;border-radius:10px;background:var(--red);color:#fff;font-weight:800;margin-bottom:8px}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.tools input{flex:1 1 220px}
+.chip{border:1.5px solid var(--line);background:transparent;color:var(--ink);border-radius:999px;padding:5px 14px;font-weight:600;min-height:40px}
+.chip[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:6px}
+.card h3{margin:0;font-size:19px;line-height:1.2}
+.row{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.price{font-weight:800;color:var(--red);white-space:nowrap}
+.od{margin:0;color:var(--soft);font-size:14px}
+.badges{display:flex;gap:6px;flex-wrap:wrap}
+.badge{font-size:12px;padding:1px 8px;border-radius:6px;background:color-mix(in srgb,var(--red) 12%,transparent);color:var(--red2);font-weight:600}
+.badge.y{background:color-mix(in srgb,var(--yel) 35%,transparent);color:#6a4a00}
+.card ul{margin:2px 0;padding-left:18px;font-size:14px}
+.act{margin-top:auto;display:flex;gap:8px;flex-wrap:wrap;padding-top:6px}
+.act .btn{min-height:42px;padding:8px 14px;font-size:15px}
+.empty{padding:24px;text-align:center;color:var(--soft);border:1.5px dashed var(--line);border-radius:14px}
+/* quiz */
+.qz{max-width:720px;margin:0 auto}
+.qhead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}
+.timer{font-weight:800;color:var(--red);font-variant-numeric:tabular-nums}
+.pal{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.pal button{width:40px;height:40px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font-weight:700}
+.pal button.a{background:#2b8a3e;color:#fff;border-color:#2b8a3e}
+.pal button.c{outline:3px solid var(--yel)}
+.qtext{font-size:19px;font-weight:600;margin:6px 0 12px}
+.opt{display:block;width:100%;text-align:left;margin-bottom:8px;padding:12px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);min-height:48px}
+.opt.sel{border-color:var(--red);background:color-mix(in srgb,var(--red) 8%,transparent)}
+.opt.ok{border-color:#2b8a3e;background:color-mix(in srgb,#2b8a3e 15%,transparent)}
+.opt.no{border-color:var(--red);background:color-mix(in srgb,var(--red) 15%,transparent)}
+.exp{background:var(--card);border-left:4px solid var(--yel);padding:10px 12px;border-radius:8px;font-size:15px}
+.nav2{display:flex;justify-content:space-between;gap:8px;margin-top:12px}
+/* pyq */
+.exam{border:1px solid var(--line);border-radius:14px;margin-bottom:10px;background:var(--card)}
+.exam summary{list-style:none;padding:14px 16px;display:flex;justify-content:space-between;gap:10px;cursor:pointer;font-weight:700;font-size:17px}
+.exam summary::-webkit-details-marker{display:none}
+.exam summary span{font-weight:500;font-size:13px;color:var(--soft);white-space:nowrap}
+.exam .in{padding:0 16px 14px}
+.yrs{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 10px}
+.yr{border:1.5px dashed var(--line);border-radius:10px;padding:6px 10px;font-size:14px;color:var(--soft)}
+.yr.on{border-style:solid;border-color:var(--red);color:var(--red);font-weight:700;text-decoration:none}
+.prof{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:12px}
+.prof p{margin:4px 0}
+.chl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:8px}
+.chl a{display:flex;justify-content:space-between;gap:8px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;text-decoration:none;font-weight:600;background:var(--bg)}
+.chl a span{color:var(--soft);font-weight:500;font-size:13px;overflow-wrap:anywhere}
+/* bottom nav */
+.tabbar{position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--bg);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,1fr);padding-bottom:env(safe-area-inset-bottom)}
+.tabbar button{border:0;background:transparent;color:var(--soft);padding:8px 2px;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:12px;font-weight:600;min-height:60px}
+.tabbar button svg{width:24px;height:24px}
+.tabbar button[aria-current=page]{color:var(--red)}
+@media(max-width:520px){.hero{grid-template-columns:1fr}.ring{display:none}}
+</style>
+</head>
+<body>
+
+<!-- ============ LOGIN ============ -->
+<section id="login">
+ <div class="lbox">
+  <div class="logo">
+   <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="#b3121b"/><path d="M12 22c7-3 14-2 20 3v24c-6-5-13-6-20-3z" fill="#fff"/><path d="M52 22c-7-3-14-2-20 3v24c6-5 13-6 20-3z" fill="#f2b705"/><text x="32" y="17" text-anchor="middle" font-size="10" font-weight="800" fill="#fff" font-family="sans-serif">OVL</text></svg>
+   <div><h1>Odisha Virtual Library</h1><p>Student Login · ଛାତ୍ର ଲଗଇନ୍</p></div>
+  </div>
+  <button class="btn w" id="gBtn" style="width:100%"><svg width="20" height="20" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3 0 5.8 1.1 7.9 3l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3 0 5.8 1.1 7.9 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>Gmail ରେ Login କରନ୍ତୁ</button>
+  <div class="or">କିମ୍ବା Mobile OTP</div>
+  <form id="phForm">
+   <label for="phone">Mobile number</label>
+   <div class="ph"><span>+91</span><input id="phone" inputmode="numeric" maxlength="10" placeholder="10 digit number" autocomplete="tel-national"></div>
+   <div id="otpBox" hidden>
+    <label for="otp">OTP</label>
+    <input id="otp" inputmode="numeric" maxlength="6" placeholder="6 digit OTP" autocomplete="one-time-code">
+   </div>
+   <div id="recaptcha"></div>
+   <button class="btn" id="phBtn" type="submit" style="width:100%;margin-top:14px">OTP ପଠାନ୍ତୁ</button>
+  </form>
+  <p class="msg" id="lmsg"></p>
+  <div class="demo" id="demoNote" hidden>Demo mode: Firebase key ଏବେ ଯୋଡ଼ା ହୋଇନି। ଯେକୌଣସି number ଦେଇ OTP <b>123456</b> ଦିଅନ୍ତୁ।</div>
+ </div>
+</section>
+
+<!-- ============ APP ============ -->
+<section id="app" hidden>
+ <div class="bar"><b>OVL</b><span class="who" id="who"></span></div>
+ <main id="view"></main>
+ <nav class="tabbar" id="tabbar"></nav>
+</section>
+
+<!-- Firebase (only used when FIREBASE_CONFIG is filled) -->
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script>
+{
+/* ================= SETTINGS =================
+   1) console.firebase.google.com ରେ ମାଗଣା project ଖୋଲନ୍ତୁ
+   2) Authentication → Sign-in method → Google ଓ Phone ON କରନ୍ତୁ
+   3) Project settings → Web app → config ଏଠି paste କରନ୍ତୁ
+   4) Authentication → Settings → Authorized domains ରେ ଆପଣଙ୍କ website domain ଯୋଡ଼ନ୍ତୁ
+   ଖାଲି ଥିଲେ app "Demo mode" ରେ ଚାଲିବ। */
+const FIREBASE_CONFIG = {
+  apiKey: "AIzaSyDW-1oJLQiNWq5hnCdO0U22JP26_cKqX3Q",
+  authDomain: "ovl-student-app.firebaseapp.com",
+  projectId: "ovl-student-app",
+  storageBucket: "ovl-student-app.firebasestorage.app",
+  messagingSenderId: "440633795017",
+  appId: "1:440633795017:web:5efda5ffe6657db0930818"
+};
+const TG="https://t.me/bunnytapas";
+
+/* ================= TEST SERIES (ନୂଆ HTML ଏଠି ଯୋଡ଼ନ୍ତୁ) =================
+   link: HTML file ର URL (website ରେ upload ପରେ). ଖାଲି ଥିଲେ Telegram unlock. */
+const P=[
+ {id:"mega",n:"OVL Mega MCQ Test Series",o:"ମେଗା MCQ ଟେଷ୍ଟ ସିରିଜ୍ (3 HTML pack)",ex:["Police","ASO"],price:"₹59",mcq:7500,st:"Available",f:["Odia Grammar — 5 sets","Maths & Reasoning Maha Practice Bank — 4,000+ MCQ","GK Maha Practice Bank — 2,800 MCQ"]},
+ {id:"si",n:"Odisha Police SI Premium Batch",o:"ପୋଲିସ SI ପ୍ରିମିୟମ୍ Mock & Daily Practice",ex:["Police"],price:"₹159",st:"Available",f:["Premium mocks + weekly full-length mock","Daily PDF, quiz, PYQ, current affairs","English + Odia, timer & palette"]},
+ {id:"ssb",n:"SSB Junior Assistant & Clerk Batch",o:"SSB JA ଓ Clerk ବ୍ୟାଚ୍",ex:["SSB"],price:"₹99",st:"Available",f:["SSB syllabus mock tests","General Mathematics sectional tests"]},
+ {id:"ssbm",n:"SSB General Maths Sectional Test 01",o:"SSB ଗଣିତ ସେକ୍ସନାଲ ଟେଷ୍ଟ 01",ex:["SSB"],mcq:20,st:"Available",f:["20 Q · 40 marks · 30 min","+2 / −0.50 marking"]},
+ {id:"gkm",n:"OVL GK/GS Master Mock",o:"GK/GS ମାଷ୍ଟର ମକ୍",ex:["Police","ASO"],st:"Updating",f:["Syllabus-wise quiz + full mock","PDF download section"]},
+ {id:"ca",n:"OVL Current Affairs 2026",o:"ସାମ୍ପ୍ରତିକ ଘଟଣା 2026 (Jan–Nov)",ex:["Police","ASO","OAV","SSB"],st:"Available",f:["Month-wise quiz + mixed mock","PDF download"]},
+ {id:"ca1",n:"Monthly One-Liner CA MCQ",o:"ମାସିକ One-Liner CA",ex:["Police","ASO","SSB"],st:"Available",f:["One-liner → 4-option MCQ"]},
+ {id:"gk400",n:"TOP 400 One-Liner GK Mock",o:"ଟପ୍ 400 One-Liner GK",ex:["Police","ASO","SSB"],mcq:336,st:"Available",f:["Timer, palette, results dashboard"]},
+ {id:"ri",n:"OSSSC RI Skill Test — 20 Sets",o:"RI ସ୍କିଲ୍ ଟେଷ୍ଟ — 20 ସେଟ୍",ex:["RI"],st:"Available",f:["Basic computer skill practice"]},
+ {id:"oav",n:"OAV Odia + English Grammar Bank",o:"OAV ବ୍ୟାକରଣ MCQ",ex:["OAV"],st:"Coming soon",f:["PYQ-level grammar MCQs"]},
+ {id:"yt",n:"YouTube Classes (Free)",o:"OAV Special ଓ Police SI କ୍ଲାସ୍",ex:["OAV","Police"],price:"Free",st:"Live",link:"https://shorturl.at/Ulwjw",f:["100 MCQ per OAV class","Mock test videos"]}
+];
+
+/* ================= ODISHA PYQ LIBRARY =================
+   papers: { "2023":"PDF/HTML link" } — link ଦେଲେ year button ଖୋଲିବ। */
+const PYQ=[
+ {n:"OPSC OCS (Civil Services)",ex:"OPSC",src:"https://www.opsc.gov.in",yrs:[2024,2023,2022,2021,2020,2019],papers:{}},
+ {n:"OPSC ASO",ex:"ASO",src:"https://www.opsc.gov.in",yrs:[2024,2023,2021,2019],papers:{}},
+ {n:"OSSC CGL / CRE",ex:"OSSC",src:"https://www.ossc.gov.in",yrs:[2024,2023,2022,2021,2019],papers:{}},
+ {n:"OSSSC RI / ARI / Amin",ex:"RI",src:"https://www.osssc.gov.in",yrs:[2024,2023,2022,2019],papers:{}},
+ {n:"OSSSC Combined (CRE / Junior Clerk)",ex:"OSSSC",src:"https://www.osssc.gov.in",yrs:[2024,2023,2022,2021],papers:{}},
+ {n:"Odisha Police SI",ex:"Police",src:"https://odishapolice.gov.in",yrs:[2024,2023,2020],papers:{}},
+ {n:"Odisha Police Constable (OUSSSC)",ex:"Police",src:"https://odishapolice.gov.in",yrs:[2025,2024,2023],papers:{}},
+ {n:"OAV Entrance / Teacher",ex:"OAV",src:"https://oav.edu.in",yrs:[2024,2023,2022,2021],papers:{}},
+ {n:"OTET / Special OTET",ex:"OTET",src:"https://www.bseodisha.ac.in",yrs:[2024,2023,2022],papers:{}},
+ {n:"SSB Junior Assistant & Clerk",ex:"SSB",src:"https://www.ssbodisha.ac.in",yrs:[2024,2023],papers:{}}
+];
+
+/* ================= DAILY QUIZ (Odisha GK) ================= */
+const QZ=[
+ {q:"ଓଡ଼ିଶା କେବେ ଏକ ସ୍ୱତନ୍ତ୍ର ପ୍ରଦେଶ ଭାବେ ଗଠିତ ହେଲା?",o:["1 April 1936","26 January 1950","15 August 1947","1 April 1912"],a:0,e:"1 April 1936 — ଏହି ଦିନ ଉତ୍କଳ ଦିବସ ଭାବେ ପାଳିତ ହୁଏ।"},
+ {q:"ଭାରତର ସବୁଠାରୁ ବଡ଼ ଲୁଣିପାଣି (brackish water) ହ୍ରଦ କେଉଁଟି?",o:["Pulicat","Chilika","Vembanad","Kolleru"],a:1,e:"Chilika Lake — Puri, Khordha ଓ Ganjam ଜିଲ୍ଲାରେ ବିସ୍ତୃତ।"},
+ {q:"କୋଣାର୍କ ସୂର୍ଯ୍ୟ ମନ୍ଦିର କିଏ ନିର୍ମାଣ କରିଥିଲେ?",o:["Anantavarman Chodaganga","Kapilendra Deva","Narasimha Deva I","Kharavela"],a:2,e:"Eastern Ganga ରାଜା Narasimha Deva I (13th century)।"},
+ {q:"ହୀରାକୁଦ ବନ୍ଧ କେଉଁ ନଦୀ ଉପରେ ଅଛି?",o:["Brahmani","Baitarani","Subarnarekha","Mahanadi"],a:3,e:"Mahanadi — Sambalpur ନିକଟରେ।"},
+ {q:"'ଉତ୍କଳ ଗୌରବ' ଉପାଧି କାହାକୁ ଦିଆଯାଏ?",o:["Madhusudan Das","Gopabandhu Das","Harekrushna Mahtab","Fakir Mohan Senapati"],a:0,e:"Madhusudan Das — Utkal Gourab। Gopabandhu Das 'Utkalmani'।"}
+];
+
+const CH=[["Main Quiz Group","t.me/Target_ASO"],["Odia Grammar by OVL","t.me/GovernmentJob_Odisha"],["OSSC/OPSC GK","t.me/ossc_opsc_gk"],["English","t.me/BLACKBOOK_ENGLISH"],["Maths & Reasoning","t.me/Pinnacle_Math_Reasoning"],["Current Affairs","t.me/CURRENT_AFFAIRS_REGULARLY"],["Know Your States","t.me/KNOW_YOUR_STATES"],["Railway Quiz Hub","t.me/railwayquizhub"],["Daily Quiz Group","t.me/QUIZ_BOT_EVERYDAY"],["OVL Quiz Bot","t.me/OVLQuizBot"]];
+
+/* ================= HELPERS ================= */
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const msg=(t,err)=>{$("lmsg").textContent=t;$("lmsg").className="msg"+(err?" err":"")};
+const LIVE=!!(FIREBASE_CONFIG.apiKey&&window.firebase);
+let auth=null,confirmRes=null,user=null;
+
+/* ================= AUTH ================= */
+if(LIVE){
+ firebase.initializeApp(FIREBASE_CONFIG);
+ auth=firebase.auth();auth.languageCode="en";
+ auth.onAuthStateChanged(u=>u?enter({name:u.displayName||"Student",id:u.email||u.phoneNumber}):showLogin());
+}else{
+ $("demoNote").hidden=false;
+ const u=store.get("ovl_user",null);u?enter(u):showLogin();
+}
+function showLogin(){$("login").hidden=false;$("app").hidden=true}
+
+$("gBtn").onclick=async()=>{
+ if(!LIVE){msg("Demo mode ରେ Gmail login ପାଇଁ Firebase key ଦରକାର। Mobile OTP demo ବ୍ୟବହାର କରନ୍ତୁ।",1);return}
+ try{await auth.signInWithPopup(new firebase.auth.GoogleAuthProvider())}
+ catch(e){msg("Login ହେଲା ନାହିଁ: "+e.message,1)}
+};
+$("phForm").onsubmit=async e=>{
+ e.preventDefault();
+ const ph=$("phone").value.replace(/\D/g,"");
+ if($("otpBox").hidden){
+  if(ph.length!==10){msg("ସଠିକ 10 digit mobile number ଦିଅନ୍ତୁ।",1);return}
+  $("phBtn").disabled=true;
+  if(LIVE){
+   try{
+    window.rv=window.rv||new firebase.auth.RecaptchaVerifier("recaptcha",{size:"invisible"});
+    confirmRes=await auth.signInWithPhoneNumber("+91"+ph,window.rv);
+   }catch(err){msg("OTP ପଠାଯାଇ ପାରିଲା ନାହିଁ: "+err.message,1);$("phBtn").disabled=false;return}
+  }
+  $("otpBox").hidden=false;$("phBtn").textContent="Verify & Login";$("phBtn").disabled=false;
+  msg("+91 "+ph+" କୁ OTP ପଠାଗଲା।");$("otp").focus();
+ }else{
+  const otp=$("otp").value.trim();
+  if(otp.length!==6){msg("6 digit OTP ଦିଅନ୍ତୁ।",1);return}
+  if(LIVE){
+   try{await confirmRes.confirm(otp)}catch(err){msg("OTP ଭୁଲ୍। ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।",1)}
+  }else if(otp==="123456"){
+   const u={name:"Student",id:"+91 "+ph};store.set("ovl_user",u);enter(u);
+  }else msg("OTP ଭୁଲ୍। Demo OTP: 123456",1);
+ }
+};
+function logout(){
+ if(LIVE)auth.signOut();else{try{localStorage.removeItem("ovl_user")}catch(e){};showLogin()}
+ $("otpBox").hidden=true;$("phBtn").textContent="OTP ପଠାନ୍ତୁ";$("otp").value="";msg("");
+}
+
+/* ================= APP SHELL ================= */
+const ICONS={home:'<path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z"/>',tests:'<path d="M5 3h11l3 3v15H5z M8 9h8 M8 13h8 M8 17h5"/>',pyq:'<path d="M4 4h7v16H4z M13 4h7v16h-7z M6 8h3 M15 8h3"/>',quiz:'<circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .8-1 1.5V14 M12 17.5v.5"/>',me:'<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/>'};
+const TABS=[["home","Home"],["tests","Test Series"],["pyq","PYQ"],["quiz","Daily Quiz"],["me","Profile"]];
+function enter(u){
+ user=u;$("login").hidden=true;$("app").hidden=false;
+ $("who").textContent=u.id||u.name;
+ $("tabbar").innerHTML=TABS.map(t=>`<button data-t="${t[0]}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ICONS[t[0]]}</svg>${t[1]}</button>`).join("");
+ go(location.hash.slice(1)||"home");
+}
+$("tabbar").onclick=e=>{const b=e.target.closest("button");if(b)go(b.dataset.t)};
+window.addEventListener("hashchange",()=>{if(user)go(location.hash.slice(1)||"home",1)});
+function go(t,fromHash){
+ if(!VIEWS[t])t="home";
+ if(!fromHash&&location.hash!=="#"+t)history.replaceState(null,"","#"+t);
+ document.querySelectorAll(".tabbar button").forEach(b=>b.toggleAttribute("aria-current",b.dataset.t===t)||b.dataset.t===t&&b.setAttribute("aria-current","page"));
+ document.querySelectorAll(".tabbar button").forEach(b=>b.dataset.t===t?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current"));
+ VIEWS[t]();scrollTo(0,0);
+}
+
+/* ================= VIEWS ================= */
+const best=()=>store.get("ovl_best",null);
+const VIEWS={
+ home(){
+  const b=best(),pct=b?Math.round(b/QZ.length*100):0,C=2*Math.PI*40;
+  $("view").innerHTML=`
+  <div class="hero"><div><h2>ନମସ୍କାର, ${esc(user.name)}!</h2><p class="sub" style="margin:4px 0 12px">ଆଜି କେଉଁ exam ପାଇଁ practice କରିବେ?</p><button class="btn" data-go="quiz">ଆଜିର Quiz ଆରମ୍ଭ କରନ୍ତୁ</button></div>
+  <svg class="ring" viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" fill="none" stroke="var(--line)" stroke-width="10"/><circle cx="50" cy="50" r="40" fill="none" stroke="var(--red)" stroke-width="10" stroke-linecap="round" stroke-dasharray="${C*pct/100} ${C}" transform="rotate(-90 50 50)"/><text x="50" y="55" text-anchor="middle" font-size="20" font-weight="800" fill="currentColor">${pct}%</text></svg></div>
+  <div class="stats">
+   <div class="stat"><b>${P.length}</b><span>Test series & apps</span></div>
+   <div class="stat"><b>${PYQ.length}</b><span>Odisha exams PYQ</span></div>
+   <div class="stat"><b>${P.reduce((a,p)=>a+(p.mcq||0),0).toLocaleString("en-IN")}+</b><span>MCQs</span></div>
+   <div class="stat"><b>${b??"–"}/${QZ.length}</b><span>Best quiz score</span></div>
+  </div>
+  <div class="quick">
+   <button class="q" data-go="tests"><i>T</i><b>Test Series</b><span>Police, ASO, SSB, RI, OAV</span></button>
+   <button class="q" data-go="pyq"><i>P</i><b>Previous Year Papers</b><span>Odisha exam PYQ</span></button>
+   <button class="q" data-go="quiz"><i>Q</i><b>Daily Quiz</b><span>Odisha GK · ${QZ.length} Q</span></button>
+   <a class="q" href="https://shorturl.at/Ulwjw" style="text-decoration:none"><i>▶</i><b>YouTube Classes</b><span>Free live classes</span></a>
+  </div>
+  <h2 style="font-size:24px">Popular</h2><div class="grid">${P.filter(p=>p.price).slice(0,3).map(card).join("")}</div>`;
+ },
+ tests(){
+  const EX=["All",...new Set(P.flatMap(p=>p.ex))];let cur="All",q="";
+  $("view").innerHTML=`<h2>Test Series</h2><p class="sub">ସବୁ OVL HTML ମକ୍ ଟେଷ୍ଟ ଗୋଟିଏ ଜାଗାରେ।</p>
+  <div class="tools"><input id="ts" type="search" placeholder="Search… (Police SI, Odia, Maths)"></div>
+  <div class="tools" id="tc">${EX.map(e=>`<button class="chip" data-e="${e}" aria-pressed="${e==="All"}">${e}</button>`).join("")}</div><div class="grid" id="tg"></div>`;
+  const r=()=>{const t=q.toLowerCase(),L=P.filter(p=>(cur==="All"||p.ex.includes(cur))&&(!t||(p.n+p.o+p.f.join(" ")+p.ex.join(" ")).toLowerCase().includes(t)));$("tg").innerHTML=L.length?L.map(card).join(""):`<div class="empty">କିଛି ମିଳିଲା ନାହିଁ।</div>`};
+  $("ts").oninput=e=>{q=e.target.value;r()};
+  $("tc").onclick=e=>{const b=e.target.closest(".chip");if(!b)return;cur=b.dataset.e;$("tc").querySelectorAll(".chip").forEach(c=>c.setAttribute("aria-pressed",c.dataset.e===cur));r()};
+  r();
+ },
+ pyq(){
+  $("view").innerHTML=`<h2>Odisha Previous Year Papers</h2><p class="sub">Exam ବାଛନ୍ତୁ → year ଦବାନ୍ତୁ। Solid button = paper ଉପଲବ୍ଧ; dotted = ଶୀଘ୍ର ଯୋଡ଼ାଯିବ।</p>
+  <div class="tools"><input id="ps" type="search" placeholder="Search exam… (OPSC, RI, Police)"></div><div id="pl"></div>`;
+  const r=t=>{t=(t||"").toLowerCase();const L=PYQ.filter(x=>!t||(x.n+x.ex).toLowerCase().includes(t));
+   $("pl").innerHTML=L.length?L.map(x=>{const n=Object.keys(x.papers).length;return `<details class="exam"><summary>${esc(x.n)}<span>${n?n+" paper":"Soon"}</span></summary><div class="in">
+   <div class="yrs">${x.yrs.map(y=>x.papers[y]?`<a class="yr on" href="${esc(x.papers[y])}">${y}</a>`:`<span class="yr">${y}</span>`).join("")}</div>
+   <div class="act"><a class="btn o" href="${esc(x.src)}">Official website</a><a class="btn" href="${TG}">Paper ମାଗନ୍ତୁ</a></div></div></details>`}).join(""):`<div class="empty">କିଛି ମିଳିଲା ନାହିଁ।</div>`};
+  $("ps").oninput=e=>r(e.target.value);r();
+ },
+ quiz(){
+  let i=0,ans=Array(QZ.length).fill(null),done=false,left=QZ.length*45,tm;
+  const draw=()=>{
+   const x=QZ[i];
+   $("view").innerHTML=`<div class="qz"><div class="qhead"><h2 style="margin:0">Daily Quiz · Odisha GK</h2><span class="timer" id="tmr"></span></div>
+   <div class="pal">${QZ.map((_,k)=>`<button data-k="${k}" class="${ans[k]!=null?"a":""} ${k===i?"c":""}">${k+1}</button>`).join("")}</div>
+   ${done?`<div class="stat" style="margin-bottom:12px"><b>${score()}/${QZ.length}</b><span>ଆପଣଙ୍କ score · ${score()>=4?"ବହୁତ ବଢ଼ିଆ! 🎉".replace(" 🎉",""):"ଆଉ ଟିକେ practice କରନ୍ତୁ"}</span></div>`:""}
+   <p class="qtext">Q${i+1}. ${esc(x.q)}</p>
+   ${x.o.map((o,k)=>`<button class="opt ${done?(k===x.a?"ok":ans[i]===k?"no":""):(ans[i]===k?"sel":"")}" data-o="${k}">${"ABCD"[k]}. ${esc(o)}</button>`).join("")}
+   ${done?`<div class="exp"><b>ଉତ୍ତର: ${"ABCD"[x.a]}</b> — ${esc(x.e)}</div>`:""}
+   <div class="nav2"><button class="btn o" data-n="-1" ${i===0?"disabled":""}>Previous</button>
+   ${done?`<button class="btn" data-r="1">ପୁଣି ଦିଅନ୍ତୁ</button>`:i===QZ.length-1?`<button class="btn" data-s="1">Submit</button>`:`<button class="btn" data-n="1">Next</button>`}</div></div>`;
+   tick();
+  };
+  const score=()=>ans.reduce((a,v,k)=>a+(v===QZ[k].a),0);
+  const submit=()=>{done=true;clearInterval(tm);const s=score(),b=best();if(b==null||s>b)store.set("ovl_best",s);draw()};
+  const tick=()=>{const el=$("tmr");if(el)el.textContent=done?"Finished":`${Math.floor(left/60)}:${String(left%60).padStart(2,"0")}`};
+  tm=setInterval(()=>{if(!$("tmr")){clearInterval(tm);return}if(--left<=0)submit();else tick()},1000);
+  $("view").onclick=e=>{const t=e.target.closest("button");if(!t||!$("tmr"))return;
+   if(t.dataset.k!=null)i=+t.dataset.k;else if(t.dataset.o!=null&&!done)ans[i]=+t.dataset.o;else if(t.dataset.n)i=Math.max(0,Math.min(QZ.length-1,i+ +t.dataset.n));else if(t.dataset.s)return submit();else if(t.dataset.r){$("view").onclick=null;return VIEWS.quiz()}else return;draw()};
+  draw();
+ },
+ me(){
+  $("view").innerHTML=`<h2>Profile</h2>
+  <div class="prof"><p><b>${esc(user.name)}</b></p><p class="od">${esc(user.id||"")}</p><p class="od">Login: ${LIVE?"Firebase (secure)":"Demo mode"}</p>
+  <div class="act"><button class="btn o" id="lo">Logout</button><a class="btn" href="${TG}">Help · @bunnytapas</a></div></div>
+  <h2 style="font-size:22px">Paid test series unlock</h2>
+  <div class="prof"><p>1. Test series ବାଛନ୍ତୁ · 2. PhonePe QR ରେ payment · 3. Screenshot / UTR Telegram <a href="${TG}">@bunnytapas</a> କୁ ପଠାନ୍ତୁ।</p></div>
+  <h2 style="font-size:22px">ଆମ Channels</h2>
+  <div class="chl">${CH.map(c=>`<a href="https://${c[1]}">${esc(c[0])}<span>${esc(c[1].replace("t.me/","@"))}</span></a>`).join("")}<a href="https://shorturl.at/Ulwjw">YouTube<span>OVL</span></a><a href="https://whatsapp.com/channel/0029Vah188RFXUuUkPxiMa1u">WhatsApp<span>Channel</span></a><a href="https://facebook.com/OdishaVirtualLibrary">Facebook<span>/OdishaVirtualLibrary</span></a></div>
+  <p class="od" style="margin-top:16px">Odisha Virtual Library · Learn • Practice • Revise • Succeed</p>`;
+  $("lo").onclick=logout;
+ }
+};
+function card(p){return `<article class="card"><div class="row"><h3>${esc(p.n)}</h3>${p.price?`<span class="price">${esc(p.price)}</span>`:""}</div><p class="od">${esc(p.o)}</p>
+ <div class="badges">${p.ex.map(e=>`<span class="badge">${esc(e)}</span>`).join("")}<span class="badge y">${esc(p.st)}</span>${p.mcq?`<span class="badge">${p.mcq.toLocaleString("en-IN")} MCQ</span>`:""}</div>
+ <ul>${p.f.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
+ <div class="act">${p.link?`<a class="btn" href="${esc(p.link)}">Open</a>`:p.st==="Coming soon"?`<a class="btn o" href="${TG}">Notify me</a>`:`<a class="btn" href="${TG}">Unlock</a>`}</div></article>`}
+document.addEventListener("click",e=>{const g=e.target.closest("[data-go]");if(g&&user)go(g.dataset.go)});
+}
+</script>
+</body>
+</html>
