@@ -2,7 +2,7 @@
 <html lang="or">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="format-detection" content="telephone=no">
 <meta name="theme-color" content="#0f2a80">
 <title>OVL Student App · Odisha Virtual Library</title>
 <meta name="description" content="Odisha Virtual Library – Odisha Police, ASO, OSSC, OSSSC, RI, SSB, OAV test series, previous year papers and daily quiz.">
@@ -19,6 +19,8 @@
 @media(prefers-color-scheme:dark){:root{--bg:#0e1220;--surf:#171c2e;--ink:#e9ecf5;--soft:#9aa3b8;--pri:#5b7cff;--pri2:#9db0ff;--line:#262d44;--chip:#1e2540}}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{overflow-x:hidden}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Noto Sans Oriya","Baloo Bhaina 2",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-tap-highlight-color:transparent}
 a{color:inherit}
 button{font:inherit;cursor:pointer;color:inherit}
@@ -177,6 +179,35 @@ h2{font-size:20px;line-height:1.2;margin:0 0 4px;font-weight:700}
 .tabbar button[aria-current=page]{color:var(--pri)}
 @media(min-width:900px){.tabbar{left:50%;right:auto;width:640px;transform:translateX(-50%);border:1px solid var(--line);border-radius:14px 14px 0 0}}
 @media(min-width:700px){.exams{grid-template-columns:repeat(8,1fr)}.hs>*{flex-basis:300px}}
+
+@media(max-width:480px){
+body{font-size:14px}
+main{padding:10px 12px 20px}
+h2{font-size:17px}.sec{margin:16px 0 8px}.sec h2{font-size:16px}
+.bar{padding:calc(6px + env(safe-area-inset-top)) 12px 6px}.bar img{width:26px!important;height:26px!important}.bar b{font-size:15px}
+.hello{margin-bottom:8px}.av{width:36px;height:36px;font-size:15px}.hello h2{font-size:16px}
+input{min-height:40px;padding:8px 12px;font-size:15px}.srch input{padding-left:36px}
+.banner{padding:12px 14px;gap:8px}.banner h3{font-size:15px}.banner p{font-size:12px;margin-bottom:8px}.banner img{width:58px;height:58px}.banner .btn{min-height:32px;font-size:12.5px;padding:4px 10px}
+.kpis{gap:6px;margin-top:10px}.kpi{padding:8px}.kpi b{font-size:16px}.kpi span{font-size:11px}
+.exams{gap:6px}.ex{padding:8px 2px;font-size:11px;border-radius:10px}.ex i{width:32px;height:32px;font-size:11px;margin-bottom:4px}
+.hs{gap:10px}.hs>*{flex-basis:82vw}
+.card{padding:11px;gap:6px;border-radius:10px}.card h3{font-size:14.5px}.top img,.ico{width:36px;height:36px}.meta{font-size:11.5px}.od{font-size:12px}.card ul{font-size:12px}
+.act .btn,.btn{min-height:38px;font-size:13.5px;padding:6px 12px}
+.chip{min-height:32px;font-size:12px;padding:4px 11px}
+.xtop{padding:calc(6px + env(safe-area-inset-top)) 10px 6px;gap:8px}.xtop b{font-size:13.5px}.xtop button{min-height:32px;padding:2px 9px}.timer{font-size:13px;padding:3px 8px}
+.xwrap{padding:6px 12px 92px}
+.qno{padding:7px 0;margin-bottom:8px;font-size:12px}.qno b{font-size:13.5px}
+.qtext{font-size:15px;margin-bottom:12px;line-height:1.5}
+.opt{padding:9px 11px;min-height:42px;font-size:14px;margin-bottom:8px;gap:10px}.opt i{width:22px;height:22px;font-size:11px}
+.exp{font-size:13px;padding:10px 12px}
+.xbot{padding:8px 10px calc(8px + env(safe-area-inset-bottom));gap:6px}.xbot .btn{min-height:40px;font-size:12.5px;padding:4px 6px}
+.pal{gap:6px}.pal button{font-size:12px}
+.res{padding:14px;gap:12px}.res .big{font-size:28px}.ring{width:72px;height:72px}
+.rgrid{gap:6px}.rgrid div{padding:8px 4px}.rgrid b{font-size:16px}.rgrid span{font-size:11px}
+.tabbar button{min-height:52px;font-size:10.5px;padding:5px 2px}.tabbar button svg{width:20px;height:20px}
+#app{padding-bottom:calc(60px + env(safe-area-inset-bottom))}
+.lbox{padding:22px 18px}.logo img{width:70px!important;height:70px!important}.logo h1{font-size:21px}
+}
 </style>
 </head>
 <body>
