@@ -228,7 +228,7 @@ if(LIVE){
  auth.onAuthStateChanged(u=>u?enter({name:u.displayName||"Student",id:u.email||u.phoneNumber}):showLogin());
 }else{
  $("demoNote").hidden=false;
- const u=store.get("ovl_user",null);u?enter(u):showLogin();
+ const u=store.get("ovl_user",null);setTimeout(()=>u?enter(u):showLogin(),0);
 }
 function showLogin(){$("login").hidden=false;$("app").hidden=true}
 
@@ -268,7 +268,7 @@ function logout(){
 
 /* ================= APP SHELL ================= */
 const ICONS={home:'<path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z"/>',tests:'<path d="M5 3h11l3 3v15H5z M8 9h8 M8 13h8 M8 17h5"/>',pyq:'<path d="M4 4h7v16H4z M13 4h7v16h-7z M6 8h3 M15 8h3"/>',quiz:'<circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .8-1 1.5V14 M12 17.5v.5"/>',me:'<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/>'};
-const TABS=[["home","Home"],["tests","Test Series"],["pyq","PYQ"],["quiz","Daily Quiz"],["me","Profile"]];
+const TABS=[["home","Home"],["tests","Test Series"],["pyq","PYQ"],["quiz","Free Quiz"],["me","Profile"]];
 function enter(u){
  user=u;$("login").hidden=true;$("app").hidden=false;
  $("who").textContent=u.id||u.name;
@@ -282,7 +282,7 @@ function go(t,fromHash){
  if(!fromHash&&location.hash!=="#"+t)history.replaceState(null,"","#"+t);
  document.querySelectorAll(".tabbar button").forEach(b=>b.toggleAttribute("aria-current",b.dataset.t===t)||b.dataset.t===t&&b.setAttribute("aria-current","page"));
  document.querySelectorAll(".tabbar button").forEach(b=>b.dataset.t===t?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current"));
- VIEWS[t]();scrollTo(0,0);
+ $("view").onclick=null;VIEWS[t]();scrollTo(0,0);
 }
 
 /* ================= VIEWS ================= */
@@ -302,7 +302,7 @@ const VIEWS={
   <div class="quick">
    <button class="q" data-go="tests"><i>T</i><b>Test Series</b><span>Police, ASO, SSB, RI, OAV</span></button>
    <button class="q" data-go="pyq"><i>P</i><b>Previous Year Papers</b><span>Odisha exam PYQ</span></button>
-   <button class="q" data-go="quiz"><i>Q</i><b>Daily Quiz</b><span>Odisha GK · ${QZ.length} Q</span></button>
+   <button class="q" data-go="quiz"><i>Q</i><b>Free Quiz</b><span>GK Mock + Odisha GK · Free</span></button>
    <a class="q" href="https://shorturl.at/Ulwjw" style="text-decoration:none"><i>▶</i><b>YouTube Classes</b><span>Free live classes</span></a>
   </div>
   <h2 style="font-size:24px">Popular</h2><div class="grid">${P.filter(p=>p.price).slice(0,3).map(card).join("")}</div>`;
@@ -327,26 +327,17 @@ const VIEWS={
   $("ps").oninput=e=>r(e.target.value);r();
  },
  quiz(){
-  let i=0,ans=Array(QZ.length).fill(null),done=false,left=QZ.length*45,tm;
-  const draw=()=>{
-   const x=QZ[i];
-   $("view").innerHTML=`<div class="qz"><div class="qhead"><h2 style="margin:0">Daily Quiz · Odisha GK</h2><span class="timer" id="tmr"></span></div>
-   <div class="pal">${QZ.map((_,k)=>`<button data-k="${k}" class="${ans[k]!=null?"a":""} ${k===i?"c":""}">${k+1}</button>`).join("")}</div>
-   ${done?`<div class="stat" style="margin-bottom:12px"><b>${score()}/${QZ.length}</b><span>ଆପଣଙ୍କ score · ${score()>=4?"ବହୁତ ବଢ଼ିଆ! 🎉".replace(" 🎉",""):"ଆଉ ଟିକେ practice କରନ୍ତୁ"}</span></div>`:""}
-   <p class="qtext">Q${i+1}. ${esc(x.q)}</p>
-   ${x.o.map((o,k)=>`<button class="opt ${done?(k===x.a?"ok":ans[i]===k?"no":""):(ans[i]===k?"sel":"")}" data-o="${k}">${"ABCD"[k]}. ${esc(o)}</button>`).join("")}
-   ${done?`<div class="exp"><b>ଉତ୍ତର: ${"ABCD"[x.a]}</b> — ${esc(x.e)}</div>`:""}
-   <div class="nav2"><button class="btn o" data-n="-1" ${i===0?"disabled":""}>Previous</button>
-   ${done?`<button class="btn" data-r="1">ପୁଣି ଦିଅନ୍ତୁ</button>`:i===QZ.length-1?`<button class="btn" data-s="1">Submit</button>`:`<button class="btn" data-n="1">Next</button>`}</div></div>`;
-   tick();
-  };
-  const score=()=>ans.reduce((a,v,k)=>a+(v===QZ[k].a),0);
-  const submit=()=>{done=true;clearInterval(tm);const s=score(),b=best();if(b==null||s>b)store.set("ovl_best",s);draw()};
-  const tick=()=>{const el=$("tmr");if(el)el.textContent=done?"Finished":`${Math.floor(left/60)}:${String(left%60).padStart(2,"0")}`};
-  tm=setInterval(()=>{if(!$("tmr")){clearInterval(tm);return}if(--left<=0)submit();else tick()},1000);
-  $("view").onclick=e=>{const t=e.target.closest("button");if(!t||!$("tmr"))return;
-   if(t.dataset.k!=null)i=+t.dataset.k;else if(t.dataset.o!=null&&!done)ans[i]=+t.dataset.o;else if(t.dataset.n)i=Math.max(0,Math.min(QZ.length-1,i+ +t.dataset.n));else if(t.dataset.s)return submit();else if(t.dataset.r){$("view").onclick=null;return VIEWS.quiz()}else return;draw()};
-  draw();
+  $("view").onclick=null;
+  const all=[{id:"daily",n:"Odisha GK Daily",d:"Odisha special · 5 Q",qs:QZ.map(x=>({...x,t:"Odisha GK"}))},...SETS];
+  const sc=store.get("ovl_scores",{});
+  $("view").innerHTML=`<h2>Free Quiz</h2><p class="sub">ସବୁ quiz ମାଗଣା · ଉତ୍ତର ଓ ବୁଝାମଣା ସହ। Topic ବାଛି practice ବି କରିପାରିବେ।</p>
+  <div class="grid">${all.map(st=>{const tp=[...new Set(st.qs.map(q=>q.t))];return `<article class="card"><div class="row"><h3>${esc(st.n)}</h3><span class="price">Free</span></div>
+   <p class="od">${esc(st.d||"")}</p><div class="badges"><span class="badge">${st.qs.length} Q</span><span class="badge">${Math.ceil(st.qs.length*36/60)} min</span>${sc[st.id]!=null?`<span class="badge y">Best ${sc[st.id]}/${st.qs.length}</span>`:""}</div>
+   ${tp.length>1?`<div class="badges" style="margin-top:4px">${tp.map(t=>`<button class="chip" style="min-height:32px;font-size:13px" data-set="${st.id}" data-tp="${esc(t)}">${esc(t)} · ${st.qs.filter(q=>q.t===t).length}</button>`).join("")}</div>`:""}
+   <div class="act"><button class="btn" data-set="${st.id}">Full Test ଆରମ୍ଭ</button></div></article>`}).join("")}</div>
+   ${SETS.length?"":`<p class="od" style="margin-top:12px">ଅଧିକ quiz load ହେଉଛି…</p>`}`;
+  $("view").onclick=e=>{const b=e.target.closest("[data-set]");if(!b)return;const st=all.find(x=>x.id===b.dataset.set);const tp=b.dataset.tp;
+   play(tp?{id:st.id+"-"+tp,n:st.n+" · "+tp,qs:st.qs.filter(q=>q.t===tp)}:st)};
  },
  me(){
   $("view").innerHTML=`<h2>Profile</h2>
@@ -360,6 +351,34 @@ const VIEWS={
   $("lo").onclick=logout;
  }
 };
+let SETS=[];
+fetch("quizzes.json").then(r=>r.json()).then(d=>{SETS=d;if(location.hash==="#quiz"&&!document.querySelector(".qz"))VIEWS.quiz()}).catch(()=>{});
+function play(st){
+  const Q=st.qs;let i=0,ans=Array(Q.length).fill(null),done=false,left=Q.length*36,tm;
+  const score=()=>ans.reduce((a,v,k)=>a+(v===Q[k].a),0);
+  const draw=()=>{
+   const x=Q[i],s=score(),pct=Math.round(s/Q.length*100);
+   $("view").innerHTML=`<div class="qz"><div class="qhead"><button class="btn o" data-back="1" style="min-height:38px;padding:4px 12px">← Quiz list</button><span class="timer" id="tmr"></span></div>
+   <h2 style="font-size:22px;margin:4px 0 10px">${esc(st.n)}</h2>
+   <div class="pal">${Q.map((q,k)=>`<button data-k="${k}" class="${done?(ans[k]===q.a?"a":""):(ans[k]!=null?"a":"")} ${k===i?"c":""}" ${done&&ans[k]!==q.a?'style="background:var(--red);color:#fff;border-color:var(--red)"':""}>${k+1}</button>`).join("")}</div>
+   ${done?`<div class="stats" style="margin:0 0 12px"><div class="stat"><b>${s}/${Q.length}</b><span>Score · ${pct}%</span></div><div class="stat"><b>${ans.filter((v,k)=>v!=null&&v!==Q[k].a).length}</b><span>ଭୁଲ୍</span></div><div class="stat"><b>${ans.filter(v=>v==null).length}</b><span>ଛାଡ଼ିଥିବା</span></div></div><p class="od">${pct>=80?"ବହୁତ ବଢ଼ିଆ! ଏମିତି ଚାଲୁରଖନ୍ତୁ।":pct>=50?"ଭଲ ହେଲା, ଭୁଲ୍ ପ୍ରଶ୍ନ ଗୁଡ଼ିକ ପୁଣି ପଢ଼ନ୍ତୁ।":"ଆଉ ଟିକେ practice ଦରକାର — ବୁଝାମଣା ପଢ଼ନ୍ତୁ।"}</p>`:""}
+   <span class="badge">${esc(x.t||"")}</span>
+   <p class="qtext" style="white-space:pre-line">Q${i+1}. ${esc(x.q)}</p>
+   ${x.o.map((o,k)=>`<button class="opt ${done?(k===x.a?"ok":ans[i]===k?"no":""):(ans[i]===k?"sel":"")}" data-o="${k}">${"ABCD"[k]}. ${esc(o)}</button>`).join("")}
+   ${done?`<div class="exp"><b>ଉତ୍ତର: ${"ABCD"[x.a]}) ${esc(x.o[x.a])}</b><br>${esc(x.e)}</div>`:""}
+   <div class="nav2"><button class="btn o" data-n="-1" ${i===0?"disabled":""}>Previous</button>
+   ${done?(i<Q.length-1?`<button class="btn" data-n="1">Next</button>`:`<button class="btn" data-r="1">ପୁଣି ଦିଅନ୍ତୁ</button>`):i===Q.length-1?`<button class="btn" data-s="1">Submit</button>`:`<button class="btn" data-n="1">Save & Next</button>`}</div>
+   ${!done?`<p style="text-align:center;margin-top:10px"><button class="chip" data-s="1">Submit test</button></p>`:""}</div>`;
+   tick();
+  };
+  const submit=()=>{done=true;clearInterval(tm);i=0;const sc=store.get("ovl_scores",{});const s=score();if(sc[st.id]==null||s>sc[st.id]){sc[st.id]=s;store.set("ovl_scores",sc)}if(st.id==="daily"){const b=best();if(b==null||s>b)store.set("ovl_best",s)}draw();scrollTo(0,0)};
+  const tick=()=>{const el=$("tmr");if(el)el.textContent=done?"Finished":`⏱ ${Math.floor(left/60)}:${String(left%60).padStart(2,"0")}`};
+  tm=setInterval(()=>{if(!$("tmr")){clearInterval(tm);return}if(done)return;if(--left<=0)submit();else tick()},1000);
+  $("view").onclick=e=>{const t=e.target.closest("button");if(!t)return;
+   if(t.dataset.back){clearInterval(tm);return VIEWS.quiz()}
+   if(t.dataset.k!=null)i=+t.dataset.k;else if(t.dataset.o!=null&&!done)ans[i]=+t.dataset.o;else if(t.dataset.n)i=Math.max(0,Math.min(Q.length-1,i+ +t.dataset.n));else if(t.dataset.s)return submit();else if(t.dataset.r){clearInterval(tm);return play(st)}else return;draw()};
+  draw();scrollTo(0,0);
+}
 function card(p){return `<article class="card"><div class="row"><h3>${esc(p.n)}</h3>${p.price?`<span class="price">${esc(p.price)}</span>`:""}</div><p class="od">${esc(p.o)}</p>
  <div class="badges">${p.ex.map(e=>`<span class="badge">${esc(e)}</span>`).join("")}<span class="badge y">${esc(p.st)}</span>${p.mcq?`<span class="badge">${p.mcq.toLocaleString("en-IN")} MCQ</span>`:""}</div>
  <ul>${p.f.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
