@@ -139,7 +139,6 @@ h2{font-size:clamp(24px,4vw,32px);line-height:1.1;margin:4px 0 6px;font-weight:8
    <button class="btn" id="phBtn" type="submit" style="width:100%;margin-top:14px">OTP ପଠାନ୍ତୁ</button>
   </form>
   <p class="msg" id="lmsg"></p>
-  <div class="demo" id="demoNote" hidden>Demo mode: Firebase key ଏବେ ଯୋଡ଼ା ହୋଇନି। ଯେକୌଣସି number ଦେଇ OTP <b>123456</b> ଦିଅନ୍ତୁ।</div>
  </div>
 </section>
 
@@ -227,15 +226,14 @@ if(LIVE){
  auth=firebase.auth();auth.languageCode="en";
  auth.onAuthStateChanged(u=>u?enter({name:u.displayName||"Student",id:u.email||u.phoneNumber}):showLogin());
 }else{
- $("demoNote").hidden=false;
- const u=store.get("ovl_user",null);setTimeout(()=>u?enter(u):showLogin(),0);
+  const u=store.get("ovl_user",null);setTimeout(()=>u?enter(u):showLogin(),0);
 }
 function showLogin(){$("login").hidden=false;$("app").hidden=true}
 
 $("gBtn").onclick=async()=>{
- if(!LIVE){msg("Demo mode ରେ Gmail login ପାଇଁ Firebase key ଦରକାର। Mobile OTP demo ବ୍ୟବହାର କରନ୍ତୁ।",1);return}
+ if(!LIVE){msg("Login ଏବେ ହୋଇପାରିଲା ନାହିଁ। Internet ଯାଞ୍ଚ କରି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।",1);return}
  try{await auth.signInWithPopup(new firebase.auth.GoogleAuthProvider())}
- catch(e){msg("Login ହେଲା ନାହିଁ: "+e.message,1)}
+ catch(e){msg("Login ହେଲା ନାହିଁ। ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।",1)}
 };
 $("phForm").onsubmit=async e=>{
  e.preventDefault();
@@ -247,7 +245,7 @@ $("phForm").onsubmit=async e=>{
    try{
     window.rv=window.rv||new firebase.auth.RecaptchaVerifier("recaptcha",{size:"invisible"});
     confirmRes=await auth.signInWithPhoneNumber("+91"+ph,window.rv);
-   }catch(err){msg("OTP ପଠାଯାଇ ପାରିଲା ନାହିଁ: "+err.message,1);$("phBtn").disabled=false;return}
+   }catch(err){msg("OTP ପଠାଯାଇ ପାରିଲା ନାହିଁ। Gmail ରେ login କରନ୍ତୁ।",1);$("phBtn").disabled=false;return}
   }
   $("otpBox").hidden=false;$("phBtn").textContent="Verify & Login";$("phBtn").disabled=false;
   msg("+91 "+ph+" କୁ OTP ପଠାଗଲା।");$("otp").focus();
@@ -341,7 +339,7 @@ const VIEWS={
  },
  me(){
   $("view").innerHTML=`<h2>Profile</h2>
-  <div class="prof"><p><b>${esc(user.name)}</b></p><p class="od">${esc(user.id||"")}</p><p class="od">Login: ${LIVE?"Firebase (secure)":"Demo mode"}</p>
+  <div class="prof"><p><b>${esc(user.name)}</b></p><p class="od">${esc(user.id||"")}</p>
   <div class="act"><button class="btn o" id="lo">Logout</button><a class="btn" href="${TG}">Help · @bunnytapas</a></div></div>
   <h2 style="font-size:22px">Paid test series unlock</h2>
   <div class="prof"><p>1. Test series ବାଛନ୍ତୁ · 2. PhonePe QR ରେ payment · 3. Screenshot / UTR Telegram <a href="${TG}">@bunnytapas</a> କୁ ପଠାନ୍ତୁ।</p></div>
