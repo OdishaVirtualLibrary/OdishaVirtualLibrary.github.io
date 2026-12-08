@@ -233,6 +233,28 @@ input{min-height:40px;padding:8px 12px;font-size:15px}.srch input{padding-left:3
 .bell{position:relative;border:0;background:var(--chip);width:34px;height:34px;border-radius:50%;display:grid;place-items:center;color:var(--pri);flex:none}
 .bell i{position:absolute;top:4px;right:5px;width:8px;height:8px;border-radius:50%;background:var(--bad)}
 @media(prefers-reduced-motion:reduce){#splash img{animation:none}}
+
+/* v3 premium look */
+body{background:radial-gradient(900px 400px at 100% -10%,color-mix(in srgb,var(--pri) 10%,transparent),transparent 70%),var(--bg)}
+.bar{background:color-mix(in srgb,var(--surf) 88%,transparent);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px)}
+.bar b{background:linear-gradient(90deg,#1a3fb0,#7b3fe4);-webkit-background-clip:text;background-clip:text;color:transparent}
+.card{border-radius:14px;box-shadow:0 1px 2px rgba(16,24,40,.05),0 4px 14px rgba(26,63,176,.06);transition:transform .15s,box-shadow .15s}
+.card:active{transform:scale(.985)}
+.btn{border-radius:10px;box-shadow:0 2px 6px color-mix(in srgb,var(--pri) 25%,transparent)}
+.btn.o,.btn.w{box-shadow:none}
+.sec h2{display:flex;align-items:center;gap:8px}
+.sec h2::before{content:"";width:4px;height:18px;border-radius:4px;background:linear-gradient(#17b3d6,#1a3fb0)}
+.ex{box-shadow:0 1px 2px rgba(16,24,40,.05)}
+.ex:nth-child(8n+1) i{background:#e8efff;color:#1a3fb0}.ex:nth-child(8n+2) i{background:#e6f7ef;color:#1f9d55}.ex:nth-child(8n+3) i{background:#f3ecff;color:#7b3fe4}.ex:nth-child(8n+4) i{background:#fff3e0;color:#c26a00}
+.ex:nth-child(8n+5) i{background:#e3f6fb;color:#0e8fb0}.ex:nth-child(8n+6) i{background:#ffecef;color:#d63355}.ex:nth-child(8n+7) i{background:#eef1f6;color:#3b4a66}.ex:nth-child(8n) i{background:#fff8dc;color:#8a6510}
+.kpi{background:linear-gradient(180deg,var(--surf),color-mix(in srgb,var(--pri) 4%,var(--surf)))}
+.ico{background:linear-gradient(135deg,#e8efff,#f3ecff)}
+.tag{border-radius:999px;padding:2px 9px}
+.tabbar{box-shadow:0 -6px 20px rgba(16,24,40,.06)}
+.tabbar button[aria-current=page] svg{background:color-mix(in srgb,var(--pri) 12%,transparent);border-radius:999px;padding:3px 14px;width:52px;height:28px;box-sizing:border-box}
+.av{background:linear-gradient(135deg,#1a3fb0,#7b3fe4);box-shadow:0 0 0 3px color-mix(in srgb,var(--pri) 15%,transparent)}
+.xtop{background:linear-gradient(90deg,#0f2a80,#3a1b9a)}
+.res{box-shadow:0 10px 30px rgba(26,63,176,.25)}
 </style>
 </head>
 <body>
