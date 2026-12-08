@@ -311,7 +311,7 @@ let auth=null,confirmRes=null,user=null;
 if(LIVE){
  firebase.initializeApp(FIREBASE_CONFIG);
  auth=firebase.auth();auth.languageCode="en";
- auth.onAuthStateChanged(u=>u?enter({name:u.displayName||"Student",id:u.email||u.phoneNumber}):showLogin());
+ auth.getRedirectResult().catch(()=>{});auth.onAuthStateChanged(u=>u?enter({name:u.displayName||"Student",id:u.email||u.phoneNumber}):showLogin());
 }else{
   const u=store.get("ovl_user",null);setTimeout(()=>u?enter(u):showLogin(),0);
 }
@@ -319,7 +319,7 @@ function showLogin(){$("login").hidden=false;$("app").hidden=true}
 
 $("gBtn").onclick=async()=>{
  if(!LIVE){msg("Login ଏବେ ହୋଇପାରିଲା ନାହିଁ। Internet ଯାଞ୍ଚ କରି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।",1);return}
- try{await auth.signInWithPopup(new firebase.auth.GoogleAuthProvider())}
+ try{const pr=new firebase.auth.GoogleAuthProvider();pr.setCustomParameters({prompt:"select_account"});await auth.signInWithRedirect(pr)}
  catch(e){msg("Login ହେଲା ନାହିଁ। ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।",1)}
 };
 $("phForm").onsubmit=async e=>{
