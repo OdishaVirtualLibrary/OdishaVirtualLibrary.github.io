@@ -407,7 +407,7 @@ function batchHead(b){const last=Math.max(...b.days.map(x=>x.d)),pct=Math.round(
  return `<div class="banner" style="grid-template-columns:1fr"><div><h3>${esc(b.n)}</h3><p>${esc(b.plan)} · Day ${last} of ${b.total}</p>
  <div style="height:8px;background:rgba(255,255,255,.25);border-radius:9px;overflow:hidden"><div style="height:100%;width:${pct}%;background:#fff;border-radius:9px"></div></div>
  <p style="margin:6px 0 0">${pct}% plan complete · ${b.days.length} day${b.days.length>1?"s":""} uploaded</p></div></div>`}
-function dayCard(b,x){return `<article class="card"><div class="top"><span class="ico" style="flex-direction:column;line-height:1"><small style="font-size:9px;font-weight:600">DAY</small>${x.d}</span><div style="flex:1"><div class="row"><h3>${esc(b.short)} · Day ${x.d}</h3><span class="tag new">NEW</span></div><div class="meta"><span>${x.tests} Tests</span><span>${x.q} Questions</span></div></div></div><p class="od">${esc(x.t)}</p><div class="act"><a class="btn" href="${esc(x.link)}">Start Now</a></div></article>`}
+function dayCard(b,x){return `<article class="card"><div class="top"><span class="ico" style="flex-direction:column;line-height:1"><small style="font-size:9px;font-weight:600">DAY</small>${x.d}</span><div style="flex:1"><div class="row"><h3>${esc(b.short)} · Day ${x.d}</h3><span class="tag paid">🔒 PAID</span></div><div class="meta"><span>${x.tests} Tests</span><span>${x.q} Questions</span></div></div></div><p class="od">${esc(x.t)}</p><div class="act"><a class="btn" href="${esc(x.link)}">Start Now</a></div></article>`}
 const VIEWS={
  home(){
   const sc=store.get("ovl_scores",{}),att=Object.keys(sc).length,tot=P.reduce((a,p)=>a+(p.mcq||0),0)+SETS.reduce((a,x)=>a+x.qs.length,0);
@@ -446,7 +446,7 @@ const VIEWS={
   ${batchHead(b)}
   <div class="sec"><h2>Daily Tests</h2></div>
   <div class="grid">${[...b.days].sort((p,q)=>q.d-p.d).map(x=>dayCard(b,x)).join("")}</div>
-  <p class="od" style="margin-top:14px;text-align:center">Batch ରେ join ପାଇଁ: <a href="${TG}">@bunnytapas</a></p>`;
+  <div class="prof" style="margin-top:14px;text-align:center"><p>🔒 ଏହା <b>Paid Batch</b>। Test ଖୋଲିଲେ Batch Password ମାଗିବ।</p><p class="od">Join କରି Password ପାଇବା ପାଇଁ: <a href="${TG}">@bunnytapas</a></p></div>`;
   $("view").onclick=e=>{const c=e.target.closest("[data-b]");if(c){BSEL=c.dataset.b;VIEWS.batch()}};
  },
  pyq(){
