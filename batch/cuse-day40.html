@@ -1,6 +1,23 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
-<head>
+<head><!-- OVL batch lock -->
+<style id="ovlGateCss">html.ovl-locked body>*:not(#ovlGate){display:none!important}html.ovl-locked{overflow:hidden}
+#ovlGate{position:fixed;inset:0;z-index:2147483647;display:grid;place-items:center;padding:20px;background:radial-gradient(120% 80% at 0% 0%,#1b3fbf 0,#0b1650 55%,#0a0f2e 100%);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Oriya",sans-serif}
+#ovlGate .b{background:#fff;color:#1c2333;border-radius:22px;padding:28px 22px 22px;width:min(380px,100%);text-align:center;box-shadow:0 30px 80px rgba(0,0,0,.45);position:relative;overflow:hidden}#ovlGate .b::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:linear-gradient(90deg,#17b3d6,#1a3fb0,#7b3fe4,#d9a62e)}#ovlGate .lg{width:72px;height:72px;border-radius:50%;box-shadow:0 0 0 5px #eef2fb;margin:0 auto 6px;display:block}#ovlGate .tg{display:inline-block;background:#fff4d6;color:#8a6510;font-weight:700;font-size:11px;padding:3px 10px;border-radius:999px;letter-spacing:.5px;margin-bottom:6px}
+#ovlGate h2{margin:6px 0 4px;font-size:20px}#ovlGate p{margin:0 0 14px;color:#667085;font-size:14px}
+#ovlGate input{width:100%;box-sizing:border-box;font-size:17px;padding:12px 14px;border:1.5px solid #d0d5dd;border-radius:10px;text-align:center;letter-spacing:2px;text-transform:uppercase}
+#ovlGate button{width:100%;margin-top:10px;border:0;border-radius:10px;background:#1a3fb0;color:#fff;font-size:16px;font-weight:700;padding:12px;cursor:pointer}
+#ovlGate .e{color:#e03b3b;font-size:13px;min-height:18px;margin-top:8px}#ovlGate a{color:#1a3fb0;font-weight:600}#ovlGate .ovlLk{font-size:40px;border:0;background:none;padding:0;margin:0;line-height:1.2}</style>
+<script>(function(){var H="0dde716c9de02f8b72467964d1cc60ea300ccee23ada63bbd4057af86ffb4276",K="ovl_batch_cuse";var ok=false;try{ok=localStorage.getItem(K)===H}catch(e){}if(ok)return;
+document.documentElement.classList.add("ovl-locked");
+function sha(t){return crypto.subtle.digest("SHA-256",new TextEncoder().encode(t)).then(function(b){return Array.from(new Uint8Array(b)).map(function(x){return x.toString(16).padStart(2,"0")}).join("")})}
+function mount(){if(document.getElementById("ovlGate"))return;var g=document.createElement("div");g.id="ovlGate";
+g.innerHTML='<form class="b"><img class="lg" src="../logo.png" alt="OVL"><span class="tg">🔒 PAID BATCH</span><h2>CUSE Batch</h2><p>ଏହି test ଖୋଲିବା ପାଇଁ Batch Password ଦିଅନ୍ତୁ</p><input id="ovlPw" type="password" autocomplete="off" placeholder="Password"><button type="submit">Unlock</button><div class="e" id="ovlErr"></div><p style="margin:10px 0 0">Password ପାଇଁ Telegram: <a href="https://t.me/bunnytapas">@bunnytapas</a></p></form>';
+document.body.appendChild(g);var f=g.querySelector("form");setTimeout(function(){var i=document.getElementById("ovlPw");i&&i.focus()},50);
+f.addEventListener("submit",function(e){e.preventDefault();var v=(document.getElementById("ovlPw").value||"").trim().toUpperCase();
+sha(v).then(function(h){if(h===H){try{localStorage.setItem(K,H)}catch(x){}document.documentElement.classList.remove("ovl-locked");g.remove();try{window.dispatchEvent(new Event("resize"))}catch(x){}}else{document.getElementById("ovlErr").textContent="ଭୁଲ୍ Password। ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।"}})})}
+if(document.body)mount();else document.addEventListener("DOMContentLoaded",mount)})();</script>
+
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>ODISHA VIRTUAL LIBRARY | Online Mock Test</title>
@@ -870,6 +887,6 @@ if (boot && !boot.done && byTest(boot.testId)) { S = boot; home(); } else home()
 })();
 </script>
 <!-- OVL-ANIM-THEME:END -->
-<!-- OVL-BATCH-GATE --><script>(function(){var k='ovl_cuse_unlocked';if(sessionStorage.getItem(k)==='1')return;var p=prompt('Paid Batch Password dia:');if(p==='OVLCUSE26'){sessionStorage.setItem(k,'1');}else{document.documentElement.innerHTML='<body style="font-family:sans-serif;text-align:center;padding:40px"><h2>🔒 Paid Batch</h2><p>Password bhul achi. Join kariba pain Telegram @bunnytapas ku message karantu.</p></body>';}})();</script>
+
 </body>
 </html>
