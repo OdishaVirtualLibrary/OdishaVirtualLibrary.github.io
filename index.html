@@ -545,7 +545,7 @@ function card(p){const tag=p.price==="Free"?`<span class="tag">FREE</span>`:p.pr
  <ul>${p.f.slice(0,3).map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
  <div class="act">${p.link?`<a class="btn" href="${esc(p.link)}">${p.price==="Free"?"Start Now":"Open"}</a>${p.pw?`<a class="btn o" href="${TG}">Password</a>`:""}`:p.st==="Coming soon"?`<a class="btn o" href="${TG}">Notify me</a>`:`<a class="btn" href="${TG}">Unlock Now</a>`}</div></article>`}
 document.addEventListener("click",e=>{const g=e.target.closest("[data-go]");if(g&&user)go(g.dataset.go)});
-if("serviceWorker" in navigator&&location.protocol==="https:")navigator.serviceWorker.register("sw.js").catch(()=>{});
+if("serviceWorker" in navigator)navigator.serviceWorker.getRegistrations().then(rs=>rs.forEach(r=>r.unregister())).catch(()=>{});
 }
 </script>
 </body>
