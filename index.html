@@ -363,8 +363,8 @@ function logout(){
 }
 
 /* ================= APP SHELL ================= */
-const ICONS={home:'<path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z"/>',tests:'<path d="M5 3h11l3 3v15H5z M8 9h8 M8 13h8 M8 17h5"/>',pyq:'<path d="M4 4h7v16H4z M13 4h7v16h-7z M6 8h3 M15 8h3"/>',quiz:'<circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .8-1 1.5V14 M12 17.5v.5"/>',me:'<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/>'};
-const TABS=[["home","Home"],["tests","Test Series"],["pyq","PYQ"],["quiz","Free Quiz"],["me","Profile"]];
+const ICONS={batch:'<path d="M3 7l9-4 9 4-9 4z"/><path d="M7 9v5c0 1.7 2.2 3 5 3s5-1.3 5-3V9"/><path d="M21 7v6"/>',home:'<path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z"/>',tests:'<path d="M5 3h11l3 3v15H5z M8 9h8 M8 13h8 M8 17h5"/>',pyq:'<path d="M4 4h7v16H4z M13 4h7v16h-7z M6 8h3 M15 8h3"/>',quiz:'<circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .8-1 1.5V14 M12 17.5v.5"/>',me:'<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/>'};
+const TABS=[["home","Home"],["tests","Test Series"],["batch","Batch"],["quiz","Free Quiz"],["me","Profile"]];
 function enter(u){
  user=u;$("login").hidden=true;$("app").hidden=false;
  $("who").textContent=u.id||u.name;
@@ -393,6 +393,21 @@ function setCard(st,sc){const n=st.qs.length,tp=[...new Set(st.qs.map(q=>q.t))];
  ${tp.length>1?`<div class="tchips">${tp.map(t=>`<button class="chip" data-set="${st.id}" data-tp="${esc(t)}">${esc(t)} · ${st.qs.filter(q=>q.t===t).length}</button>`).join("")}</div>`:""}
  <div class="act"><button class="btn" data-set="${st.id}">Start Now</button></div></article>`}
 function appCard(p){return `<article class="card"><div class="top"><img src="logo.png" alt=""><div style="flex:1"><div class="row"><h3>${esc(p.n)}</h3><span class="tag">FREE</span></div><div class="meta"><span>${p.mcq.toLocaleString("en-IN")} Questions</span><span>Full App</span></div></div></div><p class="od">${esc(p.o)}</p><div class="act"><a class="btn" href="${esc(p.link)}">Start Now</a></div></article>`}
+/* ================= BATCHES (ନୂଆ day file ଏଠି ଯୋଡ଼ନ୍ତୁ) ================= */
+const BATCH=[
+ {id:"si",n:"Odisha Police SI Batch",short:"SI",plan:"45-Day Target Plan",total:45,days:[
+  {d:28,t:"English · Odia · General Studies",tests:3,q:300,link:"batch/si-day28.html"}
+ ]},
+ {id:"aso",n:"OPSC ASO Batch",short:"ASO",plan:"68-Day Target Plan",total:68,days:[
+  {d:29,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:400,link:"batch/aso-day29.html"}
+ ]}
+];
+let BSEL="si";
+function batchHead(b){const last=Math.max(...b.days.map(x=>x.d)),pct=Math.round(last/b.total*100);
+ return `<div class="banner" style="grid-template-columns:1fr"><div><h3>${esc(b.n)}</h3><p>${esc(b.plan)} · Day ${last} of ${b.total}</p>
+ <div style="height:8px;background:rgba(255,255,255,.25);border-radius:9px;overflow:hidden"><div style="height:100%;width:${pct}%;background:#fff;border-radius:9px"></div></div>
+ <p style="margin:6px 0 0">${pct}% plan complete · ${b.days.length} day${b.days.length>1?"s":""} uploaded</p></div></div>`}
+function dayCard(b,x){return `<article class="card"><div class="top"><span class="ico" style="flex-direction:column;line-height:1"><small style="font-size:9px;font-weight:600">DAY</small>${x.d}</span><div style="flex:1"><div class="row"><h3>${esc(b.short)} · Day ${x.d}</h3><span class="tag new">NEW</span></div><div class="meta"><span>${x.tests} Tests</span><span>${x.q} Questions</span></div></div></div><p class="od">${esc(x.t)}</p><div class="act"><a class="btn" href="${esc(x.link)}">Start Now</a></div></article>`}
 const VIEWS={
  home(){
   const sc=store.get("ovl_scores",{}),att=Object.keys(sc).length,tot=P.reduce((a,p)=>a+(p.mcq||0),0)+SETS.reduce((a,x)=>a+x.qs.length,0);
@@ -403,6 +418,8 @@ const VIEWS={
   <div class="kpis"><div class="kpi"><b>${tot.toLocaleString("en-IN")}+</b><span>MCQs</span></div><div class="kpi"><b>${att}</b><span>Tests attempted</span></div><div class="kpi"><b>${P.length}</b><span>Test series</span></div></div>
   <div class="sec"><h2>Your Exams</h2></div>
   <div class="exams">${EXAMS.map(e=>`<button class="ex" data-exam="${e[2]}"><i>${e[0]}</i>${e[1]}</button>`).join("")}</div>
+  <div class="sec"><h2>My Batch</h2><button data-go="batch">View All</button></div>
+  <div class="hs">${BATCH.map(b=>{const x=[...b.days].sort((p,q)=>q.d-p.d)[0];return `<article class="card"><div class="top"><img src="logo.png" alt=""><div style="flex:1"><div class="row"><h3>${esc(b.n)}</h3><span class="tag new">DAY ${x.d}</span></div><div class="meta"><span>${esc(b.plan)}</span></div></div></div><p class="od">Today: ${x.tests} Tests · ${x.q} Questions</p><div class="act"><a class="btn" href="${esc(x.link)}">Start Day ${x.d}</a><button class="btn o" data-bsel="${b.id}">All Days</button></div></article>`}).join("")}</div>
   <div class="sec"><h2>Free Quizzes</h2><button data-go="quiz">View All</button></div>
   <div class="hs">${allSets().map(x=>setCard(x,sc)).join("")}${freeApps().map(appCard).join("")}</div>
   <div class="sec"><h2>Test Series</h2><button data-go="tests">View All</button></div>
@@ -410,7 +427,7 @@ const VIEWS={
   <div class="sec"><h2>Previous Year Papers</h2><button data-go="pyq">View All</button></div>
   <div class="hs">${PYQ.slice(0,6).map(x=>`<article class="card"><div class="top"><span class="ico">PYQ</span><div><h3>${esc(x.n)}</h3><div class="meta"><span>${x.yrs.length} years</span><span>${x.yrs[x.yrs.length-1]}–${x.yrs[0]}</span></div></div></div><div class="act"><button class="btn o" data-go="pyq">View Papers</button></div></article>`).join("")}</div>`;
   $("hs").onsubmit=e=>{e.preventDefault();NEXT={q:$("hq").value};go("tests")};
-  $("view").onclick=e=>{const x=e.target.closest("[data-exam]");if(x){NEXT={ex:x.dataset.exam||"All"};return go("tests")}startSet(e)};
+  $("view").onclick=e=>{const bs=e.target.closest("[data-bsel]");if(bs){BSEL=bs.dataset.bsel;return go("batch")}const x=e.target.closest("[data-exam]");if(x){NEXT={ex:x.dataset.exam||"All"};return go("tests")}startSet(e)};
  },
  tests(){
   const EX=["All",...new Set(P.flatMap(p=>p.ex))];let cur=NEXT.ex&&EX.includes(NEXT.ex)?NEXT.ex:"All",q=NEXT.q||"";NEXT={};
@@ -421,6 +438,16 @@ const VIEWS={
   $("ts").oninput=e=>{q=e.target.value;r()};
   $("tc").onclick=e=>{const b=e.target.closest(".chip");if(!b)return;cur=b.dataset.e;$("tc").querySelectorAll(".chip").forEach(c=>c.setAttribute("aria-pressed",c.dataset.e===cur));r()};
   r();
+ },
+ batch(){
+  const b=BATCH.find(x=>x.id===BSEL)||BATCH[0];
+  $("view").innerHTML=`<h2>My Batch</h2><p class="sub">Day-wise Target Plan · ପ୍ରତିଦିନ ନୂଆ Mock Test</p>
+  <div class="chips">${BATCH.map(x=>`<button class="chip" data-b="${x.id}" aria-pressed="${x.id===b.id}">${esc(x.n)}</button>`).join("")}</div>
+  ${batchHead(b)}
+  <div class="sec"><h2>Daily Tests</h2></div>
+  <div class="grid">${[...b.days].sort((p,q)=>q.d-p.d).map(x=>dayCard(b,x)).join("")}</div>
+  <p class="od" style="margin-top:14px;text-align:center">Batch ରେ join ପାଇଁ: <a href="${TG}">@bunnytapas</a></p>`;
+  $("view").onclick=e=>{const c=e.target.closest("[data-b]");if(c){BSEL=c.dataset.b;VIEWS.batch()}};
  },
  pyq(){
   $("view").innerHTML=`<h2>Previous Year Papers</h2><p class="sub">Exam ବାଛନ୍ତୁ → year ଦବାନ୍ତୁ। Dotted year = ଶୀଘ୍ର ଯୋଡ଼ାଯିବ।</p>
