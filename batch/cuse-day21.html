@@ -382,7 +382,7 @@ function printShell(title, body) {
   return '<!DOCTYPE html><html><head><meta charset="utf-8"><title>' + esc(title) + " | " + esc(BRAND_CONFIG.name) + "</title><style>" + PRINT_CSS + "</style></head><body>" +
     '<div class="wmk">' + esc(BRAND_CONFIG.name) + "</div>" +
     '<div class="ph"><img src="' + BRAND_CONFIG.logo + '" alt=""><div><b>' + esc(BRAND_CONFIG.name) + "</b><small>" + esc(BRAND_CONFIG.tagline) + '</small></div><div class="r">' + esc(title) + "<br>Generated: " + esc(when(Date.now())) + "</div></div>" +
-    body + '<div class="pf">' + esc(BRAND_CONFIG.copyright) + " • " + esc(BRAND_CONFIG.protectionNotice) + "</div><!-- OVL-BATCH-GATE --><script>(function(){var k='ovl_cuse_unlocked';if(sessionStorage.getItem(k)==='1')return;var p=prompt('Paid Batch Password dia:');if(p==='OVLCUSE26'){sessionStorage.setItem(k,'1');}else{document.documentElement.innerHTML='<body style="font-family:sans-serif;text-align:center;padding:40px"><h2>🔒 Paid Batch</h2><p>Password bhul achi. Join kariba pain Telegram @bunnytapas ku message karantu.</p></body>';}})();</script></body></html>";
+    body + '<div class="pf">' + esc(BRAND_CONFIG.copyright) + " • " + esc(BRAND_CONFIG.protectionNotice) + "</div></body></html>";
 }
 let printing = false;
 function printDoc(title, body, pdf) {
@@ -804,5 +804,6 @@ const boot = store.get("ses", null, true);
 if (boot && !boot.done && byTest(boot.testId)) { S = boot; home(); } else home();
 })();
 </script>
+<!-- OVL-BATCH-GATE --><script>(function(){var k='ovl_cuse_unlocked';if(sessionStorage.getItem(k)==='1')return;var p=prompt('Paid Batch Password dia:');if(p==='OVLCUSE26'){sessionStorage.setItem(k,'1');}else{document.documentElement.innerHTML='<body style="font-family:sans-serif;text-align:center;padding:40px"><h2>🔒 Paid Batch</h2><p>Password bhul achi. Join kariba pain Telegram @bunnytapas ku message karantu.</p></body>';}})();</script>
 </body>
 </html>
