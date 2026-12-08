@@ -367,7 +367,7 @@ const ICONS={batch:'<path d="M3 7l9-4 9 4-9 4z"/><path d="M7 9v5c0 1.7 2.2 3 5 3
 const TABS=[["home","Home"],["tests","Test Series"],["batch","Batch"],["quiz","Free Quiz"],["me","Profile"]];
 function enter(u){
  user=u;$("login").hidden=true;$("app").hidden=false;
- $("who").textContent=u.id||u.name;
+ $("who").textContent=u.name||"Student";
  $("tabbar").innerHTML=TABS.map(t=>`<button data-t="${t[0]}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ICONS[t[0]]}</svg>${t[1]}</button>`).join("");
  go(location.hash.slice(1)||"home");
 }
@@ -466,7 +466,7 @@ const VIEWS={
   $("view").onclick=startSet;
  },
  me(){
-  $("view").innerHTML=`<div class="prof" style="display:flex;gap:12px;align-items:center"><span class="av">${esc((user.name||"S")[0].toUpperCase())}</span><div style="flex:1"><b>${esc(user.name)}</b><p class="od">${esc(user.id||"")}</p></div><button class="btn o" id="lo" style="min-height:36px">Logout</button></div>
+  $("view").innerHTML=`<div class="prof" style="display:flex;gap:12px;align-items:center"><span class="av">${esc((user.name||"S")[0].toUpperCase())}</span><div style="flex:1"><b>${esc(user.name)}</b><p class="od">OVL Student</p></div><button class="btn o" id="lo" style="min-height:36px">Logout</button></div>
   <div class="sec" style="margin-top:8px"><h2>Premium Test Series unlock</h2></div>
   <div class="prof"><p>1. Test series ବାଛନ୍ତୁ · 2. PhonePe QR ରେ payment · 3. Screenshot / UTR Telegram <a href="${TG}">@bunnytapas</a> କୁ ପଠାନ୍ତୁ।</p><div class="act"><a class="btn" href="${TG}">Help · @bunnytapas</a></div></div>
   <div class="sec"><h2>ଆମ Channels</h2></div>
