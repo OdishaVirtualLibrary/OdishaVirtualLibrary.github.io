@@ -167,13 +167,22 @@ h2{font-size:20px;line-height:1.2;margin:0 0 4px;font-weight:700}
 .yrs{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 10px}
 .yr{border:1px dashed var(--line);border-radius:8px;padding:5px 10px;font-size:13px;color:var(--soft)}
 .yr.on{border-style:solid;border-color:var(--pri);color:var(--pri);font-weight:700;text-decoration:none}
+.pq{border:1px solid var(--line);border-radius:12px;background:var(--surf);padding:14px 16px;margin-bottom:10px}
+.pq h3{margin:0;font-size:15px}.pq .meta{margin-top:2px}
+.pyr{border-top:1px solid var(--line);padding:10px 0}.pyr:first-of-type{border-top:0}
+.pyr b{font-size:14px}.pyr b small{font-weight:600;color:var(--soft);font-size:12px;margin-left:6px}
+.sets{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.sets .btn{min-height:34px;padding:4px 12px;font-size:13px}
+.sets .btn.done{background:var(--ok);border-color:var(--ok);color:#fff}
+.pqc .chip{flex:0 0 auto}
+.pback{border:0;background:none;color:var(--pri);font-weight:700;padding:4px 0;margin-bottom:6px;font-size:14px}
 .prof{background:var(--surf);border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:12px}
 .prof p{margin:4px 0}
 .chl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:8px}
 .chl a{display:flex;justify-content:space-between;gap:8px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;text-decoration:none;font-weight:600;background:var(--surf);font-size:14px}
 .chl a span{color:var(--soft);font-weight:500;font-size:12px;overflow-wrap:anywhere}
 /* tabbar */
-.tabbar{position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--surf);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,1fr);padding-bottom:env(safe-area-inset-bottom)}
+.tabbar{position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--surf);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(6,1fr);padding-bottom:env(safe-area-inset-bottom)}
 .tabbar button{border:0;background:transparent;color:var(--soft);padding:7px 2px;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:11px;font-weight:600;min-height:58px}
 .tabbar button svg{width:22px;height:22px}
 .tabbar button[aria-current=page]{color:var(--pri)}
@@ -364,7 +373,7 @@ function logout(){
 
 /* ================= APP SHELL ================= */
 const ICONS={batch:'<path d="M3 7l9-4 9 4-9 4z"/><path d="M7 9v5c0 1.7 2.2 3 5 3s5-1.3 5-3V9"/><path d="M21 7v6"/>',home:'<path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z"/>',tests:'<path d="M5 3h11l3 3v15H5z M8 9h8 M8 13h8 M8 17h5"/>',pyq:'<path d="M4 4h7v16H4z M13 4h7v16h-7z M6 8h3 M15 8h3"/>',quiz:'<circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .8-1 1.5V14 M12 17.5v.5"/>',me:'<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/>'};
-const TABS=[["home","Home"],["tests","Test Series"],["batch","Batch"],["quiz","Free Quiz"],["me","Profile"]];
+const TABS=[["home","Home"],["tests","Test Series"],["batch","Batch"],["pyq","PYQ"],["quiz","Quiz"],["me","Profile"]];
 function enter(u){
  user=u;$("login").hidden=true;$("app").hidden=false;
  $("who").textContent=u.name||"Student";
@@ -424,10 +433,10 @@ const VIEWS={
   <div class="hs">${allSets().map(x=>setCard(x,sc)).join("")}${freeApps().map(appCard).join("")}</div>
   <div class="sec"><h2>Test Series</h2><button data-go="tests">View All</button></div>
   <div class="hs">${P.slice(0,6).map(card).join("")}</div>
-  <div class="sec"><h2>Previous Year Papers</h2><button data-go="pyq">View All</button></div>
-  <div class="hs">${PYQ.slice(0,6).map(x=>`<article class="card"><div class="top"><span class="ico">PYQ</span><div><h3>${esc(x.n)}</h3><div class="meta"><span>${x.yrs.length} years</span><span>${x.yrs[x.yrs.length-1]}–${x.yrs[0]}</span></div></div></div><div class="act"><button class="btn o" data-go="pyq">View Papers</button></div></article>`).join("")}</div>`;
+  <div class="sec"><h2>Previous Year Questions</h2><button data-go="pyq">View All</button></div>
+  <div class="hs">${PYQX?PYQX.exams.filter(x=>x.g==="odisha").slice(0,6).map(pyqCard).join(""):`<p class="od">PYQ load ହେଉଛି…</p>`}</div>`;
   $("hs").onsubmit=e=>{e.preventDefault();NEXT={q:$("hq").value};go("tests")};
-  $("view").onclick=e=>{const bs=e.target.closest("[data-bsel]");if(bs){BSEL=bs.dataset.bsel;return go("batch")}const x=e.target.closest("[data-exam]");if(x){NEXT={ex:x.dataset.exam||"All"};return go("tests")}startSet(e)};
+  $("view").onclick=e=>{const bs=e.target.closest("[data-bsel]");if(bs){BSEL=bs.dataset.bsel;return go("batch")}const x=e.target.closest("[data-exam]");if(x){NEXT={ex:x.dataset.exam||"All"};return go("tests")}const pq=e.target.closest("[data-pyq]");if(pq){history.replaceState(null,"","#pyq");return pyqOpen(pq.dataset.pyq)}startSet(e)};
  },
  tests(){
   const EX=["All",...new Set(P.flatMap(p=>p.ex))];let cur=NEXT.ex&&EX.includes(NEXT.ex)?NEXT.ex:"All",q=NEXT.q||"";NEXT={};
@@ -450,13 +459,22 @@ const VIEWS={
   $("view").onclick=e=>{const c=e.target.closest("[data-b]");if(c){BSEL=c.dataset.b;VIEWS.batch()}};
  },
  pyq(){
-  $("view").innerHTML=`<h2>Previous Year Papers</h2><p class="sub">Exam ବାଛନ୍ତୁ → year ଦବାନ୍ତୁ। Dotted year = ଶୀଘ୍ର ଯୋଡ଼ାଯିବ।</p>
-  <div class="srch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="ps" type="search" placeholder="Search exam… (OPSC, RI, Police)"></div><div id="pl"></div>`;
-  const r=t=>{t=(t||"").toLowerCase();const L=PYQ.filter(x=>!t||(x.n+x.ex).toLowerCase().includes(t));
-   $("pl").innerHTML=L.length?L.map(x=>{const n=Object.keys(x.papers).length;return `<details class="exam"><summary>${esc(x.n)}<span>${n?n+" papers":"Coming soon"}</span></summary><div class="in">
+  if(!PYQX){$("view").innerHTML=`<h2>Previous Year Questions</h2><p class="sub">PYQ load ହେଉଛି…</p>`;return}
+  const G=PYQX.groups;let g=NEXT.pg||"odisha",t="";NEXT={};
+  $("view").innerHTML=`<h2>Previous Year Questions (PYQ)</h2><p class="sub">${PYQX.total.toLocaleString("en-IN")} ପ୍ରକୃତ PYQ · ${PYQX.exams.length} ପରୀକ୍ଷା · Exam → Year → Set ବାଛି practice କରନ୍ତୁ</p>
+  <div class="srch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="ps" type="search" placeholder="Search exam… (OSSC, ASO, SSC, RRB)"></div>
+  <div class="chips pqc" id="pg">${[{g:"all",n:"All"},...G].map(x=>`<button class="chip" data-g="${x.g}" aria-pressed="${x.g===g}">${esc(x.n)}</button>`).join("")}</div>
+  <div class="grid" id="pl"></div>
+  <div class="sec" style="margin-top:18px"><h2>Official Question Papers</h2></div><div id="op"></div>`;
+  const r=()=>{const L=PYQX.exams.filter(x=>(g==="all"||x.g===g)&&(!t||x.n.toLowerCase().includes(t)));
+   $("pl").innerHTML=L.length?L.map(pyqCard).join(""):`<div class="empty">କିଛି ମିଳିଲା ନାହିଁ।</div>`};
+  $("ps").oninput=e=>{t=e.target.value.toLowerCase().trim();if(t){g="all";$("pg").querySelectorAll(".chip").forEach(c=>c.setAttribute("aria-pressed",c.dataset.g==="all"))}r()};
+  $("pg").onclick=e=>{const c=e.target.closest(".chip");if(!c)return;g=c.dataset.g;$("pg").querySelectorAll(".chip").forEach(x=>x.setAttribute("aria-pressed",x===c));r()};
+  $("op").innerHTML=PYQ.map(x=>{const n=Object.keys(x.papers).length;return `<details class="exam"><summary>${esc(x.n)}<span>${n?n+" papers":"PDF ଶୀଘ୍ର"}</span></summary><div class="in">
    <div class="yrs">${x.yrs.map(y=>x.papers[y]?`<a class="yr on" href="${esc(x.papers[y])}">${y}</a>`:`<span class="yr">${y}</span>`).join("")}</div>
-   <div class="act"><a class="btn o" href="${esc(x.src)}">Official website</a><a class="btn" href="${TG}">Paper ମାଗନ୍ତୁ</a></div></div></details>`}).join(""):`<div class="empty">କିଛି ମିଳିଲା ନାହିଁ।</div>`};
-  $("ps").oninput=e=>r(e.target.value);r();
+   <div class="act"><a class="btn o" href="${esc(x.src)}">Official website</a><a class="btn" href="${TG}">Paper ମାଗନ୍ତୁ</a></div></div></details>`}).join("");
+  $("view").onclick=e=>{const c=e.target.closest("[data-pyq]");if(c)pyqOpen(c.dataset.pyq)};
+  r();
  },
  quiz(){
   const sc=store.get("ovl_scores",{});
@@ -477,6 +495,37 @@ const VIEWS={
 };
 function startSet(e){const b=e.target.closest("[data-set]");if(!b)return;const st=allSets().find(x=>x.id===b.dataset.set);if(!st)return;const tp=b.dataset.tp;
  play(tp?{id:st.id+"-"+tp,n:st.n+" · "+tp,qs:st.qs.filter(q=>q.t===tp)}:st)}
+/* ================= PYQ PRACTICE (data: pyq/index.json + pyq/<exam>.json) ================= */
+let PYQX=null;const PQC={};const PSET=25;
+fetch("pyq/index.json").then(r=>r.json()).then(d=>{PYQX=d;const h=location.hash.slice(1)||"home";if(user&&!document.body.classList.contains("exam-on")&&(h==="pyq"||h==="home"))VIEWS[h]()}).catch(()=>{});
+function pyqCard(x){const ys=Object.keys(x.yrs).map(Number).sort((a,b)=>b-a);
+ return `<article class="card"><div class="top"><span class="ico">PYQ</span><div style="flex:1"><div class="row"><h3>${esc(x.n)}</h3><span class="tag">FREE</span></div><div class="meta"><span>${x.c.toLocaleString("en-IN")} Questions</span>${ys.length?`<span>${ys.length>1?ys[ys.length-1]+"–"+ys[0]:ys[0]}</span>`:""}</div></div></div>
+ <div class="act"><button class="btn" data-pyq="${x.s}">Practice</button></div></article>`}
+async function pyqOpen(s){
+ const x=PYQX&&PYQX.exams.find(e=>e.s===s);if(!x)return;
+ const V=$("view");document.querySelectorAll(".tabbar button").forEach(b=>b.dataset.t==="pyq"?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current"));
+ if(!PQC[s]){V.innerHTML=`<button class="pback" data-back="1">← All exams</button><h2>${esc(x.n)}</h2><p class="sub">Questions load ହେଉଛି…</p>`;V.onclick=e=>{if(e.target.closest("[data-back]"))VIEWS.pyq()};
+  try{PQC[s]=(await (await fetch("pyq/"+s+".json")).json()).qs}catch(e){V.innerHTML=`<button class="pback" data-back="1">← All exams</button><div class="empty">Load ହେଲା ନାହିଁ। Internet ଯାଞ୍ଚ କରି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।</div>`;return}}
+ let sub="All";
+ const draw=()=>{const sc=store.get("ovl_scores",{});const A=PQC[s].filter(q=>sub==="All"||q.t===sub);
+  const SB=["All",...[...new Set(PQC[s].map(q=>q.t))].sort()];
+  const by={};A.forEach(q=>{const k=q.y||"Other";(by[k]=by[k]||[]).push(q)});
+  const ks=Object.keys(by).sort((a,b)=>(b==="Other"?-1:a==="Other"?1:b-a));
+  V.innerHTML=`<button class="pback" data-back="1">← All exams</button><h2>${esc(x.n)}</h2><p class="sub">${A.length.toLocaleString("en-IN")} PYQ · Year ବାଛି Set ଦବାନ୍ତୁ (ପ୍ରତି Set ${PSET} ପ୍ରଶ୍ନ)</p>
+  <div class="chips pqc">${SB.map(t=>`<button class="chip" data-sub="${esc(t)}" aria-pressed="${t===sub}">${esc(t)} · ${t==="All"?PQC[s].length:PQC[s].filter(q=>q.t===t).length}</button>`).join("")}</div>
+  <div class="act" style="margin:0 0 10px"><button class="btn g" data-mix="1">🎲 Random ${PSET} Mix</button></div>
+  <div class="pq">${ks.map(k=>{const L=by[k],n=Math.ceil(L.length/PSET);return `<div class="pyr"><b>${k==="Other"?"Year not mentioned":k}<small>${L.length} Questions · ${n} Set${n>1?"s":""}</small></b>
+   <div class="sets">${Array.from({length:n},(_,i)=>{const id=`pyq-${s}-${sub}-${k}-${i}`;return `<button class="btn ${sc[id]!=null?"done":"o"}" data-y="${k}" data-i="${i}">Set ${i+1}${sc[id]!=null?` · ${sc[id]}`:""}</button>`}).join("")}</div></div>`}).join("")}</div>`;
+  V.onclick=e=>{const t=e.target.closest("button");if(!t)return;const d=t.dataset;
+   if(d.back)return VIEWS.pyq();
+   if(d.sub){sub=d.sub;return draw()}
+   const mk=(id,nm,L)=>play({id,n:nm,qs:L.map(q=>({t:q.t+" · "+q.s,q:q.q,o:q.o,a:q.a,e:q.e})),onExit:()=>{pyqOpen(s)}});
+   if(d.mix){const L=[...A].sort(()=>Math.random()-.5).slice(0,PSET);return mk(`pyq-${s}-mix`,x.n+" · Random Mix",L)}
+   if(d.y!=null){const L=by[d.y].slice(+d.i*PSET,(+d.i+1)*PSET);return mk(`pyq-${s}-${sub}-${d.y}-${d.i}`,`${x.n} ${d.y==="Other"?"":d.y} · Set ${+d.i+1}`,L)}
+  };
+ };
+ draw();scrollTo(0,0);
+}
 let SETS=[];
 fetch("quizzes.json").then(r=>r.json()).then(d=>{SETS=d;const h=location.hash.slice(1)||"home";if(user&&!document.body.classList.contains("exam-on")&&(h==="quiz"||h==="home"))VIEWS[h]()}).catch(()=>{});
 function play(st){
@@ -487,7 +536,7 @@ function play(st){
   const cnt=()=>({a:ans.filter(v=>v!=null).length,r:rev.filter(Boolean).length,nv:vis.filter(v=>!v).length});
   const stOf=k=>mode!=="test"?(ans[k]==null?"":ans[k]===Q[k].a?"a":"u"):rev[k]?"r":ans[k]!=null?"a":vis[k]?"u":"";
   const list=()=>Q.map((q,k)=>k).filter(k=>filt==="all"||(filt==="c"&&ans[k]===Q[k].a)||(filt==="w"&&ans[k]!=null&&ans[k]!==Q[k].a)||(filt==="s"&&ans[k]==null));
-  const exit=()=>{clearInterval(tm);document.body.classList.remove("exam-on");VIEWS.quiz();scrollTo(0,0)};
+  const exit=()=>{clearInterval(tm);document.body.classList.remove("exam-on");st.onExit?st.onExit():VIEWS.quiz();scrollTo(0,0)};
   const fmt=t=>`${String(Math.floor(t/60)).padStart(2,"0")}:${String(t%60).padStart(2,"0")}`;
   const drawer=()=>`<div class="drawer" data-close="1"><div class="dpanel"><div class="row"><h2 style="margin:0">Questions</h2><button class="btn o" data-close="1" style="min-height:34px;padding:2px 12px">✕</button></div>
    ${mode==="test"?`<div class="legend"><span><i style="background:var(--ok)"></i>Answered</span><span><i style="background:var(--bad)"></i>Not answered</span><span><i style="background:var(--rev)"></i>Marked for review</span><span><i style="background:var(--chip);border:1px solid var(--line)"></i>Not visited</span></div>`:`<div class="legend"><span><i style="background:var(--ok)"></i>Correct</span><span><i style="background:var(--bad)"></i>Incorrect</span><span><i style="background:var(--chip);border:1px solid var(--line)"></i>Skipped</span></div>`}
@@ -503,7 +552,7 @@ function play(st){
    <div><div class="big">${s}<span style="font-size:18px;opacity:.8">/${N}</span></div><p>Score · ${pct>=80?"ବହୁତ ବଢ଼ିଆ! 🎉":pct>=50?"ଭଲ ହେଲା, ଆଉ ଟିକେ ଅଭ୍ୟାସ କରନ୍ତୁ":"ବୁଝାମଣା ପଢ଼ି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ"}</p></div></div>
    <div class="rgrid"><div><b style="color:var(--ok)">${s}</b><span>Correct</span></div><div><b style="color:var(--bad)">${w}</b><span>Incorrect</span></div><div><b>${N-c.a}</b><span>Skipped</span></div><div><b>${acc}%</b><span>Accuracy</span></div><div><b>${mm}m ${ss}s</b><span>Time taken</span></div><div><b>${s}</b><span>Marks</span></div></div>
    <div class="act" style="flex-wrap:wrap"><button class="btn" data-sol="1">View Solutions</button><button class="btn o" data-r="1">Reattempt</button></div>
-   <div class="act"><button class="btn w" data-exit="1">Back to Quizzes</button></div></div>`};
+   <div class="act"><button class="btn w" data-exit="1">${st.onExit?"Back":"Back to Quizzes"}</button></div></div>`};
   const draw=()=>{
    if(mode==="result"){V.innerHTML=result()+(ov||"");return}
    const x=Q[i],sol=mode==="sol",L=sol?list():null,pos=sol?L.indexOf(i):i;
@@ -545,7 +594,7 @@ function card(p){const tag=p.price==="Free"?`<span class="tag">FREE</span>`:p.pr
  <ul>${p.f.slice(0,3).map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
  <div class="act">${p.link?`<a class="btn" href="${esc(p.link)}">${p.price==="Free"?"Start Now":"Open"}</a>${p.pw?`<a class="btn o" href="${TG}">Password</a>`:""}`:p.st==="Coming soon"?`<a class="btn o" href="${TG}">Notify me</a>`:`<a class="btn" href="${TG}">Unlock Now</a>`}</div></article>`}
 document.addEventListener("click",e=>{const g=e.target.closest("[data-go]");if(g&&user)go(g.dataset.go)});
-if("caches" in window)caches.keys().then(ks=>ks.filter(k=>k!=="ovl-shell-v11").forEach(k=>caches.delete(k))).catch(()=>{});if("serviceWorker" in navigator&&location.protocol==="https:")navigator.serviceWorker.register("sw.js").catch(()=>{});
+if("caches" in window)caches.keys().then(ks=>ks.filter(k=>k!=="ovl-shell-v12").forEach(k=>caches.delete(k))).catch(()=>{});if("serviceWorker" in navigator&&location.protocol==="https:")navigator.serviceWorker.register("sw.js").catch(()=>{});
 }
 </script>
 </body>
