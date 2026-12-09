@@ -382,6 +382,7 @@ input{min-height:42px;padding:8px 12px;font-size:15px}
    <button class="btn" id="phBtn" type="submit" style="width:100%;margin-top:14px">OTP ପଠାନ୍ତୁ</button>
   </form>
   <p class="msg" id="lmsg"></p>
+  <p class="msg" style="font-size:12px">Login କଲେ ଆପଣ <a href="terms.html">Terms</a> ଓ <a href="privacy.html">Privacy Policy</a> ମାନୁଛନ୍ତି।</p>
  </div>
 </section>
 
@@ -711,7 +712,7 @@ const VIEWS={
   <div class="sec"><h2>ଆମ Channels</h2></div>
   <div class="chl"><a href="https://shorturl.at/Ulwjw"><i style="background:#FF0000">▶</i><div>YouTube<span>OVL Classes</span></div></a><a href="https://whatsapp.com/channel/0029Vah188RFXUuUkPxiMa1u"><i style="background:#25D366">✆</i><div>WhatsApp<span>Channel</span></div></a><a href="https://facebook.com/OdishaVirtualLibrary"><i style="background:#1877F2">f</i><div>Facebook<span>/OdishaVirtualLibrary</span></div></a>${CH.map(c=>`<a href="https://${c[1]}"><i style="background:#229ED9">✈</i><div>${esc(c[0])}<span>${esc(c[1].replace("t.me/","@"))}</span></div></a>`).join("")}</div>
   <div class="act" style="margin-top:16px"><button class="btn o" id="shr">Share App</button><button class="btn o" id="lo" style="color:var(--bad);border-color:color-mix(in srgb,var(--bad) 50%,transparent)">Logout</button></div>
-  <div class="foot"><img src="logo.png" alt=""><b>Odisha Virtual Library</b>Explore · Learn · Grow</div>`;
+  <div class="foot"><img src="logo.png" alt=""><b>Odisha Virtual Library</b>Explore · Learn · Grow<br><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms</a> · <a href="delete-account.html">Delete Account</a></div>`;
   $("lo").onclick=logout;
   $("shr").onclick=()=>{const d={title:"OVL Student App",text:"Odisha ସବୁ ପରୀକ୍ଷା ପାଇଁ Free Quiz, PYQ ଓ Mock Test — OVL App",url:location.origin+"/"};if(navigator.share)navigator.share(d).catch(()=>{});else{try{navigator.clipboard.writeText(d.url);$("shr").textContent="Link copied ✓"}catch(e){}}};
   $("seg").onclick=e=>{const b=e.target.closest("[data-th]");if(!b)return;setTheme(b.dataset.th);$("seg").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b))};
