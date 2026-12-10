@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="format-detection" content="telephone=no">
-<meta name="theme-color" content="#0f2a80">
+<meta name="theme-color" content="#0b1b4d">
 <title>OVL Student App · Odisha Virtual Library</title>
 <meta name="description" content="Odisha Virtual Library – Odisha Police, ASO, OSSC, OSSSC, RI, SSB, OAV test series, previous year papers and daily quiz.">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -11,202 +11,350 @@
 <meta name="apple-mobile-web-app-title" content="OVL">
 <link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
 <link rel="manifest" href="manifest.json">
+<script>try{var t=localStorage.getItem("ovl_theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaina+2:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f3f5fa;--surf:#fff;--ink:#1c2333;--soft:#667085;--pri:#1a3fb0;--pri2:#0f2a80;--acc:#17b3d6;--gold:#d9a62e;--ok:#1f9d55;--bad:#e03b3b;--rev:#7b3fe4;--line:#e3e7ef;--chip:#eef2fb;
---red:var(--pri);--red2:var(--pri2);--card:var(--surf);--yel:var(--gold)}
-@media(prefers-color-scheme:dark){:root{--bg:#0e1220;--surf:#171c2e;--ink:#e9ecf5;--soft:#9aa3b8;--pri:#5b7cff;--pri2:#9db0ff;--line:#262d44;--chip:#1e2540}}
+/* ================= OVL PREMIUM THEME ================= */
+:root{--bg:#f3f5fb;--surf:#fff;--surf2:#f7f8fd;--ink:#0f1730;--soft:#5d6785;--line:#e3e8f3;--chip:#edf1ff;
+--pri:#2447d6;--pri2:#0b1b4d;--acc:#12b5d6;--gold:#d4a537;--gold2:#f6d77e;--ok:#14a05a;--bad:#e23d3d;--rev:#7c3aed;
+--grad:linear-gradient(135deg,#2f56f0 0%,#1b36b5 100%);--navy:radial-gradient(130% 120% at 100% 0%,#1f3fb8 0%,#0d1f5c 45%,#081236 100%);
+--goldg:linear-gradient(135deg,#f6d77e 0%,#d4a537 55%,#b9861b 100%);
+--sh1:0 1px 2px rgba(15,23,48,.05),0 2px 8px rgba(15,23,48,.05);--sh2:0 10px 30px -10px rgba(15,23,48,.25);--r:16px;
+--red:var(--pri);--red2:var(--pri2);--card:var(--surf);--yel:var(--gold);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#060b1a;--surf:#0f1831;--surf2:#0c142b;--ink:#eef1fa;--soft:#9aa6c4;--line:#1d2848;--chip:#16224a;--pri:#6d8cff;--sh1:0 1px 2px rgba(0,0,0,.4);--sh2:0 12px 30px -12px rgba(0,0,0,.7);color-scheme:dark}}
+:root[data-theme=dark]{--bg:#060b1a;--surf:#0f1831;--surf2:#0c142b;--ink:#eef1fa;--soft:#9aa6c4;--line:#1d2848;--chip:#16224a;--pri:#6d8cff;--sh1:0 1px 2px rgba(0,0,0,.4);--sh2:0 12px 30px -12px rgba(0,0,0,.7);color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
-body{overflow-x:hidden}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Noto Sans Oriya","Baloo Bhaina 2",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-tap-highlight-color:transparent}
+body{margin:0;overflow-x:hidden;background:var(--bg);color:var(--ink);font:15px/1.5 "Baloo Bhaina 2","Noto Sans Oriya",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-tap-highlight-color:transparent;-webkit-font-smoothing:antialiased}
 a{color:inherit}
 button{font:inherit;cursor:pointer;color:inherit}
 [hidden]{display:none!important}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:8px;padding:10px 18px;min-height:44px;background:var(--pri);color:#fff;font-weight:600;text-decoration:none;font-size:15px}
-.btn.o{background:transparent;color:var(--pri);border:1.5px solid var(--pri)}
-.btn.w{background:#fff;color:#1c2333;border:1px solid var(--line);box-shadow:0 1px 2px rgba(16,24,40,.06)}
-.btn.g{background:var(--ok)}
+::selection{background:color-mix(in srgb,var(--gold) 40%,transparent)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:12px;padding:10px 18px;min-height:44px;background:var(--grad);color:#fff;font-weight:700;text-decoration:none;font-size:15px;box-shadow:0 6px 16px -8px rgba(36,71,214,.7);transition:transform .12s,filter .12s}
+.btn:active{transform:scale(.97)}
+.btn.o{background:transparent;color:var(--pri);border:1.5px solid color-mix(in srgb,var(--pri) 55%,transparent);box-shadow:none}
+.btn.w{background:#fff;color:#1c2333;border:1px solid var(--line);box-shadow:var(--sh1)}
+.btn.g{background:linear-gradient(135deg,#1fbf6c,#12935a);box-shadow:0 6px 16px -8px rgba(20,160,90,.7)}
+.btn.gd{background:var(--goldg);color:#2b1d00;box-shadow:0 6px 16px -8px rgba(212,165,55,.8)}
 .btn.full{width:100%}
 .btn:disabled{opacity:.45}
-input{font:inherit;font-size:16px;width:100%;padding:11px 14px;border:1px solid var(--line);border-radius:10px;background:var(--surf);color:var(--ink);min-height:46px}
-input:focus{outline:none;border-color:var(--pri);box-shadow:0 0 0 3px color-mix(in srgb,var(--pri) 15%,transparent)}
+input{font:inherit;font-size:16px;width:100%;padding:11px 14px;border:1px solid var(--line);border-radius:12px;background:var(--surf);color:var(--ink);min-height:46px}
+input:focus{outline:none;border-color:var(--pri);box-shadow:0 0 0 3px color-mix(in srgb,var(--pri) 18%,transparent)}
+:focus-visible{outline:2.5px solid var(--gold);outline-offset:2px}
 /* login */
-#login{min-height:100%;display:grid;place-items:center;padding:24px max(16px,env(safe-area-inset-left));background:radial-gradient(120% 80% at 0% 0%,#1b3fbf 0,#0b1650 55%,#0a0f2e 100%)}
-.lbox{background:var(--surf);border-radius:18px;padding:28px 24px;width:min(400px,100%);box-shadow:0 24px 60px rgba(0,0,0,.35);text-align:center}
-.logo{display:flex;flex-direction:column;align-items:center;gap:8px;margin-bottom:22px}
-.logo img{width:84px!important;height:84px!important}
-.logo h1{margin:0;font-size:24px;line-height:1.1;font-weight:700}
-.logo p{margin:0;color:var(--soft);font-size:14px}
+#login{min-height:100%;display:grid;place-items:center;padding:24px max(16px,env(safe-area-inset-left));background:var(--navy);position:relative;overflow:hidden}
+#login::before{content:"";position:absolute;width:520px;height:520px;right:-180px;top:-160px;border-radius:50%;background:radial-gradient(circle,rgba(246,215,126,.35),transparent 65%)}
+.lbox{position:relative;background:var(--surf);border-radius:24px;padding:30px 24px 24px;width:min(410px,100%);box-shadow:0 30px 80px rgba(0,0,0,.45);text-align:center;overflow:hidden}
+.lbox::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,#12b5d6,#2447d6,#7c3aed,#d4a537)}
+.logo{display:flex;flex-direction:column;align-items:center;gap:10px;margin-bottom:22px}
+.logo img{width:92px!important;height:92px!important;box-shadow:0 0 0 4px #fff,0 0 0 7px var(--gold),0 14px 30px -10px rgba(0,0,0,.5)}
+.logo h1{margin:0;font-size:25px;line-height:1.1;font-weight:800;letter-spacing:.2px}
+.logo p{margin:2px 0 0;color:var(--gold);font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase}
 .lbox label{display:block;font-weight:600;margin:10px 0 4px;text-align:left}
-.ph{display:flex;gap:8px}.ph span{display:grid;place-items:center;padding:0 12px;border:1px solid var(--line);border-radius:10px;font-weight:600}
+.ph{display:flex;gap:8px}.ph span{display:grid;place-items:center;padding:0 12px;border:1px solid var(--line);border-radius:12px;font-weight:600}
 .msg{font-size:13px;margin:12px 0 0;color:var(--soft)}.msg.err{color:var(--bad)}
 .or{display:flex;align-items:center;gap:10px;color:var(--soft);font-size:13px;margin:14px 0}.or::before,.or::after{content:"";flex:1;height:1px;background:var(--line)}
 .feat{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:20px;font-size:12px;color:var(--soft)}
-.feat b{display:block;font-size:17px;color:var(--ink)}
+.feat div{background:var(--surf2);border:1px solid var(--line);border-radius:12px;padding:8px 4px}
+.feat b{display:block;font-size:16px;color:var(--ink)}
 /* shell */
-#app{min-height:100%;padding-bottom:calc(68px + env(safe-area-inset-bottom))}
-.bar{position:sticky;top:0;z-index:5;background:var(--surf);border-bottom:1px solid var(--line);padding:calc(8px + env(safe-area-inset-top)) max(16px,4vw) 8px;display:flex;justify-content:space-between;align-items:center;gap:10px}
-.bar b{font-size:17px;font-weight:700;color:var(--ink)}
-.bar .who{font-size:12px;color:var(--soft);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:46vw}
-main{max-width:980px;margin:0 auto;padding:14px max(16px,4vw) 24px}
-h2{font-size:20px;line-height:1.2;margin:0 0 4px;font-weight:700}
+#app{min-height:100%;padding-bottom:calc(92px + env(safe-area-inset-bottom))}
+.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--surf) 82%,transparent);-webkit-backdrop-filter:saturate(1.6) blur(14px);backdrop-filter:saturate(1.6) blur(14px);border-bottom:1px solid var(--line);padding:calc(8px + env(safe-area-inset-top)) max(14px,4vw) 8px;display:flex;align-items:center;gap:10px}
+.brand{display:flex;align-items:center;gap:10px;flex:1;border:0;background:none;padding:0;text-align:left}
+.brand img{width:38px;height:38px;border-radius:50%;box-shadow:0 0 0 2px var(--gold);flex:none}
+.brand b{display:block;font-size:15.5px;font-weight:800;line-height:1.1;letter-spacing:.2px}
+.brand small{display:block;font-size:10.5px;color:var(--gold);font-weight:700;letter-spacing:1.6px;text-transform:uppercase}
+.ib{width:40px;height:40px;border-radius:12px;border:1px solid var(--line);background:var(--surf);display:grid;place-items:center;flex:none;color:var(--ink)}
+.ib svg{width:20px;height:20px}
+.ib.av{background:var(--goldg);color:#2b1d00;border:0;font-weight:800;font-size:16px;border-radius:50%}
+.who{display:none}
+main{max-width:1000px;margin:0 auto;padding:16px max(14px,4vw) 24px}
+h2{font-size:21px;line-height:1.2;margin:0 0 4px;font-weight:800}
 .sub{color:var(--soft);margin:0 0 14px;font-size:14px}
-.sec{display:flex;justify-content:space-between;align-items:baseline;margin:22px 0 10px}
-.sec h2{margin:0;font-size:18px}
-.sec button{border:0;background:none;color:var(--pri);font-weight:600;font-size:14px;padding:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;margin:26px 0 12px}
+.sec h2{margin:0;font-size:18px;display:flex;align-items:center;gap:8px}
+.sec h2::before{content:"";width:4px;height:18px;border-radius:4px;background:var(--goldg)}
+.sec button{border:0;background:var(--chip);color:var(--pri);font-weight:700;font-size:13px;padding:5px 12px;border-radius:999px}
+.phd{border-radius:20px;padding:18px;margin-bottom:14px;color:#fff;background:var(--navy);position:relative;overflow:hidden;box-shadow:var(--sh2)}
+.phd::after{content:"";position:absolute;right:-60px;top:-60px;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle,rgba(246,215,126,.35),transparent 65%)}
+.phd h2{font-size:21px;margin:0 0 4px;position:relative;z-index:1}
+.phd p{margin:0;opacity:.85;font-size:13.5px;position:relative;z-index:1}
 /* home */
-.hello{display:flex;align-items:center;gap:12px;margin-bottom:12px}
-.av{width:44px;height:44px;border-radius:50%;background:var(--pri);color:#fff;display:grid;place-items:center;font-weight:700;font-size:18px;flex:none}
-.hello p{margin:0;color:var(--soft);font-size:13px}
-.hello h2{margin:0;font-size:19px}
-.srch{position:relative;margin-bottom:14px}
-.srch input{padding-left:40px}
-.srch svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);width:18px;height:18px;color:var(--soft)}
-.banner{border-radius:14px;padding:18px;color:#fff;background:linear-gradient(120deg,#1a3fb0,#3a1b9a 60%,#0e8fb0);display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;overflow:hidden}
-.banner h3{margin:0 0 4px;font-size:19px;line-height:1.2}
-.banner p{margin:0 0 12px;font-size:13px;opacity:.9}
-.banner img{width:86px;height:86px;border-radius:50%;box-shadow:0 0 0 4px rgba(255,255,255,.18)}
-.banner .btn{background:#fff;color:#1a3fb0;min-height:38px;padding:6px 14px;font-size:14px}
-.exams{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
-.ex{background:var(--surf);border:1px solid var(--line);border-radius:12px;padding:12px 6px;text-align:center;font-size:12px;font-weight:600;line-height:1.25}
-.ex i{font-style:normal;display:grid;place-items:center;width:40px;height:40px;margin:0 auto 6px;border-radius:50%;background:var(--chip);color:var(--pri);font-weight:800;font-size:13px}
-.hs{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;scrollbar-width:none}
+.hero{border-radius:24px;padding:20px 18px 16px;color:#fff;background:var(--navy);position:relative;overflow:hidden;box-shadow:var(--sh2)}
+.hero::before{content:"";position:absolute;right:-90px;top:-90px;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,rgba(246,215,126,.4),transparent 65%)}
+.hero .wm{position:absolute;right:14px;top:14px;width:64px;height:64px;border-radius:50%;box-shadow:0 0 0 3px rgba(246,215,126,.8);opacity:.95}
+.hero .hi{position:relative;z-index:1;padding-right:76px}
+.hero .hi p{margin:0;font-size:13px;opacity:.8}
+.hero .hi h1{margin:2px 0 2px;font-size:24px;line-height:1.15;font-weight:800}
+.hero .hi .tl{color:var(--gold2);font-weight:700;font-size:13.5px}
+.hstats{position:relative;z-index:1;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:16px}
+.hstats div{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:9px 10px}
+.hstats b{display:block;font-size:19px;line-height:1.1;font-weight:800}
+.hstats span{font-size:11.5px;opacity:.8}
+.sbtn{position:relative;z-index:1;margin-top:14px;width:100%;display:flex;align-items:center;gap:10px;border:0;border-radius:14px;padding:12px 14px;background:#fff;color:#5d6785;font-size:14.5px;text-align:left;box-shadow:0 8px 20px -10px rgba(0,0,0,.5)}
+.sbtn svg{width:19px;height:19px;color:var(--pri);flex:none}
+.qa{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:16px}
+.qa a,.qa button{display:flex;flex-direction:column;align-items:center;gap:6px;text-decoration:none;border:1px solid var(--line);background:var(--surf);border-radius:16px;padding:12px 4px 10px;font-size:12px;font-weight:700;line-height:1.2;text-align:center;box-shadow:var(--sh1);transition:transform .12s}
+.qa a:active,.qa button:active{transform:scale(.96)}
+.qa i{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;color:#fff;font-style:normal;box-shadow:0 8px 16px -8px currentColor}
+.qa i svg{width:22px;height:22px;color:#fff}
+.c1{background:linear-gradient(135deg,#3b82f6,#1d4ed8);color:#1d4ed8}.c2{background:linear-gradient(135deg,#f6c453,#c98a12);color:#c98a12}.c3{background:linear-gradient(135deg,#a78bfa,#6d28d9);color:#6d28d9}.c4{background:linear-gradient(135deg,#34d399,#059669);color:#059669}
+.c5{background:linear-gradient(135deg,#fb7185,#e11d48);color:#e11d48}.c6{background:linear-gradient(135deg,#22d3ee,#0e7490);color:#0e7490}.c7{background:linear-gradient(135deg,#94a3b8,#334155);color:#334155}.c8{background:linear-gradient(135deg,#fb923c,#c2410c);color:#c2410c}
+.promo{margin-top:16px;border-radius:20px;padding:16px;display:flex;gap:14px;align-items:center;background:linear-gradient(120deg,#fff7df,#fde9b0);border:1px solid #f1d58a;color:#3a2a00;box-shadow:var(--sh1)}
+:root[data-theme=dark] .promo{background:linear-gradient(120deg,#2a2208,#3a2c06);border-color:#5b4510;color:#fbe7a8}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .promo{background:linear-gradient(120deg,#2a2208,#3a2c06);border-color:#5b4510;color:#fbe7a8}}
+.promo .pi{width:52px;height:52px;border-radius:16px;background:var(--goldg);display:grid;place-items:center;font-size:24px;flex:none;box-shadow:0 8px 18px -8px #b9861b}
+.promo b{display:block;font-size:16px;line-height:1.2}
+.promo p{margin:2px 0 0;font-size:12.5px;opacity:.85}
+.promo .btn{min-height:38px;padding:6px 14px;font-size:13px;flex:none}
+.exams{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.exams::-webkit-scrollbar{display:none}
+.ex{flex:none;display:flex;align-items:center;gap:8px;background:var(--surf);border:1px solid var(--line);border-radius:999px;padding:5px 14px 5px 5px;font-size:13px;font-weight:700;box-shadow:var(--sh1)}
+.ex i{font-style:normal;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--chip);color:var(--pri);font-weight:800;font-size:10.5px}
+.hs{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 2px 8px;margin:0 -2px;scrollbar-width:none;align-items:stretch}
 .hs::-webkit-scrollbar{display:none}
-.hs>*{scroll-snap-align:start;flex:0 0 min(78vw,290px)}
-.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
-.kpi{background:var(--surf);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
-.kpi b{display:block;font-size:20px;line-height:1.1;color:var(--pri)}
-.kpi span{font-size:12px;color:var(--soft)}
+.hs>*{scroll-snap-align:start;flex:0 0 min(80vw,300px)}
+.hs .tchips,.hs ul,.hs .badges{display:none}
+.kpis{display:none}
+.today{border-radius:18px;padding:14px;color:#fff;display:flex;flex-direction:column;gap:6px;box-shadow:var(--sh2);position:relative;overflow:hidden;text-decoration:none}
+.today::after{content:"";position:absolute;right:-30px;bottom:-30px;width:110px;height:110px;border-radius:50%;background:rgba(255,255,255,.12)}
+.today.b-si{background:linear-gradient(135deg,#2447d6,#0b1b4d)}.today.b-aso{background:linear-gradient(135deg,#7c3aed,#2b0f6b)}.today.b-ssb{background:linear-gradient(135deg,#0ea5a3,#064e4c)}.today.b-cuse{background:linear-gradient(135deg,#e2533b,#6d1a0e)}
+.today .tt{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12px;font-weight:700;opacity:.9}
+.today .nw{background:var(--goldg);color:#2b1d00;border-radius:999px;padding:1px 9px;font-size:11px;font-weight:800}
+.today h3{margin:2px 0 0;font-size:22px;line-height:1.1;font-weight:800}
+.today p{margin:0;font-size:12.5px;opacity:.85}
+.today .go{margin-top:6px;display:flex;gap:8px;position:relative;z-index:1}
+.today .go a,.today .go button{flex:1;display:grid;place-items:center;min-height:38px;border-radius:11px;font-weight:800;font-size:13px;text-decoration:none;border:0}
+.today .go a{background:#fff;color:#0b1b4d}
+.today .go button{background:rgba(255,255,255,.16);color:#fff}
+.foot{margin:30px 0 4px;text-align:center;color:var(--soft);font-size:12.5px}
+.foot img{width:44px;height:44px;border-radius:50%;box-shadow:0 0 0 2px var(--gold);display:block;margin:0 auto 6px}
+.foot b{color:var(--ink);display:block;font-size:14px}
 /* cards */
 .tools{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
 .tools input{flex:1 1 220px}
-.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;margin-bottom:12px;scrollbar-width:none}
+.srch{position:relative;margin-bottom:14px}
+.srch input{padding-left:42px;border-radius:14px;box-shadow:var(--sh1)}
+.srch svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:18px;height:18px;color:var(--soft)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 4px;margin:0 -2px 12px;scrollbar-width:none}
 .chips::-webkit-scrollbar{display:none}
-.chip{border:1px solid var(--line);background:var(--surf);color:var(--ink);border-radius:999px;padding:5px 14px;font-weight:600;font-size:13px;min-height:36px;white-space:nowrap}
-.chip[aria-pressed=true]{background:var(--pri);border-color:var(--pri);color:#fff}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:12px}
-.card{background:var(--surf);border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:8px;box-shadow:0 1px 2px rgba(16,24,40,.04)}
-.card h3{margin:0;font-size:16px;line-height:1.3;font-weight:700}
-.top{display:flex;gap:10px;align-items:flex-start}
-.top img,.ico{width:42px;height:42px;border-radius:10px;flex:none}
-.ico{display:grid;place-items:center;background:var(--chip);color:var(--pri);font-weight:800;font-size:14px}
+.chip{flex:0 0 auto;border:1px solid var(--line);background:var(--surf);color:var(--ink);border-radius:999px;padding:5px 14px;font-weight:700;font-size:13px;min-height:36px;white-space:nowrap;box-shadow:var(--sh1)}
+.chip[aria-pressed=true]{background:var(--grad);border-color:transparent;color:#fff;box-shadow:0 6px 14px -8px rgba(36,71,214,.8)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px}
+.card{background:var(--surf);border:1px solid var(--line);border-radius:var(--r);padding:14px;display:flex;flex-direction:column;gap:8px;box-shadow:var(--sh1);transition:transform .15s,box-shadow .15s}
+@media(hover:hover){.card:hover{transform:translateY(-2px);box-shadow:var(--sh2)}}
+.card h3{margin:0;font-size:16px;line-height:1.3;font-weight:800}
+.top{display:flex;gap:11px;align-items:flex-start}
+.top img,.ico{width:44px;height:44px;border-radius:13px;flex:none}
+.top img{box-shadow:0 0 0 1.5px var(--gold)}
+.ico{display:grid;place-items:center;background:var(--navy);color:var(--gold2);font-weight:800;font-size:14px;box-shadow:0 6px 14px -8px rgba(11,27,77,.8)}
+.ico small{color:#fff;opacity:.8}
 .row{display:flex;justify-content:space-between;gap:10px;align-items:center}
-.tag{font-size:11px;font-weight:700;padding:2px 8px;border-radius:4px;background:color-mix(in srgb,var(--ok) 14%,transparent);color:var(--ok);white-space:nowrap}
-.tag.paid{background:color-mix(in srgb,var(--gold) 20%,transparent);color:#8a6510}
+.tag{font-size:10.5px;font-weight:800;padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--ok) 14%,transparent);color:var(--ok);white-space:nowrap;letter-spacing:.3px}
+.tag.paid{background:var(--goldg);color:#2b1d00}
 .tag.new{background:color-mix(in srgb,var(--rev) 14%,transparent);color:var(--rev)}
 .meta{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:12.5px;color:var(--soft)}
-.meta span+span::before{content:"|";margin-right:10px;color:var(--line)}
+.meta span+span::before{content:"•";margin-right:10px;color:var(--line)}
 .od{margin:0;color:var(--soft);font-size:13px}
 .badges{display:flex;gap:6px;flex-wrap:wrap}
-.badge{font-size:11.5px;padding:1px 8px;border-radius:4px;background:var(--chip);color:var(--pri);font-weight:600}
-.badge.y{background:color-mix(in srgb,var(--gold) 20%,transparent);color:#8a6510}
+.badge{font-size:11.5px;padding:1px 9px;border-radius:999px;background:var(--chip);color:var(--pri);font-weight:700}
+.badge.y{background:color-mix(in srgb,var(--gold) 22%,transparent);color:#8a6510}
 .card ul{margin:0;padding-left:18px;font-size:13px;color:var(--soft)}
 .act{margin-top:auto;display:flex;gap:8px;padding-top:4px}
 .act .btn{flex:1;min-height:40px;padding:6px 12px;font-size:14px}
 .price{font-weight:700;color:var(--ok);white-space:nowrap;font-size:13px}
-.empty{padding:24px;text-align:center;color:var(--soft);border:1.5px dashed var(--line);border-radius:12px}
+.empty{padding:28px;text-align:center;color:var(--soft);border:1.5px dashed var(--line);border-radius:16px;background:var(--surf2)}
 .tchips{display:flex;gap:6px;flex-wrap:wrap}
-.tchips .chip{min-height:30px;font-size:12px;padding:3px 10px}
+.tchips .chip{min-height:30px;font-size:12px;padding:3px 10px;box-shadow:none}
+/* batch */
+.bsel{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;padding:2px 2px 6px;margin:0 -2px 12px}
+.bsel::-webkit-scrollbar{display:none}
+.bsel button{flex:0 0 auto;display:flex;flex-direction:column;align-items:flex-start;gap:1px;min-width:118px;border:1.5px solid var(--line);background:var(--surf);border-radius:16px;padding:10px 14px;text-align:left;box-shadow:var(--sh1)}
+.bsel button b{font-size:15px;font-weight:800}
+.bsel button span{font-size:11.5px;color:var(--soft)}
+.bsel button[aria-pressed=true]{border-color:var(--gold);background:var(--navy);color:#fff}
+.bsel button[aria-pressed=true] span{color:var(--gold2)}
+.bhead{border-radius:22px;padding:18px;color:#fff;background:var(--navy);display:flex;gap:16px;align-items:center;position:relative;overflow:hidden;box-shadow:var(--sh2)}
+.bhead::after{content:"";position:absolute;right:-60px;top:-60px;width:190px;height:190px;border-radius:50%;background:radial-gradient(circle,rgba(246,215,126,.3),transparent 65%)}
+.bhead h3{margin:0;font-size:19px;line-height:1.2}
+.bhead p{margin:3px 0 0;font-size:13px;opacity:.85}
+.bhead .lk{display:inline-block;margin-top:8px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:2px 10px;font-size:11.5px;font-weight:700}
+.pring{flex:none;width:86px;height:86px;position:relative;z-index:1}
+.mset{background:var(--surf);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:var(--sh1);margin-bottom:12px}
+.mset h4{margin:0;padding:11px 14px;font-size:14.5px;font-weight:800;background:var(--goldg);color:#2b1d00;display:flex;justify-content:space-between;align-items:center}
+.mset h4 span{font-size:11.5px;font-weight:700;opacity:.8}
+.mrow{display:flex;align-items:center;gap:12px;padding:12px 14px;border-top:1px solid var(--line);text-decoration:none}
+.mrow:first-of-type{border-top:0}
+.mrow i{font-style:normal;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;font-weight:800;font-size:13px;color:#fff;flex:none}
+.mrow div{flex:1}
+.mrow b{display:block;font-size:14.5px;line-height:1.25}
+.mrow small{color:var(--soft);font-size:12px}
+.mrow em{font-style:normal;background:var(--grad);color:#fff;border-radius:10px;padding:6px 12px;font-weight:800;font-size:12.5px;flex:none}
+.days{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:10px}
+.day{display:flex;align-items:center;gap:12px;background:var(--surf);border:1px solid var(--line);border-radius:16px;padding:11px 12px;text-decoration:none;box-shadow:var(--sh1);position:relative}
+.day .dn{width:50px;height:50px;border-radius:14px;background:var(--navy);color:var(--gold2);display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;font-weight:800;font-size:19px;flex:none}
+.day .dn small{font-size:9px;color:#fff;opacity:.75;margin-bottom:2px;letter-spacing:.8px}
+.day div{flex:1}
+.day b{display:block;font-size:14.5px}
+.day p{margin:1px 0 0;font-size:12px;color:var(--soft);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.day em{font-style:normal;background:var(--grad);color:#fff;border-radius:10px;padding:6px 12px;font-weight:800;font-size:12.5px;flex:none}
+.day.latest{border:1.5px solid var(--gold);background:linear-gradient(var(--surf),var(--surf)) padding-box}
+.day.latest::before{content:"NEW";position:absolute;top:-8px;left:14px;background:var(--goldg);color:#2b1d00;font-size:10px;font-weight:800;padding:1px 8px;border-radius:999px}
+.lockn{margin-top:16px;border-radius:18px;padding:16px;text-align:center;background:var(--surf);border:1px dashed var(--gold)}
+.lockn p{margin:2px 0}
 /* exam */
 .exam-on .tabbar,.exam-on .bar{display:none}
 .exam-on #app{padding-bottom:0}
 .exam-on main{padding:0;max-width:none}
-.hs{align-items:stretch}
-.hs .tchips,.hs ul,.hs .badges{display:none}
-.xtop{position:sticky;top:0;z-index:7;background:var(--pri2);color:#fff;padding:calc(8px + env(safe-area-inset-top)) max(12px,3vw) 8px;display:flex;align-items:center;gap:10px}
-.xtop b{flex:1;font-size:15px;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.xtop button{background:rgba(255,255,255,.12);border:0;color:#fff;border-radius:8px;min-height:36px;padding:4px 10px;font-weight:600;font-size:13px}
-.timer{font-weight:700;font-variant-numeric:tabular-nums;background:rgba(255,255,255,.15);padding:4px 10px;border-radius:6px;font-size:14px;white-space:nowrap}
+.xtop{position:sticky;top:0;z-index:7;background:var(--navy);color:#fff;padding:calc(8px + env(safe-area-inset-top)) max(12px,3vw) 8px;display:flex;align-items:center;gap:10px;box-shadow:0 4px 14px -6px rgba(0,0,0,.4)}
+.xtop b{flex:1;font-size:15px;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.xtop button{background:rgba(255,255,255,.14);border:0;color:#fff;border-radius:10px;min-height:36px;padding:4px 10px;font-weight:700;font-size:13px}
+.timer{font-weight:800;font-variant-numeric:tabular-nums;background:var(--goldg);color:#2b1d00;padding:4px 10px;border-radius:8px;font-size:14px;white-space:nowrap}
 .xwrap{max-width:820px;margin:0 auto;padding:12px max(14px,3vw) 110px}
 .qno{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);margin-bottom:12px;font-size:13px;color:var(--soft)}
 .qno b{color:var(--ink);font-size:15px}
 .mk{font-size:12px}.mk .p{color:var(--ok);font-weight:700}.mk .n{color:var(--bad);font-weight:700}
-.qtext{font-size:17px;font-weight:500;margin:0 0 16px;white-space:pre-line;line-height:1.55}
-.opt{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;margin-bottom:10px;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--surf);min-height:50px;font-size:15px}
-.opt i{font-style:normal;flex:none;width:26px;height:26px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;font-size:12px;font-weight:700;color:var(--soft)}
-.opt.sel{border-color:var(--pri);background:color-mix(in srgb,var(--pri) 7%,var(--surf))}
-.opt.sel i{background:var(--pri);border-color:var(--pri);color:#fff}
+.qtext{font-size:17px;font-weight:600;margin:0 0 16px;white-space:pre-line;line-height:1.55}
+.opt{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;margin-bottom:10px;padding:12px 14px;border-radius:14px;border:1.5px solid var(--line);background:var(--surf);min-height:52px;font-size:15px;box-shadow:var(--sh1);transition:border-color .12s,background .12s}
+.opt i{font-style:normal;flex:none;width:28px;height:28px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;font-size:12px;font-weight:800;color:var(--soft)}
+.opt.sel{border-color:var(--pri);background:color-mix(in srgb,var(--pri) 8%,var(--surf))}
+.opt.sel i{background:var(--grad);border-color:transparent;color:#fff}
 .opt.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 10%,var(--surf))}
 .opt.ok i{background:var(--ok);border-color:var(--ok);color:#fff}
 .opt.no{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 9%,var(--surf))}
 .opt.no i{background:var(--bad);border-color:var(--bad);color:#fff}
-.exp{background:var(--surf);border:1px solid var(--line);border-left:4px solid var(--ok);padding:12px 14px;border-radius:8px;font-size:14px;margin-top:6px}
+.exp{background:var(--surf);border:1px solid var(--line);border-left:4px solid var(--ok);padding:12px 14px;border-radius:12px;font-size:14px;margin-top:6px}
 .exp b{color:var(--ok)}
-.xbot{position:fixed;left:0;right:0;bottom:0;z-index:7;background:var(--surf);border-top:1px solid var(--line);padding:10px max(12px,3vw) calc(10px + env(safe-area-inset-bottom));display:flex;gap:8px}
+.xbot{position:fixed;left:0;right:0;bottom:0;z-index:7;background:color-mix(in srgb,var(--surf) 92%,transparent);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-top:1px solid var(--line);padding:10px max(12px,3vw) calc(10px + env(safe-area-inset-bottom));display:flex;gap:8px}
 .xbot .btn{flex:1;min-height:44px;font-size:13.5px;padding:6px 8px}
-.btn.rv{background:transparent;border:1.5px solid var(--rev);color:var(--rev)}
-.drawer{position:fixed;inset:0;z-index:9;background:rgba(10,15,30,.45);display:flex;justify-content:flex-end}
+.btn.rv{background:transparent;border:1.5px solid var(--rev);color:var(--rev);box-shadow:none}
+.drawer{position:fixed;inset:0;z-index:9;background:rgba(6,11,26,.55);display:flex;justify-content:flex-end}
 .dpanel{width:min(340px,88vw);height:100%;background:var(--surf);padding:calc(16px + env(safe-area-inset-top)) 16px 16px;overflow:auto;display:flex;flex-direction:column;gap:12px}
 .legend{display:grid;grid-template-columns:1fr 1fr;gap:6px;font-size:12px;color:var(--soft)}
 .legend span{display:flex;align-items:center;gap:6px}
 .legend i{width:16px;height:16px;border-radius:4px;display:inline-block}
 .pal{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
-.pal button{aspect-ratio:1;border-radius:8px;border:1px solid var(--line);background:var(--chip);font-weight:700;font-size:13px}
+.pal button{aspect-ratio:1;border-radius:10px;border:1px solid var(--line);background:var(--chip);font-weight:700;font-size:13px}
 .pal .a{background:var(--ok);color:#fff;border-color:var(--ok)}
 .pal .u{background:var(--bad);color:#fff;border-color:var(--bad)}
 .pal .r{background:var(--rev);color:#fff;border-color:var(--rev)}
 .pal .c{outline:2.5px solid var(--gold);outline-offset:1px}
-/* result */
-.res{background:linear-gradient(135deg,#1a3fb0,#3a1b9a);color:#fff;border-radius:14px;padding:18px;display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center}
+.res{background:var(--navy);color:#fff;border-radius:20px;padding:18px;display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center;box-shadow:var(--sh2)}
 .res .big{font-size:34px;font-weight:800;line-height:1}
 .res p{margin:4px 0 0;font-size:13px;opacity:.9}
 .ring{width:88px;height:88px}
 .rgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}
-.rgrid div{background:var(--surf);border:1px solid var(--line);border-radius:10px;padding:10px;text-align:center}
+.rgrid div{background:var(--surf);border:1px solid var(--line);border-radius:14px;padding:10px;text-align:center;box-shadow:var(--sh1)}
 .rgrid b{display:block;font-size:20px}
 .rgrid span{font-size:12px;color:var(--soft)}
-/* pyq + profile */
-.exam{border:1px solid var(--line);border-radius:12px;margin-bottom:10px;background:var(--surf)}
-.exam summary{list-style:none;padding:14px 16px;display:flex;justify-content:space-between;gap:10px;cursor:pointer;font-weight:600;font-size:15px}
+/* pyq */
+.exam{border:1px solid var(--line);border-radius:16px;margin-bottom:10px;background:var(--surf);box-shadow:var(--sh1)}
+.exam summary{list-style:none;padding:14px 16px;display:flex;justify-content:space-between;gap:10px;cursor:pointer;font-weight:700;font-size:15px}
 .exam summary::-webkit-details-marker{display:none}
-.exam summary span{font-weight:600;font-size:12px;color:var(--soft);white-space:nowrap}
+.exam summary span{font-weight:700;font-size:12px;color:var(--soft);white-space:nowrap}
 .exam .in{padding:0 16px 14px}
 .yrs{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 10px}
-.yr{border:1px dashed var(--line);border-radius:8px;padding:5px 10px;font-size:13px;color:var(--soft)}
+.yr{border:1px dashed var(--line);border-radius:10px;padding:5px 10px;font-size:13px;color:var(--soft)}
 .yr.on{border-style:solid;border-color:var(--pri);color:var(--pri);font-weight:700;text-decoration:none}
-.prof{background:var(--surf);border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:12px}
+.pq{border:1px solid var(--line);border-radius:18px;background:var(--surf);padding:6px 16px;margin-bottom:10px;box-shadow:var(--sh1)}
+.pq h3{margin:0;font-size:15px}.pq .meta{margin-top:2px}
+.pyr{border-top:1px solid var(--line);padding:12px 0}.pyr:first-of-type{border-top:0}
+.pyr b{font-size:15px}.pyr b small{font-weight:600;color:var(--soft);font-size:12px;margin-left:6px}
+.sets{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.sets .btn{min-height:34px;padding:4px 12px;font-size:13px;border-radius:10px}
+.sets .btn.done{background:var(--ok);border-color:var(--ok);color:#fff}
+.pqc .chip{flex:0 0 auto}
+.pback{border:0;background:var(--chip);color:var(--pri);font-weight:800;padding:5px 12px;border-radius:999px;margin-bottom:10px;font-size:13.5px}
+/* profile */
+.prof{background:var(--surf);border:1px solid var(--line);border-radius:18px;padding:16px;margin-bottom:12px;box-shadow:var(--sh1)}
 .prof p{margin:4px 0}
-.chl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:8px}
-.chl a{display:flex;justify-content:space-between;gap:8px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;text-decoration:none;font-weight:600;background:var(--surf);font-size:14px}
-.chl a span{color:var(--soft);font-weight:500;font-size:12px;overflow-wrap:anywhere}
+.pcard{border-radius:24px;padding:20px 18px;color:#fff;background:var(--navy);display:flex;gap:14px;align-items:center;position:relative;overflow:hidden;box-shadow:var(--sh2)}
+.pcard::after{content:"";position:absolute;right:-60px;top:-60px;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle,rgba(246,215,126,.35),transparent 65%)}
+.pcard .av{width:60px;height:60px;border-radius:50%;background:var(--goldg);color:#2b1d00;display:grid;place-items:center;font-weight:800;font-size:26px;flex:none;box-shadow:0 0 0 3px rgba(255,255,255,.2)}
+.pcard b{font-size:19px;display:block;line-height:1.2}
+.pcard p{margin:2px 0 0;font-size:12.5px;opacity:.8;overflow-wrap:anywhere}
+.steps{counter-reset:s;display:grid;gap:10px;margin:4px 0 12px}
+.steps div{display:flex;gap:12px;align-items:flex-start;font-size:14px}
+.steps div::before{counter-increment:s;content:counter(s);width:28px;height:28px;border-radius:50%;background:var(--goldg);color:#2b1d00;font-weight:800;display:grid;place-items:center;flex:none}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;background:var(--surf2);border:1px solid var(--line);border-radius:12px;padding:4px}
+.seg button{border:0;background:none;border-radius:9px;padding:7px 4px;font-weight:700;font-size:13px;color:var(--soft)}
+.seg button[aria-pressed=true]{background:var(--surf);color:var(--pri);box-shadow:var(--sh1)}
+.chl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,165px),1fr));gap:8px}
+.chl a{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid var(--line);border-radius:14px;text-decoration:none;font-weight:700;background:var(--surf);font-size:14px;box-shadow:var(--sh1)}
+.chl a i{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;font-style:normal;color:#fff;font-size:14px;flex:none}
+.chl a span{display:block;color:var(--soft);font-weight:500;font-size:12px;overflow-wrap:anywhere}
+.chl a div{flex:1}
+/* search overlay */
+#sx{position:fixed;inset:0;z-index:20;background:var(--bg);display:flex;flex-direction:column}
+#sx .sxh{display:flex;gap:8px;align-items:center;padding:calc(10px + env(safe-area-inset-top)) max(14px,4vw) 10px;border-bottom:1px solid var(--line);background:var(--surf)}
+#sx .sxh input{flex:1;border-radius:14px}
+#sx .sxb{flex:1;overflow:auto;padding:8px max(14px,4vw) 30px;max-width:1000px;width:100%;margin:0 auto}
+.sxg{margin:14px 0 6px;font-size:12px;font-weight:800;color:var(--soft);letter-spacing:1px;text-transform:uppercase}
+.sxr{display:flex;align-items:center;gap:12px;width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:14px;background:var(--surf);margin-bottom:8px;text-decoration:none;text-align:left;box-shadow:var(--sh1)}
+.sxr i{font-style:normal;width:36px;height:36px;border-radius:11px;display:grid;place-items:center;font-weight:800;font-size:11px;color:#fff;flex:none}
+.sxr div{flex:1}
+.sxr b{display:block;font-size:14.5px;line-height:1.25}
+.sxr small{color:var(--soft);font-size:12px}
+.sxtips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 /* tabbar */
-.tabbar{position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--surf);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,1fr);padding-bottom:env(safe-area-inset-bottom)}
-.tabbar button{border:0;background:transparent;color:var(--soft);padding:7px 2px;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:11px;font-weight:600;min-height:58px}
+.tabbar{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:6;background:color-mix(in srgb,var(--surf) 90%,transparent);-webkit-backdrop-filter:saturate(1.6) blur(16px);backdrop-filter:saturate(1.6) blur(16px);border:1px solid var(--line);border-radius:22px;display:grid;grid-template-columns:repeat(6,1fr);padding:6px;box-shadow:0 14px 34px -12px rgba(11,27,77,.45)}
+.tabbar button{border:0;background:transparent;color:var(--soft);padding:6px 2px;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:10.5px;font-weight:700;min-height:52px;border-radius:16px;transition:background .15s,color .15s}
 .tabbar button svg{width:22px;height:22px}
-.tabbar button[aria-current=page]{color:var(--pri)}
-@media(min-width:900px){.tabbar{left:50%;right:auto;width:640px;transform:translateX(-50%);border:1px solid var(--line);border-radius:14px 14px 0 0}}
-@media(min-width:700px){.exams{grid-template-columns:repeat(8,1fr)}.hs>*{flex-basis:300px}}
-
+.tabbar button[aria-current=page]{color:#fff;background:var(--navy);box-shadow:0 6px 14px -6px rgba(11,27,77,.8)}
+.tabbar button[aria-current=page] svg{color:var(--gold2)}
+@media(min-width:900px){.tabbar{left:50%;right:auto;width:620px;transform:translateX(-50%)}}
+@media(min-width:700px){.qa{grid-template-columns:repeat(8,1fr)}.hs>*{flex-basis:300px}}
 @media(max-width:480px){
 body{font-size:14px}
-main{padding:10px 12px 20px}
-h2{font-size:17px}.sec{margin:16px 0 8px}.sec h2{font-size:16px}
-.bar{padding:calc(6px + env(safe-area-inset-top)) 12px 6px}.bar img{width:26px!important;height:26px!important}.bar b{font-size:15px}
-.hello{margin-bottom:8px}.av{width:36px;height:36px;font-size:15px}.hello h2{font-size:16px}
-input{min-height:40px;padding:8px 12px;font-size:15px}.srch input{padding-left:36px}
-.banner{padding:12px 14px;gap:8px}.banner h3{font-size:15px}.banner p{font-size:12px;margin-bottom:8px}.banner img{width:58px;height:58px}.banner .btn{min-height:32px;font-size:12.5px;padding:4px 10px}
-.kpis{gap:6px;margin-top:10px}.kpi{padding:8px}.kpi b{font-size:16px}.kpi span{font-size:11px}
-.exams{gap:6px}.ex{padding:8px 2px;font-size:11px;border-radius:10px}.ex i{width:32px;height:32px;font-size:11px;margin-bottom:4px}
-.hs{gap:10px}.hs>*{flex-basis:82vw}
-.card{padding:11px;gap:6px;border-radius:10px}.card h3{font-size:14.5px}.top img,.ico{width:36px;height:36px}.meta{font-size:11.5px}.od{font-size:12px}.card ul{font-size:12px}
-.act .btn,.btn{min-height:38px;font-size:13.5px;padding:6px 12px}
-.chip{min-height:32px;font-size:12px;padding:4px 11px}
+main{padding:12px 12px 20px}
+h2{font-size:18px}.sec{margin:22px 0 10px}.sec h2{font-size:16.5px}
+.bar{padding:calc(6px + env(safe-area-inset-top)) 12px 6px}.brand img{width:34px;height:34px}.brand b{font-size:14.5px}.ib{width:36px;height:36px}
+input{min-height:42px;padding:8px 12px;font-size:15px}
+.hero{padding:16px 14px 14px;border-radius:22px}.hero .hi h1{font-size:21px}.hero .wm{width:54px;height:54px}.hero .hi{padding-right:62px}
+.hstats b{font-size:16px}.hstats span{font-size:10.5px}.hstats div{padding:8px}
+.qa{gap:8px}.qa a,.qa button{font-size:11px;padding:10px 2px 8px;border-radius:14px}.qa i{width:40px;height:40px;border-radius:12px}
+.hs{gap:10px}.hs>*{flex-basis:84vw}
+.card{padding:12px;gap:6px;border-radius:14px}.card h3{font-size:14.5px}.top img,.ico{width:40px;height:40px}.meta{font-size:11.5px}.od{font-size:12px}.card ul{font-size:12px}
+.act .btn,.btn{min-height:40px;font-size:13.5px;padding:6px 12px}
+.chip{min-height:34px;font-size:12.5px;padding:4px 12px}
 .xtop{padding:calc(6px + env(safe-area-inset-top)) 10px 6px;gap:8px}.xtop b{font-size:13.5px}.xtop button{min-height:32px;padding:2px 9px}.timer{font-size:13px;padding:3px 8px}
 .xwrap{padding:6px 12px 92px}
 .qno{padding:7px 0;margin-bottom:8px;font-size:12px}.qno b{font-size:13.5px}
-.qtext{font-size:15px;margin-bottom:12px;line-height:1.5}
-.opt{padding:9px 11px;min-height:42px;font-size:14px;margin-bottom:8px;gap:10px}.opt i{width:22px;height:22px;font-size:11px}
+.qtext{font-size:15.5px;margin-bottom:12px;line-height:1.5}
+.opt{padding:10px 11px;min-height:46px;font-size:14px;margin-bottom:8px;gap:10px}.opt i{width:24px;height:24px;font-size:11px}
 .exp{font-size:13px;padding:10px 12px}
-.xbot{padding:8px 10px calc(8px + env(safe-area-inset-bottom));gap:6px}.xbot .btn{min-height:40px;font-size:12.5px;padding:4px 6px}
+.xbot{padding:8px 10px calc(8px + env(safe-area-inset-bottom));gap:6px}.xbot .btn{min-height:42px;font-size:12.5px;padding:4px 6px}
 .pal{gap:6px}.pal button{font-size:12px}
 .res{padding:14px;gap:12px}.res .big{font-size:28px}.ring{width:72px;height:72px}
 .rgrid{gap:6px}.rgrid div{padding:8px 4px}.rgrid b{font-size:16px}.rgrid span{font-size:11px}
-.tabbar button{min-height:52px;font-size:10.5px;padding:5px 2px}.tabbar button svg{width:20px;height:20px}
-#app{padding-bottom:calc(60px + env(safe-area-inset-bottom))}
-.lbox{padding:22px 18px}.logo img{width:70px!important;height:70px!important}.logo h1{font-size:21px}
+.tabbar{left:8px;right:8px;bottom:calc(8px + env(safe-area-inset-bottom));padding:5px;border-radius:20px}
+.tabbar button{min-height:48px;font-size:10px;padding:5px 1px}.tabbar button svg{width:20px;height:20px}
+#app{padding-bottom:calc(80px + env(safe-area-inset-bottom))}
+.lbox{padding:26px 18px 20px}.logo img{width:78px!important;height:78px!important}.logo h1{font-size:22px}
+.bhead{padding:15px;gap:12px}.pring{width:72px;height:72px}.bhead h3{font-size:17px}
+.day .dn{width:46px;height:46px;font-size:17px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* ===== mobile-frame: tablet / desktop par bhi app phone jaisa dikhe ===== */
+.hs>*{flex-basis:84%}
+@media(min-width:700px){.qa{grid-template-columns:repeat(4,1fr)}.hs>*{flex-basis:84%}}
+@media(min-width:540px){
+ html{background:#050a1c}
+ body{background:radial-gradient(90% 70% at 85% 0%,#1d3aa8 0%,#0b1747 45%,#050a1c 100%) fixed}
+ #app,#login{max-width:460px;margin:0 auto;box-shadow:0 0 0 1px rgba(255,255,255,.06),0 30px 80px rgba(0,0,0,.55);min-height:100vh}
+ #app{background:var(--bg)}
+ main{padding-left:14px;padding-right:14px}
+ .bar{padding-left:14px;padding-right:14px}
+ .tabbar{left:50%!important;right:auto!important;width:440px!important;transform:translateX(-50%)}
+ .xbot{left:50%;right:auto;width:460px;transform:translateX(-50%)}
+ .xwrap{max-width:460px;padding-left:14px;padding-right:14px}
+ #sx{left:50%;right:auto;width:460px;transform:translateX(-50%)}
+ .drawer{left:50%;right:auto;width:460px;transform:translateX(-50%)}
+ .exam-on main{max-width:460px}
+ h2{font-size:19px}.hero .hi h1{font-size:22px}
 }
 </style>
 </head>
@@ -221,7 +369,7 @@ input{min-height:40px;padding:8px 12px;font-size:15px}.srch input{padding-left:3
   </div>
   <button class="btn w" id="gBtn" style="width:100%"><svg width="20" height="20" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3 0 5.8 1.1 7.9 3l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3 0 5.8 1.1 7.9 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>Gmail ରେ Login କରନ୍ତୁ</button>
   <p class="msg">Gmail ଦେଇ ଗୋଟିଏ click ରେ login · ସମ୍ପୂର୍ଣ୍ଣ Free</p>
-  <div class="feat"><div><b>6,000+</b>MCQs</div><div><b>13+</b>Test Series</div><div><b>Free</b>Quiz</div></div>
+  <div class="feat"><div><b>45,000+</b>MCQs</div><div><b>19,000+</b>PYQ</div><div><b>Daily</b>Free Quiz</div></div>
   <div class="or" hidden>କିମ୍ବା Mobile OTP</div>
   <form id="phForm" hidden>
    <label for="phone">Mobile number</label>
@@ -234,12 +382,16 @@ input{min-height:40px;padding:8px 12px;font-size:15px}.srch input{padding-left:3
    <button class="btn" id="phBtn" type="submit" style="width:100%;margin-top:14px">OTP ପଠାନ୍ତୁ</button>
   </form>
   <p class="msg" id="lmsg"></p>
+  <p class="msg" style="font-size:12px">Login କଲେ ଆପଣ <a href="terms.html">Terms</a> ଓ <a href="privacy.html">Privacy Policy</a> ମାନୁଛନ୍ତି।</p>
  </div>
 </section>
 
 <!-- ============ APP ============ -->
 <section id="app" hidden>
- <div class="bar"><b style="display:flex;align-items:center;gap:8px"><img src="logo.png" alt="" width="32" height="32" style="border-radius:50%;background:#fff1">OVL</b><span class="who" id="who"></span></div>
+ <div class="bar"><button class="brand" data-go="home" aria-label="Home"><img src="logo.png" alt="" width="38" height="38"><span><b>Odisha Virtual Library</b><small>Explore · Learn · Grow</small></span></button>
+ <button class="ib" id="sxBtn" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button>
+ <button class="ib" id="thBtn" aria-label="Theme"></button>
+ <button class="ib av" id="avBtn" data-go="me" aria-label="Profile"></button><span class="who" id="who"></span></div>
  <main id="view"></main>
  <nav class="tabbar" id="tabbar"></nav>
 </section>
@@ -270,13 +422,14 @@ const TG="https://t.me/bunnytapas";
 const P=[
  {id:"oeg",n:"Odia & English Grammar MCQ Bank",o:"OAVS Special · ଓଡ଼ିଆ + English Grammar",ex:["OAV","Police","ASO","SSB"],mcq:9732,price:"Free",st:"New",link:"odia-english-grammar.html",f:["9,732 MCQs in 54 sets","OAVS English PYQ 2020–2023 + Odia grammar topic-wise","Mock test with timer · answer + explanation"]},
  {id:"odia",n:"ଓଡ଼ିଆ ବ୍ୟାକରଣ All in One",o:"Odia Grammar MCQ Quiz · OVL",ex:["Police","ASO","OAV","RI","SSB"],mcq:1754,price:"Free",st:"New",link:"odia-grammar.html",f:["1,754 Odia grammar MCQs — topic-wise quiz","Answers with explanation","Odisha Police, ASO, OAV, RI, SSB ପାଇଁ"]},
+ {id:"aio",n:"All in One — 11,557 MCQ",o:"ସବୁ ବିଷୟ ଗୋଟିଏ ଫାଇଲରେ · Chapter-wise + 115 Mock",ex:["Police","ASO","RI","SSB","OAV"],mcq:11557,price:"₹99",st:"New",link:"all-in-one-11557-mcq.html",f:["11,557 MCQs — Odia, GK/GS, Maths, Reasoning, English, Computer","Chapter-wise practice + 115 full mock tests","Answer + explanation for every question · free demo questions","₹99 one-time · works offline after unlock"]},
  {id:"comp",n:"Computer Knowledge — 4007 MCQ",o:"କମ୍ପ୍ୟୁଟର ଜ୍ଞାନ · Mock Test + Quiz",ex:["Police","ASO","RI","SSB"],mcq:4007,price:"Free",st:"New",link:"computer-knowledge.html",f:["4,007 Computer MCQs — topic-wise quiz + full mock tests","Answers with explanation","Free for all students"]},
  {id:"mega",n:"OVL Mega MCQ Test Series",o:"ମେଗା MCQ ଟେଷ୍ଟ ସିରିଜ୍ (3 HTML pack)",ex:["Police","ASO"],price:"₹59",mcq:7500,st:"Available",f:["Odia Grammar — 5 sets","Maths & Reasoning Maha Practice Bank — 4,000+ MCQ","GK Maha Practice Bank — 2,800 MCQ"]},
  {id:"si",n:"Odisha Police SI Premium Batch",o:"ପୋଲିସ SI ପ୍ରିମିୟମ୍ Mock & Daily Practice",ex:["Police"],price:"₹159",st:"Available",f:["Premium mocks + weekly full-length mock","Daily PDF, quiz, PYQ, current affairs","English + Odia, timer & palette"]},
  {id:"ssb",n:"SSB Junior Assistant & Clerk Batch",o:"SSB JA ଓ Clerk ବ୍ୟାଚ୍",ex:["SSB"],price:"₹99",st:"Available",f:["SSB syllabus mock tests","General Mathematics sectional tests"]},
  {id:"ssbm",n:"SSB General Maths Sectional Test 01",o:"SSB ଗଣିତ ସେକ୍ସନାଲ ଟେଷ୍ଟ 01",ex:["SSB"],mcq:20,st:"Available",f:["20 Q · 40 marks · 30 min","+2 / −0.50 marking"]},
  {id:"gkm",n:"OVL GK Master Mock",o:"Odisha Police SI & OPSC ASO · GK/GS Mock Tests",ex:["Police","ASO"],mcq:2009,price:"Free",st:"New",link:"gk-master-mock.html",f:["2,009 GK/GS MCQs — Grand Mock Tests","Practice mode + Exam mode (timer, palette, review)","Step-by-step explanation · PDF download"]},
- {id:"ca",n:"OVL Current Affairs 2026",o:"ସାମ୍ପ୍ରତିକ ଘଟଣା · Month-wise Quiz + Mock",ex:["Police","ASO","OAV","SSB","RI"],mcq:1435,price:"Free",st:"New",link:"current-affairs.html",f:["1,435 Current Affairs MCQs (Jan – Oct 2026)","Month-wise quiz + timed mock tests","Explanations + extra facts · PDF download"]},
+ {id:"ca",n:"OVL Current Affairs 2026",o:"ସାମ୍ପ୍ରତିକ ଘଟଣା · Month-wise Quiz + Mock",ex:["Police","ASO","OAV","SSB","RI"],mcq:1584,price:"Free",st:"New",link:"current-affairs.html",f:["1,584 Current Affairs MCQs (Jan – Nov 2026)","Month-wise quiz + timed mock tests","Explanations + extra facts · PDF download"]},
  {id:"ca1",n:"Monthly One-Liner CA MCQ",o:"ମାସିକ One-Liner CA",ex:["Police","ASO","SSB"],st:"Available",f:["One-liner → 4-option MCQ"]},
  {id:"gk400",n:"TOP 400 One-Liner GK Mock",o:"ଟପ୍ 400 One-Liner GK",ex:["Police","ASO","SSB"],mcq:336,st:"Available",f:["Timer, palette, results dashboard"]},
  {id:"ri",n:"OSSSC RI Skill Test — 20 Sets",o:"RI ସ୍କିଲ୍ ଟେଷ୍ଟ — 20 ସେଟ୍",ex:["RI"],st:"Available",f:["Basic computer skill practice"]},
@@ -364,10 +517,10 @@ function logout(){
 
 /* ================= APP SHELL ================= */
 const ICONS={batch:'<path d="M3 7l9-4 9 4-9 4z"/><path d="M7 9v5c0 1.7 2.2 3 5 3s5-1.3 5-3V9"/><path d="M21 7v6"/>',home:'<path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z"/>',tests:'<path d="M5 3h11l3 3v15H5z M8 9h8 M8 13h8 M8 17h5"/>',pyq:'<path d="M4 4h7v16H4z M13 4h7v16h-7z M6 8h3 M15 8h3"/>',quiz:'<circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .8-1 1.5V14 M12 17.5v.5"/>',me:'<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/>'};
-const TABS=[["home","Home"],["tests","Test Series"],["batch","Batch"],["quiz","Free Quiz"],["me","Profile"]];
+const TABS=[["home","Home"],["batch","Batch"],["pyq","PYQ"],["quiz","Quiz"],["tests","Tests"],["me","Profile"]];
 function enter(u){
  user=u;$("login").hidden=true;$("app").hidden=false;
- $("who").textContent=u.name||"Student";
+ $("who").textContent=u.name||"Student";$("avBtn").textContent=(u.name||"S").trim()[0].toUpperCase();themeIcon();
  $("tabbar").innerHTML=TABS.map(t=>`<button data-t="${t[0]}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ICONS[t[0]]}</svg>${t[1]}</button>`).join("");
  go(location.hash.slice(1)||"home");
 }
@@ -381,6 +534,50 @@ function go(t,fromHash){
  document.body.classList.remove("exam-on");$("view").onclick=null;VIEWS[t]();scrollTo(0,0);
 }
 
+/* ================= PREMIUM HELPERS ================= */
+const SVG=(d,w)=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${w||2}" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
+const QI={today:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="M9 15l2 2 4-4"/>',mock:'<path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4"/><path d="M9 12h6M9 16h4"/>',pyq:'<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5"/><path d="M9 7h6"/>',quiz:'<circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .8-1 1.5V14M12 17.5v.5"/>',ca:'<path d="M4 5h13v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M17 9h3v10a2 2 0 0 1-2 2"/><path d="M7 9h7M7 13h7M7 17h4"/>',gk:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>',comp:'<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/>',odia:'<path d="M4 7V5h16v2M9 19h6M12 5v14"/>',sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',moon:'<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>'};
+function theme(){try{return localStorage.getItem("ovl_theme")||"auto"}catch(e){return "auto"}}
+function isDark(){const t=theme();return t==="dark"||(t==="auto"&&matchMedia("(prefers-color-scheme:dark)").matches)}
+function setTheme(t){try{t==="auto"?localStorage.removeItem("ovl_theme"):localStorage.setItem("ovl_theme",t)}catch(e){}if(t==="auto")delete document.documentElement.dataset.theme;else document.documentElement.dataset.theme=t;themeIcon()}
+function themeIcon(){const b=$("thBtn");if(b)b.innerHTML=SVG(isDark()?QI.sun:QI.moon)}
+$("thBtn").onclick=()=>setTheme(isDark()?"light":"dark");
+const latest=b=>[...b.days].sort((p,q)=>q.d-p.d)[0];
+const greet=()=>{const H=new Date().getHours();return H<12?"ଶୁଭ ସକାଳ ☀️":H<17?"ନମସ୍କାର 🙏":"ଶୁଭ ସନ୍ଧ୍ୟା 🌙"};
+const totalMcq=()=>P.reduce((a,p)=>a+(p.mcq||0),0)+SETS.reduce((a,x)=>a+x.qs.length,0)+(PYQX?PYQX.total:0);
+function ring(pct,size){const r=38,C=2*Math.PI*r;return `<svg class="pring" viewBox="0 0 100 100"><circle cx="50" cy="50" r="${r}" fill="none" stroke="rgba(255,255,255,.18)" stroke-width="9"/><circle cx="50" cy="50" r="${r}" fill="none" stroke="url(#gg)" stroke-width="9" stroke-linecap="round" stroke-dasharray="${C*pct/100} ${C}" transform="rotate(-90 50 50)"/><defs><linearGradient id="gg"><stop offset="0" stop-color="#f6d77e"/><stop offset="1" stop-color="#d4a537"/></linearGradient></defs><text x="50" y="49" text-anchor="middle" font-size="20" font-weight="800" fill="#fff">${pct}%</text><text x="50" y="66" text-anchor="middle" font-size="10" fill="rgba(255,255,255,.75)">done</text></svg>`}
+/* ---------- universal search ---------- */
+function searchIndex(){const R=[];
+ BATCH.forEach(b=>{(b.mocks||[]).forEach(m=>R.push({g:"Full Mock",c:"c2",i:"M"+(m.m||1),t:`${b.short} ${m.t}`,s:m.s+` · ${m.q} Q · ${m.min} min`,href:m.link}));
+  b.days.forEach(x=>R.push({g:"Batch Day",c:"c1",i:"D"+x.d,t:`${b.short} · Day ${x.d}`,s:`${b.n} · ${x.tests} Tests · ${x.q} Q`,k:`${b.short} day ${x.d} ${b.n} ${x.t}`,href:x.link}))});
+ P.forEach(p=>R.push({g:"Test Series",c:"c3",i:"TS",t:p.n,s:p.o,k:p.n+p.o+p.ex.join(" ")+p.f.join(" "),href:p.link||TG}));
+ if(PYQX)PYQX.exams.forEach(x=>R.push({g:"PYQ",c:"c4",i:"PYQ",t:x.n+" PYQ",s:`${x.c.toLocaleString("en-IN")} Questions`,pyq:x.s}));
+ SETS.forEach(st=>R.push({g:"Free Quiz",c:"c6",i:"Q",t:st.n,s:st.d||`${st.qs.length} Questions`,set:st.id}));
+ return R}
+function openSearch(q){
+ const o=document.createElement("div");o.id="sx";
+ o.innerHTML=`<div class="sxh"><button class="ib" data-x="1" aria-label="Back">${SVG('<path d="M15 18l-6-6 6-6"/>',2.4)}</button><input id="sxq" type="search" placeholder="Day, Mock, PYQ, Quiz, Exam ଖୋଜନ୍ତୁ…" autocomplete="off"></div><div class="sxb" id="sxb"></div>`;
+ document.body.appendChild(o);document.body.style.overflow="hidden";
+ const IDX=searchIndex(),inp=$("sxq");inp.value=q||"";
+ const tips=["ASO Mock","SI Day","OSSC CRE PYQ","Odia","Computer","Current Affairs","SSB","CUSE"];
+ const draw=()=>{const t=inp.value.toLowerCase().trim();
+  if(!t){$("sxb").innerHTML=`<div class="sxg">Popular</div><div class="sxtips">${tips.map(x=>`<button class="chip" data-tip="${x}">${x}</button>`).join("")}</div>`;return}
+  const w=t.split(/\s+/),L=IDX.filter(r=>{const s=(r.t+" "+r.s+" "+(r.k||"")+" "+r.g).toLowerCase();return w.every(x=>s.includes(x))}).slice(0,60);
+  if(!L.length){$("sxb").innerHTML=`<div class="empty" style="margin-top:14px">କିଛି ମିଳିଲା ନାହିଁ। ଅନ୍ୟ ଶବ୍ଦ ଚେଷ୍ଟା କରନ୍ତୁ।</div>`;return}
+  let g="",out="";L.forEach((r,n)=>{if(r.g!==g){g=r.g;out+=`<div class="sxg">${esc(g)}</div>`}
+   const inner=`<i class="${r.c}">${esc(r.i)}</i><div><b>${esc(r.t)}</b><small>${esc(r.s)}</small></div>`;
+   out+=r.href?`<a class="sxr" href="${esc(r.href)}">${inner}</a>`:`<button class="sxr" data-n="${n}">${inner}</button>`});
+  $("sxb").innerHTML=out;$("sxb").L=L};
+ const close=()=>{o.remove();document.body.style.overflow=""};
+ inp.oninput=draw;draw();setTimeout(()=>inp.focus(),30);
+ o.onclick=e=>{const t=e.target.closest("button");if(!t)return;
+  if(t.dataset.x)return close();
+  if(t.dataset.tip){inp.value=t.dataset.tip;return draw()}
+  if(t.dataset.n!=null){const r=$("sxb").L[+t.dataset.n];close();
+   if(r.pyq){go("pyq");return pyqOpen(r.pyq)}
+   if(r.set){const st=allSets().find(x=>x.id===r.set);if(st)play(st)}}};
+}
+$("sxBtn").onclick=()=>openSearch();
 /* ================= VIEWS ================= */
 const best=()=>store.get("ovl_best",null);
 let NEXT={};
@@ -395,43 +592,70 @@ function setCard(st,sc){const n=st.qs.length,tp=[...new Set(st.qs.map(q=>q.t))];
 function appCard(p){return `<article class="card"><div class="top"><img src="logo.png" alt=""><div style="flex:1"><div class="row"><h3>${esc(p.n)}</h3><span class="tag">FREE</span></div><div class="meta"><span>${p.mcq.toLocaleString("en-IN")} Questions</span><span>Full App</span></div></div></div><p class="od">${esc(p.o)}</p><div class="act"><a class="btn" href="${esc(p.link)}">Start Now</a></div></article>`}
 /* ================= BATCHES (ନୂଆ day file ଏଠି ଯୋଡ଼ନ୍ତୁ) ================= */
 const BATCH=[
- {id:"si",n:"Odisha Police SI Batch",short:"SI",plan:"45-Day Target Plan",total:45,days:[
-  {d:30,t:"English · Odia · General Studies",tests:3,q:300,link:"batch/si-day30.html"},   {d:29,t:"English · Odia · General Studies",tests:3,q:300,link:"batch/si-day29.html"},   {d:28,t:"English · Odia · General Studies",tests:3,q:300,link:"batch/si-day28.html"},   {d:27,t:"English · Odia · General Studies",tests:3,q:300,link:"batch/si-day27.html"},   {d:26,t:"English · Odia · General Studies",tests:3,q:300,link:"batch/si-day26.html"},   {d:25,t:"English · Odia · General Studies",tests:3,q:300,link:"batch/si-day25.html"},   {d:24,t:"English · Odia · General Studies",tests:3,q:300,link:"batch/si-day24.html"},   {d:23,t:"English · Odia · General Studies",tests:3,q:300,link:"batch/si-day23.html"},   {d:22,t:"English · Odia · General Studies",tests:3,q:300,link:"batch/si-day22.html"},   {d:21,t:"English · Odia · General Studies",tests:3,q:300,link:"batch/si-day21.html"},   {d:20,t:"English · Odia · General Studies",tests:3,q:300,link:"batch/si-day20.html"},   {d:19,t:"English · Odia · General Studies",tests:3,q:300,link:"batch/si-day19.html"},   {d:18,t:"English · Odia · General Studies",tests:3,q:300,link:"batch/si-day18.html"},   {d:17,t:"English · Odia · General Studies",tests:3,q:300,link:"batch/si-day17.html"},   {d:16,t:"English · Odia · General Studies",tests:3,q:300,link:"batch/si-day16.html"},   {d:15,t:"English · Odia · General Studies",tests:3,q:300,link:"batch/si-day15.html"},   {d:14,t:"English · Odia · General Studies",tests:3,q:300,link:"batch/si-day14.html"},   {d:13,t:"English · Odia · General Studies",tests:3,q:300,link:"batch/si-day13.html"},   {d:12,t:"English · Odia · General Studies",tests:3,q:300,link:"batch/si-day12.html"},   {d:11,t:"English · Odia · General Studies",tests:3,q:300,link:"batch/si-day11.html"},   {d:10,t:"English · Odia · General Studies",tests:3,q:300,link:"batch/si-day10.html"},   {d:9,t:"English · Odia · General Studies",tests:3,q:300,link:"batch/si-day9.html"},   {d:8,t:"English · Odia · General Studies",tests:3,q:150,link:"batch/si-day8.html"},   {d:7,t:"English · Odia · General Studies",tests:3,q:105,link:"batch/si-day7.html"},   {d:6,t:"English · Odia · General Studies",tests:3,q:150,link:"batch/si-day6.html"},   {d:5,t:"English · Odia · General Studies",tests:3,q:150,link:"batch/si-day5.html"},   {d:4,t:"English · Odia · General Studies",tests:3,q:150,link:"batch/si-day4.html"},   {d:3,t:"English · Odia · General Studies",tests:3,q:150,link:"batch/si-day3.html"},   {d:2,t:"English · Odia · General Studies",tests:3,q:150,link:"batch/si-day2.html"},   {d:1,t:"English · Odia · General Studies",tests:3,q:150,link:"batch/si-day1.html"}
+ {id:"si",n:"Odisha Police SI Batch",short:"SI",plan:"45-Day Target Plan",total:45,mocks:[
+  {t:"Paper-1 · English + Odia",s:"Full Mock 1 · OUSSSC SI pattern",q:100,min:90,link:"batch/si-mock1-paper1-english-odia.html",m:1},
+  {t:"Paper-2 · GS, Maths & Reasoning",s:"Full Mock 1 · OUSSSC SI pattern",q:200,min:180,link:"batch/si-mock1-paper2-gs-maths-reasoning.html",m:1}
+ ],days:[
+  {d:30,t:"English · Odia · General Studies",tests:3,q:300,link:"batch/si-day30.html"},{d:29,t:"English · Odia · General Studies",tests:3,q:300,link:"batch/si-day29.html"},   {d:28,t:"English · Odia · General Studies",tests:3,q:300,link:"batch/si-day28.html"},   {d:27,t:"English · Odia · General Studies",tests:3,q:300,link:"batch/si-day27.html"},   {d:26,t:"English · Odia · General Studies",tests:3,q:300,link:"batch/si-day26.html"},   {d:25,t:"English · Odia · General Studies",tests:3,q:300,link:"batch/si-day25.html"},   {d:24,t:"English · Odia · General Studies",tests:3,q:300,link:"batch/si-day24.html"},   {d:23,t:"English · Odia · General Studies",tests:3,q:300,link:"batch/si-day23.html"},   {d:22,t:"English · Odia · General Studies",tests:3,q:300,link:"batch/si-day22.html"},   {d:21,t:"English · Odia · General Studies",tests:3,q:300,link:"batch/si-day21.html"},   {d:20,t:"English · Odia · General Studies",tests:3,q:300,link:"batch/si-day20.html"},   {d:19,t:"English · Odia · General Studies",tests:3,q:300,link:"batch/si-day19.html"},   {d:18,t:"English · Odia · General Studies",tests:3,q:300,link:"batch/si-day18.html"},   {d:17,t:"English · Odia · General Studies",tests:3,q:300,link:"batch/si-day17.html"},   {d:16,t:"English · Odia · General Studies",tests:3,q:300,link:"batch/si-day16.html"},   {d:15,t:"English · Odia · General Studies",tests:3,q:300,link:"batch/si-day15.html"},   {d:14,t:"English · Odia · General Studies",tests:3,q:300,link:"batch/si-day14.html"},   {d:13,t:"English · Odia · General Studies",tests:3,q:300,link:"batch/si-day13.html"},   {d:12,t:"English · Odia · General Studies",tests:3,q:300,link:"batch/si-day12.html"},   {d:11,t:"English · Odia · General Studies",tests:3,q:300,link:"batch/si-day11.html"},   {d:10,t:"English · Odia · General Studies",tests:3,q:300,link:"batch/si-day10.html"},   {d:9,t:"English · Odia · General Studies",tests:3,q:300,link:"batch/si-day9.html"},   {d:8,t:"English · Odia · General Studies",tests:3,q:150,link:"batch/si-day8.html"},   {d:7,t:"English · Odia · General Studies",tests:3,q:105,link:"batch/si-day7.html"},   {d:6,t:"English · Odia · General Studies",tests:3,q:150,link:"batch/si-day6.html"},   {d:5,t:"English · Odia · General Studies",tests:3,q:150,link:"batch/si-day5.html"},   {d:4,t:"English · Odia · General Studies",tests:3,q:150,link:"batch/si-day4.html"},   {d:3,t:"English · Odia · General Studies",tests:3,q:150,link:"batch/si-day3.html"},   {d:2,t:"English · Odia · General Studies",tests:3,q:150,link:"batch/si-day2.html"},   {d:1,t:"English · Odia · General Studies",tests:3,q:150,link:"batch/si-day1.html"}
  ]},
- {id:"aso",n:"OPSC ASO Batch",short:"ASO",plan:"68-Day Target Plan",total:68,days:[
-  {d:31,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:400,link:"batch/aso-day31.html"}, {d:30,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:400,link:"batch/aso-day30.html"}, {d:29,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:400,link:"batch/aso-day29.html"}, {d:28,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:400,link:"batch/aso-day28.html"}, {d:27,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:400,link:"batch/aso-day27.html"}, {d:26,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:400,link:"batch/aso-day26.html"}, {d:25,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:400,link:"batch/aso-day25.html"}, {d:24,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:400,link:"batch/aso-day24.html"}, {d:23,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:400,link:"batch/aso-day23.html"}, {d:22,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:400,link:"batch/aso-day22.html"}, {d:21,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:400,link:"batch/aso-day21.html"}, {d:20,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:400,link:"batch/aso-day20.html"}, {d:19,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:400,link:"batch/aso-day19.html"}, {d:18,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:400,link:"batch/aso-day18.html"}, {d:17,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:400,link:"batch/aso-day17.html"}, {d:16,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:346,link:"batch/aso-day16.html"}, {d:15,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:400,link:"batch/aso-day15.html"}, {d:14,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:350,link:"batch/aso-day14.html"}, {d:13,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:400,link:"batch/aso-day13.html"}, {d:12,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:350,link:"batch/aso-day12.html"}, {d:11,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:400,link:"batch/aso-day11.html"}, {d:10,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:400,link:"batch/aso-day10.html"}, {d:9,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:126,link:"batch/aso-day9.html"}, {d:8,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:168,link:"batch/aso-day8.html"}, {d:7,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:128,link:"batch/aso-day7.html"}, {d:6,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:200,link:"batch/aso-day6.html"}, {d:5,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:140,link:"batch/aso-day5.html"}, {d:4,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:200,link:"batch/aso-day4.html"}, {d:3,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:200,link:"batch/aso-day3.html"}, {d:2,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:200,link:"batch/aso-day2.html"}, {d:1,t:"GA · Reasoning · Maths · English · Odia",tests:6,q:230,link:"batch/aso-day1.html"}]}, {id:"ssb",n:"SSB Junior Assistant & Clerk Batch",short:"SSB",plan:"51-Day Target Plan",total:51,days:[{d:51,t:"English · GK · Maths · Reasoning",tests:4,q:100,link:"batch/ssb-day51.html"}, {d:50,t:"English · GK · Maths · Reasoning",tests:4,q:100,link:"batch/ssb-day50.html"}, {d:49,t:"English · GK · Maths · Reasoning",tests:4,q:100,link:"batch/ssb-day49.html"}, {d:48,t:"English · GK · Maths · Reasoning",tests:4,q:100,link:"batch/ssb-day48.html"}, {d:47,t:"English · GK · Maths · Reasoning",tests:4,q:100,link:"batch/ssb-day47.html"}, {d:46,t:"English · GK · Maths · Reasoning",tests:4,q:100,link:"batch/ssb-day46.html"}, {d:45,t:"English · GK · Maths · Reasoning",tests:4,q:100,link:"batch/ssb-day45.html"}, {d:44,t:"English · GK · Maths · Reasoning",tests:4,q:100,link:"batch/ssb-day44.html"}, {d:43,t:"English · GK · Maths · Reasoning",tests:4,q:100,link:"batch/ssb-day43.html"}, {d:42,t:"English · GK · Maths · Reasoning",tests:4,q:100,link:"batch/ssb-day42.html"}, {d:41,t:"English · GK · Maths · Reasoning",tests:4,q:100,link:"batch/ssb-day41.html"}, {d:40,t:"English · GK · Maths · Reasoning",tests:4,q:100,link:"batch/ssb-day40.html"}, {d:39,t:"English · GK · Maths · Reasoning",tests:4,q:100,link:"batch/ssb-day39.html"}, {d:38,t:"English · GK · Maths · Reasoning",tests:4,q:100,link:"batch/ssb-day38.html"}, {d:37,t:"English · GK · Maths · Reasoning",tests:4,q:100,link:"batch/ssb-day37.html"}, {d:36,t:"English · GK · Maths · Reasoning",tests:4,q:100,link:"batch/ssb-day36.html"}, {d:35,t:"English · GK · Maths · Reasoning",tests:4,q:100,link:"batch/ssb-day35.html"}, {d:34,t:"English · GK · Maths · Reasoning",tests:4,q:100,link:"batch/ssb-day34.html"}, {d:33,t:"English · GK · Maths · Reasoning",tests:4,q:100,link:"batch/ssb-day33.html"}, {d:32,t:"English · GK · Maths · Reasoning",tests:4,q:100,link:"batch/ssb-day32.html"}, {d:31,t:"English · GK · Maths · Reasoning",tests:4,q:100,link:"batch/ssb-day31.html"}, {d:30,t:"English · GK · Maths · Reasoning",tests:4,q:100,link:"batch/ssb-day30.html"}, {d:29,t:"English · GK · Maths · Reasoning",tests:4,q:140,link:"batch/ssb-day29.html"}, {d:28,t:"English · GK · Maths · Reasoning",tests:4,q:140,link:"batch/ssb-day28.html"}, {d:27,t:"English · GK · Maths · Reasoning",tests:4,q:140,link:"batch/ssb-day27.html"}, {d:26,t:"English · GK · Maths · Reasoning",tests:4,q:140,link:"batch/ssb-day26.html"}, {d:25,t:"English · GK · Maths · Reasoning",tests:4,q:140,link:"batch/ssb-day25.html"}, {d:24,t:"English · GK · Maths · Reasoning",tests:4,q:140,link:"batch/ssb-day24.html"}, {d:23,t:"English · GK · Maths · Reasoning",tests:4,q:140,link:"batch/ssb-day23.html"}, {d:22,t:"English · GK · Maths · Reasoning",tests:4,q:140,link:"batch/ssb-day22.html"}, {d:21,t:"English · GK · Maths · Reasoning",tests:4,q:140,link:"batch/ssb-day21.html"}, {d:20,t:"English · GK · Maths · Reasoning",tests:4,q:140,link:"batch/ssb-day20.html"}, {d:19,t:"English · GK · Maths · Reasoning",tests:4,q:140,link:"batch/ssb-day19.html"}, {d:18,t:"English · GK · Maths · Reasoning",tests:4,q:140,link:"batch/ssb-day18.html"}, {d:17,t:"English · GK · Maths · Reasoning",tests:4,q:140,link:"batch/ssb-day17.html"}, {d:16,t:"English · GK · Maths · Reasoning",tests:4,q:140,link:"batch/ssb-day16.html"}, {d:15,t:"English · GK · Maths · Reasoning",tests:4,q:140,link:"batch/ssb-day15.html"}, {d:14,t:"English · GK · Maths · Reasoning",tests:4,q:140,link:"batch/ssb-day14.html"}, {d:13,t:"English · GK · Maths · Reasoning",tests:4,q:140,link:"batch/ssb-day13.html"}, {d:12,t:"English · GK · Maths · Reasoning",tests:4,q:140,link:"batch/ssb-day12.html"}, {d:11,t:"English · GK · Maths · Reasoning",tests:4,q:140,link:"batch/ssb-day11.html"}, {d:10,t:"English · GK · Maths · Reasoning",tests:4,q:140,link:"batch/ssb-day10.html"}, {d:9,t:"English · GK · Maths · Reasoning",tests:4,q:140,link:"batch/ssb-day9.html"}, {d:8,t:"English · GK · Maths · Reasoning",tests:4,q:140,link:"batch/ssb-day8.html"}, {d:7,t:"English · GK · Maths · Reasoning",tests:4,q:140,link:"batch/ssb-day7.html"}, {d:6,t:"English · GK · Maths · Reasoning",tests:4,q:140,link:"batch/ssb-day6.html"}, {d:1,t:"English · GK · Maths · Reasoning",tests:4,q:140,link:"batch/ssb-day1.html"}]}, {id:"cuse",n:"CUSE Batch",short:"CUSE",plan:"45-Day Target Plan",total:45,days:[{d:45,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day45.html"}, {d:44,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day44.html"}, {d:43,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day43.html"}, {d:42,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day42.html"}, {d:41,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day41.html"}, {d:40,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day40.html"}, {d:39,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day39.html"}, {d:38,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day38.html"}, {d:37,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day37.html"}, {d:36,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day36.html"}, {d:35,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day35.html"}, {d:34,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day34.html"}, {d:33,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day33.html"}, {d:32,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day32.html"}, {d:31,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day31.html"}, {d:30,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day30.html"}, {d:29,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day29.html"}, {d:28,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day28.html"}, {d:27,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day27.html"}, {d:26,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day26.html"}, {d:25,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day25.html"}, {d:24,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day24.html"}, {d:23,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day23.html"}, {d:22,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day22.html"}, {d:21,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day21.html"}, {d:20,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day20.html"}, {d:19,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day19.html"}, {d:18,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day18.html"}, {d:17,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day17.html"}, {d:16,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day16.html"}, {d:15,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day15.html"}, {d:14,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day14.html"}, {d:13,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day13.html"}, {d:12,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day12.html"}, {d:11,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day11.html"}, {d:10,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day10.html"}, {d:9,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day9.html"}, {d:8,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:200,link:"batch/cuse-day8.html"}, {d:7,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:200,link:"batch/cuse-day7.html"}, {d:6,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:200,link:"batch/cuse-day6.html"}, {d:5,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:200,link:"batch/cuse-day5.html"}, {d:4,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:200,link:"batch/cuse-day4.html"}, {d:3,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:200,link:"batch/cuse-day3.html"}, {d:2,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:200,link:"batch/cuse-day2.html"}, {d:1,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:100,link:"batch/cuse-day1.html"}
+ {id:"aso",n:"OPSC ASO Batch",short:"ASO",plan:"68-Day Target Plan",total:68,mocks:[
+  {t:"Paper-1 · General Studies",s:"Full Mock 3 · OPSC ASO pattern",q:100,min:90,link:"batch/aso-mock3-paper1-ga.html",m:3},
+  {t:"Paper-2 · Reasoning & Mathematics",s:"Full Mock 3 · Reasoning + Maths",q:100,min:90,link:"batch/aso-mock3-paper2-maths-reasoning.html",m:3},
+  {t:"Paper-3 · Language (English + Odia)",s:"Full Mock 3 · English + Odia",q:200,min:120,link:"batch/aso-mock3-paper3-language.html",m:3},
+  {t:"Paper-1 · General Awareness",s:"Full Mock 2 · OPSC ASO pattern",q:100,min:90,link:"batch/aso-mock2-paper1-ga.html",m:2},
+  {t:"Paper-2 · Mathematics & Reasoning",s:"Full Mock 2 · Maths 50 + Reasoning 50",q:100,min:90,link:"batch/aso-mock2-paper2-maths-reasoning.html",m:2},
+  {t:"Paper-3 · Language (English + Odia)",s:"Full Mock 2 · English 100 + Odia 100",q:200,min:120,link:"batch/aso-mock2-paper3-language.html",m:2},
+  {t:"Paper-1 · General Awareness",s:"Full Mock 1 · OPSC ASO pattern",q:100,min:90,link:"batch/aso-paper1-ga.html",m:1},
+  {t:"Paper-2 · Mathematics & Reasoning",s:"Full Mock 1 · Maths 50 + Reasoning 50",q:100,min:90,link:"batch/aso-paper2-maths-reasoning.html",m:1},
+  {t:"Paper-3 · Language (English + Odia)",s:"Full Mock 1 · English 100 + Odia 100",q:200,min:120,link:"batch/aso-paper3-language.html",m:1}
+ ],days:[
+  {d:31,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:400,link:"batch/aso-day31.html"},{d:30,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:400,link:"batch/aso-day30.html"}, {d:29,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:400,link:"batch/aso-day29.html"}, {d:28,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:400,link:"batch/aso-day28.html"}, {d:27,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:400,link:"batch/aso-day27.html"}, {d:26,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:400,link:"batch/aso-day26.html"}, {d:25,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:400,link:"batch/aso-day25.html"}, {d:24,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:400,link:"batch/aso-day24.html"}, {d:23,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:400,link:"batch/aso-day23.html"}, {d:22,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:400,link:"batch/aso-day22.html"}, {d:21,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:400,link:"batch/aso-day21.html"}, {d:20,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:400,link:"batch/aso-day20.html"}, {d:19,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:400,link:"batch/aso-day19.html"}, {d:18,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:400,link:"batch/aso-day18.html"}, {d:17,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:400,link:"batch/aso-day17.html"}, {d:16,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:346,link:"batch/aso-day16.html"}, {d:15,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:400,link:"batch/aso-day15.html"}, {d:14,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:350,link:"batch/aso-day14.html"}, {d:13,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:400,link:"batch/aso-day13.html"}, {d:12,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:350,link:"batch/aso-day12.html"}, {d:11,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:400,link:"batch/aso-day11.html"}, {d:10,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:400,link:"batch/aso-day10.html"}, {d:9,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:126,link:"batch/aso-day9.html"}, {d:8,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:168,link:"batch/aso-day8.html"}, {d:7,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:128,link:"batch/aso-day7.html"}, {d:6,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:200,link:"batch/aso-day6.html"}, {d:5,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:140,link:"batch/aso-day5.html"}, {d:4,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:200,link:"batch/aso-day4.html"}, {d:3,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:200,link:"batch/aso-day3.html"}, {d:2,t:"GA · Reasoning · Maths · English · Odia",tests:5,q:200,link:"batch/aso-day2.html"}, {d:1,t:"GA · Reasoning · Maths · English · Odia",tests:6,q:230,link:"batch/aso-day1.html"}]}, {id:"ssb",n:"SSB Junior Assistant & Clerk Batch",short:"SSB",plan:"50-Day Target Plan",total:50,days:[{d:51,t:"English · GK · Maths · Reasoning",tests:4,q:100,link:"batch/ssb-day51.html"},{d:50,t:"English · GK · Maths · Reasoning",tests:4,q:100,link:"batch/ssb-day50.html"}, {d:49,t:"English · GK · Maths · Reasoning",tests:4,q:100,link:"batch/ssb-day49.html"}, {d:48,t:"English · GK · Maths · Reasoning",tests:4,q:100,link:"batch/ssb-day48.html"}, {d:47,t:"English · GK · Maths · Reasoning",tests:4,q:100,link:"batch/ssb-day47.html"}, {d:46,t:"English · GK · Maths · Reasoning",tests:4,q:100,link:"batch/ssb-day46.html"}, {d:45,t:"English · GK · Maths · Reasoning",tests:4,q:100,link:"batch/ssb-day45.html"}, {d:44,t:"English · GK · Maths · Reasoning",tests:4,q:100,link:"batch/ssb-day44.html"}, {d:43,t:"English · GK · Maths · Reasoning",tests:4,q:100,link:"batch/ssb-day43.html"}, {d:42,t:"English · GK · Maths · Reasoning",tests:4,q:100,link:"batch/ssb-day42.html"}, {d:41,t:"English · GK · Maths · Reasoning",tests:4,q:100,link:"batch/ssb-day41.html"}, {d:40,t:"English · GK · Maths · Reasoning",tests:4,q:100,link:"batch/ssb-day40.html"}, {d:39,t:"English · GK · Maths · Reasoning",tests:4,q:100,link:"batch/ssb-day39.html"}, {d:38,t:"English · GK · Maths · Reasoning",tests:4,q:100,link:"batch/ssb-day38.html"}, {d:37,t:"English · GK · Maths · Reasoning",tests:4,q:100,link:"batch/ssb-day37.html"}, {d:36,t:"English · GK · Maths · Reasoning",tests:4,q:100,link:"batch/ssb-day36.html"}, {d:35,t:"English · GK · Maths · Reasoning",tests:4,q:100,link:"batch/ssb-day35.html"}, {d:34,t:"English · GK · Maths · Reasoning",tests:4,q:100,link:"batch/ssb-day34.html"}, {d:33,t:"English · GK · Maths · Reasoning",tests:4,q:100,link:"batch/ssb-day33.html"}, {d:32,t:"English · GK · Maths · Reasoning",tests:4,q:100,link:"batch/ssb-day32.html"}, {d:31,t:"English · GK · Maths · Reasoning",tests:4,q:100,link:"batch/ssb-day31.html"}, {d:30,t:"English · GK · Maths · Reasoning",tests:4,q:100,link:"batch/ssb-day30.html"}, {d:29,t:"English · GK · Maths · Reasoning",tests:4,q:140,link:"batch/ssb-day29.html"}, {d:28,t:"English · GK · Maths · Reasoning",tests:4,q:140,link:"batch/ssb-day28.html"}, {d:27,t:"English · GK · Maths · Reasoning",tests:4,q:140,link:"batch/ssb-day27.html"}, {d:26,t:"English · GK · Maths · Reasoning",tests:4,q:140,link:"batch/ssb-day26.html"}, {d:25,t:"English · GK · Maths · Reasoning",tests:4,q:140,link:"batch/ssb-day25.html"}, {d:24,t:"English · GK · Maths · Reasoning",tests:4,q:140,link:"batch/ssb-day24.html"}, {d:23,t:"English · GK · Maths · Reasoning",tests:4,q:140,link:"batch/ssb-day23.html"}, {d:22,t:"English · GK · Maths · Reasoning",tests:4,q:140,link:"batch/ssb-day22.html"}, {d:21,t:"English · GK · Maths · Reasoning",tests:4,q:140,link:"batch/ssb-day21.html"}, {d:20,t:"English · GK · Maths · Reasoning",tests:4,q:140,link:"batch/ssb-day20.html"}, {d:19,t:"English · GK · Maths · Reasoning",tests:4,q:140,link:"batch/ssb-day19.html"}, {d:18,t:"English · GK · Maths · Reasoning",tests:4,q:140,link:"batch/ssb-day18.html"}, {d:17,t:"English · GK · Maths · Reasoning",tests:4,q:140,link:"batch/ssb-day17.html"}, {d:16,t:"English · GK · Maths · Reasoning",tests:4,q:140,link:"batch/ssb-day16.html"}, {d:15,t:"English · GK · Maths · Reasoning",tests:4,q:140,link:"batch/ssb-day15.html"}, {d:14,t:"English · GK · Maths · Reasoning",tests:4,q:140,link:"batch/ssb-day14.html"}, {d:13,t:"English · GK · Maths · Reasoning",tests:4,q:140,link:"batch/ssb-day13.html"}, {d:12,t:"English · GK · Maths · Reasoning",tests:4,q:140,link:"batch/ssb-day12.html"}, {d:11,t:"English · GK · Maths · Reasoning",tests:4,q:140,link:"batch/ssb-day11.html"}, {d:10,t:"English · GK · Maths · Reasoning",tests:4,q:140,link:"batch/ssb-day10.html"}, {d:9,t:"English · GK · Maths · Reasoning",tests:4,q:140,link:"batch/ssb-day9.html"}, {d:8,t:"English · GK · Maths · Reasoning",tests:4,q:140,link:"batch/ssb-day8.html"}, {d:7,t:"English · GK · Maths · Reasoning",tests:4,q:140,link:"batch/ssb-day7.html"}, {d:6,t:"English · GK · Maths · Reasoning",tests:4,q:140,link:"batch/ssb-day6.html"}, {d:1,t:"English · GK · Maths · Reasoning",tests:4,q:140,link:"batch/ssb-day1.html"}]}, {id:"cuse",n:"CUSE Batch",short:"CUSE",plan:"44-Day Target Plan",total:44,days:[{d:45,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day45.html"},{d:44,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day44.html"}, {d:43,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day43.html"}, {d:42,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day42.html"}, {d:41,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day41.html"}, {d:40,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day40.html"}, {d:39,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day39.html"}, {d:38,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day38.html"}, {d:37,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day37.html"}, {d:36,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day36.html"}, {d:35,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day35.html"}, {d:34,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day34.html"}, {d:33,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day33.html"}, {d:32,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day32.html"}, {d:31,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day31.html"}, {d:30,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day30.html"}, {d:29,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day29.html"}, {d:28,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day28.html"}, {d:27,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day27.html"}, {d:26,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day26.html"}, {d:25,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day25.html"}, {d:24,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day24.html"}, {d:23,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day23.html"}, {d:22,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day22.html"}, {d:21,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day21.html"}, {d:20,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day20.html"}, {d:19,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day19.html"}, {d:18,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day18.html"}, {d:17,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day17.html"}, {d:16,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day16.html"}, {d:15,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day15.html"}, {d:14,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day14.html"}, {d:13,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day13.html"}, {d:12,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day12.html"}, {d:11,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day11.html"}, {d:10,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day10.html"}, {d:9,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:220,link:"batch/cuse-day9.html"}, {d:8,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:200,link:"batch/cuse-day8.html"}, {d:7,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:200,link:"batch/cuse-day7.html"}, {d:6,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:200,link:"batch/cuse-day6.html"}, {d:5,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:200,link:"batch/cuse-day5.html"}, {d:4,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:200,link:"batch/cuse-day4.html"}, {d:3,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:200,link:"batch/cuse-day3.html"}, {d:2,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:200,link:"batch/cuse-day2.html"}, {d:1,t:"Odia · English · GK · Quant · Reasoning · Computer · SA",tests:7,q:100,link:"batch/cuse-day1.html"}
  ]}
 ];
 let BSEL="si";
-function batchHead(b){const last=Math.max(...b.days.map(x=>x.d)),pct=Math.round(last/b.total*100);
- return `<div class="banner" style="grid-template-columns:1fr"><div><h3>${esc(b.n)}</h3><p>${esc(b.plan)} · Day ${last} of ${b.total}</p>
- <div style="height:8px;background:rgba(255,255,255,.25);border-radius:9px;overflow:hidden"><div style="height:100%;width:${pct}%;background:#fff;border-radius:9px"></div></div>
- <p style="margin:6px 0 0">${pct}% plan complete · ${b.days.length} day${b.days.length>1?"s":""} uploaded</p></div></div>`}
-function dayCard(b,x){return `<article class="card"><div class="top"><span class="ico" style="flex-direction:column;line-height:1"><small style="font-size:9px;font-weight:600">DAY</small>${x.d}</span><div style="flex:1"><div class="row"><h3>${esc(b.short)} · Day ${x.d}</h3><span class="tag paid">🔒 PAID</span></div><div class="meta"><span>${x.tests} Tests</span><span>${x.q} Questions</span></div></div></div><p class="od">${esc(x.t)}</p><div class="act"><a class="btn" href="${esc(x.link)}">Start Now</a></div></article>`}
+function batchHead(b){const x=latest(b),last=x.d,pct=Math.min(100,Math.round(last/b.total*100));
+ return `<div class="bhead">${ring(pct)}<div style="position:relative;z-index:1"><h3>${esc(b.n)}</h3><p>${esc(b.plan)} · Day ${last} of ${b.total}</p><p>${b.days.length} days uploaded${b.mocks?` · ${b.mocks.length} full mock papers`:""}</p><span class="lk">🔒 Paid Batch · Password ଦରକାର</span></div></div>`}
+function dayCard(b,x,isNew){return `<a class="day${isNew?" latest":""}" href="${esc(x.link)}"><span class="dn"><small>DAY</small>${x.d}</span><div><b>${esc(b.short)} · Day ${x.d}</b><p>${x.tests} Tests · ${x.q} Q · ${esc(x.t)}</p></div><em>Start</em></a>`}
 const VIEWS={
  home(){
-  const sc=store.get("ovl_scores",{}),att=Object.keys(sc).length,tot=P.reduce((a,p)=>a+(p.mcq||0),0)+SETS.reduce((a,x)=>a+x.qs.length,0);
+  const sc=store.get("ovl_scores",{}),att=Object.keys(sc).length,tot=totalMcq();
+  const day=new Date().toLocaleDateString("en-IN",{weekday:"long",day:"numeric",month:"long"});
+  const aso=BATCH.find(b=>b.id==="aso");
+  const tile=(c,ic,l,attr)=>`<${attr.startsWith("href")?"a":"button"} ${attr}><i class="${c}">${SVG(QI[ic],2.2)}</i>${l}</${attr.startsWith("href")?"a":"button"}>`;
   $("view").innerHTML=`
-  <div class="hello"><span class="av">${esc((user.name||"S")[0].toUpperCase())}</span><div><p>ନମସ୍କାର 👋</p><h2>${esc(user.name)}</h2></div></div>
-  <form class="srch" id="hs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="hq" type="search" placeholder="Search test series, quiz, exam…"></form>
-  <div class="banner"><div><h3>ଓଡ଼ିଶାର ସବୁ ପରୀକ୍ଷା, ଗୋଟିଏ App ରେ</h3><p>Free Quiz · Test Series · PYQ · ଓଡ଼ିଆ + English</p><button class="btn" data-go="quiz">Free Quiz ଆରମ୍ଭ କରନ୍ତୁ</button></div><img src="logo.png" alt=""></div>
-  <div class="kpis"><div class="kpi"><b>${tot.toLocaleString("en-IN")}+</b><span>MCQs</span></div><div class="kpi"><b>${att}</b><span>Tests attempted</span></div><div class="kpi"><b>${P.length}</b><span>Test series</span></div></div>
-  <div class="sec"><h2>Your Exams</h2></div>
+  <section class="hero"><img class="wm" src="logo.png" alt=""><div class="hi"><p>${greet()} · ${day}</p><h1>${esc(user.name)}</h1><div class="tl">ଆଜି ଟିକେ ଆଗକୁ, Exam ରେ ବହୁତ ଆଗକୁ 💪</div></div>
+   <div class="hstats"><div><b>${tot.toLocaleString("en-IN")}+</b><span>MCQs</span></div><div><b>${PYQX?PYQX.total.toLocaleString("en-IN"):"19,000"}+</b><span>PYQs</span></div><div><b>${att}</b><span>Tests ଦେଇଛନ୍ତି</span></div></div>
+   <button class="sbtn" id="hsb">${SVG('<circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/>',2.4)}Day, Mock, PYQ, Quiz ଖୋଜନ୍ତୁ…</button></section>
+  <nav class="qa">
+   ${tile("c1","today","ଆଜିର Test",'data-go="batch"')}
+   ${tile("c2","mock","ASO Full Mock",'data-bsel="aso"')}
+   ${tile("c3","pyq","PYQ",'data-go="pyq"')}
+   ${tile("c4","quiz","Free Quiz",'data-go="quiz"')}
+   ${tile("c5","ca","Current Affairs",'href="current-affairs.html"')}
+   ${tile("c6","gk","GK Mock",'href="gk-master-mock.html"')}
+   ${tile("c7","comp","Computer",'href="computer-knowledge.html"')}
+   ${tile("c8","odia","Odia Grammar",'href="odia-grammar.html"')}
+  </nav>
+  <div class="sec"><h2>ଆଜିର Batch Test</h2><button data-go="batch">All Batches</button></div>
+  <div class="hs">${BATCH.map(b=>{const x=latest(b);return `<div class="today b-${b.id}"><div class="tt"><span>${esc(b.n)}</span><span class="nw">NEW</span></div><h3>Day ${x.d}</h3><p>${x.tests} Tests · ${x.q} Questions</p><p>${esc(x.t)}</p><div class="go"><a href="${esc(x.link)}">Start Day ${x.d}</a><button data-bsel="${b.id}">All Days</button></div></div>`}).join("")}</div>
+  ${aso&&aso.mocks?`<div class="promo"><span class="pi">🏆</span><div style="flex:1"><b>OPSC ASO Full Mock</b><p>${aso.mocks.length} Papers · Real exam pattern · +1 / −0.25</p></div><button class="btn gd" data-bsel="aso">Open</button></div>`:""}
+  <div class="promo"><span class="pi">📚</span><div style="flex:1"><b>All in One — 11,557 MCQ</b><p>Odia · GK/GS · Maths · Reasoning · English · Computer — ₹99 · Free demo</p></div><a class="btn gd" href="all-in-one-11557-mcq.html">Open</a></div>
+  <div class="sec"><h2>ଆପଣଙ୍କ Exam</h2></div>
   <div class="exams">${EXAMS.map(e=>`<button class="ex" data-exam="${e[2]}"><i>${e[0]}</i>${e[1]}</button>`).join("")}</div>
-  <div class="sec"><h2>My Batch</h2><button data-go="batch">View All</button></div>
-  <div class="hs">${BATCH.map(b=>{const x=[...b.days].sort((p,q)=>q.d-p.d)[0];return `<article class="card"><div class="top"><img src="logo.png" alt=""><div style="flex:1"><div class="row"><h3>${esc(b.n)}</h3><span class="tag new">DAY ${x.d}</span></div><div class="meta"><span>${esc(b.plan)}</span></div></div></div><p class="od">Today: ${x.tests} Tests · ${x.q} Questions</p><div class="act"><a class="btn" href="${esc(x.link)}">Start Day ${x.d}</a><button class="btn o" data-bsel="${b.id}">All Days</button></div></article>`}).join("")}</div>
-  <div class="sec"><h2>Free Quizzes</h2><button data-go="quiz">View All</button></div>
+  <div class="sec"><h2>Free Quiz</h2><button data-go="quiz">View All</button></div>
   <div class="hs">${allSets().map(x=>setCard(x,sc)).join("")}${freeApps().map(appCard).join("")}</div>
+  <div class="sec"><h2>Previous Year Questions</h2><button data-go="pyq">View All</button></div>
+  <div class="hs">${PYQX?PYQX.exams.filter(x=>x.g==="odisha").slice(0,6).map(pyqCard).join(""):`<p class="od">PYQ load ହେଉଛି…</p>`}</div>
   <div class="sec"><h2>Test Series</h2><button data-go="tests">View All</button></div>
   <div class="hs">${P.slice(0,6).map(card).join("")}</div>
-  <div class="sec"><h2>Previous Year Papers</h2><button data-go="pyq">View All</button></div>
-  <div class="hs">${PYQ.slice(0,6).map(x=>`<article class="card"><div class="top"><span class="ico">PYQ</span><div><h3>${esc(x.n)}</h3><div class="meta"><span>${x.yrs.length} years</span><span>${x.yrs[x.yrs.length-1]}–${x.yrs[0]}</span></div></div></div><div class="act"><button class="btn o" data-go="pyq">View Papers</button></div></article>`).join("")}</div>`;
-  $("hs").onsubmit=e=>{e.preventDefault();NEXT={q:$("hq").value};go("tests")};
-  $("view").onclick=e=>{const bs=e.target.closest("[data-bsel]");if(bs){BSEL=bs.dataset.bsel;return go("batch")}const x=e.target.closest("[data-exam]");if(x){NEXT={ex:x.dataset.exam||"All"};return go("tests")}startSet(e)};
+  <div class="promo" style="margin-top:22px"><span class="pi">🔓</span><div style="flex:1"><b>Premium Batch Join କରନ୍ତୁ</b><p>SI · ASO · SSB · CUSE — Daily Mock + Password</p></div><a class="btn gd" href="${TG}">Telegram</a></div>
+  <div class="foot"><img src="logo.png" alt=""><b>Odisha Virtual Library</b>Explore · Learn · Grow</div>`;
+  $("hsb").onclick=()=>openSearch();
+  $("view").onclick=e=>{const bs=e.target.closest("[data-bsel]");if(bs){BSEL=bs.dataset.bsel;return go("batch")}const x=e.target.closest("[data-exam]");if(x){NEXT={ex:x.dataset.exam||"All"};return go("tests")}const pq=e.target.closest("[data-pyq]");if(pq){history.replaceState(null,"","#pyq");return pyqOpen(pq.dataset.pyq)}startSet(e)};
  },
  tests(){
   const EX=["All",...new Set(P.flatMap(p=>p.ex))];let cur=NEXT.ex&&EX.includes(NEXT.ex)?NEXT.ex:"All",q=NEXT.q||"";NEXT={};
-  $("view").innerHTML=`<h2>Test Series</h2><p class="sub">ସବୁ OVL Test Series ଗୋଟିଏ ଜାଗାରେ</p>
+  $("view").innerHTML=`<div class="phd"><h2>Test Series</h2><p>ସବୁ OVL Test Series ଗୋଟିଏ ଜାଗାରେ · Free + Premium</p></div>
   <div class="srch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="ts" type="search" placeholder="Search… (Police SI, Odia, Computer)" value="${esc(q)}"></div>
   <div class="chips" id="tc">${EX.map(e=>`<button class="chip" data-e="${e}" aria-pressed="${e===cur}">${e}</button>`).join("")}</div><div class="grid" id="tg"></div>`;
   const r=()=>{const t=q.toLowerCase(),L=P.filter(p=>(cur==="All"||p.ex.includes(cur))&&(!t||(p.n+p.o+p.f.join(" ")+p.ex.join(" ")).toLowerCase().includes(t)));$("tg").innerHTML=L.length?L.map(card).join(""):`<div class="empty">କିଛି ମିଳିଲା ନାହିଁ।</div>`};
@@ -440,43 +664,95 @@ const VIEWS={
   r();
  },
  batch(){
-  const b=BATCH.find(x=>x.id===BSEL)||BATCH[0];
-  $("view").innerHTML=`<h2>My Batch</h2><p class="sub">Day-wise Target Plan · ପ୍ରତିଦିନ ନୂଆ Mock Test</p>
-  <div class="chips">${BATCH.map(x=>`<button class="chip" data-b="${x.id}" aria-pressed="${x.id===b.id}">${esc(x.n)}</button>`).join("")}</div>
+  const b=BATCH.find(x=>x.id===BSEL)||BATCH[0];const L=latest(b);
+  const sets={};(b.mocks||[]).forEach(m=>{(sets[m.m||1]=sets[m.m||1]||[]).push(m)});
+  const mc=["c1","c4","c3"];
+  $("view").innerHTML=`<div class="bsel" id="bs">${BATCH.map(x=>`<button data-b="${x.id}" aria-pressed="${x.id===b.id}"><b>${esc(x.short)}</b><span>Day ${latest(x).d} / ${x.total}</span></button>`).join("")}</div>
   ${batchHead(b)}
-  <div class="sec"><h2>Daily Tests</h2></div>
-  <div class="grid">${[...b.days].sort((p,q)=>q.d-p.d).map(x=>dayCard(b,x)).join("")}</div>
-  <div class="prof" style="margin-top:14px;text-align:center"><p>🔒 ଏହା <b>Paid Batch</b>। Test ଖୋଲିଲେ Batch Password ମାଗିବ।</p><p class="od">Join କରି Password ପାଇବା ପାଇଁ: <a href="${TG}">@bunnytapas</a></p></div>`;
+  ${b.mocks?`<div class="sec"><h2>Full Mock Papers</h2></div>${Object.keys(sets).sort((p,q)=>q-p).map(k=>`<div class="mset"><h4>🏆 Full Mock ${k}<span>${sets[k].length} Papers</span></h4>${sets[k].map((m,n)=>`<a class="mrow" href="${esc(m.link)}"><i class="${mc[n%3]}">P${n+1}</i><div><b>${esc(m.t)}</b><small>${m.q} Questions · ${m.min} Mins · +1 / −0.25</small></div><em>Start</em></a>`).join("")}</div>`).join("")}`:""}
+  <div class="sec"><h2>Daily Tests</h2><span class="od">${b.days.length} days</span></div>
+  <div class="srch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="dq" type="search" inputmode="numeric" placeholder="Day number ଲେଖନ୍ତୁ (ଯେପରି 12)"></div>
+  <div class="days" id="dl"></div>
+  <div class="lockn"><p>🔒 ଏହା <b>Paid Batch</b>। Test ଖୋଲିଲେ Batch Password ମାଗିବ।</p><p class="od">Join କରି Password ପାଇବା ପାଇଁ Telegram</p><a class="btn gd" style="margin-top:10px" href="${TG}">@bunnytapas</a></div>`;
+  let all=false;const r=()=>{const t=$("dq").value.replace(/\D/g,"");let D=[...b.days].sort((p,q)=>q.d-p.d).filter(x=>!t||String(x.d).startsWith(t));const more=!t&&!all&&D.length>8;if(more)D=D.slice(0,8);$("dl").innerHTML=(D.length?D.map(x=>dayCard(b,x,x===L)).join(""):`<div class="empty">Day ${esc(t)} ଏପର୍ଯ୍ୟନ୍ତ upload ହୋଇନାହିଁ।</div>`)+(more?`<button class="btn o full" id="dall" style="grid-column:1/-1">ସବୁ ${b.days.length} Day ଦେଖନ୍ତୁ</button>`:"");const m=$("dall");if(m)m.onclick=()=>{all=true;r()}};
+  $("dq").oninput=r;r();
   $("view").onclick=e=>{const c=e.target.closest("[data-b]");if(c){BSEL=c.dataset.b;VIEWS.batch()}};
  },
  pyq(){
-  $("view").innerHTML=`<h2>Previous Year Papers</h2><p class="sub">Exam ବାଛନ୍ତୁ → year ଦବାନ୍ତୁ। Dotted year = ଶୀଘ୍ର ଯୋଡ଼ାଯିବ।</p>
-  <div class="srch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="ps" type="search" placeholder="Search exam… (OPSC, RI, Police)"></div><div id="pl"></div>`;
-  const r=t=>{t=(t||"").toLowerCase();const L=PYQ.filter(x=>!t||(x.n+x.ex).toLowerCase().includes(t));
-   $("pl").innerHTML=L.length?L.map(x=>{const n=Object.keys(x.papers).length;return `<details class="exam"><summary>${esc(x.n)}<span>${n?n+" papers":"Coming soon"}</span></summary><div class="in">
+  if(!PYQX){$("view").innerHTML=`<h2>Previous Year Questions</h2><p class="sub">PYQ load ହେଉଛି…</p>`;return}
+  const G=PYQX.groups;let g=NEXT.pg||"odisha",t="";NEXT={};
+  $("view").innerHTML=`<div class="phd"><h2>Previous Year Questions</h2><p>${PYQX.total.toLocaleString("en-IN")} ପ୍ରକୃତ PYQ · ${PYQX.exams.length} ପରୀକ୍ଷା · Exam → Year → Set</p></div>
+  <div class="srch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="ps" type="search" placeholder="Search exam… (OSSC, ASO, SSC, RRB)"></div>
+  <div class="chips pqc" id="pg">${[{g:"all",n:"All"},...G].map(x=>`<button class="chip" data-g="${x.g}" aria-pressed="${x.g===g}">${esc(x.n)}</button>`).join("")}</div>
+  <div class="grid" id="pl"></div>
+  <div class="sec" style="margin-top:18px"><h2>Official Question Papers</h2></div><div id="op"></div>`;
+  const r=()=>{const L=PYQX.exams.filter(x=>(g==="all"||x.g===g)&&(!t||x.n.toLowerCase().includes(t)));
+   $("pl").innerHTML=L.length?L.map(pyqCard).join(""):`<div class="empty">କିଛି ମିଳିଲା ନାହିଁ।</div>`};
+  $("ps").oninput=e=>{t=e.target.value.toLowerCase().trim();if(t){g="all";$("pg").querySelectorAll(".chip").forEach(c=>c.setAttribute("aria-pressed",c.dataset.g==="all"))}r()};
+  $("pg").onclick=e=>{const c=e.target.closest(".chip");if(!c)return;g=c.dataset.g;$("pg").querySelectorAll(".chip").forEach(x=>x.setAttribute("aria-pressed",x===c));r()};
+  $("op").innerHTML=PYQ.map(x=>{const n=Object.keys(x.papers).length;return `<details class="exam"><summary>${esc(x.n)}<span>${n?n+" papers":"PDF ଶୀଘ୍ର"}</span></summary><div class="in">
    <div class="yrs">${x.yrs.map(y=>x.papers[y]?`<a class="yr on" href="${esc(x.papers[y])}">${y}</a>`:`<span class="yr">${y}</span>`).join("")}</div>
-   <div class="act"><a class="btn o" href="${esc(x.src)}">Official website</a><a class="btn" href="${TG}">Paper ମାଗନ୍ତୁ</a></div></div></details>`}).join(""):`<div class="empty">କିଛି ମିଳିଲା ନାହିଁ।</div>`};
-  $("ps").oninput=e=>r(e.target.value);r();
+   <div class="act"><a class="btn o" href="${esc(x.src)}">Official website</a><a class="btn" href="${TG}">Paper ମାଗନ୍ତୁ</a></div></div></details>`}).join("");
+  $("view").onclick=e=>{const c=e.target.closest("[data-pyq]");if(c)pyqOpen(c.dataset.pyq)};
+  r();
  },
  quiz(){
   const sc=store.get("ovl_scores",{});
-  $("view").innerHTML=`<h2>Free Quiz</h2><p class="sub">ସବୁ quiz ମାଗଣା · ଉତ୍ତର ଓ ବୁଝାମଣା ସହ · Topic-wise practice</p>
+  $("view").innerHTML=`<div class="phd"><h2>Free Quiz</h2><p>ସବୁ quiz ମାଗଣା · ଉତ୍ତର ଓ ବୁଝାମଣା ସହ · Topic-wise practice</p></div>
   <div class="grid">${allSets().map(x=>setCard(x,sc)).join("")}${freeApps().map(appCard).join("")}</div>
   ${SETS.length?"":`<p class="od" style="margin-top:12px">ଅଧିକ quiz load ହେଉଛି…</p>`}`;
   $("view").onclick=startSet;
  },
  me(){
-  $("view").innerHTML=`<div class="prof" style="display:flex;gap:12px;align-items:center"><span class="av">${esc((user.name||"S")[0].toUpperCase())}</span><div style="flex:1"><b>${esc(user.name)}</b><p class="od">OVL Student</p></div><button class="btn o" id="lo" style="min-height:36px">Logout</button></div>
-  <div class="sec" style="margin-top:8px"><h2>Premium Test Series unlock</h2></div>
-  <div class="prof"><p>1. Test series ବାଛନ୍ତୁ · 2. PhonePe QR ରେ payment · 3. Screenshot / UTR Telegram <a href="${TG}">@bunnytapas</a> କୁ ପଠାନ୍ତୁ।</p><div class="act"><a class="btn" href="${TG}">Help · @bunnytapas</a></div></div>
+  const sc=store.get("ovl_scores",{}),att=Object.keys(sc).length,th=theme();
+  const CI=[["#229ED9","✈"],["#FF0000","▶"],["#25D366","✆"],["#1877F2","f"]];
+  $("view").innerHTML=`<div class="pcard"><span class="av">${esc((user.name||"S").trim()[0].toUpperCase())}</span><div style="flex:1;position:relative;z-index:1"><b>${esc(user.name)}</b><p>${esc(user.id||"OVL Student")}</p><p>⭐ OVL Student · ${att} tests attempted</p></div></div>
+  <div class="sec"><h2>Appearance</h2></div>
+  <div class="prof"><div class="seg" id="seg">${[["auto","Auto"],["light","☀️ Light"],["dark","🌙 Dark"]].map(x=>`<button data-th="${x[0]}" aria-pressed="${th===x[0]}">${x[1]}</button>`).join("")}</div></div>
+  <div class="sec"><h2>Premium Unlock</h2></div>
+  <div class="prof"><div class="steps"><div>Batch / Test series ବାଛନ୍ତୁ</div><div>PhonePe QR ରେ payment କରନ୍ତୁ</div><div>Screenshot / UTR Telegram ରେ ପଠାନ୍ତୁ — Password ମିଳିବ</div></div><a class="btn gd full" href="${TG}">Message @bunnytapas</a></div>
   <div class="sec"><h2>ଆମ Channels</h2></div>
-  <div class="chl">${CH.map(c=>`<a href="https://${c[1]}">${esc(c[0])}<span>${esc(c[1].replace("t.me/","@"))}</span></a>`).join("")}<a href="https://shorturl.at/Ulwjw">YouTube<span>OVL</span></a><a href="https://whatsapp.com/channel/0029Vah188RFXUuUkPxiMa1u">WhatsApp<span>Channel</span></a><a href="https://facebook.com/OdishaVirtualLibrary">Facebook<span>/OdishaVirtualLibrary</span></a></div>
-  <p class="od" style="margin-top:16px;text-align:center">Odisha Virtual Library · Explore. Learn. Grow.</p>`;
+  <div class="chl"><a href="https://shorturl.at/Ulwjw"><i style="background:#FF0000">▶</i><div>YouTube<span>OVL Classes</span></div></a><a href="https://whatsapp.com/channel/0029Vah188RFXUuUkPxiMa1u"><i style="background:#25D366">✆</i><div>WhatsApp<span>Channel</span></div></a><a href="https://facebook.com/OdishaVirtualLibrary"><i style="background:#1877F2">f</i><div>Facebook<span>/OdishaVirtualLibrary</span></div></a>${CH.map(c=>`<a href="https://${c[1]}"><i style="background:#229ED9">✈</i><div>${esc(c[0])}<span>${esc(c[1].replace("t.me/","@"))}</span></div></a>`).join("")}</div>
+  <div class="act" style="margin-top:16px"><button class="btn o" id="shr">Share App</button><button class="btn o" id="lo" style="color:var(--bad);border-color:color-mix(in srgb,var(--bad) 50%,transparent)">Logout</button></div>
+  <div class="foot"><img src="logo.png" alt=""><b>Odisha Virtual Library</b>Explore · Learn · Grow<br><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms</a> · <a href="delete-account.html">Delete Account</a></div>`;
   $("lo").onclick=logout;
+  $("shr").onclick=()=>{const d={title:"OVL Student App",text:"Odisha ସବୁ ପରୀକ୍ଷା ପାଇଁ Free Quiz, PYQ ଓ Mock Test — OVL App",url:location.origin+"/"};if(navigator.share)navigator.share(d).catch(()=>{});else{try{navigator.clipboard.writeText(d.url);$("shr").textContent="Link copied ✓"}catch(e){}}};
+  $("seg").onclick=e=>{const b=e.target.closest("[data-th]");if(!b)return;setTheme(b.dataset.th);$("seg").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b))};
  }
 };
 function startSet(e){const b=e.target.closest("[data-set]");if(!b)return;const st=allSets().find(x=>x.id===b.dataset.set);if(!st)return;const tp=b.dataset.tp;
  play(tp?{id:st.id+"-"+tp,n:st.n+" · "+tp,qs:st.qs.filter(q=>q.t===tp)}:st)}
+/* ================= PYQ PRACTICE (data: pyq/index.json + pyq/<exam>.json) ================= */
+let PYQX=null;const PQC={};const PSET=25;
+fetch("pyq/index.json").then(r=>r.json()).then(d=>{PYQX=d;const h=location.hash.slice(1)||"home";if(user&&!document.body.classList.contains("exam-on")&&(h==="pyq"||h==="home"))VIEWS[h]()}).catch(()=>{});
+function pyqCard(x){const ys=Object.keys(x.yrs).map(Number).sort((a,b)=>b-a);
+ return `<article class="card"><div class="top"><span class="ico">PYQ</span><div style="flex:1"><div class="row"><h3>${esc(x.n)}</h3><span class="tag">FREE</span></div><div class="meta"><span>${x.c.toLocaleString("en-IN")} Questions</span>${ys.length?`<span>${ys.length>1?ys[ys.length-1]+"–"+ys[0]:ys[0]}</span>`:""}</div></div></div>
+ <div class="act"><button class="btn" data-pyq="${x.s}">Practice</button></div></article>`}
+async function pyqOpen(s){
+ const x=PYQX&&PYQX.exams.find(e=>e.s===s);if(!x)return;
+ const V=$("view");document.querySelectorAll(".tabbar button").forEach(b=>b.dataset.t==="pyq"?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current"));
+ if(!PQC[s]){V.innerHTML=`<button class="pback" data-back="1">← All exams</button><h2>${esc(x.n)}</h2><p class="sub">Questions load ହେଉଛି…</p>`;V.onclick=e=>{if(e.target.closest("[data-back]"))VIEWS.pyq()};
+  try{PQC[s]=(await (await fetch("pyq/"+s+".json")).json()).qs}catch(e){V.innerHTML=`<button class="pback" data-back="1">← All exams</button><div class="empty">Load ହେଲା ନାହିଁ। Internet ଯାଞ୍ଚ କରି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।</div>`;return}}
+ let sub="All";
+ const draw=()=>{const sc=store.get("ovl_scores",{});const A=PQC[s].filter(q=>sub==="All"||q.t===sub);
+  const SB=["All",...[...new Set(PQC[s].map(q=>q.t))].sort()];
+  const by={};A.forEach(q=>{const k=q.y||"Other";(by[k]=by[k]||[]).push(q)});
+  const ks=Object.keys(by).sort((a,b)=>(b==="Other"?-1:a==="Other"?1:b-a));
+  V.innerHTML=`<button class="pback" data-back="1">← All exams</button><h2>${esc(x.n)}</h2><p class="sub">${A.length.toLocaleString("en-IN")} PYQ · Year ବାଛି Set ଦବାନ୍ତୁ (ପ୍ରତି Set ${PSET} ପ୍ରଶ୍ନ)</p>
+  <div class="chips pqc">${SB.map(t=>`<button class="chip" data-sub="${esc(t)}" aria-pressed="${t===sub}">${esc(t)} · ${t==="All"?PQC[s].length:PQC[s].filter(q=>q.t===t).length}</button>`).join("")}</div>
+  <div class="act" style="margin:0 0 10px"><button class="btn g" data-mix="1">🎲 Random ${PSET} Mix</button></div>
+  <div class="pq">${ks.map(k=>{const L=by[k],n=Math.ceil(L.length/PSET);return `<div class="pyr"><b>${k==="Other"?"Year not mentioned":k}<small>${L.length} Questions · ${n} Set${n>1?"s":""}</small></b>
+   <div class="sets">${Array.from({length:n},(_,i)=>{const id=`pyq-${s}-${sub}-${k}-${i}`;return `<button class="btn ${sc[id]!=null?"done":"o"}" data-y="${k}" data-i="${i}">Set ${i+1}${sc[id]!=null?` · ${sc[id]}`:""}</button>`}).join("")}</div></div>`}).join("")}</div>`;
+  V.onclick=e=>{const t=e.target.closest("button");if(!t)return;const d=t.dataset;
+   if(d.back)return VIEWS.pyq();
+   if(d.sub){sub=d.sub;return draw()}
+   const mk=(id,nm,L)=>play({id,n:nm,qs:L.map(q=>({t:q.t+" · "+q.s,q:q.q,o:q.o,a:q.a,e:q.e})),onExit:()=>{pyqOpen(s)}});
+   if(d.mix){const L=[...A].sort(()=>Math.random()-.5).slice(0,PSET);return mk(`pyq-${s}-mix`,x.n+" · Random Mix",L)}
+   if(d.y!=null){const L=by[d.y].slice(+d.i*PSET,(+d.i+1)*PSET);return mk(`pyq-${s}-${sub}-${d.y}-${d.i}`,`${x.n} ${d.y==="Other"?"":d.y} · Set ${+d.i+1}`,L)}
+  };
+ };
+ draw();scrollTo(0,0);
+}
 let SETS=[];
 fetch("quizzes.json").then(r=>r.json()).then(d=>{SETS=d;const h=location.hash.slice(1)||"home";if(user&&!document.body.classList.contains("exam-on")&&(h==="quiz"||h==="home"))VIEWS[h]()}).catch(()=>{});
 function play(st){
@@ -487,7 +763,7 @@ function play(st){
   const cnt=()=>({a:ans.filter(v=>v!=null).length,r:rev.filter(Boolean).length,nv:vis.filter(v=>!v).length});
   const stOf=k=>mode!=="test"?(ans[k]==null?"":ans[k]===Q[k].a?"a":"u"):rev[k]?"r":ans[k]!=null?"a":vis[k]?"u":"";
   const list=()=>Q.map((q,k)=>k).filter(k=>filt==="all"||(filt==="c"&&ans[k]===Q[k].a)||(filt==="w"&&ans[k]!=null&&ans[k]!==Q[k].a)||(filt==="s"&&ans[k]==null));
-  const exit=()=>{clearInterval(tm);document.body.classList.remove("exam-on");VIEWS.quiz();scrollTo(0,0)};
+  const exit=()=>{clearInterval(tm);document.body.classList.remove("exam-on");st.onExit?st.onExit():VIEWS.quiz();scrollTo(0,0)};
   const fmt=t=>`${String(Math.floor(t/60)).padStart(2,"0")}:${String(t%60).padStart(2,"0")}`;
   const drawer=()=>`<div class="drawer" data-close="1"><div class="dpanel"><div class="row"><h2 style="margin:0">Questions</h2><button class="btn o" data-close="1" style="min-height:34px;padding:2px 12px">✕</button></div>
    ${mode==="test"?`<div class="legend"><span><i style="background:var(--ok)"></i>Answered</span><span><i style="background:var(--bad)"></i>Not answered</span><span><i style="background:var(--rev)"></i>Marked for review</span><span><i style="background:var(--chip);border:1px solid var(--line)"></i>Not visited</span></div>`:`<div class="legend"><span><i style="background:var(--ok)"></i>Correct</span><span><i style="background:var(--bad)"></i>Incorrect</span><span><i style="background:var(--chip);border:1px solid var(--line)"></i>Skipped</span></div>`}
@@ -503,7 +779,7 @@ function play(st){
    <div><div class="big">${s}<span style="font-size:18px;opacity:.8">/${N}</span></div><p>Score · ${pct>=80?"ବହୁତ ବଢ଼ିଆ! 🎉":pct>=50?"ଭଲ ହେଲା, ଆଉ ଟିକେ ଅଭ୍ୟାସ କରନ୍ତୁ":"ବୁଝାମଣା ପଢ଼ି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ"}</p></div></div>
    <div class="rgrid"><div><b style="color:var(--ok)">${s}</b><span>Correct</span></div><div><b style="color:var(--bad)">${w}</b><span>Incorrect</span></div><div><b>${N-c.a}</b><span>Skipped</span></div><div><b>${acc}%</b><span>Accuracy</span></div><div><b>${mm}m ${ss}s</b><span>Time taken</span></div><div><b>${s}</b><span>Marks</span></div></div>
    <div class="act" style="flex-wrap:wrap"><button class="btn" data-sol="1">View Solutions</button><button class="btn o" data-r="1">Reattempt</button></div>
-   <div class="act"><button class="btn w" data-exit="1">Back to Quizzes</button></div></div>`};
+   <div class="act"><button class="btn w" data-exit="1">${st.onExit?"Back":"Back to Quizzes"}</button></div></div>`};
   const draw=()=>{
    if(mode==="result"){V.innerHTML=result()+(ov||"");return}
    const x=Q[i],sol=mode==="sol",L=sol?list():null,pos=sol?L.indexOf(i):i;
@@ -545,7 +821,7 @@ function card(p){const tag=p.price==="Free"?`<span class="tag">FREE</span>`:p.pr
  <ul>${p.f.slice(0,3).map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
  <div class="act">${p.link?`<a class="btn" href="${esc(p.link)}">${p.price==="Free"?"Start Now":"Open"}</a>${p.pw?`<a class="btn o" href="${TG}">Password</a>`:""}`:p.st==="Coming soon"?`<a class="btn o" href="${TG}">Notify me</a>`:`<a class="btn" href="${TG}">Unlock Now</a>`}</div></article>`}
 document.addEventListener("click",e=>{const g=e.target.closest("[data-go]");if(g&&user)go(g.dataset.go)});
-if("caches" in window)caches.keys().then(ks=>ks.filter(k=>k!=="ovl-shell-v11").forEach(k=>caches.delete(k))).catch(()=>{});if("serviceWorker" in navigator&&location.protocol==="https:")navigator.serviceWorker.register("sw.js").catch(()=>{});
+if("caches" in window)caches.keys().then(ks=>ks.filter(k=>k!=="ovl-shell-v13").forEach(k=>caches.delete(k))).catch(()=>{});if("serviceWorker" in navigator&&location.protocol==="https:")navigator.serviceWorker.register("sw.js").catch(()=>{});
 }
 </script>
 </body>
