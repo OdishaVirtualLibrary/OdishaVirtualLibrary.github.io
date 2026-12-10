@@ -518,6 +518,22 @@ body{background:#f7f9ff!important;color:#000!important}
 .question-card{padding:12px!important}
 .ovl-moved{display:none!important}
 html,body{max-width:100%;overflow-x:hidden}
+/* header buttons: light + dark mode re dekhiba, screen bhitare rahiba */
+.header-content{gap:6px!important;min-width:0}
+.header-brand{min-width:0;overflow:hidden;text-overflow:ellipsis}
+.header-controls{flex:none;gap:6px!important}
+.icon-btn{background:#123a8f!important;color:#fff!important;border:0!important;border-radius:9px!important;width:34px!important;height:34px!important;font-size:14px!important;display:inline-flex!important;align-items:center;justify-content:center;opacity:1!important}
+.icon-btn i{color:#fff!important}
+.icon-btn.submit-btn{background:#12854a!important;width:auto!important;padding:0 10px!important;gap:5px}
+.icon-btn.submit-btn::after{content:"Submit";font:700 13px system-ui,sans-serif;color:#fff}
+.icon-btn i{display:none!important}
+.icon-btn::before{font:700 16px system-ui,"Segoe UI Emoji","Noto Color Emoji",sans-serif;color:#fff;line-height:1}
+.icon-btn[onclick^="toggleDarkMode"]::before{content:"\1F319"}
+.icon-btn[onclick^="toggleFullscreen"]::before{content:"\26F6"}
+.icon-btn[onclick*="QuestionsModal"]::before{content:"\2630"}
+.icon-btn[onclick^="showResultsModal"]::before{content:"\1F4CA"}
+.icon-btn.submit-btn::before{content:"\2713"}
+@media(max-width:480px){.header-brand{font-size:0!important}.icon-btn[onclick^="toggleFullscreen"]{display:none!important}}
 @media(min-width:540px){.question-text,.question-text *,.solution-text,.solution-text *,.option-label,.option-label *{font-size:16px!important}}
 </style>
 <script id="ovlFitJs">(function(){
