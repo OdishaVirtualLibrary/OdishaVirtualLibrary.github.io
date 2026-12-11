@@ -1,0 +1,1003 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><style id="ovlGateCss">html.ovl-locked body>*:not(#ovlGate){display:none!important}html.ovl-locked{overflow:hidden}#ovlGate{position:fixed;inset:0;z-index:2147483647;display:grid;place-items:center;padding:20px;background:radial-gradient(120% 80% at 0% 0%,#1b3fbf 0,#0b1650 55%,#0a0f2e 100%);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Oriya",sans-serif}#ovlGate .b{background:#fff;color:#1c2333;border-radius:22px;padding:28px 22px;width:min(380px,100%);text-align:center;box-shadow:0 30px 80px rgba(0,0,0,.45);position:relative;overflow:hidden}#ovlGate .b:before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:linear-gradient(90deg,#1a3fb0,#17b3d6,#1a3fb0,#7b3fe4,#d9a62e)}#ovlGate .lg{width:72px;height:72px;border-radius:50%;box-shadow:0 0 5px #eef2fb;margin:0 auto 6px;display:block}#ovlGate .tg{display:inline-block;background:#fff4d6;color:#8a6510;font-weight:700;font-size:11px;padding:3px 10px;border-radius:999px;letter-spacing:.5px;margin-bottom:6px}#ovlGate h2{margin:6px 0 4px;font-size:20px}#ovlGate p{margin:0 0 14px;color:#667085}#ovlGate input{width:100%;box-sizing:border-box;font-size:17px;padding:12px 14px;border:1.5px solid #d0d5dd;border-radius:10px;text-align:center;letter-spacing:2px;text-transform:uppercase}#ovlGate button{width:100%;margin-top:10px;border:0;border-radius:10px;background:#1a3fb0;color:#fff;font-size:16px;font-weight:700;padding:12px;cursor:pointer}#ovlGate .e{color:#e03b3b;font-size:13px;min-height:18px;margin-top:8px}#ovlGate a{color:#1a3fb0;font-weight:600}#ovlGate .ovlLk{font-size:40px;border:0;background:none;padding:0;margin:0;line-height:1.2}</style><script>(function(){var H="7756c616a31c4bf49bce190cb403f931abb32f8eeadb7d13980dce41c4278d6e",K="ovl_batch_aso_",ok=false;try{ok=localStorage.getItem(K)==H}catch(x){}if(ok)return;document.documentElement.classList.add("ovl-locked");function sha(t){return crypto.subtle.digest("SHA-256",new TextEncoder().encode(t)).then(function(b){return Array.from(new Uint8Array(b)).map(function(x){return x.toString(16).padStart(2,"0")}).join("")})}function mount(){if(document.getElementById("ovlGate"))return;var g=document.createElement("div");g.id="ovlGate";g.innerHTML='<form class="b"><img class="lg" src="../logo.png" alt="OVL"><span class="tg">🔐 PAID BATCH</span><h2>OPSC ASO Batch</h2><p>ଏହି test କେବଳ Batch Password ଥିବା ଛାତ୍ରଙ୍କ ପାଇଁ</p><input id="ovlPw" type="password" autocomplete="off" placeholder="Password"><button type="submit">Unlock</button><div class="e" id="ovlErr"></div><p style="margin:10px 0 0">Password ପାଇଁ Telegram: <a href="https://t.me/bunnytapass">@bunnytapass</a></p></form>';document.body.appendChild(g);var f=g.querySelector("form");setTimeout(function(){var i=document.getElementById("ovlPw");i&&i.focus()},50);f.addEventListener("submit",function(e){e.preventDefault();var v=(document.getElementById("ovlPw").value||"").trim().toUpperCase();sha(v).then(function(h){if(h===H){try{localStorage.setItem(K,H)}catch(x){}document.documentElement.classList.remove("ovl-locked");g.remove();try{window.dispatchEvent(new Event("resize"))}catch(x){}}else{document.getElementById("ovlErr").textContent="ଭୁଲ Password। ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ"}})})}if(document.body)mount();else document.addEventListener("DOMContentLoaded",mount)})();</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASO Full Mock 6 · Paper-2 Reasoning & Mathematics | ODISHA VIRTUAL LIBRARY</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        /* ==================[ CSS VARIABLES - Light & Dark Theme ]================== */
+        :root {
+            --primary: #6c5ce7; --primary-light: #a29bfe; --primary-dark: #5649c0;
+            --secondary: #00cec9; --accent: #fd79a8; --success: #00b894;
+            --warning: #fdcb6e; --danger: #d63031;
+            --bg: #f0f2f5; --card: #ffffff; --text: #1a1a2e; --text-secondary: #636e72;
+            --border: #e0e3e8; --header-bg: linear-gradient(135deg, #6c5ce7, #5649c0);
+            --footer-bg: #ffffff; --modal-overlay: rgba(0,0,0,0.7);
+            --shadow: 0 4px 20px rgba(0,0,0,0.08); --shadow-sm: 0 2px 10px rgba(0,0,0,0.05);
+            --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+            --review-color: #f39c12;
+            --solution-bg: rgba(108, 92, 231, 0.05);
+            --section-inst-bg: #fff8e1;
+            --section-inst-border: #ffc107;
+        }
+        
+        /* ==================[ DARK MODE OVERRIDES ]================== */
+        body.dark {
+            --bg: #0f1119; --card: #1a1d2e; --text: #e0e0e0; --text-secondary: #a0a0b0;
+            --border: #2a2d3e; --footer-bg: #1a1d2e;
+            --shadow: 0 4px 20px rgba(0,0,0,0.3); --shadow-sm: 0 2px 10px rgba(0,0,0,0.2);
+            --modal-overlay: rgba(0,0,0,0.85);
+            --solution-bg: rgba(108, 92, 231, 0.1);
+            --section-inst-bg: #2a2010;
+            --section-inst-border: #ffc107;
+        }
+        body.dark .header { background: linear-gradient(135deg, #3d3570, #2a2355); }
+        body.dark .main-stat-card { background: #1a1d2e; }
+        body.dark .welcome-logo { background: linear-gradient(135deg, #3d3570, #2a2355); }
+        
+        /* ==================[ DARK MODE - OVERRIDE HARDCODED COLORS FROM DATA ]================== */
+        body.dark .question-text,
+        body.dark .question-text span,
+        body.dark .question-text font,
+        body.dark .question-text p,
+        body.dark .question-text b,
+        body.dark .question-text strong,
+        body.dark .question-text i,
+        body.dark .question-text table,
+        body.dark .question-text td,
+        body.dark .option-label,
+        body.dark .option-label span,
+        body.dark .option-label font,
+        body.dark .option-label p,
+        body.dark .option-text,
+        body.dark .option-text span,
+        body.dark .option-text font,
+        body.dark .solution-option,
+        body.dark .solution-option span,
+        body.dark .solution-option font,
+        body.dark .solution-question-text,
+        body.dark .solution-question-text span,
+        body.dark .solution-question-text font,
+        body.dark .solution-question-text p,
+        body.dark .solution-question-text table,
+        body.dark .solution-question-text td,
+        body.dark .explanation-text,
+        body.dark .explanation-text span,
+        body.dark .explanation-text font,
+        body.dark .explanation-text p,
+        body.dark .section-instructions,
+        body.dark .section-instructions span,
+        body.dark .section-instructions font,
+        body.dark .option .opt-text,
+        body.dark .option .opt-text span,
+        body.dark .option .opt-text font {
+            color: #e0e0e0 !important;
+        }
+        
+        /* ==================[ DARK MODE - TABLE BORDERS ]================== */
+        body.dark .question-text td,
+        body.dark .solution-question-text td {
+            border-color: #3a3d50 !important;
+        }
+        
+        /* ==================[ CLASSPLUS FONTS ]================== */
+        @font-face { font-family: "Calibri"; src: url("https://cms-cdn.classplus.co/fonts/K5nY27DtWbGN5lWc.ttf") format("truetype"); }
+        @font-face { font-family: "serif"; src: url("https://cms-cdn.classplus.co/fonts/6el_JR0LVNlLeBF2.ttf") format("truetype"); }
+        @font-face { font-family: "Kokila"; src: url("https://cms-cdn.classplus.co/fonts/bj-FG3xfJ_9dY8k9.ttf") format("truetype"); }
+        @font-face { font-family: "Times New Roman"; src: url("https://cms-cdn.classplus.co/fonts/61Q7CQdaZHRmaUDy.ttf") format("truetype"); }
+        @font-face { font-family: "Kruti Dev 010"; src: url("https://cms-cdn.classplus.co/fonts/UMGMB79-LBN1DSVB.ttf") format("truetype"); }
+        @font-face { font-family: "ITF Rupee"; src: url("https://cms-cdn.classplus.co/fonts/M0LAOU14BtdhOxAa.ttf") format("truetype"); }
+        
+        /* ==================[ GLOBAL RESET ]================== */
+        * { -webkit-tap-highlight-color: transparent; margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background: var(--bg); color: var(--text);
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6; padding-bottom: 80px; overflow-x: hidden; transition: var(--transition);
+        }
+        
+        /* ==================[ FIXED HEADER ]================== */
+        .header {
+            position: fixed; top: 0; left: 0; right: 0; height: 60px; color: white;
+            display: flex; align-items: center; padding: 0 8px; z-index: 1000;
+            background: var(--header-bg); box-shadow: var(--shadow-sm);
+        }
+        .header-content { display: flex; justify-content: space-between; align-items: center; width: 100%; gap: 6px; }
+        .header-brand { display: flex; align-items: center; font-weight: 600; font-size: 0.85rem; color: white; text-decoration: none; white-space: nowrap; }
+        .header-brand i { margin-right: 6px; font-size: 1rem; }
+        .header-controls { display: flex; align-items: center; gap: 6px; }
+        .icon-btn {
+            width: 32px; height: 32px; border-radius: 50%; background: rgba(255,255,255,0.1);
+            border: none; color: white; display: flex; align-items: center; justify-content: center;
+            cursor: pointer; transition: var(--transition); font-size: 0.85rem;
+        }
+        .icon-btn:hover { background: rgba(255,255,255,0.25); }
+        .icon-btn.submit-btn { background: rgba(0,184,148,0.3); }
+        .icon-btn.submit-btn:hover { background: rgba(0,184,148,0.5); }
+        
+        /* ==================[ TIMER DISPLAY IN HEADER ]================== */
+        .timer-display {
+            background: rgba(0,0,0,0.2); border-radius: 16px; padding: 4px 10px;
+            font-size: 0.8rem; font-weight: 500; display: flex; align-items: center; gap: 4px;
+            white-space: nowrap;
+        }
+        .timer-display i { font-size: 0.7rem; }
+        
+        /* ==================[ MAIN CONTENT AREA ]================== */
+        .main-content { margin-top: 60px; padding: 16px; min-height: calc(100vh - 140px); }
+        
+        /* ==================[ WELCOME / HOME SCREEN ]================== */
+        .welcome-screen {
+            display: flex; flex-direction: column; align-items: center; justify-content: center;
+            text-align: center; padding: 40px 20px; max-width: 800px; margin: 0 auto;
+        }
+        .welcome-logo {
+            width: 100px; height: 100px; border-radius: 50%; display: flex;
+            align-items: center; justify-content: center; margin-bottom: 12px;
+            background: var(--header-bg); box-shadow: var(--shadow);
+        }
+        .welcome-logo i { font-size: 3rem; color: white; }
+        
+        /* ==================[ CREDIT BADGE - ODISHA VIRTUAL LIBRARY ]================== */
+        .credit-badge {
+            background: linear-gradient(135deg, #6c5ce7, #a29bfe); color: white;
+            padding: 6px 20px; border-radius: 25px; font-size: 0.85rem; font-weight: 600;
+            letter-spacing: 1px; display: inline-flex; align-items: center; gap: 8px; margin-bottom: 16px;
+            box-shadow: 0 4px 15px rgba(108, 92, 231, 0.3);
+            animation: glowBadge 2s ease-in-out infinite alternate;
+        }
+        @keyframes glowBadge { 0% { box-shadow: 0 4px 15px rgba(108, 92, 231, 0.3); } 100% { box-shadow: 0 6px 25px rgba(108, 92, 231, 0.6), 0 0 40px rgba(162, 155, 254, 0.3); } }
+        
+        /* ==================[ POWERED BY FOOTER ]================== */
+        .powered-by {
+            display: flex; align-items: center; gap: 12px; margin-top: 32px; width: 100%; max-width: 500px;
+        }
+        .powered-line { flex: 1; height: 1px; background: linear-gradient(90deg, transparent, var(--border), transparent); }
+        .powered-text { font-size: 0.8rem; color: var(--text-secondary); white-space: nowrap; display: flex; align-items: center; gap: 6px; }
+        .powered-text strong { background: linear-gradient(135deg, #6c5ce7, #a29bfe); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; font-weight: 700; }
+        body.dark .powered-text strong { background: linear-gradient(135deg, #a29bfe, #fd79a8); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+        
+        /* ==================[ HOMEPAGE TITLES & META ]================== */
+        .welcome-title { font-size: 2rem; font-weight: 700; color: var(--primary-dark); margin-bottom: 16px; }
+        body.dark .welcome-title { color: #a29bfe; }
+        .test-series-name { font-size: 1.5rem; font-weight: 600; color: var(--primary); margin-bottom: 8px; }
+        body.dark .test-series-name { color: #b8b0f0; }
+        .test-meta { display: flex; justify-content: center; gap: 24px; margin: 20px 0; flex-wrap: wrap; }
+        .meta-item { background: var(--card); padding: 12px 20px; border-radius: 12px; box-shadow: var(--shadow-sm); min-width: 120px; }
+        .meta-value { font-size: 1.2rem; font-weight: 700; margin-bottom: 8px; color: var(--primary); }
+        .meta-label { font-size: 0.9rem; color: var(--text-secondary); }
+        
+        /* ==================[ SECTION INFO CARDS ON HOMEPAGE ]================== */
+        .sections-info { display: flex; flex-direction: column; gap: 10px; margin: 20px 0; width: 100%; text-align: left; }
+        .section-info-card {
+            background: var(--card); padding: 14px 18px; border-radius: 12px;
+            box-shadow: var(--shadow-sm); border-left: 4px solid var(--primary);
+        }
+        .section-info-card h4 { font-size: 1rem; font-weight: 600; margin-bottom: 6px; color: var(--primary-dark); }
+        body.dark .section-info-card h4 { color: #a29bfe; }
+        .section-marks-info { display: flex; gap: 12px; flex-wrap: wrap; font-size: 0.85rem; }
+        .marks-positive { color: var(--success); font-weight: 600; }
+        .marks-negative { color: var(--danger); font-weight: 600; }
+        .marks-total { color: var(--text-secondary); }
+        
+        /* ==================[ INSTRUCTIONS BOX ]================== */
+        .instructions-container {
+            background: var(--card); border-radius: 16px; padding: 24px; margin: 24px 0;
+            text-align: left; box-shadow: var(--shadow-sm); width: 100%;
+        }
+        .instructions-title { font-size: 1.2rem; font-weight: 600; color: var(--primary); margin-bottom: 16px; display: flex; align-items: center; gap: 8px; }
+        .instructions-list { padding-left: 20px; }
+        .instructions-list li { margin-bottom: 10px; }
+        
+        /* ==================[ START TEST BUTTON ]================== */
+        .action-buttons { display: flex; gap: 16px; margin-top: 24px; flex-wrap: wrap; justify-content: center; }
+        .action-btn {
+            padding: 12px 24px; border-radius: 12px; font-weight: 500; display: flex;
+            align-items: center; gap: 8px; transition: var(--transition); cursor: pointer; text-decoration: none;
+            background: var(--primary); color: white; border: none;
+        }
+        .action-btn:hover { background: var(--primary-dark); transform: translateY(-2px); box-shadow: var(--shadow); color: white; }
+        
+        /* ==================[ SECTION TABS NAVIGATION ]================== */
+        .section-tabs {
+            display: flex; gap: 8px; padding: 10px; overflow-x: auto; background: var(--card);
+            margin: 0 0 16px 0; border-radius: 12px; box-shadow: var(--shadow-sm);
+        }
+        .section-tab {
+            padding: 8px 16px; border: none; border-radius: 20px; cursor: pointer;
+            font-size: 0.8rem; white-space: nowrap; background: var(--border); color: var(--text);
+            transition: var(--transition); font-weight: 500;
+        }
+        .section-tab.active { background: var(--primary); color: white; }
+        .section-instructions {
+            padding: 10px 16px; background: var(--section-inst-bg); border-left: 4px solid var(--section-inst-border);
+            font-size: 0.85rem; margin-bottom: 10px; border-radius: 0 0 8px 8px;
+        }
+        
+        /* ==================[ QUESTION CARD ]================== */
+        .question-card {
+            background: var(--card); border-radius: 16px; padding: 20px;
+            margin-bottom: 16px; box-shadow: var(--shadow-sm); border: none; transition: var(--transition);
+        }
+        .question-counter { font-size: 0.9rem; color: var(--text-secondary); text-align: center; margin-bottom: 16px; font-weight: 500; }
+        .question-text {
+            font-size: 1.1rem; line-height: 1.6; margin-bottom: 20px; color: var(--text);
+            overflow-wrap: break-word; word-wrap: break-word; hyphens: auto; max-width: 100%;
+        }
+        .question-text img { max-width: 100%; height: auto; display: inline-block; vertical-align: middle; margin: 4px; border-radius: 8px; }
+        
+        /* ==================[ OPTION ITEMS ]================== */
+        .option-item { margin-bottom: 12px; position: relative; }
+        .option-input { position: absolute; opacity: 0; width: 0; height: 0; }
+        .option-label {
+            display: block; padding: 14px 16px 14px 50px; background: var(--card);
+            border: 1px solid var(--border); border-radius: 12px; cursor: pointer;
+            transition: var(--transition); position: relative; overflow: hidden; color: var(--text);
+        }
+        .option-number {
+            position: absolute; left: 16px; top: 50%; transform: translateY(-50%);
+            width: 24px; height: 24px; border-radius: 50%; background: var(--border);
+            display: flex; align-items: center; justify-content: center; font-weight: 600; color: var(--text);
+        }
+        .option-label:hover { border-color: var(--primary-light); transform: translateY(-2px); box-shadow: var(--shadow-sm); }
+        .option-input:checked + .option-label {
+            border-color: var(--primary); background: rgba(108, 92, 231, 0.05); box-shadow: 0 0 0 1px var(--primary);
+        }
+        .option-input:checked + .option-label::after {
+            content: ''; position: absolute; top: 0; left: 0; width: 3px; height: 100%; background: var(--primary);
+        }
+        body.dark .option-input:checked + .option-label {
+            background: rgba(108, 92, 231, 0.15);
+        }
+        
+        /* ==================[ SOLUTION PAGE - CORRECT/INCORRECT HIGHLIGHTS ]================== */
+        .option-label.correct-answer {
+            border-color: var(--success) !important; background: rgba(0, 184, 148, 0.05) !important; box-shadow: 0 0 0 1px var(--success) !important;
+        }
+        .option-label.correct-answer::after { content: ''; position: absolute; top: 0; left: 0; width: 3px; height: 100%; background: var(--success); }
+        .option-label.incorrect {
+            border-color: var(--danger) !important; background: rgba(214, 48, 49, 0.05) !important; box-shadow: 0 0 0 1px var(--danger) !important;
+        }
+        body.dark .option-label.correct-answer { background: rgba(0, 184, 148, 0.1) !important; }
+        body.dark .option-label.incorrect { background: rgba(214, 48, 49, 0.1) !important; }
+        
+        /* ==================[ SOLUTION CONTAINER ]================== */
+        .solution-container {
+            margin-top: 20px; padding: 16px; background: var(--solution-bg);
+            border-radius: 12px; border-left: 3px solid var(--primary);
+        }
+        .solution-title { font-weight: 600; margin-bottom: 8px; color: var(--primary); }
+        .correct-answer-indicator { color: var(--success); font-weight: 600; margin-top: 8px; }
+        
+        /* ==================[ BOTTOM NAVIGATION BAR ]================== */
+        .bottom-nav {
+            position: fixed; bottom: 0; left: 0; right: 0; height: 70px;
+            background: var(--footer-bg); box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+            display: flex; align-items: center; justify-content: space-between; padding: 0 12px; z-index: 800;
+        }
+        body.dark .bottom-nav { box-shadow: 0 -2px 15px rgba(0,0,0,0.3); }
+        .nav-btn {
+            height: 44px; border-radius: 12px; border: none; font-weight: 500;
+            display: flex; align-items: center; justify-content: center; padding: 0 16px;
+            transition: var(--transition); gap: 6px; font-size: 0.9rem; cursor: pointer;
+        }
+        .nav-btn i { font-size: 0.9rem; }
+        .nav-btn-primary { background: var(--primary); color: white; }
+        .nav-btn-primary:hover { background: var(--primary-dark); transform: translateY(-2px); }
+        .nav-btn-outline { background: transparent; color: var(--primary); border: 1px solid var(--primary); }
+        .nav-btn-outline:hover { background: rgba(108, 92, 231, 0.1); transform: translateY(-2px); }
+        .nav-btn-warning { background: var(--review-color); color: white; }
+        .nav-btn-warning:hover { background: #e67e22; transform: translateY(-2px); }
+        .nav-btn-success { background: var(--success); color: white; }
+        .nav-btn-success:hover { background: #00a381; transform: translateY(-2px); }
+        
+        /* ==================[ MODAL OVERLAY ]================== */
+        .modal-overlay {
+            position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: var(--modal-overlay);
+            display: flex; align-items: center; justify-content: center; z-index: 1100;
+            opacity: 0; pointer-events: none; transition: var(--transition); padding: 16px;
+        }
+        .modal-overlay.show { opacity: 1; pointer-events: all; }
+        .modal-card {
+            background: var(--card); border-radius: 20px; width: 100%; max-width: 800px;
+            max-height: 80vh; overflow: hidden; transform: translateY(20px); transition: var(--transition);
+        }
+        .modal-overlay.show .modal-card { transform: translateY(0); }
+        .modal-header { background: var(--header-bg); color: white; padding: 16px; text-align: center; position: relative; }
+        .modal-close { position: absolute; top: 12px; right: 16px; background: none; border: none; color: white; font-size: 1.3rem; cursor: pointer; }
+        .modal-body { padding: 16px; overflow-y: auto; max-height: calc(80vh - 80px); }
+        
+        /* ==================[ QUESTIONS NAVIGATION GRID ]================== */
+        .questions-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(45px, 1fr)); gap: 8px; }
+        .q-box {
+            width: 45px; height: 45px; display: flex; align-items: center; justify-content: center;
+            border-radius: 10px; cursor: pointer; font-weight: 500; font-size: 0.85rem;
+            border: 2px solid var(--border); background: var(--card); transition: var(--transition);
+        }
+        .q-box:hover { transform: translateY(-2px); box-shadow: var(--shadow-sm); }
+        .q-box.current { border-color: var(--accent) !important; transform: scale(1.1); box-shadow: 0 4px 8px rgba(0,0,0,0.15); }
+        .q-box.answered { background: #6c5ce7; color: white; border-color: #6c5ce7; }
+        .q-box.answered-marked { background: linear-gradient(135deg, #6c5ce7 60%, #f39c12 60%); color: white; border-color: #6c5ce7; }
+        .q-box.unanswered-marked { background: #f39c12; color: white; border-color: #f39c12; }
+        .q-box.unvisited { background: var(--card); color: var(--text); }
+        .q-box.correct { background: #00b894; color: white; border-color: #00b894; }
+        .q-box.incorrect { background: #d63031; color: white; border-color: #d63031; }
+        
+        /* ==================[ PALETTE LEGEND ]================== */
+        .palette-legend {
+            display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 16px; font-size: 0.8rem; justify-content: center;
+        }
+        .legend-item { display: flex; align-items: center; gap: 4px; }
+        .legend-box { width: 16px; height: 16px; border-radius: 4px; border: 1px solid var(--border); }
+        
+        /* ==================[ RESULTS MODAL ]================== */
+        .results-card { max-height: 90vh; overflow-y: auto; }
+        .results-body { padding: 20px; }
+        .stats-container { display: flex; flex-direction: column; gap: 16px; }
+        .main-stats { display: grid; grid-template-columns: 1fr; gap: 16px; }
+        .main-stat-card {
+            padding: 16px; border-radius: 12px; text-align: center; box-shadow: var(--shadow-sm);
+            position: relative; overflow: hidden; background: var(--card);
+        }
+        .main-stat-card::before {
+            content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px;
+            background: linear-gradient(90deg, var(--primary), var(--primary-dark));
+        }
+        .main-stat-value { font-size: 1.8rem; font-weight: 700; margin-bottom: 6px; color: var(--primary-dark); }
+        body.dark .main-stat-value { color: #a29bfe; }
+        .main-stat-label { font-size: 0.85rem; color: var(--text-secondary); }
+        
+        /* ==================[ SCORE CIRCLE ]================== */
+        .score-circle {
+            width: 90px; height: 90px; margin: 0 auto 12px; position: relative;
+            display: flex; align-items: center; justify-content: center;
+        }
+        .score-circle-bg { position: absolute; width: 100%; height: 100%; border-radius: 50%; border: 7px solid var(--border); }
+        .score-circle-inner {
+            width: 60px; height: 60px; border-radius: 50%; background: var(--card);
+            display: flex; align-items: center; justify-content: center; flex-direction: column;
+            z-index: 1; box-shadow: var(--shadow-sm);
+        }
+        .score-percent { font-size: 1.3rem; font-weight: 700; color: var(--primary); line-height: 1; }
+        .score-label { font-size: 0.7rem; color: var(--text-secondary); }
+        
+        /* ==================[ SECONDARY STATS CARDS ]================== */
+        .secondary-stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+        .stat-card { padding: 10px; border-radius: 10px; text-align: center; color: white; box-shadow: var(--shadow-sm); }
+        .stat-value { font-size: 1.1rem; font-weight: 700; margin-bottom: 2px; }
+        .stat-label { font-size: 0.7rem; opacity: 0.9; }
+        
+        /* ==================[ RESULTS FOOTER ]================== */
+        .results-footer {
+            padding: 14px; display: flex; justify-content: space-between;
+            border-top: 1px solid var(--border); flex-wrap: wrap; gap: 10px;
+        }
+        
+        /* ==================[ RESPONSIVE BREAKPOINTS ]================== */
+        @media (min-width: 576px) {
+            .main-stats { grid-template-columns: repeat(2, 1fr); }
+            .secondary-stats { grid-template-columns: repeat(4, 1fr); }
+        }
+        @media (min-width: 768px) {
+            .main-stats { grid-template-columns: repeat(3, 1fr); }
+        }
+        @media (max-width: 576px) {
+            .header-brand { font-size: 0.75rem; }
+            .icon-btn { width: 28px; height: 28px; font-size: 0.75rem; }
+            .timer-display { font-size: 0.7rem; padding: 3px 8px; }
+            .question-text { font-size: 1rem; }
+            .option-label { padding: 12px 12px 12px 40px; font-size: 0.9rem; }
+            .nav-btn { height: 40px; padding: 0 12px; font-size: 0.8rem; }
+        }
+    </style>
+<style id="ovlFit">
+/* OVL: mobile fit — content phone bhitare rahiba */
+.question-text,.question-text *,.solution-text,.solution-text *,.option-label,.option-label *{font-size:15px!important;line-height:1.55!important;letter-spacing:0!important;word-break:normal;overflow-wrap:anywhere;hyphens:none!important}
+.question-text p,.solution-text p{margin:0 0 6px!important}
+.question-text p:empty,.solution-text p:empty{display:none!important}
+.question-text img,.solution-text img,.option-label img{max-width:100%!important;height:auto!important}
+.question-text table,.solution-text table{display:block;max-width:100%;overflow-x:auto}
+.question-text{max-height:34vh;overflow-y:auto;overscroll-behavior:contain;padding-right:4px}
+.question-text.ovl-long{border-bottom:2px dashed rgba(212,165,55,.6);padding-bottom:6px}
+.ovl-hint{font-size:12px!important;color:#b07d10;font-weight:700;text-align:center;margin:4px 0 8px}
+.option-label{padding:9px 10px 9px 40px!important;min-height:44px}
+.option-item{margin-bottom:8px!important}
+.question-card{padding:12px!important}
+.ovl-moved{display:none!important}
+html,body{max-width:100%;overflow-x:hidden}
+/* header buttons: light + dark mode re dekhiba, screen bhitare rahiba */
+.header-content{gap:6px!important;min-width:0}
+.header-brand{min-width:0;overflow:hidden;text-overflow:ellipsis}
+.header-controls{flex:none;gap:6px!important}
+.icon-btn{background:#123a8f!important;color:#fff!important;border:0!important;border-radius:9px!important;width:34px!important;height:34px!important;font-size:14px!important;display:inline-flex!important;align-items:center;justify-content:center;opacity:1!important}
+.icon-btn i{color:#fff!important}
+.icon-btn.submit-btn{background:#12854a!important;width:auto!important;padding:0 10px!important;gap:5px}
+.icon-btn.submit-btn::after{content:"Submit";font:700 13px system-ui,sans-serif;color:#fff}
+.icon-btn i{display:none!important}
+.icon-btn::before{font:700 16px system-ui,"Segoe UI Emoji","Noto Color Emoji",sans-serif;color:#fff;line-height:1}
+.icon-btn[onclick^="toggleDarkMode"]::before{content:"\1F319"}
+.icon-btn[onclick^="toggleFullscreen"]::before{content:"\26F6"}
+.icon-btn[onclick*="QuestionsModal"]::before{content:"\2630"}
+.icon-btn[onclick^="showResultsModal"]::before{content:"\1F4CA"}
+.icon-btn.submit-btn::before{content:"\2713"}
+@media(max-width:480px){.header-brand{font-size:0!important}.icon-btn[onclick^="toggleFullscreen"]{display:none!important}}
+@media(min-width:540px){.question-text,.question-text *,.solution-text,.solution-text *,.option-label,.option-label *{font-size:16px!important}}
+</style>
+<script id="ovlFitJs">(function(){
+var RX=/^\s*\(?([A-D])[\)\.:]\s*(.+)$/;
+function fix(card){
+ if(!card||card.dataset.ovlfit)return;var qt=card.querySelector('.question-text');if(!qt)return;
+ var labs=[].slice.call(card.querySelectorAll('.option-label'));
+ var generic=labs.length===4&&labs.every(function(l,i){var p=l.querySelector('p');return p&&/^\s*Option\s*\d\s*$/i.test(p.textContent)});
+ if(generic){var ps=[].slice.call(qt.querySelectorAll('p')),map={};
+  ps.forEach(function(p){var m=p.textContent.match(RX);if(m&&!map[m[1]])map[m[1]]={p:p,t:m[2].trim()}});
+  if(map.A&&map.B&&map.C&&map.D){['A','B','C','D'].forEach(function(k,i){var p=labs[i].querySelector('p');p.textContent=k+') '+map[k].t;map[k].p.classList.add('ovl-moved')})}}
+ card.dataset.ovlfit=1;
+ setTimeout(function(){if(qt.scrollHeight>qt.clientHeight+8){qt.classList.add('ovl-long');if(!card.querySelector('.ovl-hint')){var h=document.createElement('div');h.className='ovl-hint';h.textContent='↕ Passage ଉପର-ତଳ scroll କରନ୍ତୁ · Options ତଳେ ଅଛି';qt.parentNode.insertBefore(h,qt.nextSibling)}}},60);
+}
+function run(){[].slice.call(document.querySelectorAll('.question-card')).forEach(fix)}
+new MutationObserver(run).observe(document.documentElement,{childList:true,subtree:true});
+document.addEventListener('DOMContentLoaded',run);
+})();</script></head>
+<body>
+    <!-- ==================[ FIXED HEADER BAR ]================== -->
+    <header class="header">
+        <div class="header-content">
+            <a href="#" class="header-brand"><i class="fas fa-graduation-cap"></i><span id="header-title">ODISHA VIRTUAL LIBRARY</span></a>
+            <!-- =====[ TEST MODE CONTROLS - Timer left side, then buttons ]===== -->
+            <div class="header-controls" id="header-controls-test" style="display:none;">
+                <div class="timer-display" id="timer-display"><i class="far fa-clock"></i> <span id="timer">01:30:00</span></div>
+                <button class="icon-btn" onclick="toggleDarkMode()" title="Dark Mode"><i class="fas fa-moon" id="dark-icon"></i></button>
+                <button class="icon-btn" onclick="toggleFullscreen()" title="Fullscreen"><i class="fas fa-expand"></i></button>
+                <button class="icon-btn" onclick="showQuestionsModal()"><i class="fas fa-list-ol"></i></button>
+                <button class="icon-btn submit-btn" onclick="confirmSubmit()" title="Submit Test"><i class="fas fa-paper-plane"></i></button>
+            </div>
+            <!-- =====[ SOLUTIONS MODE CONTROLS ]===== -->
+            <div class="header-controls" id="header-controls-solutions" style="display:none;">
+                <button class="icon-btn" onclick="toggleDarkMode()" title="Dark Mode"><i class="fas fa-moon" id="dark-icon2"></i></button>
+                <button class="icon-btn" onclick="toggleFullscreen()" title="Fullscreen"><i class="fas fa-expand"></i></button>
+                <button class="icon-btn" onclick="showSolutionsQuestionsModal()"><i class="fas fa-list-ol"></i></button>
+                <button class="icon-btn" onclick="showResultsModal()"><i class="fas fa-chart-bar"></i></button>
+            </div>
+        </div>
+    </header>
+    
+    <!-- ==================[ MAIN CONTENT CONTAINER ]================== -->
+    <main class="main-content" id="main-content">
+        <!-- ==================[ HOMEPAGE / WELCOME SCREEN ]================== -->
+        <div class="welcome-screen" id="welcome-screen">
+            <div class="welcome-logo"><i class="fas fa-robot"></i></div>
+            <div class="credit-badge"><i class="fas fa-bolt"></i> ODISHA VIRTUAL LIBRARY <i class="fas fa-bolt"></i></div>
+            <h1 class="welcome-title">ODISHA VIRTUAL LIBRARY</h1>
+            <h2 class="test-series-name">PAPER -2 MATHEMATICS & REASONING</h2>
+            <!-- =====[ TEST META INFO CARDS ]===== -->
+            <div class="test-meta">
+                <div class="meta-item"><div class="meta-value">100</div><div class="meta-label">Questions</div></div>
+                <div class="meta-item"><div class="meta-value">100</div><div class="meta-label">Total Marks</div></div>
+                <div class="meta-item"><div class="meta-value">90 min</div><div class="meta-label">Duration</div></div>
+                <div class="meta-item"><div class="meta-value">2</div><div class="meta-label">Sections</div></div>
+            </div>
+            
+            <!-- =====[ SECTION WISE MARKING INFO ]===== -->
+            <div class="sections-info">
+        <div class="section-info-card">
+            <h4>A. MATHEMATICS</h4>
+            <div class="section-marks-info">
+                <span class="marks-positive">✓ +1.00</span>
+                <span class="marks-negative">✗ -0.25</span>
+                <span class="marks-total">50 Marks • 50 Q</span>
+            </div>
+        </div>
+        <div class="section-info-card">
+            <h4>B. REASONING</h4>
+            <div class="section-marks-info">
+                <span class="marks-positive">✓ +1.00</span>
+                <span class="marks-negative">✗ -0.25</span>
+                <span class="marks-total">50 Marks • 50 Q</span>
+            </div>
+        </div></div>
+            
+            <!-- =====[ INSTRUCTIONS ]===== -->
+            <div class="instructions-container">
+                <h3 class="instructions-title"><i class="fas fa-info-circle"></i> Instructions</h3>
+                <ol class="instructions-list">
+                    <li>This test contains 100 multiple choice questions across 2 section(s).</li>
+                    <li>Each question has only one correct answer.</li>
+                    <li>You will have 90 minutes to complete the test.</li>
+                    <li>Correct answer: <span style='color: var(--success)'>✓ +1.00 marks</span></li><li>Incorrect answer: <span style='color: var(--danger)'>✗ -0.25 marks</span></li>
+                    <li>Click on the option to select your answer.</li>
+                    <li>You can mark questions for review using the "Mark for Review" button.</li>
+                    <li>You can navigate between questions using the Previous/Next buttons.</li>
+                    <li>Switch between sections using the section tabs.</li>
+                    <li>Click "Submit" when you're finished to see your results.</li>
+                </ol>
+            </div>
+            <!-- =====[ START BUTTON ]===== -->
+            <div class="action-buttons">
+                <button class="action-btn" onclick="startTest()"><i class="fas fa-play"></i> Start Test</button>
+            </div>
+            <!-- =====[ POWERED BY ]===== -->
+            <div class="powered-by">
+                <span class="powered-line"></span>
+                <span class="powered-text"><i class="fas fa-code"></i> Powered by <strong>ODISHA VIRTUAL LIBRARY</strong> <i class="fas fa-code"></i></span>
+                <span class="powered-line"></span>
+            </div>
+        </div>
+        
+        <!-- ==================[ TEST QUESTIONS VIEW ]================== -->
+        <div id="test-content" style="display: none;">
+            <div class="section-tabs" id="section-tabs"></div>
+            <div class="question-counter" id="question-counter">Question 1 of 100</div>
+            <div id="questions-container"></div>
+        </div>
+        
+        <!-- ==================[ SOLUTIONS VIEW ]================== -->
+        <div id="solutions-content" style="display: none;">
+            <div class="section-tabs" id="solutions-section-tabs"></div>
+            <div class="question-counter" id="solutions-question-counter">Question 1 of 100</div>
+            <div id="solutions-container"></div>
+        </div>
+    </main>
+    
+    <!-- ==================[ BOTTOM NAV - TEST MODE ]================== -->
+    <nav class="bottom-nav" id="bottom-nav-test" style="display: none;">
+        <button class="nav-btn nav-btn-outline" onclick="prevQuestion()"><i class="fas fa-chevron-left"></i><span>Prev</span></button>
+        <button class="nav-btn nav-btn-warning" id="review-btn" onclick="toggleReview()"><i class="far fa-star"></i><span>Review</span></button>
+        <button class="nav-btn nav-btn-success" id="submit-nav-btn" style="display:none;" onclick="confirmSubmit()"><i class="fas fa-paper-plane"></i><span>Submit</span></button>
+        <button class="nav-btn nav-btn-outline" id="next-btn" onclick="nextQuestion()"><span>Next</span><i class="fas fa-chevron-right"></i></button>
+    </nav>
+    
+    <!-- ==================[ BOTTOM NAV - SOLUTIONS MODE ]================== -->
+    <nav class="bottom-nav" id="bottom-nav-solutions" style="display: none;">
+        <button class="nav-btn nav-btn-outline" onclick="prevSolutionQuestion()"><i class="fas fa-chevron-left"></i><span>Prev</span></button>
+        <button class="nav-btn nav-btn-outline" onclick="showResultsModal()"><i class="fas fa-chart-bar"></i><span>Results</span></button>
+        <button class="nav-btn nav-btn-outline" id="solutions-next-btn" onclick="nextSolutionQuestion()"><span>Next</span><i class="fas fa-chevron-right"></i></button>
+    </nav>
+    
+    <!-- ==================[ QUESTIONS NAVIGATION MODAL ]================== -->
+    <div class="modal-overlay" id="questions-modal">
+        <div class="modal-card">
+            <div class="modal-header"><h3>Questions Navigation</h3><button class="modal-close" onclick="hideQuestionsModal()">&times;</button></div>
+            <div class="modal-body">
+                <div class="palette-legend">
+                    <div class="legend-item"><div class="legend-box" style="background:#6c5ce7;"></div> Answered</div>
+                    <div class="legend-item"><div class="legend-box" style="background:linear-gradient(135deg,#6c5ce7 60%,#f39c12 60%);"></div> Answered & Marked</div>
+                    <div class="legend-item"><div class="legend-box" style="background:#f39c12;"></div> Marked for Review</div>
+                    <div class="legend-item"><div class="legend-box" style="background:var(--card); border:2px solid var(--border);"></div> Not Visited</div>
+                </div>
+                <div class="questions-grid" id="questions-grid"></div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- ==================[ SOLUTIONS NAVIGATION MODAL ]================== -->
+    <div class="modal-overlay" id="solutions-questions-modal">
+        <div class="modal-card">
+            <div class="modal-header"><h3>Solutions Navigation</h3><button class="modal-close" onclick="hideSolutionsQuestionsModal()">&times;</button></div>
+            <div class="modal-body">
+                <div class="palette-legend">
+                    <div class="legend-item"><div class="legend-box" style="background:#00b894;"></div> Correct</div>
+                    <div class="legend-item"><div class="legend-box" style="background:#d63031;"></div> Incorrect</div>
+                    <div class="legend-item"><div class="legend-box" style="background:var(--card); border:2px solid var(--border);"></div> Unattempted</div>
+                </div>
+                <div class="questions-grid" id="solutions-questions-grid"></div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- ==================[ RESULTS MODAL ]================== -->
+    <div class="modal-overlay" id="results-modal">
+        <div class="modal-card results-card">
+            <div class="modal-header"><h3>Test Results</h3><button class="modal-close" onclick="hideResultsModal()">&times;</button><p style="margin:4px 0 0;font-size:0.9rem;opacity:0.9;">PAPER -2 MATHEMATICS & REASONING</p></div>
+            <div class="results-body">
+                <div class="stats-container">
+                    <div class="main-stats">
+                        <div class="main-stat-card">
+                            <div class="score-circle"><div class="score-circle-bg"></div><div class="score-circle-inner"><div class="score-percent" id="score-percent">0%</div><div class="score-label">Score</div></div></div>
+                            <div class="main-stat-value" id="score-value">0</div>
+                            <div class="main-stat-label">Out of 100 Marks</div>
+                        </div>
+                        <div class="main-stat-card">
+                            <div class="main-stat-value" id="correct-value">0</div>
+                            <div class="main-stat-label">Correct Questions</div>
+                            <div class="main-stat-value" id="positive-marks-value" style="font-size:1.2rem;color:var(--success);">+0.00</div>
+                            <div class="main-stat-label">Total Positive Marks</div>
+                        </div>
+                        <div class="main-stat-card">
+                            <div class="main-stat-value" id="incorrect-value">0</div>
+                            <div class="main-stat-label">Incorrect Questions</div>
+                            <div class="main-stat-value" id="negative-marks-value" style="font-size:1.2rem;color:var(--danger);">-0.00</div>
+                            <div class="main-stat-label">Total Negative Marks</div>
+                        </div>
+                    </div>
+                    <div class="secondary-stats">
+                        <div class="stat-card" style="background:linear-gradient(135deg,#6c5ce7,#5649c0)"><div class="stat-value" id="attempted-value">0</div><div class="stat-label">Attempted</div></div>
+                        <div class="stat-card" style="background:linear-gradient(135deg,#00b894,#1b9aaa)"><div class="stat-value" id="accuracy-value">0%</div><div class="stat-label">Accuracy</div></div>
+                        <div class="stat-card" style="background:linear-gradient(135deg,#d63031,#fd79a8)"><div class="stat-value" id="unattempted-value">100</div><div class="stat-label">Unattempted</div></div>
+                        <div class="stat-card" style="background:linear-gradient(135deg,#f39c12,#e67e22)"><div class="stat-value" id="reviewed-value">0</div><div class="stat-label">Reviewed</div></div>
+                    </div>
+                </div>
+            </div>
+            <div class="results-footer">
+                <button class="nav-btn nav-btn-outline" onclick="window.location.reload()"><i class="fas fa-redo"></i><span>Retake</span></button>
+                <button class="nav-btn nav-btn-primary" onclick="hideResultsModal()"><i class="fas fa-search"></i><span>View Solutions</span></button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- ==================[ SUBMIT CONFIRMATION MODAL ]================== -->
+    <div class="modal-overlay" id="submit-confirm-modal">
+        <div class="modal-card" style="max-width:400px;text-align:center;padding:24px;">
+            <h3 style="color:var(--primary);margin-bottom:12px;">Submit Test?</h3>
+            <p style="color:var(--text-secondary);margin-bottom:20px;">Are you sure you want to submit?</p>
+            <div style="display:flex;gap:12px;justify-content:center;">
+                <button class="nav-btn nav-btn-outline" onclick="document.getElementById('submit-confirm-modal').classList.remove('show')">Cancel</button>
+                <button class="nav-btn nav-btn-success" onclick="document.getElementById('submit-confirm-modal').classList.remove('show');submitTest();">Submit</button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- ==================[ JAVASCRIPT ]================== -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // ==================[ GLOBAL VARIABLES ]==================
+        const questions = [{"id": "6b0840954294459e12a19254", "question": "<p lang=\"en-US\" class=\"western\" style=\"margin-bottom: 0px\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Select\n the figure in which the given figure is embedded: </span></span>\n </p>\n <p lang=\"en-US\" class=\"western\"><img src=\"https://cms-cdn.classplus.co/parserImages/production/796580_1795702929990.png\" name=\"Picture 19\" align=\"bottom\" width=\"65\" height=\"121\" border=\"0\">\n</img></p>\n ", "solution_text": "<p>Correct option: . Why the others are wrong: ‘’; ‘’; ‘’ — none of these matches what the question asks, so each is eliminated. Answer: </p>", "positive_marks": "1", "negative_marks": "0.25", "solution_video": "", "section_idx": 1, "option_1": "<p lang=\"en-US\" class=\"western\" align=\"justify\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><b></b></span></span><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">\n </span></span>\n <img src=\"https://cms-cdn.classplus.co/parserImages/production/389818_1795702930068.png\" name=\"Picture 18\" align=\"bottom\" width=\"96\" height=\"95\" border=\"0\">\n</img></p>\n ", "option_2": "<p lang=\"en-US\" class=\"western\" align=\"justify\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><b>\n </b></span></span>\n <img src=\"https://cms-cdn.classplus.co/parserImages/production/917686_1795702930131.png\" name=\"Picture 17\" align=\"bottom\" width=\"95\" height=\"64\" border=\"0\">\n</img></p>\n ", "option_3": "<p lang=\"en-US\" class=\"western\" align=\"justify\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><b></b></span></span><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">\n </span></span>\n <img src=\"https://cms-cdn.classplus.co/parserImages/production/343191_1795702930192.png\" name=\"Picture 16\" align=\"bottom\" width=\"96\" height=\"96\" border=\"0\">\n</img></p>\n ", "option_4": "<p lang=\"en-US\" class=\"western\" align=\"justify\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><b>\n </b></span></span>\n <img src=\"https://cms-cdn.classplus.co/parserImages/production/838480_1795702930259.png\" name=\"Picture 15\" align=\"bottom\" width=\"95\" height=\"66\" border=\"0\">\n</img></p>\n ", "answer": "3"}, {"id": "6b084095429445083ca19259", "question": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Find\n the odd figure among the following:</span></span></p>\n ", "solution_text": "<p>Correct option: . The two sections with dots are opposite to each other except for figure C. Why the others are wrong: ‘’; ‘’; ‘’ — none of these matches what the question asks, so each is eliminated. Answer: </p>", "positive_marks": "1", "negative_marks": "0.25", "solution_video": "", "section_idx": 1, "option_1": "<p lang=\"en-US\" class=\"western\" align=\"justify\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><b>\n </b></span></span>\n <img src=\"https://cms-cdn.classplus.co/parserImages/production/272465_1795702930393.png\" name=\"Picture 12\" align=\"bottom\" width=\"96\" height=\"96\" border=\"0\">\n</img></p>\n ", "option_2": "<p lang=\"en-US\" class=\"western\" align=\"justify\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><b>\n </b></span></span>\n <img src=\"https://cms-cdn.classplus.co/parserImages/production/68745_1795702930460.png\" name=\"Picture 11\" align=\"bottom\" width=\"97\" height=\"96\" border=\"0\">\n</img></p>\n ", "option_3": "<p lang=\"en-US\" class=\"western\" align=\"justify\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><b></b></span></span><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">\n </span></span>\n <img src=\"https://cms-cdn.classplus.co/parserImages/production/564327_1795702930525.png\" name=\"Picture 8\" align=\"bottom\" width=\"98\" height=\"96\" border=\"0\">\n</img></p>\n ", "option_4": "<p lang=\"en-US\" class=\"western\" align=\"justify\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><b>\n </b></span></span>\n <img src=\"https://cms-cdn.classplus.co/parserImages/production/730459_1795702930576.png\" name=\"Picture 7\" align=\"bottom\" width=\"96\" height=\"96\" border=\"0\">\n</img></p>\n ", "answer": "3"}, {"id": "6b084095429445398aa1925e", "question": "<p lang=\"en-US\" class=\"western\" style=\"margin-bottom: 0px\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Select\n the option which is related to the third term in the same way as\n the second term is related to the first term and the sixth term is\n related to the fifth term.</span></span></p>\n <p lang=\"en-US\" class=\"western\"><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">DEF\n : UVW : : JKL : ? : : QRS : HIJ</span></span></p>\n ", "solution_text": "<p>Correct option: OPQ. Here, the alphabets are replaced by the alphabets which are at the same position in the alphabetical and reverse alphabetical order and the word is reversed. Why the others are wrong: ‘LMN’; ‘EGI’; ‘WCY’ — none of these matches what the question asks, so each is eliminated. Answer: OPQ</p>", "positive_marks": "1", "negative_marks": "0.25", "solution_video": "", "section_idx": 1, "option_1": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">LMN</span></span></p>\n ", "option_2": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">EGI</span></span></p>\n ", "option_3": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">WCY</span></span></p>\n ", "option_4": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">OPQ</span></span></p>\n ", "answer": "4"}, {"id": "6b084095429445428ea19263", "question": "<p lang=\"en-US\" class=\"western\" style=\"margin-bottom: 0px\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Select\n the number pair in which the two numbers are related in the same\n way as are the two numbers of the given number pair. </span></span>\n </p>\n <p lang=\"en-US\" class=\"western\" style=\"margin-bottom: 0px\"><br>\n\n </p>\n <p lang=\"en-US\" class=\"western\"><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">154:73</span></span></p>\n ", "solution_text": "<p>Correct option: 91:208. The digit sum in both the given numbers is 10. Similarly in 91:208 9+1=10 2+0+8=10. Why the others are wrong: ‘123: 75’; ‘34:99’; ‘108:44’ — none of these matches what the question asks, so each is eliminated. Answer: 91:208</p>", "positive_marks": "1", "negative_marks": "0.25", "solution_video": "", "section_idx": 1, "option_1": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">91:208</span></span></p>\n ", "option_2": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">123:\n 75</span></span></p>\n ", "option_3": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">34:99</span></span></p>\n ", "option_4": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">108:44</span></span></p>\n ", "answer": "1"}, {"id": "6b0840954294451cc9a19268", "question": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Sana\n is introducing a person and she says, \" The person is the\n only daughter of the only son of her spouse\". How is Sana(who\n is a female) related to the person?</span></span></p>\n ", "solution_text": "<p>Correct option: Grandmother. Sana&#x27;s and her spouse have only one son who has only daughter. Hence, the person is Sana&#x27;s granddaughter and Sana is her grandmother. Why the others are wrong: ‘Mother’; ‘aughter’; ‘Granddaughter’ — none of these matches what the question asks, so each is eliminated. Answer: Grandmother</p>", "positive_marks": "1", "negative_marks": "0.25", "solution_video": "", "section_idx": 1, "option_1": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Mother</span></span></p>\n ", "option_2": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Grandmother</span></span></p>\n ", "option_3": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Daughter</span></span></p>\n ", "option_4": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Granddaughter</span></span></p>\n ", "answer": "2"}, {"id": "6b084095429445c063a1926d", "question": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Jerry\n and Tom started running from the same point A, but in different\n directions, i.e. north and south respectively. After running for\n 30 m they stopped and both took a left turn and Jerry then ran for\n 25 m, took a right turn to run 15 m and stopped, while Tom ran for\n 50 m and stopped. What is the minimum distance between them now?</span></span></p>\n ", "solution_text": "<p>Correct option: 75 √2 m. Jerry&#x27;s path is shown by red colour and Tom&#x27;s by black. Finally, the distance between Jerry and Tom = √ (75 2 + 75 2 ) = 75 √2 m. Why the others are wrong: ‘50 √2 m’; ‘25 √2 m’; ‘65 m’ — none of these matches what the question asks, so each is eliminated. Answer: 75 √2 m</p>", "positive_marks": "1", "negative_marks": "0.25", "solution_video": "", "section_idx": 1, "option_1": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">50\n √2 m</span></span></p>\n ", "option_2": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">25\n √2 m</span></span></p>\n ", "option_3": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">75\n √2 m</span></span></p>\n ", "option_4": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">65\n m</span></span></p>\n ", "answer": "3"}, {"id": "6b084095429445388ea19272", "question": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">In\n a certain language, \"FESTIVAL\" is coded as \"HGUVKXCN\".\n In the same language, \"MERCHANT\" is coded as</span></span></p>\n ", "solution_text": "<p>Correct option: OGTEJCPV. F+2= H M+2=O E+2=G E+2=G S+2=U R+2=T T+2=V C+2=E I+2=K H+2=J V+2=X A+2=C A+2=C N+2=P L+2=N T+2=V. Why the others are wrong: ‘OGSEJPCV’; ‘OGTEJPCV’; ‘OGTFJCPV’ — none of these matches what the question asks, so each is eliminated. Answer: OGTEJCPV</p>", "positive_marks": "1", "negative_marks": "0.25", "solution_video": "", "section_idx": 1, "option_1": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">OGSEJPCV</span></span></p>\n ", "option_2": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">OGTEJPCV</span></span></p>\n ", "option_3": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">OGTFJCPV</span></span></p>\n ", "option_4": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">OGTEJCPV</span></span></p>\n ", "answer": "4"}, {"id": "6b08409542944551b1a19277", "question": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">If\n each letter of the English alphabetical order is assigned an even\n numerical value in increasing order, such as the numbers assigned\n are consecutive multiples of 2: A = 2, B = 4 and so on, then what\n will be the code of 'PROTEIN'?</span></span></p>\n ", "solution_text": "<p>Correct option: 32363040101828. P = 32 R = 36 O = 30 T = 40 E = 10 I = 18 N = 28 Hence, PROTEIN = 32363040101828. Why the others are wrong: ‘32363421012828’; ‘32362830101826’; ‘32383240121628’ — none of these matches what the question asks, so each is eliminated. Answer: 32363040101828</p>", "positive_marks": "1", "negative_marks": "0.25", "solution_video": "", "section_idx": 1, "option_1": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">32363421012828</span></span></p>\n ", "option_2": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">32363040101828</span></span></p>\n ", "option_3": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">32362830101826</span></span></p>\n ", "option_4": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">32383240121628</span></span></p>\n ", "answer": "2"}, {"id": "6b0840954294453980a1927c", "question": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">If\n the two signs ' - and ÷' are interchanged, which of the\n following equations will be correct?</span></span></p>\n ", "solution_text": "<p>Correct option: 36 ÷ 49 + 3 × 64 - 4 = 35. After interchanging we get: 36 - 49 + 3 x 64 ÷ 4 = 35 LHS= 36 -49 + 48 = 35 = RHS. Why the others are wrong: ‘28 + 40- 36 ÷6 × 12 = 96’; ‘46 ÷ 12 - 32 + 50 × 2 = 120’; ‘33- 17 + 28÷ 4 × 6 = 72’ — none of these matches what the question asks, so each is eliminated. Answer: 36 ÷ 49 + 3 × 64 - 4 = 35</p>", "positive_marks": "1", "negative_marks": "0.25", "solution_video": "", "section_idx": 1, "option_1": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">36\n ÷ 49 + 3 × 64 - 4 = 35</span></span></p>\n ", "option_2": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">28\n + 40- 36 ÷6 × 12 = 96</span></span></p>\n ", "option_3": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">46\n ÷ 12 - 32 + 50 × 2 = 120</span></span></p>\n ", "option_4": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">33-\n 17 + 28÷ 4 × 6 = 72</span></span></p>\n ", "answer": "1"}, {"id": "6b084095429445128ca19281", "question": "<p lang=\"en-US\" class=\"western\" style=\"margin-bottom: 0px\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Select\n the word pair in which the two words are related in the same way\n as the two words in the following word pair: </span></span>\n </p>\n <p lang=\"en-US\" class=\"western\"><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Bulgaria:\n Lev :: Iceland: ____ ?</span></span></p>\n ", "solution_text": "<p>Correct option: Krona. The currency of Bulgaria is Lev, similarly the currency of Iceland is Krona. Why the others are wrong: ‘inar’; ‘Rial’; ‘Euro’ — none of these matches what the question asks, so each is eliminated. Answer: Krona</p>", "positive_marks": "1", "negative_marks": "0.25", "solution_video": "", "section_idx": 1, "option_1": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Dinar</span></span></p>\n ", "option_2": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Rial</span></span></p>\n ", "option_3": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Krona</span></span></p>\n ", "option_4": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Euro</span></span></p>\n ", "answer": "3"}, {"id": "6b08409542944564e2a19286", "question": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">\"Yorker\"\n is related to \"Cricket\" in the same way as \"Gambit\"\n is related to _____ ?</span></span></p>\n ", "solution_text": "<p>Correct option: hess. Yorker is a terminology in cricket similarly Gambit is a terminology in Chess. Why the others are wrong: ‘Snooker’; ‘Gymnastics’; ‘Wrestling’ — none of these matches what the question asks, so each is eliminated. Answer: hess</p>", "positive_marks": "1", "negative_marks": "0.25", "solution_video": "", "section_idx": 1, "option_1": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Snooker</span></span></p>\n ", "option_2": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Chess</span></span></p>\n ", "option_3": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Gymnastics</span></span></p>\n ", "option_4": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Wrestling</span></span></p>\n ", "answer": "2"}, {"id": "6b084095429445645da1928b", "question": "<p lang=\"en-US\" class=\"western\" style=\"margin-bottom: 0px\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">In\n the questions below, a statement/passage is given. From the\n options below, choose the one that reflects the correct choice of\n assumption(s) that follows/follow. </span></span>\n </p>\n <p lang=\"en-US\" class=\"western\" style=\"margin-bottom: 0px\"><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">A\n study was conducted with two groups of same size. One group was\n allowed 8 hours of sleep and other group was deprived of sleep.\n The group that was deprived of sleep fared poorly, on average, in\n an IQ exam the next day than the other group. So, people have\n higher brain functionality when they get adequate sleep.</span></span></p>\n <p lang=\"en-US\" class=\"western\" style=\"margin-bottom: 0px\"> <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">I.\n A higher score in an IQ test means higher brain function. </span></span>\n </p>\n <p lang=\"en-US\" class=\"western\"><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">II.\n Results of the study on the groups applies to people in general.</span></span></p>\n ", "solution_text": "<p>Correct option: oth I and II. (I) is clearly an assumption that is being made in the passage. It deduces that the group who performed better in IQ test have higher brain functionality. The information regarding the group and how it was chosen for the study is not provided. The study is done on the group but the last line states: &quot;So, people have...&quot; which is a general statement. So, (II) is also an assumption. Hence, (c) is the correct answer. Why the others are wrong: ‘Only I’; ‘Only II’; ‘Neither I nor II’ — none of these matches what the question asks, so each is eliminated. Answer: oth I and II</p>", "positive_marks": "1", "negative_marks": "0.25", "solution_video": "", "section_idx": 1, "option_1": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Only\n I</span></span></p>\n ", "option_2": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Only\n II</span></span></p>\n ", "option_3": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Both\n I and II</span></span></p>\n ", "option_4": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Neither\n I nor II</span></span></p>\n ", "answer": "3"}, {"id": "6b0840954294457d56a19290", "question": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Three\n of the following four words are alike in a certain way and one is\n different. Pick the odd word out.</span></span></p>\n ", "solution_text": "<p>Correct option: Honey. Except honey all three are man made. Why the others are wrong: ‘Saccharine’; ‘Sugar’; ‘Sweet’ — none of these matches what the question asks, so each is eliminated. Answer: Honey</p>", "positive_marks": "1", "negative_marks": "0.25", "solution_video": "", "section_idx": 1, "option_1": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Saccharine</span></span></p>\n ", "option_2": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Honey</span></span></p>\n ", "option_3": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Sugar</span></span></p>\n ", "option_4": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Sweet</span></span></p>\n ", "answer": "2"}, {"id": "6b08409542944517dca19295", "question": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Four\n number triads have been given out of which three are alike in some\n manner and one is different. Select the triad that is different\n from the rest.</span></span></p>\n ", "solution_text": "<p>Correct option: (82, 88, 100). In each triad, 1 is added to three consecutive primes. So, 97, 101, 103 are consecutive primes. 331, 337, 347 are consecutive primes. 59, 61, 67 are consecutive primes. But 81, 87, 99 are not consecutive primes. Why the others are wrong: ‘(98, 102, 104)’; ‘(332, 338, 348)’; ‘(60, 62, 68)’ — none of these matches what the question asks, so each is eliminated. Answer: (82, 88, 100)</p>", "positive_marks": "1", "negative_marks": "0.25", "solution_video": "", "section_idx": 1, "option_1": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">(98,\n 102, 104)</span></span></p>\n ", "option_2": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">(332,\n 338, 348)</span></span></p>\n ", "option_3": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">(82,\n 88, 100)</span></span></p>\n ", "option_4": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">(60,\n 62, 68)</span></span></p>\n ", "answer": "3"}, {"id": "6b084095429445773fa1929a", "question": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Seven\n friends P, Q, R, S, T, U and V are sitting around a circular table\n and are facing inside. R is sitting third to the left of S. R and\n P are sitting adjacent to each other. P is sitting immediately to\n the left of T. U is sitting immediately to the right of Q. Q is\n sitting third to the right of T. Who is sitting fourth to the left\n of U?</span></span></p>\n ", "solution_text": "<p>Correct option: T. It is given that, P is sitting immediately to the left of T. Q is sitting third to the right of T. U is sitting immediately to the right of Q. We get, R and P are sitting adjacent to each other. R is sitting third to the left of S. The final arrangement is, Here, T is sitting fourth to the left of U. Why the others are wrong: ‘P’; ‘S’; ‘V’ — none of these matches what the question asks, so each is eliminated. Answer: T</p>", "positive_marks": "1", "negative_marks": "0.25", "solution_video": "", "section_idx": 1, "option_1": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">P</span></span></p>\n ", "option_2": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">T</span></span></p>\n ", "option_3": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">S</span></span></p>\n ", "option_4": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">V</span></span></p>\n ", "answer": "2"}, {"id": "6b0840954294453582a1929f", "question": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Among\n five cars, P's speed is less than N's speed as well as C's speed.\n R's speed is less than C's speed but more than P's. F's speed is\n more than C's. N's speed is neither highest nor second highest.\n Which car's speed is second lowest?</span></span></p>\n ", "solution_text": "<p>Correct option: Either or (B). P&#x27;s speed is less than N&#x27;s speed as well as C&#x27;s speed. We get, P Or P R&#x27;s speed is less than C&#x27;s speed but more than P&#x27;s. We get, P Or P Or P F&#x27;s speed is more than C&#x27;s. and, N&#x27;s speed is neither highest nor second highest. Hence, we get only following case - P Or P Second lowest speed is of either R or N. Why the others are wrong: ‘R’; ‘N’; ‘’ — none of these matches what the question asks, so each is eliminated. Answer: Either or (B)</p>", "positive_marks": "1", "negative_marks": "0.25", "solution_video": "", "section_idx": 1, "option_1": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">R</span></span></p>\n ", "option_2": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">N</span></span></p>\n ", "option_3": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Either\n  or (B)</span></span></p>\n ", "option_4": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">C</span></span></p>\n ", "answer": "3"}, {"id": "6b084095429445688ca192a4", "question": "<p lang=\"en-US\" class=\"western\" style=\"margin-bottom: 0px\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Find\n the missing term in the series: </span></span>\n </p>\n <p lang=\"en-US\" class=\"western\"><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">WNB,\n XOZ, ZPX, ?, GRT, LSR</span></span></p>\n ", "solution_text": "<p>Correct option: QV. W + 1 = X, X + 2 = Z, Z + 3 = C, C + 4 = G, G + 5 = L N + 1 = O, O + 1 = P, P + 1 = Q, Q + 1 = R, R + 1 = S B - 2 = Z, Z - 2 = X, X - 2 = V, V - 2 = T, T - 2 = R Missing term is CQV. Why the others are wrong: ‘OY’; ‘PW’; ‘QV’ — none of these matches what the question asks, so each is eliminated. Answer: QV</p>", "positive_marks": "1", "negative_marks": "0.25", "solution_video": "", "section_idx": 1, "option_1": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">CQV</span></span></p>\n ", "option_2": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">DOY</span></span></p>\n ", "option_3": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">CPW</span></span></p>\n ", "option_4": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">DQV</span></span></p>\n ", "answer": "1"}, {"id": "6b0840954294458bd0a192a9", "question": "<p lang=\"en-US\" class=\"western\" style=\"margin-bottom: 0px\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Complete\n the following series. </span></span>\n </p>\n <p lang=\"en-US\" class=\"western\"><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">109,\n 113, 127, 131, __, ___</span></span></p>\n ", "solution_text": "<p>Correct option: 137, 139. The series is a series of consecutive primes. So, the missing numbers are 137, 139. Why the others are wrong: ‘133, 137’; ‘135, 138’; ‘136, 132’ — none of these matches what the question asks, so each is eliminated. Answer: 137, 139</p>", "positive_marks": "1", "negative_marks": "0.25", "solution_video": "", "section_idx": 1, "option_1": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">133,\n 137</span></span></p>\n ", "option_2": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">137,\n 139</span></span></p>\n ", "option_3": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">135,\n 138</span></span></p>\n ", "option_4": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">136,\n 132</span></span></p>\n ", "answer": "2"}, {"id": "6b084095429445db53a192ae", "question": "<p lang=\"en-US\" class=\"western\" style=\"margin-bottom: 0px\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">In\n the question below, two statements are given followed by\n conclusions: I, II and III. You have to take the given statements\n to be true even if they seem to be at variance from commonly known\n facts. Read the conclusions and decide which of the given\n conclusions logically follows from the given statements\n disregarding commonly known facts. </span></span>\n </p>\n <p lang=\"en-US\" class=\"western\" style=\"margin-bottom: 0px\"><br>\n\n </p>\n <p lang=\"en-US\" class=\"western\" style=\"margin-bottom: 0px\"><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Statements:\n Some truths are lies. </span></span>\n </p>\n <p lang=\"en-US\" class=\"western\" style=\"margin-bottom: 0px\">       \n            <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Some\n lies are facts. </span></span>\n </p>\n <p lang=\"en-US\" class=\"western\" style=\"margin-bottom: 0px\"><br>\n\n </p>\n <p lang=\"en-US\" class=\"western\" style=\"margin-bottom: 0px\"><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Conclusions:\n </span></span>\n </p>\n <p lang=\"en-US\" class=\"western\" style=\"margin-bottom: 0px\"><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">I.\n Some lies are not facts. </span></span>\n </p>\n <p lang=\"en-US\" class=\"western\" style=\"margin-bottom: 0px\"><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">II.\n No truths are facts. </span></span>\n </p>\n <p lang=\"en-US\" class=\"western\"><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">III.\n Some facts are truths.</span></span></p>\n ", "solution_text": "<p>Correct option: Either II or III follows. Some truths are lies. Some lies are facts. Some lies are not facts is a possibility but not a definite truth. So, I does not follow. No truths are facts can be true. Some facts are truths can be true. So, either II or III follows. Why the others are wrong: ‘Only I follows’; ‘Only I and III follows’; ‘Either I or III follows’ — none of these matches what the question asks, so each is eliminated. Answer: Either II or III follows</p>", "positive_marks": "1", "negative_marks": "0.25", "solution_video": "", "section_idx": 1, "option_1": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Either\n II or III follows</span></span></p>\n ", "option_2": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Only\n I follows</span></span></p>\n ", "option_3": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Only\n I and III follows</span></span></p>\n ", "option_4": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Either\n I or III follows</span></span></p>\n ", "answer": "1"}, {"id": "6b084095429445a811a192b3", "question": "<p lang=\"en-US\" class=\"western\" style=\"margin-bottom: 0px\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">In\n the question below, three statements are given followed by\n conclusions: I and II. You have to take the given statements to be\n true even if they seem to be at variance from commonly known\n facts. Read the conclusions and decide which of the given\n conclusions logically follows from the given statements\n disregarding commonly known facts. </span></span>\n </p>\n <p lang=\"en-US\" class=\"western\" style=\"margin-bottom: 0px\"><br>\n\n </p>\n <p lang=\"en-US\" class=\"western\" style=\"margin-bottom: 0px\"><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Statements:\n </span></span>\n </p>\n <p lang=\"en-US\" class=\"western\" style=\"margin-bottom: 0px\"><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Some\n downs are ups. </span></span>\n </p>\n <p lang=\"en-US\" class=\"western\" style=\"margin-bottom: 0px\"><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">All\n ups are bends. </span></span>\n </p>\n <p lang=\"en-US\" class=\"western\" style=\"margin-bottom: 0px\"><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Some\n bends are not ups. </span></span>\n </p>\n <p lang=\"en-US\" class=\"western\" style=\"margin-bottom: 0px\"><br>\n\n </p>\n <p lang=\"en-US\" class=\"western\" style=\"margin-bottom: 0px\"><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Conclusions:\n </span></span>\n </p>\n <p lang=\"en-US\" class=\"western\" style=\"margin-bottom: 0px\"><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">I.\n Some bends are downs. </span></span>\n </p>\n <p lang=\"en-US\" class=\"western\"><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">II.\n All downs are bends.</span></span></p>\n ", "solution_text": "<p>Correct option: Only I follows. Some downs are ups. All ups are bends. Some bends are not ups. Some bends are downs is true. So, I follows. All downs are bends is a possibility but not a definite truth. So, II does not follow. Why the others are wrong: ‘Only II follows’; ‘oth I and II follow’; ‘Neither I nor II follows’ — none of these matches what the question asks, so each is eliminated. Answer: Only I follows</p>", "positive_marks": "1", "negative_marks": "0.25", "solution_video": "", "section_idx": 1, "option_1": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Only\n I follows</span></span></p>\n ", "option_2": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Only\n II follows</span></span></p>\n ", "option_3": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Both\n I and II follow</span></span></p>\n ", "option_4": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Neither\n I nor II follows</span></span></p>\n ", "answer": "1"}, {"id": "6b084095429445f9e2a192b8", "question": "<p lang=\"en-US\" class=\"western\" style=\"margin-bottom: 0px\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">In\n the given venn diagram, the square represent shopkeeper, the\n circle represent rich, the triangle represent women. </span></span>\n </p>\n <p lang=\"en-US\" class=\"western\" style=\"margin-bottom: 0px\"><img src=\"https://cms-cdn.classplus.co/parserImages/production/344898_1795702930902.png\" name=\"Picture 20\" align=\"bottom\" width=\"243\" height=\"143\" border=\"0\">\n</img></p>\n <p lang=\"en-US\" class=\"western\" style=\"margin-bottom: 0px\"><br>\n\n </p>\n <p lang=\"en-US\" class=\"western\"><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">How\n many women are rich shopkeeper?</span></span></p>\n ", "solution_text": "<p>Correct option: 45. It is the intersection of all three figures which is 45. Why the others are wrong: ‘32’; ‘16’; ‘60’ — none of these matches what the question asks, so each is eliminated. Answer: 45</p>", "positive_marks": "1", "negative_marks": "0.25", "solution_video": "", "section_idx": 1, "option_1": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">32</span></span></p>\n ", "option_2": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">16</span></span></p>\n ", "option_3": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">60</span></span></p>\n ", "option_4": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">45</span></span></p>\n ", "answer": "4"}, {"id": "6b084095429445c2d9a192bd", "question": "<p lang=\"en-US\" class=\"western\" style=\"margin-bottom: 0px\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Which\n of the following figures among I,II,III and IV depict the correct\n cube obtained on folding the given unfolded hollow cube? </span></span>\n </p>\n <p lang=\"en-US\" class=\"western\" style=\"margin-bottom: 0px\"><br>\n\n </p>\n <p lang=\"en-US\" class=\"western\"><img src=\"https://cms-cdn.classplus.co/parserImages/production/586940_1795702930962.png\" name=\"Picture 25\" align=\"bottom\" width=\"113\" height=\"150\" border=\"0\">\n</img></p>\n ", "solution_text": "<p>Correct option: . 1 is opposite to 4 2 is opposite to 3 5 is opposite to 6. Why the others are wrong: ‘’; ‘’; ‘’ — none of these matches what the question asks, so each is eliminated. Answer: </p>", "positive_marks": "1", "negative_marks": "0.25", "solution_video": "", "section_idx": 1, "option_1": "<p lang=\"en-US\" class=\"western\" align=\"justify\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><span style=\"letter-spacing: 0.3px\"><b>\n </b></span></span></span>\n <img src=\"https://cms-cdn.classplus.co/parserImages/production/777824_1795702931016.png\" name=\"Picture 24\" align=\"bottom\" width=\"77\" height=\"74\" border=\"0\">\n</img></p>\n ", "option_2": "<p lang=\"en-US\" class=\"western\" align=\"justify\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><span style=\"letter-spacing: 0.3px\"><b>\n </b></span></span></span>\n <img src=\"https://cms-cdn.classplus.co/parserImages/production/570717_1795702931072.png\" name=\"Picture 23\" align=\"bottom\" width=\"76\" height=\"75\" border=\"0\">\n</img></p>\n ", "option_3": "<p lang=\"en-US\" class=\"western\" align=\"justify\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><span style=\"letter-spacing: 0.3px\"><b>\n </b></span></span></span>\n <img src=\"https://cms-cdn.classplus.co/parserImages/production/707867_1795702931129.png\" name=\"Picture 22\" align=\"bottom\" width=\"76\" height=\"74\" border=\"0\">\n</img></p>\n ", "option_4": "<p lang=\"en-US\" class=\"western\" align=\"justify\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><span style=\"letter-spacing: 0.3px\"><b>\n </b></span></span></span>\n <img src=\"https://cms-cdn.classplus.co/parserImages/production/327196_1795702931178.png\" name=\"Picture 21\" align=\"bottom\" width=\"77\" height=\"75\" border=\"0\">\n</img></p>\n ", "answer": "3"}, {"id": "6b08409542944543f4a192c2", "question": "<p lang=\"en-US\" class=\"western\" align=\"justify\" style=\"margin-left: 0.480px; text-indent: -0.480px; margin-bottom: 0px\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><span style=\"letter-spacing: 0.3px\">Arrange\n the following words in a logical and meaningful order:</span></span></span></p>\n <p lang=\"en-US\" class=\"western\" align=\"justify\" style=\"margin-left: 0.480px; margin-bottom: 0px\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><span style=\"letter-spacing: 0.3px\"><b>1.</b></span></span></span><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><span style=\"letter-spacing: 0.3px\">\n Liver&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><span style=\"letter-spacing: 0.3px\"><b>2.</b></span></span></span><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><span style=\"letter-spacing: 0.3px\">\n Brain</span></span></span></p>\n <p lang=\"en-US\" class=\"western\" align=\"justify\" style=\"margin-left: 0.480px; margin-bottom: 0px\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><span style=\"letter-spacing: 0.3px\"><b>3.</b></span></span></span><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><span style=\"letter-spacing: 0.3px\">\n Retina&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><span style=\"letter-spacing: 0.3px\"><b>4.</b></span></span></span><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><span style=\"letter-spacing: 0.3px\">\n Ankle</span></span></span></p>\n <p lang=\"en-US\" class=\"western\" align=\"justify\" style=\"margin-left: 0.480px\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><span style=\"letter-spacing: 0.3px\"><b>5.</b></span></span></span><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><span style=\"letter-spacing: 0.3px\">\n Lungs&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><span style=\"letter-spacing: 0.3px\"><b>6.</b></span></span></span><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><span style=\"letter-spacing: 0.3px\">\n Thighs</span></span></span></p>\n ", "solution_text": "<p>Correct option: 2,3,5,1,6,4. These body parts are arranged in the order in which they are located in human body from top to bottom. Brain-retina-lungs-liver-thighs-ankle. Why the others are wrong: ‘2,3,1,5,4,6’; ‘2,3,1,5,6,4’; ‘2,3,5,1,4,6’ — none of these matches what the question asks, so each is eliminated. Answer: 2,3,5,1,6,4</p>", "positive_marks": "1", "negative_marks": "0.25", "solution_video": "", "section_idx": 1, "option_1": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">2,3,1,5,4,6</span></span></p>\n ", "option_2": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">2,3,1,5,6,4</span></span></p>\n ", "option_3": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">2,3,5,1,4,6</span></span></p>\n ", "option_4": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">2,3,5,1,6,4</span></span></p>\n ", "answer": "4"}, {"id": "6b084095429445e504a192c7", "question": "<p lang=\"en-US\" class=\"western\" style=\"margin-bottom: 0px\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Select\n the option in which will complete the following figure. </span></span>\n </p>\n <p lang=\"en-US\" class=\"western\"><img src=\"https://cms-cdn.classplus.co/parserImages/production/853194_1795702931285.png\" name=\"Picture 30\" align=\"bottom\" width=\"119\" height=\"119\" border=\"0\">\n</img></p>\n ", "solution_text": "<p>Correct option: . Why the others are wrong: ‘’; ‘’; ‘’ — none of these matches what the question asks, so each is eliminated. Answer: </p>", "positive_marks": "1", "negative_marks": "0.25", "solution_video": "", "section_idx": 1, "option_1": "<p lang=\"en-US\" class=\"western\" align=\"justify\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><b>\n </b></span></span>\n <img src=\"https://cms-cdn.classplus.co/parserImages/production/413285_1795702931333.png\" name=\"Picture 29\" align=\"bottom\" width=\"67\" height=\"67\" border=\"0\">\n</img></p>\n ", "option_2": "<p lang=\"en-US\" class=\"western\" align=\"justify\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><b>\n </b></span></span>\n <img src=\"https://cms-cdn.classplus.co/parserImages/production/435600_1795702931390.png\" name=\"Picture 28\" align=\"bottom\" width=\"67\" height=\"67\" border=\"0\">\n</img></p>\n ", "option_3": "<p lang=\"en-US\" class=\"western\" align=\"justify\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><b>\n </b></span></span>\n <img src=\"https://cms-cdn.classplus.co/parserImages/production/779444_1795702931446.png\" name=\"Picture 27\" align=\"bottom\" width=\"67\" height=\"67\" border=\"0\">\n</img></p>\n ", "option_4": "<p lang=\"en-US\" class=\"western\" align=\"justify\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><b>\n </b></span></span>\n <img src=\"https://cms-cdn.classplus.co/parserImages/production/237938_1795702931494.png\" name=\"Picture 26\" align=\"bottom\" width=\"67\" height=\"67\" border=\"0\">\n</img></p>\n ", "answer": "1"}, {"id": "6b084095429445a83ca192cc", "question": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">The\n age of a father is twice than that of the elder son. Ten years\n hence the age of the father will be three times that of the\n younger son. If the difference of ages of the two sons is 15years,\n the age of the father is ____.</span></span></p>\n ", "solution_text": "<p>Correct option: 50 years. Let the age of the elder son is x years, then the age of younger son = (x – 15) years, age of the father = 2x years. So, 2x + 10 = 3 (x – 15 +10) x = 25 So, father’s age = 2x = 50 years. Why the others are wrong: ‘48 years’; ‘52 years’; ‘46 years’ — none of these matches what the question asks, so each is eliminated. Answer: 50 years</p>", "positive_marks": "1", "negative_marks": "0.25", "solution_video": "", "section_idx": 1, "option_1": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">48\n years</span></span></p>\n ", "option_2": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">50\n years</span></span></p>\n ", "option_3": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">52\n years</span></span></p>\n ", "option_4": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">46\n years</span></span></p>\n ", "answer": "2"}, {"id": "6b08409542944571fea192d1", "question": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">If\n it was a Friday on 11 October 2013, then what day of the week was\n on 3 February 2012?</span></span></p>\n ", "solution_text": "<p>Correct option: Friday. It was a Friday on 11 October 2013. 2012 was a leap year. No. of days in the year from 3 Feb = 366 - 31 (Jan) - 3 (Feb) = 332 days No. of odd days in 332 days = 47 * 7 + 3 = 3 odd days From 1 Jan, 2013 to 11 October, 2013, no. of days group width=&quot;22&quot; width=&quot;24&quot; width=&quot;27&quot; width=&quot;25&quot; width=&quot;29&quot; width=&quot;24&quot; width=&quot;20&quot; width=&quot;28&quot; width=&quot;24&quot; width=&quot;22&quot; Jan Feb Mar Apr May Jun Jul Aug Sep Oct 31 28 31 30 31 30 31 31 30 11 Sum of all the days = 284 days So, no. of odd days = 40 * 7 + 4 days = 4 odd days Hence, total no. of odd days = 3 + 4 = 7 odd days, i.e., Friday - 7 = Friday So, 3 February 2012 was Friday. Why the others are wrong: ‘Monday’; ‘Thursday’; ‘Saturday’ — none of these matches what the question asks, so each is eliminated. Answer: Friday</p>", "positive_marks": "1", "negative_marks": "0.25", "solution_video": "", "section_idx": 1, "option_1": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Monday</span></span></p>\n ", "option_2": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Thursday</span></span></p>\n ", "option_3": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Saturday</span></span></p>\n ", "option_4": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Friday</span></span></p>\n ", "answer": "4"}, {"id": "6b0840954294452123a192d6", "question": "<p lang=\"en-US\" class=\"western\" align=\"justify\" style=\"margin-left: 0.480px; text-indent: -0.480px; margin-bottom: 0px\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><span style=\"letter-spacing: 0.3px\">Arrange\n the given words in the order in which they occur in the\n dictionary:</span></span></span></p>\n <p lang=\"en-US\" class=\"western\" align=\"justify\" style=\"margin-left: 0.480px; margin-bottom: 0px\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><span style=\"letter-spacing: 0.3px\"><b>1.</b></span></span></span><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><span style=\"letter-spacing: 0.3px\">\n SUBORDINATE&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><span style=\"letter-spacing: 0.3px\"><b>2.</b></span></span></span><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><span style=\"letter-spacing: 0.3px\">\n SUBLIMATION</span></span></span></p>\n <p lang=\"en-US\" class=\"western\" align=\"justify\" style=\"margin-left: 0.480px; margin-bottom: 0px\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><span style=\"letter-spacing: 0.3px\"><b>3.</b></span></span></span><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><span style=\"letter-spacing: 0.3px\">\n SUBJECTIVE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><span style=\"letter-spacing: 0.3px\"><b>4.</b></span></span></span><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><span style=\"letter-spacing: 0.3px\">\n SUBMISSIVE</span></span></span></p>\n <p lang=\"en-US\" class=\"western\" align=\"justify\" style=\"margin-left: 0.480px; margin-bottom: 0px\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><span style=\"letter-spacing: 0.3px\"><b>5.</b></span></span></span><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><span style=\"letter-spacing: 0.3px\">\n SUBSTITUTE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><span style=\"letter-spacing: 0.3px\"><b>6.</b></span></span></span><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><span style=\"letter-spacing: 0.3px\">\n SUBMERGE</span></span></span></p>\n <p lang=\"en-US\" class=\"western\" align=\"justify\" style=\"margin-left: 0.480px\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><span style=\"letter-spacing: 0.3px\"><b>7.</b></span></span></span><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><span style=\"letter-spacing: 0.3px\">\n SUBMARINE</span></span></span></p>\n ", "solution_text": "<p>Correct option: 3,2,7,6,4,1,5. SUBJ ECTIVE SUBL IMATION SUBMA RINE SUBME RGE SUBMI SSIVE SUBO RDINATE SUBS TITUTE. Why the others are wrong: ‘3,1,2,7,4,6,5’; ‘3,1,2,6,7,4,5’; ‘3,2,1,7,6,4,5’ — none of these matches what the question asks, so each is eliminated. Answer: 3,2,7,6,4,1,5</p>", "positive_marks": "1", "negative_marks": "0.25", "solution_video": "", "section_idx": 1, "option_1": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">3,1,2,7,4,6,5</span></span></p>\n ", "option_2": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">3,1,2,6,7,4,5</span></span></p>\n ", "option_3": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">3,2,1,7,6,4,5</span></span></p>\n ", "option_4": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">3,2,7,6,4,1,5</span></span></p>\n ", "answer": "4"}, {"id": "6b084095429445698ea192db", "question": "<p lang=\"en-US\" class=\"western\" style=\"margin-bottom: 0px\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">In\n the following question, from the given alternatives, select the\n word which can be formed from the given word: </span></span>\n </p>\n <p lang=\"en-US\" class=\"western\" style=\"margin-bottom: 0px\"><br>\n\n </p>\n <p lang=\"en-US\" class=\"western\"><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">ORGANIZATION</span></span></p>\n ", "solution_text": "<p>Correct option: RAINING. RAINING can be formed from the given word. Why the others are wrong: ‘VIATION’; ‘RTISAN’; ‘RATINGS’ — none of these matches what the question asks, so each is eliminated. Answer: RAINING</p>", "positive_marks": "1", "negative_marks": "0.25", "solution_video": "", "section_idx": 1, "option_1": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">AVIATION</span></span></p>\n ", "option_2": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">ARTISAN</span></span></p>\n ", "option_3": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">RAINING</span></span></p>\n ", "option_4": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">RATINGS</span></span></p>\n ", "answer": "3"}, {"id": "6b0840954294453a55a192e0", "question": "<p lang=\"en-US\" class=\"western\" style=\"margin-bottom: 0px\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Select\n the combination of letters that when sequentially placed from left\n to right in the blanks of the given letter series will complete\n the series. </span></span>\n </p>\n <p lang=\"en-US\" class=\"western\" style=\"margin-bottom: 0px\"><br>\n\n </p>\n <p lang=\"en-US\" class=\"western\"><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">w\n _ _ n u _ _ h w m _ _ u v u h w _ _ n u v _ h</span></span></p>\n ", "solution_text": "<p>Correct option: m n v u n n m n u. w _ _ n u _ _ h w m _ _ u v u h w _ _ n u v _ h The set of letters &#x27;w m n n u v u h&#x27; recurs three times in the given series. Hence, the complete series is: w m n n u v u h w m n n u v u h w m n n u v u h So, the missing letters are: m n v u n n m n u. Why the others are wrong: ‘n n v u m n m n u’; ‘m n u v n m m n u’; ‘m n v u n n w m h’ — none of these matches what the question asks, so each is eliminated. Answer: m n v u n n m n u</p>", "positive_marks": "1", "negative_marks": "0.25", "solution_video": "", "section_idx": 1, "option_1": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">n\n n v u m n m n u</span></span></p>\n ", "option_2": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">m\n n u v n m m n u</span></span></p>\n ", "option_3": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">m\n n v u n n w m h</span></span></p>\n ", "option_4": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">m\n n v u n n m n u</span></span></p>\n ", "answer": "4"}, {"id": "6b0840954294456d63a192e5", "question": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Three\n of the following letter-clusters are alike in a certain way and\n one is different. Pick the odd one out.</span></span></p>\n ", "solution_text": "<p>Correct option: NTAG. Logic: In alphabetical series, between 1 st and 2 nd letter there are 5 letters, between second and third there are four letters and between third and fourth there are five letters. D _ _ _ _ _ J _ _ _ _ O _ _ _ _ _ U K _ _ _ _ _ Q _ _ _ _ V _ _ _ _ _ B B _ _ _ _ _ H _ _ _ _ M _ _ _ _ _ S This doesn&#x27;t follow in option (b). N _ _ _ _ _ T _ _ _ _ _ _ A _ _ _ _ _ G. Why the others are wrong: ‘JOU’; ‘KQVB’; ‘HMS’ — none of these matches what the question asks, so each is eliminated. Answer: NTAG</p>", "positive_marks": "1", "negative_marks": "0.25", "solution_video": "", "section_idx": 1, "option_1": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">DJOU</span></span></p>\n ", "option_2": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">KQVB</span></span></p>\n ", "option_3": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">NTAG</span></span></p>\n ", "option_4": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">BHMS</span></span></p>\n ", "answer": "3"}, {"id": "6b0840954294453a74a192ea", "question": "<p lang=\"en-US\" class=\"western\" align=\"justify\" style=\"margin-left: 0.3744px; text-indent: -0.3744px; margin-bottom: 0px\">\n <span style=\"color: #000000\"><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><b>Directions\n (31-32):</b></span></span></span><span style=\"color: #000000\"><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><b>\n Select the correct alternatives from the given ones that will\n complete the series.</b></span></span></span></p>\n <p lang=\"en-US\" class=\"western\" align=\"justify\" style=\"margin-left: 0.3744px; text-indent: -0.3744px; margin-bottom: 0px\">\n <br>\n\n </p>\n <p lang=\"en-US\" class=\"western\"> <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><b>3,\n 8, 18, 35, ?, 98</b></span></span></p>\n ", "solution_text": "<p>Correct option: 61. Why the others are wrong: ‘51’; ‘71’; ‘41’ — none of these matches what the question asks, so each is eliminated. Answer: 61</p>", "positive_marks": "1", "negative_marks": "0.25", "solution_video": "", "section_idx": 1, "option_1": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">51</span></span></p>\n ", "option_2": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">61</span></span></p>\n ", "option_3": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">71</span></span></p>\n ", "option_4": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">41</span></span></p>\n ", "answer": "2"}, {"id": "6b0840954294456ddda192ef", "question": "<p lang=\"en-US\" class=\"western\">\n  <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><b>BC,\n CF, EI, GL, ?</b></span></span></p>\n ", "solution_text": "<p>Correct option: KO. The place value of first letters are consecutive prime numbers and that of second alphabets are consecutive multiples of 3. Why the others are wrong: ‘JM’; ‘NM’; ‘IO’ — none of these matches what the question asks, so each is eliminated. Answer: KO</p>", "positive_marks": "1", "negative_marks": "0.25", "solution_video": "", "section_idx": 1, "option_1": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">JM</span></span></p>\n ", "option_2": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">KO</span></span></p>\n ", "option_3": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">NM</span></span></p>\n ", "option_4": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">IO</span></span></p>\n ", "answer": "2"}, {"id": "6b0840954294452513a192f4", "question": "<p lang=\"en-US\" class=\"western\" align=\"justify\" style=\"margin-left: 0.3744px; text-indent: -0.3744px; margin-bottom: 0px\">\n  <span style=\"color: #000000\"><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Arrange\n the following words as per order in the dictionary.</span></span></span></p>\n <p lang=\"en-US\" class=\"western\" align=\"justify\" style=\"margin-left: 0.3744px; text-indent: -0.3744px; margin-bottom: 0px\">\n <br>\n\n </p>\n <p lang=\"en-US\" class=\"western\" align=\"justify\" style=\"margin-left: 0.3744px; text-indent: -0.3744px; margin-bottom: 0px\">\n <span style=\"color: #000000\"><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><b>\t1.</b></span></span></span><span style=\"color: #000000\"><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">\n Desolation&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style=\"color: #000000\"><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><b>2.</b></span></span></span><span style=\"color: #000000\"><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">\n Despodent</span></span></span></p>\n <p lang=\"en-US\" class=\"western\" align=\"justify\" style=\"margin-left: 0.3744px; text-indent: -0.3744px; margin-bottom: 0px\">\n <span style=\"color: #000000\"><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><b>\t3.</b></span></span></span><span style=\"color: #000000\"><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">\n Disconsolate&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style=\"color: #000000\"><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><b>4.</b></span></span></span><span style=\"color: #000000\"><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">\n Discourage</span></span></span></p>\n <p lang=\"en-US\" class=\"western\" align=\"justify\" style=\"margin-left: 0.3744px; text-indent: -0.3744px\">\n <span style=\"color: #000000\"><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><b>\t5.</b></span></span></span><span style=\"color: #000000\"><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">\n Despairing</span></span></span></p>\n ", "solution_text": "<p>Correct option: 1, 5, 2, 3, 4. (1) Desolation  (5) Despairing  (2) Despodent  (3) Disconsolate  (4) Discourage. Why the others are wrong: ‘5, 2, 4, 3, 1’; ‘2, 5, 4, 1, 3’; ‘3, 4, 5, 2, 1’ — none of these matches what the question asks, so each is eliminated. Answer: 1, 5, 2, 3, 4</p>", "positive_marks": "1", "negative_marks": "0.25", "solution_video": "", "section_idx": 1, "option_1": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">5,\n 2, 4, 3, 1</span></span></p>\n ", "option_2": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">1,\n 5, 2, 3, 4</span></span></p>\n ", "option_3": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">2,\n 5, 4, 1, 3</span></span></p>\n ", "option_4": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">3,\n 4, 5, 2, 1</span></span></p>\n ", "answer": "2"}, {"id": "6b08409542944504bfa192f9", "question": "<p lang=\"en-US\" class=\"western\" align=\"justify\" style=\"margin-left: 0.3744px; text-indent: -0.3744px; margin-bottom: 0px\">\n <span style=\"color: #000000\"><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><b>Directions\n (34-37):</b></span></span></span><span style=\"color: #000000\"><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">\n Select the related words/letters/number from given alternatives.</span></span></span></p>\n <p lang=\"en-US\" class=\"western\" style=\"margin-bottom: 0px\"><br>\n\n </p>\n <p lang=\"en-US\" class=\"western\"><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><b>2012\n : 1992 : : 1984 : ?</b></span></span></p>\n ", "solution_text": "<p>Correct option: 2000. All the years given in the question are leap years. Why the others are wrong: ‘1800’; ‘2100’; ‘1900’ — none of these matches what the question asks, so each is eliminated. Answer: 2000</p>", "positive_marks": "1", "negative_marks": "0.25", "solution_video": "", "section_idx": 1, "option_1": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">1800</span></span></p>\n ", "option_2": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">2000</span></span></p>\n ", "option_3": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">2100</span></span></p>\n ", "option_4": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">1900</span></span></p>\n ", "answer": "2"}, {"id": "6b0840954294454578a192fe", "question": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><b>JO\n : LS :: HM : ?</b></span></span></p>\n ", "solution_text": "<p>Correct option: JQ. J + 2  L, O + 4  S H + 2  J, M + 4  Q. Why the others are wrong: ‘JL’; ‘KQ’; ‘KL’ — none of these matches what the question asks, so each is eliminated. Answer: JQ</p>", "positive_marks": "1", "negative_marks": "0.25", "solution_video": "", "section_idx": 1, "option_1": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">JL</span></span></p>\n ", "option_2": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">JQ</span></span></p>\n ", "option_3": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">KQ</span></span></p>\n ", "option_4": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">KL</span></span></p>\n ", "answer": "2"}, {"id": "6b084095429445a208a19303", "question": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><b>Tehri\n Dam : Bhagirathi : : ? : ?</b></span></span></p>\n ", "solution_text": "<p>Correct option: Sardar Sarovar : Narmada. Tehri Dam is on Bhagirathi River and Sardar Sarovar is on Narmada. Why the others are wrong: ‘hakra Nangal : Indus’; ‘Nagarjuna Sagar : Kaveri’; ‘Hirakund Dam : Ganga’ — none of these matches what the question asks, so each is eliminated. Answer: Sardar Sarovar : Narmada</p>", "positive_marks": "1", "negative_marks": "0.25", "solution_video": "", "section_idx": 1, "option_1": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Bhakra\n Nangal : Indus</span></span></p>\n ", "option_2": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Nagarjuna\n Sagar : Kaveri</span></span></p>\n ", "option_3": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Sardar\n Sarovar : Narmada</span></span></p>\n ", "option_4": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Hirakund\n Dam : Ganga</span></span></p>\n ", "answer": "3"}, {"id": "6b0840954294455486a19308", "question": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><b>Skirmish\n : War :: Disease : ?</b></span></span></p>\n ", "solution_text": "<p>Correct option: Epidemic. Second is a more intense form of the first. Why the others are wrong: ‘Medicine’; ‘Patient’; ‘Infection’ — none of these matches what the question asks, so each is eliminated. Answer: Epidemic</p>", "positive_marks": "1", "negative_marks": "0.25", "solution_video": "", "section_idx": 1, "option_1": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Medicine</span></span></p>\n ", "option_2": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Patient</span></span></p>\n ", "option_3": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Epidemic</span></span></p>\n ", "option_4": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Infection</span></span></p>\n ", "answer": "3"}, {"id": "6b0840954294459ed0a1930d", "question": "<p lang=\"en-US\" class=\"western\" align=\"justify\" style=\"margin-left: 0.3744px; text-indent: -0.3744px; margin-bottom: 0px\">\n  <span style=\"color: #000000\"><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><b>Directions\n (38-41):</b></span></span></span><span style=\"color: #000000\"><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">\n Find the odd letters/number/word from given alternatives.</span></span></span></p>\n <p lang=\"en-US\" class=\"western\" style=\"margin-bottom: 0px\"><br>\n\n </p>\n <p lang=\"en-US\" class=\"western\"><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><b>Find\n the odd letters/number/word from given alternatives.</b></span></span></p>\n ", "solution_text": "<p>Correct option: 369. One digit is repeated in all the numbers except 369. Why the others are wrong: ‘699’; ‘366’; ‘399’ — none of these matches what the question asks, so each is eliminated. Answer: 369</p>", "positive_marks": "1", "negative_marks": "0.25", "solution_video": "", "section_idx": 1, "option_1": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">699</span></span></p>\n ", "option_2": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">366</span></span></p>\n ", "option_3": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">399</span></span></p>\n ", "option_4": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">369</span></span></p>\n ", "answer": "4"}, {"id": "6b08409542944560f6a19312", "question": "<p lang=\"en-US\" class=\"western\">\n  <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><b>Find\n the odd letters/number/word from given alternatives.</b></span></span></p>\n ", "solution_text": "<p>Correct option: PERU. Except PERU, first and last letters of all the words are vowels. Why the others are wrong: ‘OKHA’; ‘ERKU’; ‘NDI’ — none of these matches what the question asks, so each is eliminated. Answer: PERU</p>", "positive_marks": "1", "negative_marks": "0.25", "solution_video": "", "section_idx": 1, "option_1": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">OKHA</span></span></p>\n ", "option_2": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">PERU</span></span></p>\n ", "option_3": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">ERKU</span></span></p>\n ", "option_4": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">ANDI</span></span></p>\n ", "answer": "2"}, {"id": "6b0840954294452c7ca19321", "question": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><b>C\n is the mother of A and B. If D is the husband of B, then what is C\n to D?</b></span></span></p>\n ", "solution_text": "<p>Correct option: Mother-in-law. So, C is mother-in-law of D. Why the others are wrong: ‘Mother’; ‘unt’; ‘Sister’ — none of these matches what the question asks, so each is eliminated. Answer: Mother-in-law</p>", "positive_marks": "1", "negative_marks": "0.25", "solution_video": "", "section_idx": 1, "option_1": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Mother</span></span></p>\n ", "option_2": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Aunt</span></span></p>\n ", "option_3": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Mother-in-law</span></span></p>\n ", "option_4": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Sister</span></span></p>\n ", "answer": "3"}, {"id": "6b084095429445cbe0a19326", "question": "<p lang=\"en-US\" class=\"western\">\n  <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><b>Six\n children A, B, C, D, E and F are standing in a row. B is between F\n and D. E is between A and C. A does not stand next to either F or\n which of the following pairs of children?</b></span></span></p>\n ", "solution_text": "<p>Correct option: and C. A cannot stand next to C because E is between A and C. A cannot stand next to B because B is between F and D. Why the others are wrong: ‘and D’; ‘and A’; ‘and E’ — none of these matches what the question asks, so each is eliminated. Answer: and C</p>", "positive_marks": "1", "negative_marks": "0.25", "solution_video": "", "section_idx": 1, "option_1": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">B\n and D</span></span></p>\n ", "option_2": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">B\n and A</span></span></p>\n ", "option_3": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">B\n and E</span></span></p>\n ", "option_4": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">B\n and C</span></span></p>\n ", "answer": "4"}, {"id": "6b084095429445639ca1932b", "question": "<p lang=\"en-US\" class=\"western\">\n  <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><b>In\n a certain code language, \"TELEPHONE\" is written as\n \"ENOHPELET\". How is \"ALIGATOR\" written in that\n code language?</b></span></span></p>\n ", "solution_text": "<p>Correct option: ROTAGILA. The letters of the word are written in a reverse order to obtain the code. Why the others are wrong: ‘ROTAGAIL’; ‘ROTAGILE’; ‘ROTEGILA’ — none of these matches what the question asks, so each is eliminated. Answer: ROTAGILA</p>", "positive_marks": "1", "negative_marks": "0.25", "solution_video": "", "section_idx": 1, "option_1": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">ROTAGILA</span></span></p>\n ", "option_2": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">ROTAGAIL</span></span></p>\n ", "option_3": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">ROTAGILE</span></span></p>\n ", "option_4": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">ROTEGILA</span></span></p>\n ", "answer": "1"}, {"id": "6b0840954294452deda19330", "question": "<p lang=\"en-US\" class=\"western\">\n  <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><b>If\n RESCUE is coded as 372057 and PROBLEM as 9348176, then how will\n PROCURE be coded?</b></span></span></p>\n ", "solution_text": "<p>Correct option: 9340537. and Similarly,. Why the others are wrong: ‘9340357’; ‘3840537’; ‘3904537’ — none of these matches what the question asks, so each is eliminated. Answer: 9340537</p>", "positive_marks": "1", "negative_marks": "0.25", "solution_video": "", "section_idx": 1, "option_1": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">9340537</span></span></p>\n ", "option_2": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">9340357</span></span></p>\n ", "option_3": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">3840537</span></span></p>\n ", "option_4": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">3904537</span></span></p>\n ", "answer": "1"}, {"id": "6b084095429445866ca19335", "question": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><b>If\n ‘+’ stands for ‘÷’, ‘×’\n stands for ‘+’, ‘–’ stands for ‘×’,\n and ‘÷’ stands for ‘–’, then\n which of the following statements is correct?</b></span></span></p>\n ", "solution_text": "<p>Correct option: 36 – 6 + 3 × 5 ÷ 3 = 74. 36 – 6 + 3 × 5 ÷ 3 = 74  36 × 6 ÷ 3 + 5 – 3 = 74 36 × 2 + 5 – 3 = 74. Why the others are wrong: ‘36 × 6 + 7 ÷ 2 – 6 = 20’; ‘36 ÷ 6 + 3 × 5 – 3 = 45’; ‘36 + 6 – 3 × 5 ÷ 3 = 24’ — none of these matches what the question asks, so each is eliminated. Answer: 36 – 6 + 3 × 5 ÷ 3 = 74</p>", "positive_marks": "1", "negative_marks": "0.25", "solution_video": "", "section_idx": 1, "option_1": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">36\n × 6 + 7 ÷ 2 – 6 = 20</span></span></p>\n ", "option_2": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">36\n ÷ 6 + 3 × 5 – 3 = 45</span></span></p>\n ", "option_3": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">36\n + 6 – 3 × 5 ÷ 3 = 24</span></span></p>\n ", "option_4": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">36\n – 6 + 3 × 5 ÷ 3 = 74</span></span></p>\n ", "answer": "4"}, {"id": "6b084095429445fc2ba1933a", "question": "<p lang=\"en-US\" class=\"western\" style=\"margin-bottom: 0px\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><b>In\n place of (*) insert the correct sequence of signs, choosing from\n the alternatives, to make a correct equation.</b></span></span></p>\n <p lang=\"en-US\" class=\"western\"><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><b>40\n * 30 * 50 * 20</b></span></span></p>\n ", "solution_text": "<p>Correct option: +, –, =. 40 * 30 * 50 * 20  40 + 30 – 50 = 20  20 = 20. Why the others are wrong: ‘+, =, –’; ‘– , =, +’; ‘=, +, –’ — none of these matches what the question asks, so each is eliminated. Answer: +, –, =</p>", "positive_marks": "1", "negative_marks": "0.25", "solution_video": "", "section_idx": 1, "option_1": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">+,\n =, –</span></span></p>\n ", "option_2": "<p lang=\"en-US\" class=\"western\">\n –<span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">,\n =, +</span></span></p>\n ", "option_3": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">=,\n +, –</span></span></p>\n ", "option_4": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">+,\n –, =</span></span></p>\n ", "answer": "4"}, {"id": "6b084095429445a8f2a1933f", "question": "<p lang=\"en-US\" class=\"western\" style=\"margin-bottom: 0px\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><b>How\n many rectangles are there in the given diagram?</b></span></span></p>\n <p lang=\"en-US\" class=\"western\"><img src=\"https://cms-cdn.classplus.co/parserImages/production/501613_1795702931861.png\" name=\"Picture 13\" align=\"bottom\" width=\"155\" height=\"57\" border=\"0\">\n</img></p>\n ", "solution_text": "<p>Correct option: 18. The number of rectangles are 1, 2, 3, 4, 5, 6, 16, 25, 34, 12, 23, 65, 54, 1265, 2354, 123, 654, 123456. Why the others are wrong: ‘10’; ‘17’; ‘15’ — none of these matches what the question asks, so each is eliminated. Answer: 18</p>", "positive_marks": "1", "negative_marks": "0.25", "solution_video": "", "section_idx": 1, "option_1": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">10</span></span></p>\n ", "option_2": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">17</span></span></p>\n ", "option_3": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">15</span></span></p>\n ", "option_4": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">18</span></span></p>\n ", "answer": "4"}, {"id": "6b08409542944582c6a19344", "question": "<p lang=\"en-US\" class=\"western\" style=\"margin-bottom: 0px\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><b>In\n the following question, a statement is given followed by two\n conclusions numbered (I) and (II). You have to assume everything\n in the statement to be true, then consider the two conclusions\n together and decide which of them logically follows beyond a\n reasonable doubt from the information given in the statement.</b></span></span></p>\n <p lang=\"en-US\" class=\"western\" style=\"margin-bottom: 0px\"><br>\n\n </p>\n <p lang=\"en-US\" class=\"western\" align=\"justify\" style=\"margin-left: 0.3744px; text-indent: -0.3744px; margin-bottom: 0px\">\n <span style=\"color: #000000\"><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><b>Statement:\n </b></span></span></span><span style=\"color: #000000\"><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">Adversity\n makes a man wise.</span></span></span></p>\n <p lang=\"en-US\" class=\"western\" align=\"justify\" style=\"margin-left: 0.3744px; text-indent: -0.3744px; margin-bottom: 0px\">\n <span style=\"color: #000000\"><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><b>Conclusions:\n </b></span></span></span>\n </p>\n <p lang=\"en-US\" class=\"western\" align=\"justify\" style=\"margin-left: 0.3744px; text-indent: -0.3744px; margin-bottom: 0px\">\n <span style=\"color: #000000\"><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><b>I.</b></span></span></span><span style=\"color: #000000\"><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">\n The poor are wise.</span></span></span></p>\n <p lang=\"en-US\" class=\"western\" align=\"justify\" style=\"margin-left: 0.3744px; text-indent: -0.3744px; margin-bottom: 0px\">\n <span style=\"color: #000000\"><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><b>II.</b></span></span></span><span style=\"color: #000000\"><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">\n Man learns from bitter experience.</span></span></span></p>\n <p lang=\"en-US\" class=\"western\" style=\"margin-bottom: 0px\"><br>\n\n </p>\n <p lang=\"en-US\" class=\"western\"><span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><b>Give\n answer</b></span></span></p>\n ", "solution_text": "<p>Correct option: if only conclusion (II) follows. Conclusion (I) does not follow because it is irrelevant. Conclusion (II) follows because it provides suitable explanation to the given statement. Why the others are wrong: ‘if only conclusion (I) follows’; ‘if neither conclusion (I) nor conclusion (II) follow’; ‘if both conclusions (I) and (II) follow’ — none of these matches what the question asks, so each is eliminated. Answer: if only conclusion (II) follows</p>", "positive_marks": "1", "negative_marks": "0.25", "solution_video": "", "section_idx": 1, "option_1": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">if\n only conclusion (I) follows</span></span></p>\n ", "option_2": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">if\n only conclusion (II) follows</span></span></p>\n ", "option_3": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">if\n neither conclusion (I) nor conclusion (II) follow</span></span></p>\n ", "option_4": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">if\n both conclusions (I) and (II) follow</span></span></p>\n ", "answer": "2"}, {"id": "6b0840954294457086a19349", "question": "<p lang=\"en-US\" class=\"western\" style=\"margin-bottom: 0px\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\"><b>Views\n of same dice are shown below. Which number is at top when there\n are 3 triangles at the bottom?</b></span></span></p>\n <p lang=\"en-US\" class=\"western\"><img src=\"https://cms-cdn.classplus.co/parserImages/production/621983_1795702931958.png\" name=\"Picture 14\" align=\"bottom\" width=\"140\" height=\"58\" border=\"0\">\n</img></p>\n ", "solution_text": "<p>Correct option: 1. ∆ ∆ ↔ ∆ ∆ ∆ ∆ ∆ ∆ ∆ ∆ ∆ ↔ ∆ ∆ ∆ ∆ ∆ ∆ ∆ ↔ ∆ ∆ ∆ Hence, one ∆ is opposite of ∆∆∆. Why the others are wrong: ‘2’; ‘4’; ‘5’ — none of these matches what the question asks, so each is eliminated. Answer: 1</p>", "positive_marks": "1", "negative_marks": "0.25", "solution_video": "", "section_idx": 1, "option_1": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">1</span></span></p>\n ", "option_2": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">2</span></span></p>\n ", "option_3": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">4</span></span></p>\n ", "option_4": "<p lang=\"en-US\" class=\"western\">\n <span style=\"font-family: Cambria,serif\"><span style=\"font-size: 17px\">5</span></span></p>\n ", "answer": "1"}];
+        const sections = [{"id": "6af477efa62557bae41387f9", "name": "A. MATHEMATICS", "instructions": "", "marks": 0, "duration": 0, "question_count": 0, "positive": 1, "negative": 0.25}, {"id": "6af477efa625577fae1387fa", "name": "B. REASONING", "instructions": "", "marks": 48, "duration": 0, "question_count": 48, "positive": 1, "negative": 0.25}];
+        let currentQuestion = 0, currentSection = 0, currentSolutionQuestion = 0;
+        let answers = {}, markedForReview = {}, submitted = false;
+        let testStarted = false;
+        let visitedQuestions = new Set();
+        
+        // ==================[ TIMER VARIABLES ]==================
+        let timeLeft = 2580;
+        let timerInterval = null;
+        
+        // ==================[ SECTION TO QUESTION INDEX MAPPING ]==================
+        let sectionQuestionMap = {};
+        let qIdx = 0;
+        sections.forEach((sec, si) => {
+            sectionQuestionMap[si] = { start: qIdx, end: qIdx + sec.question_count - 1, name: sec.name, instructions: sec.instructions, marks: sec.marks };
+            qIdx += sec.question_count;
+        });
+        
+        // ==================[ DARK MODE TOGGLE ]==================
+        function toggleDarkMode() {
+            document.body.classList.toggle('dark');
+            const icons = document.querySelectorAll('#dark-icon, #dark-icon2');
+            icons.forEach(icon => icon.className = document.body.classList.contains('dark') ? 'fas fa-sun' : 'fas fa-moon');
+            localStorage.setItem('darkMode', document.body.classList.contains('dark'));
+        }
+        
+        // ==================[ FULLSCREEN TOGGLE ]==================
+        function toggleFullscreen() {
+            if (!document.fullscreenElement) document.documentElement.requestFullscreen().catch(()=>{});
+            else document.exitFullscreen();
+        }
+        
+        // ==================[ TIMER FUNCTIONS ]==================
+        function formatTime(seconds) {
+            const h = Math.floor(seconds / 3600);
+            const m = Math.floor((seconds % 3600) / 60);
+            const s = seconds % 60;
+            return `${String(h).padStart(2, '0')}:${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+        }
+        
+        function startTimer() {
+            document.getElementById('timer').textContent = formatTime(timeLeft);
+            timerInterval = setInterval(() => {
+                timeLeft--;
+                document.getElementById('timer').textContent = formatTime(timeLeft);
+                if (timeLeft <= 0) {
+                    clearInterval(timerInterval);
+                    submitTest();
+                }
+            }, 1000);
+        }
+        
+        function stopTimer() {
+            if (timerInterval) { clearInterval(timerInterval); timerInterval = null; }
+        }
+        
+        // ==================[ INITIALIZATION ]==================
+        window.onload = function() {
+            if (localStorage.getItem('darkMode') === 'true') { document.body.classList.add('dark'); document.querySelectorAll('#dark-icon, #dark-icon2').forEach(i => i.className = 'fas fa-sun'); }
+            showWelcomeScreen(); generateQuestionsGrid(); generateSolutionsQuestionsGrid();
+        };
+        
+        // ==================[ SCREEN SWITCHING ]==================
+        function showWelcomeScreen() {
+            document.getElementById('welcome-screen').style.display = 'flex';
+            document.getElementById('test-content').style.display = 'none';
+            document.getElementById('solutions-content').style.display = 'none';
+            document.getElementById('bottom-nav-test').style.display = 'none';
+            document.getElementById('bottom-nav-solutions').style.display = 'none';
+            document.getElementById('header-controls-test').style.display = 'none';
+            document.getElementById('header-controls-solutions').style.display = 'none';
+        }
+        
+        // ==================[ MODAL CONTROLS ]==================
+        function showQuestionsModal() { document.getElementById('questions-modal').classList.add('show'); updateQuestionsGrid(); }
+        function hideQuestionsModal() { document.getElementById('questions-modal').classList.remove('show'); }
+        function showSolutionsQuestionsModal() { document.getElementById('solutions-questions-modal').classList.add('show'); updateSolutionsQuestionsGrid(); }
+        function hideSolutionsQuestionsModal() { document.getElementById('solutions-questions-modal').classList.remove('show'); }
+        function showResultsModal() { document.getElementById('results-modal').classList.add('show'); }
+        function hideResultsModal() { document.getElementById('results-modal').classList.remove('show'); switchToSolutions(); }
+        function confirmSubmit() { document.getElementById('submit-confirm-modal').classList.add('show'); }
+        
+        // ==================[ START TEST ]==================
+        function startTest() {
+            testStarted = true;
+            document.getElementById('welcome-screen').style.display = 'none';
+            document.getElementById('test-content').style.display = 'block';
+            document.getElementById('solutions-content').style.display = 'none';
+            document.getElementById('bottom-nav-test').style.display = 'flex';
+            document.getElementById('bottom-nav-solutions').style.display = 'none';
+            document.getElementById('header-controls-test').style.display = 'flex';
+            document.getElementById('header-controls-solutions').style.display = 'none';
+            document.getElementById('header-title').textContent = 'ODISHA VIRTUAL LIBRARY';
+            buildSectionTabs(); showQuestion(0);
+            startTimer();
+        }
+        
+        // ==================[ SWITCH TO SOLUTIONS VIEW ]==================
+        function switchToSolutions() {
+            stopTimer();
+            document.getElementById('welcome-screen').style.display = 'none';
+            document.getElementById('test-content').style.display = 'none';
+            document.getElementById('solutions-content').style.display = 'block';
+            document.getElementById('bottom-nav-test').style.display = 'none';
+            document.getElementById('bottom-nav-solutions').style.display = 'flex';
+            document.getElementById('header-controls-test').style.display = 'none';
+            document.getElementById('header-controls-solutions').style.display = 'flex';
+            document.getElementById('header-title').textContent = 'Solutions';
+            buildSolutionsSectionTabs(); showSolutionQuestion(0);
+        }
+        
+        // ==================[ BUILD SECTION TABS ]==================
+        function buildSectionTabs() {
+            const container = document.getElementById('section-tabs'); container.innerHTML = '';
+            sections.forEach((sec, si) => {
+                const btn = document.createElement('button');
+                btn.className = 'section-tab' + (si === 0 ? ' active' : '');
+                btn.textContent = sec.name;
+                btn.onclick = () => switchSection(si);
+                container.appendChild(btn);
+            });
+        }
+        
+        // ==================[ BUILD SOLUTIONS SECTION TABS ]==================
+        function buildSolutionsSectionTabs() {
+            const container = document.getElementById('solutions-section-tabs'); container.innerHTML = '';
+            sections.forEach((sec, si) => {
+                const btn = document.createElement('button');
+                btn.className = 'section-tab' + (si === 0 ? ' active' : '');
+                btn.textContent = sec.name;
+                btn.onclick = () => { currentSolutionQuestion = sectionQuestionMap[si].start; showSolutionQuestion(currentSolutionQuestion); };
+                container.appendChild(btn);
+            });
+        }
+        
+        // ==================[ SECTION SWITCHING ]==================
+        function switchSection(si) {
+            currentSection = si; currentQuestion = sectionQuestionMap[si].start;
+            document.querySelectorAll('#section-tabs .section-tab').forEach((b, i) => b.classList.toggle('active', i === si));
+            showQuestion(currentQuestion);
+        }
+        
+        // ==================[ GENERATE NAVIGATION GRIDS ]==================
+        function generateQuestionsGrid() {
+            const grid = document.getElementById('questions-grid'); grid.innerHTML = '';
+            questions.forEach((q, index) => {
+                const box = document.createElement('div'); box.className = 'q-box unvisited';
+                box.textContent = index + 1; box.id = `nav-box-${index}`;
+                box.onclick = () => { showQuestion(index); hideQuestionsModal(); };
+                grid.appendChild(box);
+            });
+        }
+        
+        function generateSolutionsQuestionsGrid() {
+            const grid = document.getElementById('solutions-questions-grid'); grid.innerHTML = '';
+            questions.forEach((q, index) => {
+                const box = document.createElement('div'); box.className = 'q-box unvisited';
+                box.textContent = index + 1; box.id = `solutions-nav-box-${index}`;
+                box.onclick = () => { showSolutionQuestion(index); hideSolutionsQuestionsModal(); };
+                grid.appendChild(box);
+            });
+        }
+        
+        // ==================[ UPDATE NAVIGATION GRIDS ]==================
+        function updateQuestionsGrid() {
+            questions.forEach((q, index) => {
+                const box = document.getElementById(`nav-box-${index}`); if (!box) return;
+                box.className = 'q-box';
+                const isAnswered = answers[q.id] !== undefined;
+                const isMarked = markedForReview[q.id];
+                if (isAnswered && isMarked) box.classList.add('answered-marked');
+                else if (isAnswered) box.classList.add('answered');
+                else if (isMarked) box.classList.add('unanswered-marked');
+                else box.classList.add('unvisited');
+                if (index === currentQuestion) box.classList.add('current');
+            });
+        }
+        
+        function updateSolutionsQuestionsGrid() {
+            questions.forEach((q, index) => {
+                const box = document.getElementById(`solutions-nav-box-${index}`); if (!box) return;
+                box.className = 'q-box';
+                const userAns = answers[q.id];
+                if (userAns === q.answer) box.classList.add('correct');
+                else if (userAns) box.classList.add('incorrect');
+                else box.classList.add('unvisited');
+                if (index === currentSolutionQuestion) box.classList.add('current');
+            });
+        }
+        
+        // ==================[ SHOW QUESTION (TEST MODE) ]==================
+        function showQuestion(index) {
+            if (index < 0 || index >= questions.length) return;
+            currentQuestion = index; visitedQuestions.add(index);
+            for (let si = 0; si < sections.length; si++) {
+                const map = sectionQuestionMap[si];
+                if (index >= map.start && index <= map.end) { currentSection = si; break; }
+            }
+            document.querySelectorAll('#section-tabs .section-tab').forEach((b, i) => b.classList.toggle('active', i === currentSection));
+            
+            const question = questions[index];
+            const secMap = sectionQuestionMap[currentSection];
+            document.getElementById('question-counter').textContent = `Question ${index + 1} of ${questions.length}`;
+            
+            let html = `<div class="question-card">`;
+            if (secMap.instructions && secMap.instructions !== ' ' && index === secMap.start) {
+                html += `<div class="section-instructions"><i class="fas fa-info-circle"></i> ${secMap.instructions}</div>`;
+            }
+            html += `<div class="question-text">${formatContent(question.question)}</div><div class="options">`;
+            
+            ['option_1','option_2','option_3','option_4','option_5','option_6','option_7','option_8','option_9','option_10'].forEach((optKey, i) => {
+                const opt = question[optKey]; if (!opt) return;
+                const optionNumber = (i+1).toString(), isUserAnswer = answers[question.id] === optionNumber;
+                html += `<div class="option-item"><input class="option-input" type="radio" name="q${index}" id="opt-${index}-${optionNumber}" value="${optionNumber}" ${isUserAnswer ? 'checked' : ''} onclick="toggleAnswer('${question.id}', '${optionNumber}', this)"><label class="option-label" for="opt-${index}-${optionNumber}"><span class="option-number">${optionNumber}</span>${formatContent(opt)}</label></div>`;
+            });
+            html += '</div></div>';
+            document.getElementById('questions-container').innerHTML = html;
+            updateQuestionsGrid(); updateNavButtons();
+        }
+        
+        // ==================[ SHOW SOLUTION QUESTION ]==================
+        function showSolutionQuestion(index) {
+            if (index < 0 || index >= questions.length) return;
+            currentSolutionQuestion = index;
+            for (let si = 0; si < sections.length; si++) {
+                const map = sectionQuestionMap[si];
+                if (index >= map.start && index <= map.end) { currentSection = si; break; }
+            }
+            document.querySelectorAll('#solutions-section-tabs .section-tab').forEach((b, i) => b.classList.toggle('active', i === currentSection));
+            
+            const q = questions[index];
+            const userAns = answers[q.id];
+            const isCorrect = userAns === q.answer;
+            const posMarks = parseFloat(q.positive_marks) || 2;
+            const negMarks = parseFloat(q.negative_marks) || 0;
+            const resultText = userAns ? (isCorrect ? `<span style="color:var(--success)">&#10003; Correct! (+${posMarks.toFixed(2)} marks)</span>` : `<span style="color:var(--danger)">&#10007; Incorrect! (-${negMarks.toFixed(2)} marks)</span>`) : '<span style="color:var(--text-secondary)">Not attempted (0.00 marks)</span>';
+            
+            document.getElementById('solutions-question-counter').textContent = `Question ${index + 1} of ${questions.length}`;
+            
+            let html = `<div class="question-card"><div class="question-text">${formatContent(q.question)}</div><div class="options">`;
+            
+            ['option_1','option_2','option_3','option_4','option_5','option_6','option_7','option_8','option_9','option_10'].forEach((optKey, oi) => {
+                const opt = q[optKey]; if (!opt) return;
+                const optNum = (oi+1).toString();
+                const isCorrectOpt = optNum === q.answer;
+                const isUserSelected = userAns === optNum;
+                let optClass = 'option-label';
+                if (isCorrectOpt) optClass += ' correct-answer';
+                if (isUserSelected && !isCorrectOpt) optClass += ' incorrect';
+                let icon = '';
+                if (isCorrectOpt) icon = '<span style="position:absolute;right:16px;top:50%;transform:translateY(-50%);color:var(--success);font-weight:bold;">&#10003;</span>';
+                if (isUserSelected && !isCorrectOpt) icon = '<span style="position:absolute;right:16px;top:50%;transform:translateY(-50%);color:var(--danger);font-weight:bold;">&#10007;</span>';
+                html += `<div class="option-item"><div class="${optClass}" style="padding:14px 16px 14px 50px;border:1px solid var(--border);border-radius:12px;position:relative;cursor:default;"><span class="option-number">${optNum}</span>${formatContent(opt)}${icon}</div></div>`;
+            });
+            html += '</div>';
+            
+            if (q.solution_text) {
+                html += `<div class="solution-container"><div class="solution-title">${resultText}</div><div class="correct-answer-indicator">Correct Answer: <strong>${q.answer}</strong></div><div class="solution-text">${formatContent(q.solution_text)}</div></div>`;
+            }
+            html += '</div>';
+            document.getElementById('solutions-container').innerHTML = html;
+            updateSolutionsQuestionsGrid(); updateSolutionsNavButtons();
+        }
+        
+        // ==================[ FORMAT HTML CONTENT ]==================
+        function formatContent(text) { return text ? text.replace(/<img/g, '<img style="max-width:100%;height:auto;display:inline-block;vertical-align:middle;margin:4px;"') : ''; }
+        
+        // ==================[ UPDATE NAVIGATION BUTTONS ]==================
+        function updateNavButtons() {
+            const nextBtn = document.getElementById('next-btn');
+            const submitNavBtn = document.getElementById('submit-nav-btn');
+            if (currentQuestion >= questions.length - 1) {
+                nextBtn.style.display = 'none';
+                submitNavBtn.style.display = 'flex';
+            } else {
+                nextBtn.style.display = 'flex';
+                submitNavBtn.style.display = 'none';
+            }
+        }
+        
+        function updateSolutionsNavButtons() {
+            const nextBtn = document.getElementById('solutions-next-btn');
+            if (currentSolutionQuestion >= questions.length - 1) nextBtn.style.display = 'none';
+            else nextBtn.style.display = 'flex';
+        }
+        
+        // ==================[ ANSWER & REVIEW TOGGLES ]==================
+        function toggleAnswer(qId, option, el) {
+            if (submitted) return;
+            if (answers[qId] === option) { delete answers[qId]; el.checked = false; }
+            else { answers[qId] = option; }
+            updateQuestionsGrid();
+        }
+        function toggleReview() {
+            if (submitted) return;
+            const qId = questions[currentQuestion].id;
+            markedForReview[qId] ? delete markedForReview[qId] : markedForReview[qId] = true;
+            updateQuestionsGrid();
+            const btn = document.getElementById('review-btn');
+            btn.innerHTML = markedForReview[qId] ? '<i class="fas fa-star"></i><span>Marked</span>' : '<i class="far fa-star"></i><span>Review</span>';
+        }
+        
+        // ==================[ QUESTION NAVIGATION ]==================
+        function prevQuestion() { if (currentQuestion > 0) showQuestion(currentQuestion - 1); }
+        function nextQuestion() { if (currentQuestion < questions.length - 1) showQuestion(currentQuestion + 1); }
+        function prevSolutionQuestion() { if (currentSolutionQuestion > 0) showSolutionQuestion(currentSolutionQuestion - 1); }
+        function nextSolutionQuestion() { if (currentSolutionQuestion < questions.length - 1) showSolutionQuestion(currentSolutionQuestion + 1); }
+        
+        // ==================[ SUBMIT & CALCULATE SCORE ]==================
+        function submitTest() {
+            if (submitted) return; submitted = true;
+            stopTimer();
+            let score = 0, posTotal = 0, negTotal = 0, correct = 0, incorrect = 0, unattempted = 0;
+            const mPQ = 100 / questions.length;
+            questions.forEach(q => {
+                const ua = answers[q.id], pm = parseFloat(q.positive_marks) || mPQ, nm = parseFloat(q.negative_marks) || 0;
+                if (!ua) unattempted++;
+                else if (ua === q.answer) { correct++; posTotal += pm; score += pm; }
+                else { incorrect++; negTotal += nm; score -= nm; }
+            });
+            score = Math.max(0, Math.round(score*100)/100);
+            const acc = correct/(correct+incorrect)*100, accText = isNaN(acc) ? '0%' : Math.round(acc)+'%';
+            const sPct = Math.round((Math.max(0, score)/100)*100);
+            
+            document.getElementById('score-value').textContent = score;
+            document.getElementById('score-percent').textContent = sPct + '%';
+            document.getElementById('correct-value').textContent = correct;
+            document.getElementById('incorrect-value').textContent = incorrect;
+            document.getElementById('positive-marks-value').textContent = '+' + posTotal.toFixed(2);
+            document.getElementById('negative-marks-value').textContent = '-' + negTotal.toFixed(2);
+            document.getElementById('unattempted-value').textContent = unattempted;
+            document.getElementById('attempted-value').textContent = correct + incorrect;
+            document.getElementById('accuracy-value').textContent = accText;
+            document.getElementById('reviewed-value').textContent = Object.keys(markedForReview).length;
+            
+            document.getElementById('test-content').style.display = 'none';
+            document.getElementById('bottom-nav-test').style.display = 'none';
+            document.getElementById('header-controls-test').style.display = 'none';
+            showResultsModal();
+        }
+        
+        // ==================[ KEYBOARD SHORTCUTS ]==================
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'ArrowLeft' && testStarted && !submitted) prevQuestion();
+            if (e.key === 'ArrowRight' && testStarted && !submitted) nextQuestion();
+            if (e.key === 'ArrowLeft' && submitted) prevSolutionQuestion();
+            if (e.key === 'ArrowRight' && submitted) nextSolutionQuestion();
+            if (e.key === 'Escape') { hideQuestionsModal(); hideSolutionsQuestionsModal(); document.getElementById('results-modal').classList.remove('show'); document.getElementById('submit-confirm-modal').classList.remove('show'); }
+        });
+        
+        // ==================[ CLOSE MODAL ON OUTSIDE CLICK ]==================
+        window.addEventListener('click', function(e) { if (e.target.classList.contains('modal-overlay')) e.target.classList.remove('show'); });
+    </script>
+</body>
+</html>
