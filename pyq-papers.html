@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PYQ Question Papers (PDF) — Odisha Virtual Library</title>
+<style>
+*{box-sizing:border-box}html,body{overflow-x:hidden;margin:0}
+body{font-family:Georgia,'Noto Serif Oriya',serif;background:#fbf8f1;color:#2b2118}
+header{background:linear-gradient(135deg,#8a1c1c,#5e1111);color:#fff;padding:18px 14px;text-align:center}
+header img{width:64px;height:64px;border-radius:50%;background:#fff;object-fit:cover}
+h1{margin:8px 0 2px;font-size:24px;color:#f3d98b}
+.sub{font-size:14px;opacity:.92}.home{color:#f3d98b;font-weight:bold;text-decoration:none}
+main{max-width:860px;margin:0 auto;padding:14px}
+.controls{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+input,select{padding:11px;border:1px solid #d8c9a8;border-radius:10px;font-size:16px;max-width:100%}
+input{flex:1;min-width:180px}
+.chip{border:1px solid #8a1c1c;background:#fff;color:#8a1c1c;border-radius:999px;padding:8px 13px;font-weight:bold;cursor:pointer}
+.chip.on{background:#8a1c1c;color:#fff}
+h2{color:#8a1c1c;margin:22px 0 8px;overflow-wrap:anywhere}
+.card{background:#fff;border-radius:14px;padding:14px;margin:10px 0;box-shadow:0 2px 8px rgba(94,17,17,.12);overflow-wrap:anywhere}
+.badge{display:inline-block;padding:3px 9px;border-radius:999px;font-size:12px;font-weight:bold}
+.off{background:#e4f3e8;color:#1f7a4d}.src{background:#eee;color:#555}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.btns a{background:#8a1c1c;color:#fff;text-decoration:none;padding:10px 13px;border-radius:10px;font-weight:bold}
+.btns a.alt{background:#a3401b}.btns a.practice{background:#1f7a4d}
+.meta{color:#6b5a44;font-size:14px}
+footer{text-align:center;padding:22px 14px;color:#6b5a44;font-size:14px;overflow-wrap:anywhere}
+footer a{color:#8a1c1c;font-weight:bold}
+</style></head><body>
+<header>
+<img src="logo.png" alt="Odisha Virtual Library" onerror="this.style.display='none'">
+<h1>PYQ Question Papers (PDF)</h1>
+<div class="sub">Odisha Virtual Library · Odisha exams · Year-wise · Official links</div>
+<div style="margin-top:8px"><a class="home" href="index.html">⌂ App</a></div>
+</header>
+<main>
+<div id="info" class="meta">Loading…</div>
+<div class="controls">
+<input id="q" type="search" placeholder="Search exam / year…">
+<select id="yr"><option value="">All years</option></select>
+</div>
+<div class="controls" id="chips"></div>
+<div id="list"></div>
+</main>
+<footer>Papers belong to the respective exam bodies. Odisha Virtual Library only links to them.<br>
+Report a broken link: <a href="https://t.me/bunnytapas" target="_blank" rel="noopener">@bunnytapas</a><br>
+<b>ODISHA VIRTUAL LIBRARY</b></footer>
+<script>
+var papers=[],slugs={},body='All';
+var bodies=['All','OPSC','OSSC','OSSSC','Police','BSE','High Court','Other'];
+function bad(u){return !u||u.indexOf('https://')!==0||/t\.me|telegram|scribd|bit\.ly|drive\.google\.com/.test(u)}
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function render(){
+ var q=document.getElementById('q').value.toLowerCase(),yr=document.getElementById('yr').value;
+ var rows=papers.filter(function(p){return !bad(p.pdf)&&(body==='All'||p.body===body)&&(!yr||String(p.year)===yr)&&(!q||(p.exam+' '+p.year+' '+p.paper).toLowerCase().indexOf(q)>-1)});
+ rows.sort(function(a,b){return a.exam.localeCompare(b.exam)||b.year-a.year});
+ var html='',cur='';
+ rows.forEach(function(p){
+  if(p.exam!==cur){cur=p.exam;html+='<h2>'+esc(cur)+'</h2>'}
+  html+='<div class="card"><b>'+esc(p.year)+' · '+esc(p.paper)+'</b> '+(p.official?'<span class="badge off">Official</span>':'<span class="badge src">Source: '+esc(p.src)+'</span>')
+   +(p.lang?'<div class="meta">'+esc(p.lang)+'</div>':'')
+   +'<div class="btns"><a href="'+esc(p.pdf)+'" target="_blank" rel="noopener">📄 Question Paper</a>'
+   +(p.key&&!bad(p.key)?'<a class="alt" href="'+esc(p.key)+'" target="_blank" rel="noopener">✅ Answer Key</a>':'')
+   +(slugs[p.slug]?'<a class="practice" href="index.html#pyq">📝 Practice MCQ</a>':'')
+   +'</div></div>';
+ });
+ document.getElementById('list').innerHTML=html||'<p>No papers found.</p>';
+}
+var chips=document.getElementById('chips');
+bodies.forEach(function(b){var btn=document.createElement('button');btn.className='chip'+(b==='All'?' on':'');btn.textContent=b;
+ btn.onclick=function(){body=b;[].forEach.call(chips.children,function(c){c.classList.remove('on')});btn.classList.add('on');render()};chips.appendChild(btn)});
+document.getElementById('q').oninput=render;document.getElementById('yr').onchange=render;
+Promise.all([
+ fetch('pyq/papers.json?v='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}),
+ fetch('pyq/index.json?v='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).catch(function(){return{exams:[]}})
+]).then(function(a){
+ papers=a[0].papers||[];
+ (a[1].exams||[]).forEach(function(e){slugs[e.s]=1});
+ var years={};papers.forEach(function(p){years[p.year]=1});
+ Object.keys(years).sort().reverse().forEach(function(y){var o=document.createElement('option');o.value=y;o.textContent=y;document.getElementById('yr').appendChild(o)});
+ document.getElementById('info').textContent='Last updated: '+new Date(a[0].updated).toLocaleString('en-IN')+' · Total papers: '+papers.length;
+ render();
+}).catch(function(){document.getElementById('info').textContent='Papers load ହେଲା ନାହିଁ। Please try again.'});
+</script></body></html>

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T11:30:00+05:30",
+  "updated": "2026-12-12T11:20:00+05:30",
   "items": [
     {
       "id": "osssc-mlt-2026",
@@ -19,7 +19,10 @@
       "src": "osssc.gov.in",
       "verified": "2026-12-12",
       "added": "2026-12-12",
-      "tags": ["Health", "Diploma"]
+      "tags": [
+        "Health",
+        "Diploma"
+      ]
     },
     {
       "id": "opsc-imo-2026",
@@ -41,7 +44,10 @@
       "src": "opsc.gov.in",
       "verified": "2026-12-12",
       "added": "2026-12-12",
-      "tags": ["Medical", "Group-A"]
+      "tags": [
+        "Medical",
+        "Group-A"
+      ]
     },
     {
       "id": "sbi-rajbhasha-adhikari-2026",
@@ -63,7 +69,167 @@
       "src": "sbi.bank.in",
       "verified": "2026-12-12",
       "added": "2026-12-12",
-      "tags": ["Bank", "PG"]
+      "tags": [
+        "Bank",
+        "PG"
+      ]
+    },
+    {
+      "id": "ossc-chsl-specialist-2026",
+      "type": "job",
+      "scope": "odisha",
+      "title": "OSSC Combined Higher Secondary (10+2) Specialist Posts 2026",
+      "org": "Odisha Staff Selection Commission (OSSC)",
+      "posts": 132,
+      "qual": "+2 + post-specific diploma/technical qualification",
+      "age": "18/20/21–42 years (post-wise)",
+      "fee": "₹500 · Nil (SC/ST/PwD)",
+      "advt": "IIE-21/2026-4273/OSSC",
+      "start": "2026-11-25",
+      "last": "2026-12-28",
+      "summary": "132 specialist posts in Odisha departments. Registration closes 24 Dec; final submission by 28 Dec 2026.",
+      "official": "https://www.ossc.gov.in/Applicant/MAIL_MSG_DETAILS.aspx",
+      "apply": "https://www.ossc.gov.in/Applicant/MAIL_MSG_DETAILS.aspx",
+      "src": "ossc.gov.in",
+      "verified": "2026-12-12",
+      "added": "2026-12-12",
+      "tags": [
+        "+2",
+        "Specialist"
+      ]
+    },
+    {
+      "id": "ousssc-cpse-2024-exam-2026",
+      "type": "notice",
+      "scope": "odisha",
+      "title": "Odisha Police SI CPSE-2024 Written Exam 26–27 Dec 2026",
+      "org": "Odisha Uniformed Services Staff Selection Commission (OUSSSC)",
+      "posts": 933,
+      "qual": "Graduate (see advt)",
+      "advt": "02-CPSE-2024/OPRB",
+      "last": "2026-12-26",
+      "exam": "26 Dec 2026 (Paper-I & II), 27 Dec Paper-III Fire Service only",
+      "summary": "Written exam in OMR mode. Download admit card from OUSSSC website; it will not come by post.",
+      "official": "https://ousssc.odisha.gov.in/Public/OUSSSC/Default.aspx",
+      "apply": "https://ousssc.odisha.gov.in/Public/OUSSSC/Default.aspx",
+      "src": "ousssc.odisha.gov.in",
+      "verified": "2026-12-12",
+      "added": "2026-12-12",
+      "removeAfter": "2027-01-05",
+      "tags": [
+        "Police",
+        "SI"
+      ]
+    },
+    {
+      "id": "rbi-grade-a-csg-2026",
+      "type": "job",
+      "scope": "central",
+      "title": "RBI Officers in Grade A (General) 2026",
+      "org": "Reserve Bank of India Services Board (RBISB)",
+      "posts": 40,
+      "qual": "Graduate 55% / Post-Graduate",
+      "age": "21–28 years",
+      "fee": "₹850+GST · ₹100+GST (SC/ST/PwBD)",
+      "advt": "RBISB/DA/03/2026-27",
+      "start": "2026-12-04",
+      "last": "2026-12-24",
+      "exam": "18 Jan 2027",
+      "summary": "40 Grade A General officers. Apply online by 24 Dec 2026, 6 PM.",
+      "official": "https://rbi.org.in/scripts/Bs_viewcontent.aspx?Id=5241",
+      "apply": "https://rbi.org.in/scripts/Bs_viewcontent.aspx?Id=5241",
+      "src": "rbi.org.in",
+      "verified": "2026-12-12",
+      "added": "2026-12-12",
+      "tags": [
+        "Bank",
+        "Graduate"
+      ]
+    },
+    {
+      "id": "upsc-nda-na-i-2027",
+      "type": "job",
+      "scope": "central",
+      "title": "UPSC NDA & Naval Academy Examination (I) 2027",
+      "org": "Union Public Service Commission (UPSC)",
+      "posts": 394,
+      "qual": "+2 (PCM for Air Force/Navy)",
+      "fee": "₹100 · Nil (SC/ST/Female)",
+      "advt": "3/2027-NDA-I",
+      "start": "2026-12-02",
+      "last": "2026-12-22",
+      "exam": "11 Apr 2027",
+      "summary": "394 vacancies in Army, Navy and Air Force wings. Apply by 22 Dec 2026.",
+      "official": "https://www.upsc.gov.in/uploads/2026/09/Notif-NDANA-I-27-Engl-02122027.pdf",
+      "apply": "https://upsconline.nic.in",
+      "src": "upsc.gov.in",
+      "verified": "2026-12-12",
+      "added": "2026-12-12",
+      "tags": [
+        "Defence",
+        "+2"
+      ]
+    },
+    {
+      "id": "upsc-cds-i-2027",
+      "type": "job",
+      "scope": "central",
+      "title": "UPSC Combined Defence Services (CDS) Examination (I) 2027",
+      "org": "Union Public Service Commission (UPSC)",
+      "posts": 451,
+      "qual": "Graduate (see notice)",
+      "fee": "₹200 · Nil (Female/SC/ST)",
+      "advt": "4/2027-CDS-I",
+      "start": "2026-12-02",
+      "last": "2026-12-22",
+      "exam": "11 Apr 2027",
+      "summary": "451 vacancies for IMA, INA, AFA and OTA. Apply by 22 Dec 2026.",
+      "official": "https://www.upsc.gov.in/uploads/2026/09/Notif-CDSE-I-27-Engl-02122027.pdf",
+      "apply": "https://upsconline.nic.in",
+      "src": "upsc.gov.in",
+      "verified": "2026-12-12",
+      "added": "2026-12-12",
+      "tags": [
+        "Defence",
+        "Graduate"
+      ]
+    },
+    {
+      "id": "ibps-rrb-xv-scale1-prelim-result-2026",
+      "type": "result",
+      "scope": "central",
+      "title": "IBPS RRB XV Officer Scale-I Prelims Result Status",
+      "org": "Institute of Banking Personnel Selection (IBPS)",
+      "advt": "CRP RRBs XV",
+      "summary": "Prelims result status is out on IBPS website. Check your status online.",
+      "official": "https://www.ibps.in/index.php/home-10/",
+      "apply": "https://www.ibps.in/index.php/home-10/",
+      "src": "ibps.in",
+      "verified": "2026-12-12",
+      "added": "2026-12-12",
+      "removeAfter": "2027-01-01",
+      "tags": [
+        "Bank",
+        "Result"
+      ]
+    },
+    {
+      "id": "ssc-je-2026-answer-key",
+      "type": "answerkey",
+      "scope": "central",
+      "title": "SSC Junior Engineer 2026 Paper-I Tentative Answer Key",
+      "org": "Staff Selection Commission (SSC)",
+      "summary": "Tentative answer key and response sheet are on SSC website. Check and challenge as per notice.",
+      "official": "https://ssc.gov.in/",
+      "apply": "https://ssc.gov.in/",
+      "src": "ssc.gov.in",
+      "verified": "2026-12-12",
+      "added": "2026-12-12",
+      "removeAfter": "2027-01-01",
+      "tags": [
+        "SSC",
+        "Answer Key"
+      ]
     }
   ]
 }
