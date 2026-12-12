@@ -1,0 +1,173 @@
+{
+  "updated": "2026-12-12T11:20:00+05:30",
+  "papers": [
+    {
+      "id": "osstet-2023-paper-i-arts-final-scoring-key",
+      "exam": "OSSTET",
+      "slug": "other-odisha-exams",
+      "body": "BSE",
+      "year": 2023,
+      "paper": "Paper I - Arts - Final Scoring Key",
+      "pdf": "https://www.bseodisha.ac.in/images12/OSSTET-2023-SCORING-KEY-(ARTS)-Final.pdf",
+      "src": "bseodisha.ac.in",
+      "official": true,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "osstet-2023-paper-i-cbz-final-scoring-key",
+      "exam": "OSSTET",
+      "slug": "other-odisha-exams",
+      "body": "BSE",
+      "year": 2023,
+      "paper": "Paper I - CBZ - Final Scoring Key",
+      "pdf": "https://www.bseodisha.ac.in/images12/OSSTET-2023-SCORING-KEY-(CBZ)-Final.pdf",
+      "src": "bseodisha.ac.in",
+      "official": true,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "osstet-2023-paper-i-hindi-final-scoring-key",
+      "exam": "OSSTET",
+      "slug": "other-odisha-exams",
+      "body": "BSE",
+      "year": 2023,
+      "paper": "Paper I - Hindi - Final Scoring Key",
+      "pdf": "https://www.bseodisha.ac.in/images12/OSSTET-2023-SCORING-KEY-(HINDI)-Final.pdf",
+      "src": "bseodisha.ac.in",
+      "official": true,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "osstet-2023-paper-i-pcm-final-scoring-key",
+      "exam": "OSSTET",
+      "slug": "other-odisha-exams",
+      "body": "BSE",
+      "year": 2023,
+      "paper": "Paper I - PCM - Final Scoring Key",
+      "pdf": "https://www.bseodisha.ac.in/images12/OSSTET-2023-SCORING-KEY-(PCM)-Final.pdf",
+      "src": "bseodisha.ac.in",
+      "official": true,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "osstet-2023-paper-i-classical-sanskrit-final-scoring-key",
+      "exam": "OSSTET",
+      "slug": "other-odisha-exams",
+      "body": "BSE",
+      "year": 2023,
+      "paper": "Paper I - Classical Sanskrit - Final Scoring Key",
+      "pdf": "https://www.bseodisha.ac.in/images12/OSSTET-2023-SCORING-KEY-(SANSKRIT)-Final.pdf",
+      "src": "bseodisha.ac.in",
+      "official": true,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "osstet-2023-paper-i-telugu-final-scoring-key",
+      "exam": "OSSTET",
+      "slug": "other-odisha-exams",
+      "body": "BSE",
+      "year": 2023,
+      "paper": "Paper I - Telugu - Final Scoring Key",
+      "pdf": "https://www.bseodisha.ac.in/images12/OSSTET-2023-SCORING-KEY-(TELUGU)-Final.pdf",
+      "src": "bseodisha.ac.in",
+      "official": true,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "osstet-2023-paper-i-urdu-final-scoring-key",
+      "exam": "OSSTET",
+      "slug": "other-odisha-exams",
+      "body": "BSE",
+      "year": 2023,
+      "paper": "Paper I - Urdu - Final Scoring Key",
+      "pdf": "https://www.bseodisha.ac.in/images12/OSSTET-2023-SCORING-KEY-(URDU)-Final.pdf",
+      "src": "bseodisha.ac.in",
+      "official": true,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "sotet-2025-paper-i-final-scoring-key",
+      "exam": "SOTET",
+      "slug": "other-odisha-exams",
+      "body": "BSE",
+      "year": 2025,
+      "paper": "Paper I - Final Scoring Key",
+      "pdf": "https://bseodisha.ac.in/images12/PAPER-I%20-%20FINAL.pdf",
+      "src": "bseodisha.ac.in",
+      "official": true,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "sotet-2025-paper-ii-odia-optional-social-science-final-scoring-key",
+      "exam": "SOTET",
+      "slug": "other-odisha-exams",
+      "body": "BSE",
+      "year": 2025,
+      "paper": "Paper II - Odia Optional Social Science - Final Scoring Key",
+      "pdf": "https://bseodisha.ac.in/images12/Odia%20PAPER-II%20%20%20OPTIONAL%20(SOCIAL%20SCIENCE)%204%20SETS%20FINAL.pdf",
+      "src": "bseodisha.ac.in",
+      "official": true,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "otet-2025-paper-i-final-scoring-key",
+      "exam": "OTET",
+      "slug": "other-odisha-exams",
+      "body": "BSE",
+      "year": 2025,
+      "paper": "Paper I - Final Scoring Key",
+      "pdf": "https://cdn.bseodisha.ac.in/images12/Scoring%20Key%20OTET%20P-I.pdf",
+      "src": "bseodisha.ac.in",
+      "official": true,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "otet-2025-paper-ii-social-science-final-scoring-key",
+      "exam": "OTET",
+      "slug": "other-odisha-exams",
+      "body": "BSE",
+      "year": 2025,
+      "paper": "Paper II - Social Science - Final Scoring Key",
+      "pdf": "https://cdn.bseodisha.ac.in/images12/Scoring%20Key_OTET-2025,%20P-II(Social%20Science).pdf",
+      "src": "bseodisha.ac.in",
+      "official": true,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "otet-2025-paper-ii-math-science-final-scoring-key",
+      "exam": "OTET",
+      "slug": "other-odisha-exams",
+      "body": "BSE",
+      "year": 2025,
+      "paper": "Paper II - Math & Science - Final Scoring Key",
+      "pdf": "https://cdn.bseodisha.ac.in/images12/Scoring%20Key_OTET-2025,%20P-II(MATH%20&%20SCIENCE).pdf",
+      "src": "bseodisha.ac.in",
+      "official": true,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "osstet-2025-paper-i-final-scoring-key",
+      "exam": "OSSTET",
+      "slug": "other-odisha-exams",
+      "body": "BSE",
+      "year": 2025,
+      "paper": "Paper I - Final Scoring Key",
+      "pdf": "https://bseodisha.ac.in/images12/ScoringKey.pdf",
+      "src": "bseodisha.ac.in",
+      "official": true,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "osstet-2026-paper-i-final-scoring-key",
+      "exam": "OSSTET",
+      "slug": "other-odisha-exams",
+      "body": "BSE",
+      "year": 2026,
+      "paper": "Paper I - Final Scoring Key",
+      "pdf": "https://bseodisha.ac.in/images12/Final-OSSTET-2026-SCORING-KEY.pdf",
+      "src": "bseodisha.ac.in",
+      "official": true,
+      "checked": "2026-12-12"
+    }
+  ]
+}
