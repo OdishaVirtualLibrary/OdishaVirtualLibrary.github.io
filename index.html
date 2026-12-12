@@ -637,6 +637,7 @@ const VIEWS={
    ${tile("c7","comp","Computer",'href="computer-knowledge.html"')}
    ${tile("c8","odia","Odia Grammar",'href="odia-grammar.html"')}
   </nav>
+  <div class="promo" style="margin-top:14px"><span class="pi">💼</span><div style="flex:1"><b>Odisha Job Alert</b><p>Govt Jobs · Admit Card · Result · Answer Key — daily verified</p></div><a class="btn gd" href="jobs.html">Open</a></div>
   <div class="sec"><h2>ଆଜିର Batch Test</h2><button data-go="batch">All Batches</button></div>
   <div class="hs">${BATCH.map(b=>{const x=latest(b);return `<div class="today b-${b.id}"><div class="tt"><span>${esc(b.n)}</span><span class="nw">NEW</span></div><h3>Day ${x.d}</h3><p>${x.tests} Tests · ${x.q} Questions</p><p>${esc(x.t)}</p><div class="go"><a href="${esc(x.link)}">Start Day ${x.d}</a><button data-bsel="${b.id}">All Days</button></div></div>`}).join("")}</div>
   ${aso&&aso.mocks?`<div class="promo"><span class="pi">🏆</span><div style="flex:1"><b>OPSC ASO Full Mock</b><p>${aso.mocks.length} Papers · Real exam pattern · +1 / −0.25</p></div><button class="btn gd" data-bsel="aso">Open</button></div>`:""}
