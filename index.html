@@ -643,7 +643,7 @@ const VIEWS={
   <div class="promo"><span class="pi">📚</span><div style="flex:1"><b>All in One — 11,557 MCQ</b><p>Odia · GK/GS · Maths · Reasoning · English · Computer — ₹99 · 🔒 PAID</p></div><a class="btn gd" href="all-in-one-11557-mcq.html">Open</a></div>
   <div class="sec"><h2>ଆପଣଙ୍କ Exam</h2></div>
   <div class="exams">${EXAMS.map(e=>`<button class="ex" data-exam="${e[2]}"><i>${e[0]}</i>${e[1]}</button>`).join("")}</div>
-  <div class="sec"><h2>Free Quiz</h2><button data-go="quiz">View All</button></div>
+  <div class="sec"><h2>Paid Quiz</h2><button data-go="quiz">View All</button></div>
   <div class="hs">${allSets().map(x=>setCard(x,sc)).join("")}${freeApps().map(appCard).join("")}</div>
   <div class="sec"><h2>Previous Year Questions</h2><button data-go="pyq">View All</button></div>
   <div class="hs">${PYQX?PYQX.exams.filter(x=>x.g==="odisha").slice(0,6).map(pyqCard).join(""):`<p class="od">PYQ load ହେଉଛି…</p>`}</div>
@@ -700,7 +700,7 @@ const VIEWS={
  },
  quiz(){
   const sc=store.get("ovl_scores",{});
-  $("view").innerHTML=`<div class="phd"><h2>Free Quiz</h2><p>Daily Quiz FREE · ଅନ୍ୟ quiz 🔒 PAID · ଉତ୍ତର ଓ ବୁଝାମଣା ସହ · Topic-wise practice</p></div>
+  $("view").innerHTML=`<div class="phd"><h2>Paid Quiz</h2><p>Daily Quiz FREE · ଅନ୍ୟ quiz 🔒 PAID · ଉତ୍ତର ଓ ବୁଝାମଣା ସହ · Topic-wise practice</p></div>
   <div class="grid">${allSets().map(x=>setCard(x,sc)).join("")}${freeApps().map(appCard).join("")}</div>
   ${SETS.length?"":`<p class="od" style="margin-top:12px">ଅଧିକ quiz load ହେଉଛି…</p>`}`;
   $("view").onclick=startSet;
