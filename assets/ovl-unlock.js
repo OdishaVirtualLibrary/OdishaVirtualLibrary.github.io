@@ -36,3 +36,25 @@ async function ovlUnlockPanel(el,batch){const id=await ovlDeviceId();
  el.querySelector("#ovlUnlockBtn").onclick=async()=>{const ok=await ovlVerify(id,batch.batchId,el.querySelector("#ovlCodeIn").value);
   el.querySelector("#ovlMsg").textContent=ok?"✅ Unlocked!":"❌ Wrong code for this device. Check Device ID and try again.";
   if(ok)setTimeout(()=>location.reload(),800)}}
+
+/* Single unlock (owner 2026-12-13): day/mock files in batch/ have their own legacy
+   Batch Password gate that only checks localStorage ovl_batch_<batch> against the
+   SHA-256 hash already published inside those files. When the QR/Device-ID code
+   has unlocked a batch (ovl_unlocked), seed that flag so the code alone opens the
+   test - no second password. Runs on load (already-unlocked students) and after
+   a fresh ovlVerify. Locked guests get nothing seeded. */
+function ovlSyncBatchFlags(){try{
+const t=JSON.parse(localStorage.getItem("ovl_unlocked")||"{}");
+const combo=!!t["combo-all"];
+const has=(...ids)=>ids.some(id=>!!t[id]);
+const mainHash="7756c616a31c4bf49bce190cb403f931abb32f8eeadb7d13980dce41c4278d6e";
+const cuseHash="0dde716c9de02f8d72467964d1cc60ea300ccee23ada63bbd4057af86ffb4276";
+if(combo||has("aso-batch","aso"))localStorage.setItem("ovl_batch_aso",mainHash);
+if(combo||has("si-batch","si"))localStorage.setItem("ovl_batch_si",mainHash);
+if(combo||has("ssb-batch","ssb"))localStorage.setItem("ovl_batch_ssb",mainHash);
+if(combo||has("osssc-batch","osssc","cuse"))localStorage.setItem("ovl_batch_cuse",cuseHash);
+}catch(e){}}
+window.ovlSyncBatchFlags=ovlSyncBatchFlags;
+ovlSyncBatchFlags();
+const _ovlVerifyOrig=ovlVerify;
+window.ovlVerify=async function(deviceId,batchId,code){const ok=await _ovlVerifyOrig(deviceId,batchId,code);if(ok)ovlSyncBatchFlags();return ok};
