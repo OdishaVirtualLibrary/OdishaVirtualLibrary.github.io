@@ -262,7 +262,7 @@ body::after{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradi
 </div>
 <nav class="bottomnav"><div>
  <a href="portal.html"><span>🏠</span>Home</a><a href="index.html"><span>📝</span>Tests</a>
- <a href="https://t.me/Target_ASO"><span>🔴</span>Live</a><a href="current-affairs.html"><span>📰</span>Current Affairs</a>
+ <a href="https://t.me/Target_ASO"><span>🔴</span>Live</a><a href="daily-current-affairs.html"><span>📰</span>Current Affairs</a>
  <a href="index.html"><span>👤</span>Me</a>
 </div></nav>
 
@@ -298,7 +298,7 @@ const DATA=[
  {cat:"english",link:"index.html",tag:"ENGLISH",t:"English Practice Sets",p:"Vocab, grammar, comprehension",price:"FREE"},
  {cat:"maths",link:"index.html",tag:"MATHS",t:"Maths + Reasoning Sets",p:"Step-by-step shortcut solution",price:"FREE"},
  {cat:"computer",link:"index.html",tag:"COMPUTER",t:"Computer Practice Sets",p:"Basic to exam level",price:"FREE"},
- {cat:"ca",link:"current-affairs.html",tag:"CURRENT AFFAIRS",t:"Daily Current Affairs Quiz",p:"Odisha and India, new every day",price:"FREE"}];
+ {cat:"ca",link:"daily-current-affairs.html",tag:"📰 DAILY CURRENT AFFAIRS · FREE",t:"Daily Current Affairs — 13 Dec 2026",p:"15 exam-ready updates: Odisha, National, International, Economy, Sports, Awards and Science",price:"FREE"}, {cat:"ca",link:"current-affairs.html",tag:"CURRENT AFFAIRS",t:"Daily Current Affairs Quiz",p:"Odisha and India, new every day",price:"FREE"}];
 $("#cards").innerHTML=DATA.map(c=>'<article class="card" data-cat="'+c.cat+'"><span class="badge'+
  (c.price==="FREE"?" free":"")+'">'+c.tag+'</span><h3>'+c.t+'</h3><p>'+c.p+'</p><p class="price">'+
  c.price+'</p><a class="btn" href="'+c.link+'">Explore</a></article>').join("");
