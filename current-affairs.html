@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
+<meta charset="utf-8"><!-- Google AdSense publisher ID: ca-pub-3118976064009281 (also set as window.OVL_ADSENSE_CLIENT; clear that value to disable ad slots) --><meta name="google-adsense-account" content="ca-pub-3118976064009281"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3118976064009281" crossorigin="anonymous"></script><script>window.OVL_ADSENSE_CLIENT="ca-pub-3118976064009281";</script><style>.ovl-ad-slot{margin:0 auto;max-width:970px;text-align:center;overflow:hidden}.ovl-ad-slot ins{display:block}</style>
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
 <title>OVL Current Affairs 2026 | Odisha Virtual Library</title>
 <style>
@@ -278,7 +278,7 @@ function progress(mk){var p=LS.get("p_"+mk,{});var n=0,ok=0;for(var k in p){n++;
 function home(){
   var tot=ALL.length;
   var h='<div class="hero"><img class="logo" src="'+logo+'"><div><h1>Current Affairs 2026 · January – November</h1><p>Month-wise MCQ practice with explanations &amp; extra facts, full mixed mock tests and PDF download. Prepared for OPSC ASO, OSSC CGL, OSSSC, Odisha Police SI and other competitive exams.</p><div class="stats"><span class="chip">'+tot+' Questions</span><span class="chip">'+DB.months.length+' Months</span><span class="chip">Explanations + Extra Facts</span><span class="chip">Mock Test with Timer</span></div></div></div>';
-  h+='<div class="sec"><h2>Month-wise Quiz</h2></div><div class="grid">';
+  h+='<!-- AdSense slot: public-top (collapsed until an ad fills; add data-ad-slot after creating the ad unit in AdSense) --><div class="ovl-ad-slot" data-ovl-ad="public-top" aria-hidden="true"></div><div class="sec"><h2>Month-wise Quiz</h2></div><div class="grid">';
   MONTHS.forEach(function(mn,i){var m=DB.months.filter(function(x){return x.name===mn})[0];
     if(!m){h+='<div class="mcard off"><span class="tag">Soon</span><div class="mn">'+mn+'</div><div class="mc">Coming soon</div></div>';return}
     var p=progress(m.key),pc=Math.round(p.n*100/m.q.length);
@@ -293,7 +293,7 @@ function home(){
    '<div class="tile t4" onclick="go(\'pdf\')"><b>📄 Download PDF</b><p>PDF with OVL logo &amp; watermark</p></div>'+
    '<div class="tile" onclick="document.getElementById(\'logoFile\').click()"><b>🖼 Upload / Change Logo</b><p>Your logo appears in header, watermark and PDFs</p></div></div>';
   h+='<div class="sec"><h2>Join Odisha Virtual Library</h2></div>'+linksHTML();
-  h+='<footer>© Odisha Virtual Library (OVL) · For personal study only · Unauthorised copying or resale is prohibited<br>Sponsorship / Promotion: <a href="https://t.me/bunnytapas">@bunnytapas</a></footer>';
+  h+='<!-- AdSense slot: public-bottom (collapsed until an ad fills; add data-ad-slot after creating the ad unit in AdSense) --><div class="ovl-ad-slot" data-ovl-ad="public-bottom" aria-hidden="true"></div><footer>© Odisha Virtual Library (OVL) · For personal study only · Unauthorised copying or resale is prohibited<br>Sponsorship / Promotion: <a href="https://t.me/bunnytapas">@bunnytapas</a></footer>';
   app.innerHTML=h;
 }
 
@@ -458,5 +458,5 @@ window.addEventListener("afterprint",function(){document.body.classList.remove("
 setLogo();render();
 })();
 </script>
-</body>
+<!-- OVL AdSense loader: does nothing if window.OVL_ADSENSE_CLIENT is empty. Fills only .ovl-ad-slot placeholders on this public page (never inside exam/test screens, unlock modal or paid content); MutationObserver handles re-renders. --><script>(function(){var c=window.OVL_ADSENSE_CLIENT;if(!c)return;function fill(){if(document.body.classList.contains('exam-on'))return;document.querySelectorAll('.ovl-ad-slot').forEach(function(el){if(el.dataset.ovlAdDone)return;el.dataset.ovlAdDone='1';var i=document.createElement('ins');i.className='adsbygoogle';i.style.display='block';i.setAttribute('data-ad-client',c);if(el.dataset.adSlot)i.setAttribute('data-ad-slot',el.dataset.adSlot);i.setAttribute('data-ad-format','auto');i.setAttribute('data-full-width-responsive','true');el.appendChild(i);try{(window.adsbygoogle=window.adsbygoogle||[]).push({});}catch(e){}});}fill();if(window.MutationObserver)new MutationObserver(fill).observe(document.body,{childList:true,subtree:true});})();</script></body>
 </html>
