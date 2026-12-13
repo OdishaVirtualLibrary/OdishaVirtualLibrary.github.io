@@ -1,0 +1,7 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OVL Demo Test</title><link rel="stylesheet" href="assets/ovl-test-engine.css"></head>
+<body><div id="ovlApp" class="ovl-wrap"></div><div id="unlockDemo" class="ovl-wrap"></div>
+<script src="assets/ovl-test-engine.js"></script><script src="assets/ovl-unlock.js"></script>
+<script>OVLTest.start("tests/demo-01.json",document.getElementById("ovlApp"));
+fetch("config/batches.json").then(r=>r.json()).then(b=>ovlUnlockPanel(document.getElementById("unlockDemo"),b[0]));</script>
+</body></html>
