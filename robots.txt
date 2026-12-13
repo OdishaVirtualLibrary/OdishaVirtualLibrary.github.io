@@ -1,9 +1,16 @@
 # Odisha Virtual Library (OVL) — robots.txt
-# Public pages are open to search engines. Paid / locked content is not.
+# Public pages are open to search engines. Paid / locked, batch, admin and login areas are not.
 User-agent: *
 Allow: /
 Disallow: /batch/
+Disallow: /admin/
+Disallow: /admin.html
+Disallow: /login/
+Disallow: /login.html
 Disallow: /osssc-skill-test-mock.html
 Disallow: /all-in-one-11557-mcq.html
+Disallow: /gk-master-mock.html
+Disallow: /odisha-current-affairs-2026.html
+Disallow: /current-affairs-2026.html
 
 Sitemap: https://odishavirtuallibrary.in/sitemap.xml
