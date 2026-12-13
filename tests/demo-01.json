@@ -1,0 +1,156 @@
+{
+  "testId": "demo-01",
+  "title": "OVL Demo Mock",
+  "exam": "Demo",
+  "access": "free",
+  "batchId": null,
+  "durationMin": 10,
+  "marksCorrect": 1,
+  "marksWrong": 0.25,
+  "languages": [
+    "en",
+    "or"
+  ],
+  "sections": [
+    {
+      "name": "General Knowledge",
+      "questions": [
+        {
+          "id": "q1",
+          "q": {
+            "en": "Capital of Odisha?",
+            "or": "Capital of Odisha?"
+          },
+          "options": {
+            "en": [
+              "Cuttack",
+              "Bhubaneswar",
+              "Puri",
+              "Sambalpur"
+            ],
+            "or": [
+              "Cuttack",
+              "Bhubaneswar",
+              "Puri",
+              "Sambalpur"
+            ]
+          },
+          "answer": 1,
+          "explanation": {
+            "en": "Bhubaneswar is the capital of Odisha.",
+            "or": "Bhubaneswar is the capital of Odisha."
+          }
+        },
+        {
+          "id": "q2",
+          "q": {
+            "en": "Hirakud Dam is on which river?",
+            "or": "Hirakud Dam is on which river?"
+          },
+          "options": {
+            "en": [
+              "Brahmani",
+              "Baitarani",
+              "Mahanadi",
+              "Subarnarekha"
+            ],
+            "or": [
+              "Brahmani",
+              "Baitarani",
+              "Mahanadi",
+              "Subarnarekha"
+            ]
+          },
+          "answer": 2,
+          "explanation": {
+            "en": "Hirakud Dam is built across the Mahanadi.",
+            "or": "Hirakud Dam is built across the Mahanadi."
+          }
+        },
+        {
+          "id": "q3",
+          "q": {
+            "en": "Konark Sun Temple was built by?",
+            "or": "Konark Sun Temple was built by?"
+          },
+          "options": {
+            "en": [
+              "Narasimhadeva I",
+              "Kharavela",
+              "Anangabhima III",
+              "Kapilendra Deva"
+            ],
+            "or": [
+              "Narasimhadeva I",
+              "Kharavela",
+              "Anangabhima III",
+              "Kapilendra Deva"
+            ]
+          },
+          "answer": 0,
+          "explanation": {
+            "en": "Built by Narasimhadeva I of the Eastern Ganga dynasty.",
+            "or": "Built by Narasimhadeva I of the Eastern Ganga dynasty."
+          }
+        }
+      ]
+    },
+    {
+      "name": "Maths",
+      "questions": [
+        {
+          "id": "q4",
+          "q": {
+            "en": "15% of 200 = ?",
+            "or": "15% of 200 = ?"
+          },
+          "options": {
+            "en": [
+              "20",
+              "25",
+              "30",
+              "35"
+            ],
+            "or": [
+              "20",
+              "25",
+              "30",
+              "35"
+            ]
+          },
+          "answer": 2,
+          "explanation": {
+            "en": "200 x 15/100 = 30. Shortcut: 10% = 20, 5% = 10, total 30. Answer: 30",
+            "or": "200 x 15/100 = 30. Shortcut: 10% = 20, 5% = 10, total 30. Answer: 30"
+          }
+        },
+        {
+          "id": "q5",
+          "q": {
+            "en": "Next: 2, 6, 12, 20, ?",
+            "or": "Next: 2, 6, 12, 20, ?"
+          },
+          "options": {
+            "en": [
+              "28",
+              "30",
+              "32",
+              "36"
+            ],
+            "or": [
+              "28",
+              "30",
+              "32",
+              "36"
+            ]
+          },
+          "answer": 1,
+          "explanation": {
+            "en": "Differences 4,6,8,10 so next is 30. Answer: 30",
+            "or": "Differences 4,6,8,10 so next is 30. Answer: 30"
+          }
+        }
+      ]
+    }
+  ]
+}
