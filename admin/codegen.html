@@ -1,19 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow"><title>OVL Admin Code Generator</title>
-<link rel="stylesheet" href="../assets/ovl-test-engine.css"></head>
-<body><div class="ovl-wrap"><div class="card"><h1>OVL Unlock Code Generator (Owner Only)</h1>
-<p><b>Password setup note:</b> This staging page has NO real password and NO real secret.
-Before live: owner sets a strong password, real secret stays only here/server-side
-(Firebase Function recommended), never in public JS. Do not link this page anywhere.</p>
-<label>Owner password (staging placeholder check)<input type="text" id="pw" placeholder="Set before live"></label>
-<label>Student Device ID<input type="text" id="dev" placeholder="OVL-XXXX-XXXX"></label>
-<label>Batch<select id="batch" style="width:100%;min-height:48px">
-<option value="skill-test">OSSSC Skill Test Mock</option><option value="si-batch">SI Batch</option>
-<option value="aso-batch">ASO Batch</option><option value="combo-all">All Batch Combo</option></select></label>
-<div class="actions"><button class="btn gold" id="gen">Generate Code</button></div>
-<div class="device-id" id="out">--------</div></div></div>
-<script src="../assets/ovl-unlock.js"></script>
-<script>document.getElementById("gen").onclick=async()=>{
- const dev=document.getElementById("dev").value.trim().toUpperCase();
- document.getElementById("out").textContent=dev?await ovlCode(dev,document.getElementById("batch").value,OVL_CONFIG.secretPlaceholder):"Enter Device ID";};</script>
-</body></html>
+<meta name="robots" content="noindex,nofollow"><title>OVL Admin</title>
+<style>body{font-family:Georgia,serif;background:#fff8ec;color:#4a1020;padding:24px;text-align:center}</style></head>
+<body><h1>🔒 OVL Admin</h1><p>Code generator is offline (owner file only).<br>Unlock code pain Telegram re jogajog karantu: <a href="https://t.me/bunnytapas">@bunnytapas</a></p>
+<p><a href="../">← Odisha Virtual Library Home</a></p></body></html>
