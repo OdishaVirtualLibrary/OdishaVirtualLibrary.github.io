@@ -37,7 +37,7 @@ function ovlIsUnlocked(batchId){try{const t=JSON.parse(localStorage.getItem("ovl
 async function ovlUnlockPanel(el,batch){const id=await ovlDeviceId();
  const dispPrice=OVL_PRICES[batch.batchId]||batch.price;const price=dispPrice>0?("₹"+dispPrice+(batch.batchId==="combo-all"?" (Coupon OVL = ₹299)":"")):"Price: Contact @bunnytapas";
  el.innerHTML=`<div class="card"><h2>🔒 ${batch.name}</h2><p><b>${price}</b></p>
- ${dispPrice>0?`${batch.batchId==="combo-all"?'<input type="text" id="ovlCoupon" placeholder="Coupon code (OVL = ₹299)" autocomplete="off" style="text-transform:uppercase">':""}<div class="actions"><button class="btn gold" id="ovlPayBtn">💳 Pay Online ₹${dispPrice} — Automatic Unlock</button></div><p style="font-size:13px">UPI / Card / NetBanking — payment pare automatic unlock. (Test mode chalichi)</p><p>— OR —</p>`:""}
+ ${dispPrice>0?`${batch.batchId==="combo-all"?'<input type="text" id="ovlCoupon" placeholder="Coupon code (OVL = ₹299)" autocomplete="off" style="text-transform:uppercase">':""}<div class="actions"><button class="btn gold" id="ovlPayBtn">💳 Pay Online ₹${dispPrice} — Automatic Unlock</button></div><p style="font-size:13px">UPI / Card / NetBanking — payment pare automatic unlock.</p><p>— OR —</p>`:""}
  <p>Step 1 – Pay: QR scan କରି pay କରନ୍ତୁ / Scan the QR and pay.</p>
  <img class="qr" src="assets/phonepe-qr.png" alt="PhonePe QR – Odisha Virtual Library">
  <p>Step 2 – Your Device ID:</p><div class="device-id">${id}</div>
