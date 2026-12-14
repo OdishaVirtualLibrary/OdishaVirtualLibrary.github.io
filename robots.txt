@@ -3,6 +3,8 @@
 User-agent: *
 Allow: /
 Disallow: /batch/
+Disallow: /pyq/
+Disallow: /private/
 Disallow: /admin/
 Disallow: /admin.html
 Disallow: /login/
