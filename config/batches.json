@@ -70,5 +70,17 @@
   "name": "All Batch Combo (SI + ASO + All)",
   "price": 599,
   "unlocks": "ALL"
+ },
+ {
+  "active": true,
+  "batchId": "all-in-one",
+  "name": "All in One — 11,557 MCQ",
+  "price": 99
+ },
+ {
+  "active": true,
+  "batchId": "mega-pack",
+  "name": "OVL Mega MCQ Test Series",
+  "price": 59
  }
 ]
