@@ -1,0 +1,1040 @@
+<!DOCTYPE html><html lang="en"><head><style id="ovlGateCss">/*ovlfit2*/html,body{max-width:100%;overflow-x:hidden}img,svg,video,table{max-width:100%}.pill{white-space:normal!important;max-width:100%;overflow-wrap:anywhere;display:inline-block}.qcard,.qhead,.qbody,.ops,.op,.passage,.qtext,.qacts{min-width:0!important;max-width:100%}.qhead{flex-wrap:wrap}.op{white-space:normal;overflow-wrap:anywhere;text-align:left}@media screen{.passage{max-height:40vh;overflow:auto;-webkit-overflow-scrolling:touch}}@media screen and (max-width:480px){.passage{font-size:14.5px;line-height:1.55}}html.ovl-locked body>*:not(#ovlGate){display:none!important}html.ovl-locked{overflow:hidden}
+#ovlGate{position:fixed;inset:0;z-index:2147483647;display:grid;place-items:center;padding:20px;background:radial-gradient(120% 80% at 0% 0%,#1b3fbf 0,#0b1650 55%,#0a0f2e 100%);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Oriya",sans-serif}
+#ovlGate .b{background:#fff;color:#1c2333;border-radius:22px;padding:28px 22px 22px;width:min(380px,100%);text-align:center;box-shadow:0 30px 80px rgba(0,0,0,.45);position:relative;overflow:hidden}#ovlGate .b::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:linear-gradient(90deg,#17b3d6,#1a3fb0,#7b3fe4,#d9a62e)}#ovlGate .lg{width:72px;height:72px;border-radius:50%;box-shadow:0 0 0 5px #eef2fb;margin:0 auto 6px;display:block}#ovlGate .tg{display:inline-block;background:#fff4d6;color:#8a6510;font-weight:700;font-size:11px;padding:3px 10px;border-radius:999px;letter-spacing:.5px;margin-bottom:6px}
+#ovlGate h2{margin:6px 0 4px;font-size:20px}#ovlGate p{margin:0 0 14px;color:#667085;font-size:14px}
+#ovlGate input{width:100%;box-sizing:border-box;font-size:17px;padding:12px 14px;border:1.5px solid #d0d5dd;border-radius:10px;text-align:center;letter-spacing:2px;text-transform:uppercase}
+#ovlGate button{width:100%;margin-top:10px;border:0;border-radius:10px;background:#1a3fb0;color:#fff;font-size:16px;font-weight:700;padding:12px;cursor:pointer}
+#ovlGate .e{color:#e03b3b;font-size:13px;min-height:18px;margin-top:8px}#ovlGate a{color:#1a3fb0;font-weight:600}#ovlGate .ovlLk{font-size:40px;border:0;background:none;padding:0;margin:0;line-height:1.2}/*ovlskin*/html:not([data-theme="dark"]){--navy:#8a1c1c;--navy2:#5e1111;--cyan:#b8860b;--cyan2:#d4a017;--orange:#a3401b;--orange2:#8a1c1c;--bg:#fbf8f1;--card:#fff;--ink:#1d2433;--muted:#5d6678;--line:#e4ddcc;--soft:#f3ecdd;--vio:#8a1c1c}html:not([data-theme="dark"]) body{background:#fbf8f1!important}header.top{background:linear-gradient(90deg,#5e1111,#8a1c1c 55%,#a3401b)!important;border-bottom:2px solid #f3d98b!important}html:not([data-theme="dark"]) .card,html:not([data-theme="dark"]) .qcard,html:not([data-theme="dark"]) .tile,html:not([data-theme="dark"]) .modal{border-color:#e4ddcc!important;box-shadow:0 2px 0 #e4ddcc!important}h1,h2,h3,.qtext,.hero h1,.phead h1{font-family:Georgia,"Noto Serif Oriya","Noto Sans Oriya","Times New Roman",serif}html:not([data-theme="dark"]) h1,html:not([data-theme="dark"]) h2,html:not([data-theme="dark"]) h3{color:#8a1c1c}html:not([data-theme="dark"]) .hero h1,html:not([data-theme="dark"]) .hero h2,html:not([data-theme="dark"]) .hero h3,html:not([data-theme="dark"]) .ovlt-hero h1,html:not([data-theme="dark"]) .ovlt-hero h2{color:#fff!important}html:not([data-theme="dark"]) .op{background:#fff!important;border-color:#e4ddcc!important}html:not([data-theme="dark"]) .op.sel{border-color:#8a1c1c!important;background:#fff4ea!important}#ovlGate{background:linear-gradient(160deg,#3d0b0b,#8a1c1c 55%,#a3401b)!important}#ovlGate button{background:#8a1c1c!important;color:#fff!important;border:0!important}#ovlGate h1,#ovlGate h2,#ovlGate h3{font-family:Georgia,"Noto Serif Oriya","Noto Sans Oriya",serif!important;color:#8a1c1c!important}#ovlGate a{color:#8a1c1c!important}#ovlGate input:focus{border-color:#8a1c1c!important;outline:0}.qtext,.qcard>.qbody,.qbody{font-family:Georgia,"Noto Serif Oriya","Noto Sans Oriya",serif!important;font-weight:700!important;font-size:17px!important;line-height:1.45!important}.op .t{font-family:Georgia,"Noto Serif Oriya","Noto Sans Oriya",serif!important;font-weight:400!important}.op{border-radius:12px!important}.op .l,.op b:first-child{background:#f3ecdd!important;color:#1d2433!important}html:not([data-theme="dark"]) .pill{background:#f3ecdd!important;color:#8a1c1c!important}html:not([data-theme="dark"]) .passage{background:#fffdf8!important;border-left-color:#b8860b!important}/*ovlfit3*/.links{grid-template-columns:repeat(auto-fit,minmax(140px,1fr))!important}.lk{min-width:0;overflow-wrap:anywhere}</style>
+<script>document.addEventListener('DOMContentLoaded',function(){var g=document.getElementById('ovlGateCss');if(g)document.head.appendChild(g)});(function(){var H="0dde716c9de02f8b72467964d1cc60ea300ccee23ada63bbd4057af86ffb4276",K="ovl_batch_cuse";var ok=false;try{ok=localStorage.getItem(K)===H}catch(e){}if(ok)return;
+document.documentElement.classList.add("ovl-locked");
+function sha(t){return crypto.subtle.digest("SHA-256",new TextEncoder().encode(t)).then(function(b){return Array.from(new Uint8Array(b)).map(function(x){return x.toString(16).padStart(2,"0")}).join("")})}
+function mount(){if(document.getElementById("ovlGate"))return;var g=document.createElement("div");g.id="ovlGate";
+g.innerHTML='<form class="b"><img class="lg" src="../logo.png" alt="OVL"><span class="tg">🔒 PAID BATCH</span><h2>CUSE Batch</h2><p>ଏହି test ଖୋଲିବା ପାଇଁ Batch Password ଦିଅନ୍ତୁ</p><input id="ovlPw" type="password" autocomplete="off" placeholder="Password"><button type="submit">Unlock</button><div class="e" id="ovlErr"></div><p style="margin:10px 0 0">Password ପାଇଁ Telegram: <a href="https://t.me/bunnytapas">@bunnytapas</a></p></form>';
+document.body.appendChild(g);var f=g.querySelector("form");setTimeout(function(){var i=document.getElementById("ovlPw");i&&i.focus()},50);
+f.addEventListener("submit",function(e){e.preventDefault();var v=(document.getElementById("ovlPw").value||"").trim().toUpperCase();
+sha(v).then(function(h){if(h===H){try{localStorage.setItem(K,H)}catch(x){}document.documentElement.classList.remove("ovl-locked");g.remove();try{window.dispatchEvent(new Event("resize"))}catch(x){}}else{document.getElementById("ovlErr").textContent="ଭୁଲ୍ Password। ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।"}})})}
+if(document.body)mount();else document.addEventListener("DOMContentLoaded",mount)})();</script><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OVL Sunday Mock — CUSE-2026 (Practice Pattern) — 2026-11-01</title>
+<style>
+body{font-family:Georgia,serif;max-width:860px;margin:0 auto;padding:24px;color:#111;line-height:1.5}
+h1{font-size:24px;margin-bottom:2px}h2{font-size:19px;border-bottom:2px solid #333;padding-bottom:4px;margin-top:36px}
+h3{font-size:16px;color:#444;margin-top:24px}
+table.info{border-collapse:collapse;margin:12px 0;width:100%}
+table.info td,table.info th{border:1px solid #999;padding:6px 10px;text-align:left;font-size:14px}
+.note{background:#fff8e1;border:1px solid #e0c36a;padding:10px 14px;font-size:13.5px;margin:12px 0}
+.q{margin:14px 0}.q .stem{font-weight:bold}.q .prov{font-size:12px;color:#777}
+.opts{list-style:none;padding-left:8px;margin:6px 0}.opts li{margin:3px 0}
+.key table{border-collapse:collapse}.key td{border:1px solid #999;padding:4px 10px;font-size:13px}
+</style></head><body>
+<h1>Odisha Virtual Library — Weekly Sunday Mock</h1>
+<p><b>CUSE-2026 (Expected Pattern) — Full Mock 01</b><br>Date: 1 November 2026 (Sunday)</p>
+<table class="info">
+<tr><th>Section</th><th>Questions</th><th>Marks</th><th>Time</th></tr>
+<tr><td>Odia</td><td>15</td><td>15</td><td rowspan="6">120 min</td></tr>
+<tr><td>English</td><td>15</td><td>15</td></tr>
+<tr><td>General Knowledge</td><td>20</td><td>20</td></tr>
+<tr><td>Quantitative Aptitude</td><td>20</td><td>20</td></tr>
+<tr><td>Reasoning</td><td>15</td><td>15</td></tr>
+<tr><td>Computer Fundamentals</td><td>15</td><td>15</td></tr>
+<tr><td><b>Total</b></td><td><b>100</b></td><td><b>100</b></td><td><b>120 min</b></td></tr></table>
+<div class="note"><b>Marking:</b> +1 per correct answer, −0.25 per wrong answer, 0 for unattempted. Pattern as per the expected CUSE-2026 written scheme — verify at ousssc.odisha.gov.in.</div>
+<h2>Instructions</h2><ol><li>All 100 questions are compulsory; there is no choice.</li><li>Each question carries 1 mark. A wrong answer costs 0.25 marks. Unattempted questions score 0.</li><li>Do not open the Answer Key until you have finished the paper.</li></ol>
+<h2>Odia Grammar</h2>
+<div class="q">
+<div class="stem">Q1. ‘ ରାଗେର ମନ ମାରି ବସିବା ’ – ଅଥ ପ୍ରକାଶ କରୁଥବା ରୂଢିଟିକୁ ଚିହ୍ନଟ କର ।</div>
+<ul class="opts">
+<li>(A) ଏଣ୍ଡୁଅ ପରି ମୁଣ୍ଡ ଟୁଙ୍ଗାରିବା</li>
+<li>(B) ଛୁଞ୍ଚି ପରି ମୁହ ଁ କରିବା</li>
+<li>(C) େଜାକ ପରି ଲାଗିବା</li>
+<li>(D) ସାରୁ ଭିତେର ସାରୁ</li>
+</ul>
+<div class="prov">PYQ: OSSC CRE 2025</div>
+</div>
+<div class="q">
+<div class="stem">Q2. େକଉ ଁ ଟି ଏକ ତତ୍ତବ ଶବ୍ଦ ?</div>
+<ul class="opts">
+<li>(A) ତପ୍ତ</li>
+<li>(B) ଅଦ</li>
+<li>(C) ତାତିଲା</li>
+<li>(D) ଉ</li>
+</ul>
+<div class="prov">PYQ: OSSC CRE 2025</div>
+</div>
+<div class="q">
+<div class="stem">Q3. ହରିହର ______ ଏ କାମ ଅଧୁରା ରହିବ ।</div>
+<ul class="opts">
+<li>(A) ବିନା</li>
+<li>(B) କାରଣ</li>
+<li>(C) କିନ୍ତୁ</li>
+<li>(D) ସହ</li>
+</ul>
+<div class="prov">PYQ: OSSSC CRE-II 2025</div>
+</div>
+<div class="q">
+<div class="stem">Q4. ସଠିକ ତତ୍ସମ ଶବ୍ଦ ବାଛନ୍ତୁ : “ େପାଅ ” ର ତତ୍ସମ କଣ ?</div>
+<ul class="opts">
+<li>(A) ପୁତ୍ର</li>
+<li>(B) ପାତ୍ର</li>
+<li>(C) ପୁତ୍ରି</li>
+<li>(D) ପୁତ୍ରା</li>
+</ul>
+<div class="prov">PYQ: OSSC CRE 2025</div>
+</div>
+<div class="q">
+<div class="stem">Q5. ସେ ପ୍ରତିଦିନ ସ୍କୁଲକୁ ______ ।</div>
+<ul class="opts">
+<li>(A) ଗଲା</li>
+<li>(B) ଗଲେ</li>
+<li>(C) ଯାଇଛି</li>
+<li>(D) ଯାଏ</li>
+</ul>
+<div class="prov">PYQ: OSSSC CRE-II 2025</div>
+</div>
+<div class="q">
+<div class="stem">Q6. ତୁ େଯେତ ମାଠିବୁ ମାଠ , ମ ଁୁ େସହି ଦରେପାଡ଼ା କାଠ । ଏଥେର ଥବା ଅବ ୟ ପଦଟିକୁ ଚିହ୍ନଟ କର |</div>
+<ul class="opts">
+<li>(A) ମ ଁୁ</li>
+<li>(B) େଯେତ</li>
+<li>(C) ଦରେପାଡ଼ା</li>
+<li>(D) ମାଠିବୁ</li>
+</ul>
+<div class="prov">PYQ: OSSC CRE 2025</div>
+</div>
+<div class="q">
+<div class="stem">Q7. ' ଅମତ୍ତ ' ଶଦ୍ଦର ବିପରୀତ େକଉ ଁଟି ?</div>
+<ul class="opts">
+<li>(A) ଅମର</li>
+<li>(B) େଦବ</li>
+<li>(C) ମତ୍ତ</li>
+<li>(D) ଅଜର</li>
+</ul>
+<div class="prov">PYQ: OSSC CRE 2025</div>
+</div>
+<div class="q">
+<div class="stem">Q8. ନିମ୍ନରେ ଦିଆଯାଇଥିବା ବିକଳ୍ପ ମଧ୍ୟରୁ ଉପଯୁକ୍ତ ସମାନାର୍ଥକ ଶବ୍ଦ ଚୟନ କରନ୍ତୁ । ସମୁଦ୍ର</div>
+<ul class="opts">
+<li>(A) ସମୀର</li>
+<li>(B) ଶଶାଙ୍କ</li>
+<li>(C) ନଭଃ</li>
+<li>(D) ସାଗର</li>
+</ul>
+<div class="prov">PYQ: OSSSC CRE-II 2025</div>
+</div>
+<div class="q">
+<div class="stem">Q9. ଏହି ଅନୁ ଚ୍ଛେଦରେ ଦେଖାଯାଉଛି ଅଶୋକଙ୍କ ସମ୍ବନ୍ଧରେ କେଉଁ ବିଦେଶୀ ଲେଖକ ଲେଖିଛନ୍ତି ?</div>
+<ul class="opts">
+<li>(A) ଏଚ୍.ଜି. ୱେଲ୍ସ</li>
+<li>(B) ୱିଲ ଡ୍ୟୁରାଣ୍ଟ</li>
+<li>(C) ରୋମିଲା ଥାପାର</li>
+<li>(D) ଭିନ୍ସେ ଣ୍ଟ୍ ସ୍ମିଥ</li>
+</ul>
+<div class="prov">PYQ: OSSSC CRE-II 2025</div>
+</div>
+<div class="q">
+<div class="stem">Q10. ସରୋଜିନୀ ନାଇଡୁ -------------ର ପ୍ରଥମ ମହିଳା ରାଜ୍ୟପାଳ ଥିଲେ |</div>
+<ul class="opts">
+<li>(A) ଦିଲ୍ଲୀ</li>
+<li>(B) ପଶ୍ଚିମବଙ୍ଗ</li>
+<li>(C) ବିହାର</li>
+<li>(D) ଉତ୍ତର ପ୍ରଦେଶ</li>
+</ul>
+<div class="prov">PYQ: OSSSC CRE-II 2025</div>
+</div>
+<div class="q">
+<div class="stem">Q11. ନି ଲିଖତ ବିକଳ୍ପଗୁଡ଼ିକରୁ ଦିଆଯାଇଥବା ଇଂରାଜୀ ବାକ ଟିର ସଠିକ୍ ଓଡ଼ିଆ ଅନୁବାଦ ବାଛନ୍ତୁ : Virat Kohli is a great batsman of the Indian team.</div>
+<ul class="opts">
+<li>(A) ବିରାଟ େକାହଲି ଭାରତୀୟ ଟିମ୍ ର ଏକ େଶ୍ର ବ ା ମ ାନ୍ ଥଲା ।</li>
+<li>(B) ବିରାଟ େକାହଲି ଭାରତୀୟ ଟିମ୍ ର ଏକ େଶ୍ର ବ ା ମ ାନ୍ ଅଛି ।</li>
+<li>(C) ବିରାଟ େକାହଲି ଭାରତୀୟ ଦଳର ଜେଣ ମହାନ ବ ା ମାନ ଅଟନ୍ତି ।</li>
+<li>(D) ବିରାଟ େକାହଲି ଭାରତୀୟ ଟିମ୍ ର ଏକ େଶ୍ର ବ ା ମ ାନ୍ ଅଛନ୍ତି ।</li>
+</ul>
+<div class="prov">PYQ: OSSC CRE 2025</div>
+</div>
+<div class="q">
+<div class="stem">Q12. ‘କଟକ ଚିନ୍ତା! ବାଇମୁଣ୍ଡିକି’ କ’ଣ ବୋଲେ?</div>
+<ul class="opts">
+<li>(A) ସାଧାରଣ ଲୋକଙ୍କ ଅତି ଉଚ୍ଚ ଚିନ୍ତା</li>
+<li>(B) ଅପରିଚିତ ବ୍ୟକ୍ତି</li>
+<li>(C) ଅଜ୍ଞାନ ବ୍ୟକ୍ତି</li>
+<li>(D) ଗଭୀର ଜ୍ଞାନୀ</li>
+</ul>
+<div class="prov">PYQ: OSSSC CRE-II 2025</div>
+</div>
+<div class="q">
+<div class="stem">Q13. ଦିଆଯାଇଥିବା ଇଂରାଜୀ ବାକ୍ୟକୁ ଓଡ଼ିଆରେ ଅନୁ ବାଦ କର। My mother cooks delicious food in the kitchen daily.</div>
+<ul class="opts">
+<li>(A) ମୋ ମାଆ ରୋଷେଇ ଘରେ ରାନ୍ଧୁ ଥିଲେ ।</li>
+<li>(B) ମୋ ମାଆ ରୋଷେଇ ଘରେ ସ୍ୱାଦିଷ୍ଟ ଖାଦ୍ୟ ରାନ୍ଧିବେ ।</li>
+<li>(C) ମୋ ମାଆ ପ୍ରତିଦିନ ରୋଷେଇ ଘରେ ସ୍ୱାଦିଷ୍ଟ ଖାଦ୍ୟ ରାନ୍ଧନ୍ତି।</li>
+<li>(D) ମୋ ମାଆ ପ୍ରତିଦିନ ରୋଷେଇ ଘରେ ସ୍ୱାଦିଷ୍ଟ ଖାଦ୍ୟ ରାନ୍ଧୁ ଥିଲେ ।</li>
+</ul>
+<div class="prov">PYQ: OSSSC CRE-II 2025</div>
+</div>
+<div class="q">
+<div class="stem">Q14. ନି େର ଦିଆଯାଇଥବା ଶବ୍ଦ ମାନଙ୍କ ମଧ୍ୟରୁ େକଉ ଁଟି ତତ୍ସମ ଶବ୍ଦ ଚୟନ କର ।</div>
+<ul class="opts">
+<li>(A) ନଅ</li>
+<li>(B) ଦହି</li>
+<li>(C) େଭାଦୁଅ</li>
+<li>(D) କକଟ</li>
+</ul>
+<div class="prov">PYQ: OSSC CRE 2025</div>
+</div>
+<div class="q">
+<div class="stem">Q15. ନିମ୍ନରେ ଦିଆଯାଇଥିବା ବିକଳ୍ପ ମଧ୍ୟରୁ ଉପଯୁକ୍ତ ବିପରୀତ ଶବ୍ଦ ଚୟନ କରନ୍ତୁ । କୃ ତକାର୍ଯ୍ୟ</div>
+<ul class="opts">
+<li>(A) ସଫଳତା</li>
+<li>(B) ବିଜେତା</li>
+<li>(C) ଅକୃ ତକାର୍ଯ୍ୟ</li>
+<li>(D) ବିଜୟ</li>
+</ul>
+<div class="prov">PYQ: OSSSC CRE-II 2025</div>
+</div>
+<h2>English — Synonyms</h2>
+<div class="q">
+<div class="stem">Q16. What is the synonym of 'unwavering'?</div>
+<ul class="opts">
+<li>(A) Shaky</li>
+<li>(B) Stable</li>
+<li>(C) Uncertain</li>
+<li>(D) Wobbly</li>
+</ul>
+<div class="prov">PYQ: Odisha Police Constable 2018</div>
+</div>
+<div class="q">
+<div class="stem">Q17. A statement is divided into different segments. Rearrange all the segments to form a coherent statement. A: to enhance both clarity and precision B: a thesaurus serves as a vital tool C: by offering a wide range D: for writers and students alike E: of synonyms and antonyms</div>
+<ul class="opts">
+<li>(A) CABDE</li>
+<li>(B) ACBDE</li>
+<li>(C) EADCB</li>
+<li>(D) BCEAD</li>
+</ul>
+<div class="prov">PYQ: OSSSC CRE-II 2025</div>
+</div>
+<div class="q">
+<div class="stem">Q18. Select the most appropriate synonym of the given word. Confusion</div>
+<ul class="opts">
+<li>(A) Intrepidity</li>
+<li>(B) Stagnation</li>
+<li>(C) Perusal</li>
+<li>(D) Commotion</li>
+</ul>
+<div class="prov">PYQ: SSC CGL 2022</div>
+</div>
+<div class="q">
+<div class="stem">Q19. Select the most appropriate synonym of the given word. Precise</div>
+<ul class="opts">
+<li>(A) Vague</li>
+<li>(B) General</li>
+<li>(C) Accurate</li>
+<li>(D) Ambiguous</li>
+</ul>
+<div class="prov">PYQ: SSC CHSL 2023</div>
+</div>
+<h2>English — Antonyms</h2>
+<div class="q">
+<div class="stem">Q20. Choose the antonym of the word 'conform'.</div>
+<ul class="opts">
+<li>(A) comply</li>
+<li>(B) observe</li>
+<li>(C) flout</li>
+<li>(D) tumble</li>
+</ul>
+<div class="prov">PYQ: IBPS PO 2022</div>
+</div>
+<div class="q">
+<div class="stem">Q21. Choose the antonym of the word “renewable”.</div>
+<ul class="opts">
+<li>(A) Reusable</li>
+<li>(B) Replaceable</li>
+<li>(C) Sustainable</li>
+<li>(D) Exhaustible</li>
+</ul>
+<div class="prov">PYQ: OSSSC CRE-II 2025</div>
+</div>
+<div class="q">
+<div class="stem">Q22. Which word is the antonym of “reward”?</div>
+<ul class="opts">
+<li>(A) Repay</li>
+<li>(B) Penalize</li>
+<li>(C) Requite</li>
+<li>(D) Recompense</li>
+</ul>
+<div class="prov">PYQ: OSSSC CRE-II 2025</div>
+</div>
+<div class="q">
+<div class="stem">Q23. Select the most appropriate ANTONYM of the given word. Hostile</div>
+<ul class="opts">
+<li>(A) Frigid</li>
+<li>(B) Hospitable</li>
+<li>(C) Antagonistic</li>
+<li>(D) Icy</li>
+</ul>
+<div class="prov">PYQ: SSC GD 2025</div>
+</div>
+<h2>English — One-word Substitution</h2>
+<div class="q">
+<div class="stem">Q24. Choose the one-word substitution: A short stay at a place</div>
+<ul class="opts">
+<li>(A) Voyage</li>
+<li>(B) Lodge</li>
+<li>(C) Sojourn</li>
+<li>(D) Trip</li>
+</ul>
+</div>
+<div class="q">
+<div class="stem">Q25. Choose the one-word substitution: A plan for carrying out a process or procedure, giving lists of intended events and times.</div>
+<ul class="opts">
+<li>(A) Compile</li>
+<li>(B) Catalogue</li>
+<li>(C) Schedule</li>
+<li>(D) Inscribe</li>
+</ul>
+</div>
+<div class="q">
+<div class="stem">Q26. Choose the one-word substitution: The period of life in which a person is old and weak</div>
+<ul class="opts">
+<li>(A) Senility</li>
+<li>(B) Superannuation</li>
+<li>(C) Dotage</li>
+<li>(D) Imbecility</li>
+</ul>
+</div>
+<div class="q">
+<div class="stem">Q27. Choose the one-word substitution: One who plans and draws the design of buildings and superintends their construction.</div>
+<ul class="opts">
+<li>(A) Compositor</li>
+<li>(B) Designer</li>
+<li>(C) Draughtsman</li>
+<li>(D) Architect</li>
+</ul>
+</div>
+<h2>English — Idioms & Phrases</h2>
+<div class="q">
+<div class="stem">Q28. Select the most appropriate meaning of the given idiom. To beard the lion in his den</div>
+<ul class="opts">
+<li>(A) To face a dangerous adversary on their own ground</li>
+<li>(B) To challenge authority indirectly through others</li>
+<li>(C) To provoke someone into making a mistake</li>
+<li>(D) To risk humiliation by speaking out publicly</li>
+</ul>
+<div class="prov">PYQ: OSSSC CRE-II 2025</div>
+</div>
+<div class="q">
+<div class="stem">Q29. Select the most appropriate meaning of the given idiom. Cut to the chase</div>
+<ul class="opts">
+<li>(A) To take a shortcut</li>
+<li>(B) To interrupt someone</li>
+<li>(C) To get to the point</li>
+<li>(D) To change the subject</li>
+</ul>
+<div class="prov">PYQ: SSC CHSL 2023</div>
+</div>
+<div class="q">
+<div class="stem">Q30. Select the most appropriate meaning of the given idiom. Cost an arm and a leg</div>
+<ul class="opts">
+<li>(A) Affordable</li>
+<li>(B) Very expensive</li>
+<li>(C) Inexpensive</li>
+<li>(D) Free of charge</li>
+</ul>
+<div class="prov">PYQ: SSC GD 2025</div>
+</div>
+<h2>General Knowledge</h2>
+<div class="q">
+<div class="stem">Q31. The period of revolution of a geostationary satellite is</div>
+<ul class="opts">
+<li>(A) 365 days</li>
+<li>(B) 30 days</li>
+<li>(C) 24 hours</li>
+<li>(D) changing continuously</li>
+</ul>
+<div class="prov">PYQ: SSC CPO Sub-Inspector (Paper-1) 2010</div>
+</div>
+<div class="q">
+<div class="stem">Q32. A Floppy Disc can store _____ data.</div>
+<ul class="opts">
+<li>(A) 1.44 bytes</li>
+<li>(B) 1.44 MB</li>
+<li>(C) 1.44 KB</li>
+<li>(D) 1.44 GB</li>
+</ul>
+<div class="prov">PYQ: SSC (10+2) Level Data Entry Operator 2012</div>
+</div>
+<div class="q">
+<div class="stem">Q33. Kuchipudi is a dance-drama associated with the State of –</div>
+<ul class="opts">
+<li>(A) Assam</li>
+<li>(B) Andhra Pradesh</li>
+<li>(C) Orissa</li>
+<li>(D) Manipur</li>
+</ul>
+<div class="prov">PYQ: SSC CPO(SI, ASI & Intelligence Officer) (Paper-1) 2011</div>
+</div>
+<div class="q">
+<div class="stem">Q34. Tropic of Cancer and Tropic of Capricorn both passes though?</div>
+<ul class="opts">
+<li>(A) Africa</li>
+<li>(B) at the longitude</li>
+<li>(C) 82 o 30' E</li>
+<li>(D) Lines with same magnetic inclination</li>
+</ul>
+<div class="prov">PYQ: UPSC Food Safety Inspector Exam. 2013</div>
+</div>
+<div class="q">
+<div class="stem">Q35. Jonas Salk is known for the discovery of?</div>
+<ul class="opts">
+<li>(A) John Salk</li>
+<li>(B) Christian Bernard</li>
+<li>(C) Proton and neutron</li>
+<li>(D) Polio vaccine</li>
+</ul>
+<div class="prov">PYQ: UP UDA/LDA Spl. (Pre) 2010</div>
+</div>
+<div class="q">
+<div class="stem">Q36. The following soils of India has been formed due to weathering of basaltic lava?</div>
+<ul class="opts">
+<li>(A) Regur soils</li>
+<li>(B) Malabar coastal region</li>
+<li>(C) Chambal valley</li>
+<li>(D) Gondwana system</li>
+</ul>
+<div class="prov">PYQ: UPPCS (Pre.) G.S. Re-exam. 2015</div>
+</div>
+<div class="q">
+<div class="stem">Q37. During the India vs South Africa 1st One Day International (ODI) in November 2025 held at Ranchi, whose record did Virat Kohli break by scoring his 52nd ODI century?</div>
+<ul class="opts">
+<li>(A) Jacques Kallis</li>
+<li>(B) Sachin Tendulkar</li>
+<li>(C) Ricky Ponting</li>
+<li>(D) Brian Lara</li>
+</ul>
+<div class="prov">PYQ: OSSC CRE 2025</div>
+</div>
+<div class="q">
+<div class="stem">Q38. Which of the following is a feature of LAN?</div>
+<ul class="opts">
+<li>(A) Covers the entire globe</li>
+<li>(B) Requires satellite</li>
+<li>(C) Covers a city</li>
+<li>(D) Covers a small geographical area</li>
+</ul>
+<div class="prov">PYQ: OSSC CRE 2025</div>
+</div>
+<div class="q">
+<div class="stem">Q39. Which of the following taxes are levied and collected by the centre but their net proceeds are wholly transferred to states ?</div>
+<ul class="opts">
+<li>(A) Expenditure Tax and Gift Tax</li>
+<li>(B) Additional Duties of Excise in lieu of Sales Tax</li>
+<li>(C) Stamps and Registration</li>
+<li>(D) Taxes on Advertisement</li>
+</ul>
+<div class="prov">PYQ: SSC SAS (Paper-1) 2010</div>
+</div>
+<div class="q">
+<div class="stem">Q40. The owl can see most clearly in total darkness because</div>
+<ul class="opts">
+<li>(A) it has squint eyes</li>
+<li>(B) it has large eyes with orbs directed forward, giving it binocular sight</li>
+<li>(C) it has light bulbs in its eyes provided by nature</li>
+<li>(D) it produces infrasonic sounds</li>
+</ul>
+<div class="prov">PYQ: SSC Combined Matric Level (PRE) 2002</div>
+</div>
+<div class="q">
+<div class="stem">Q41. The Prime Minister of India is responsible towards?</div>
+<ul class="opts">
+<li>(A) Prime Minister is the real head of the Council of Ministers</li>
+<li>(B) Lok Sabha</li>
+<li>(C) Budget</li>
+<li>(D) Ministry of Finance</li>
+</ul>
+<div class="prov">PYQ: UP PSC ACF/RFO (Mains) 2020</div>
+</div>
+<div class="q">
+<div class="stem">Q42. At the Laureus World Sports Awards 2025, who won the Sportswoman of the Year award?</div>
+<ul class="opts">
+<li>(A) Aitana Bonmati</li>
+<li>(B) Simone Biles</li>
+<li>(C) Aryna Sabalenka</li>
+<li>(D) Faith Kipyegon</li>
+</ul>
+<div class="prov">PYQ: OSSC CRE 2025</div>
+</div>
+<div class="q">
+<div class="stem">Q43. Hirakud Dam, one of the longest dams in the world, is constructed on which river in Odisha?</div>
+<ul class="opts">
+<li>(A) Subarnarekha</li>
+<li>(B) Mahanadi</li>
+<li>(C) Brahmani</li>
+<li>(D) Baitarani</li>
+</ul>
+<div class="prov">PYQ: OSSC CRE 2025</div>
+</div>
+<div class="q">
+<div class="stem">Q44. Bacteria was first discovered by</div>
+<ul class="opts">
+<li>(A) A.V. Leeuwenhoek</li>
+<li>(B) Robert Hooke</li>
+<li>(C) Robert Koch</li>
+<li>(D) Louis Pasteur</li>
+</ul>
+<div class="prov">PYQ: SSC (South Zone) Investigator 2010</div>
+</div>
+<div class="q">
+<div class="stem">Q45. When opening a workbook in Microsoft Excel 2020 to view its data without making changes, which option should you select?</div>
+<ul class="opts">
+<li>(A) Open as Template</li>
+<li>(B) Open in Edit Mode</li>
+<li>(C) Create a New Workbook</li>
+<li>(D) Open in Read-Only Mode</li>
+</ul>
+<div class="prov">PYQ: OSSC CRE 2025</div>
+</div>
+<div class="q">
+<div class="stem">Q46. Steel contains</div>
+<ul class="opts">
+<li>(A) 0.1 – 2% carbon</li>
+<li>(B) 5 – 10% carbon</li>
+<li>(C) more than 10% carbon</li>
+<li>(D) no carbon</li>
+</ul>
+<div class="prov">PYQ: SSC SAS (Paper-1) 2010</div>
+</div>
+<div class="q">
+<div class="stem">Q47. Lightning is caused due to</div>
+<ul class="opts">
+<li>(A) electric power</li>
+<li>(B) electric discharge</li>
+<li>(C) electric leak</li>
+<li>(D) electric pressure</li>
+</ul>
+<div class="prov">PYQ: SSC Combined Matric Level (PRE) 2002</div>
+</div>
+<div class="q">
+<div class="stem">Q48. ‘Liberty, Equality and Fraternity’ is the call associated with</div>
+<ul class="opts">
+<li>(A) American Revolution</li>
+<li>(B) French Revolution</li>
+<li>(C) Chinese Revolution</li>
+<li>(D) Russian Revolution</li>
+</ul>
+<div class="prov">PYQ: SSC Combined Matric Level (PRE) 2000</div>
+</div>
+<div class="q">
+<div class="stem">Q49. Crop rotation helps to</div>
+<ul class="opts">
+<li>(A) lessen use of pesticides</li>
+<li>(B) eliminate parasites which have selective hosts</li>
+<li>(C) yield more crops</li>
+<li>(D) produce a greater choice of plant products</li>
+</ul>
+<div class="prov">PYQ: SSC Higher Secondary Level Data Entry Operator 2010</div>
+</div>
+<div class="q">
+<div class="stem">Q50. The main component of liquid bleach is:</div>
+<ul class="opts">
+<li>(A) Sodium chloride</li>
+<li>(B) Sodium hypochlorite</li>
+<li>(C) Hydrochloric acid</li>
+<li>(D) Sodium hypochlorate</li>
+</ul>
+<div class="prov">PYQ: SSC CHSL (10+2) LDC, DEO & PA/SA 2015</div>
+</div>
+<h2>Quantitative Aptitude</h2>
+<div class="q">
+<div class="stem">Q51. What is the smallest number that must be added to 6572 to make it divisible by 8?</div>
+<ul class="opts">
+<li>(A) 5</li>
+<li>(B) 6</li>
+<li>(C) 4</li>
+<li>(D) 2</li>
+</ul>
+<div class="prov">PYQ: OSSC CRE 2025</div>
+</div>
+<div class="q">
+<div class="stem">Q52. A sum of money is divided between two persons in the ratio 5:9. If the difference between their shares is ₹920, find the total amount.</div>
+<ul class="opts">
+<li>(A) ₹3,420</li>
+<li>(B) ₹3,320</li>
+<li>(C) ₹3,220</li>
+<li>(D) ₹3,120</li>
+</ul>
+<div class="prov">PYQ: OSSSC CRE-II 2025</div>
+</div>
+<div class="q">
+<div class="stem">Q53. A sum of money invested at simple interest becomes 4 times of itself in 9 years. How many times will it become in 21 years time?</div>
+<ul class="opts">
+<li>(A) 6</li>
+<li>(B) 10</li>
+<li>(C) 8</li>
+<li>(D) 12</li>
+</ul>
+<div class="prov">PYQ: OSSC CGL 2022</div>
+</div>
+<div class="q">
+<div class="stem">Q54. The present ages of A and B are 24 years and 12 years. What will be the sum of their ages after 4 years?</div>
+<ul class="opts">
+<li>(A) 49</li>
+<li>(B) 40</li>
+<li>(C) 53</li>
+<li>(D) 44</li>
+</ul>
+</div>
+<div class="q">
+<div class="stem">Q55. A mobile is bought for Rs.4600 and sold at Rs.5980. Find the gain percentage.</div>
+<ul class="opts">
+<li>(A) 36</li>
+<li>(B) 30</li>
+<li>(C) 34</li>
+<li>(D) 32</li>
+</ul>
+<div class="prov">PYQ: OSSC CGL 2022</div>
+</div>
+<div class="q">
+<div class="stem">Q56. Find 80% of 840.</div>
+<ul class="opts">
+<li>(A) 684</li>
+<li>(B) 687</li>
+<li>(C) 756</li>
+<li>(D) 672</li>
+</ul>
+</div>
+<div class="q">
+<div class="stem">Q57. Two trains X and Y have speeds of 43 kmph and 29 kmph respectively. Train X crosses a man standing in train Y in 27 seconds while moving in the opposite direction. Find the length of train X.</div>
+<ul class="opts">
+<li>(A) 420 m</li>
+<li>(B) 480 m</li>
+<li>(C) 360 m</li>
+<li>(D) 540 m</li>
+</ul>
+<div class="prov">PYQ: IBPS Clerk 2023</div>
+</div>
+<div class="q">
+<div class="stem">Q58. What is the value of 42 × 14?</div>
+<ul class="opts">
+<li>(A) 574</li>
+<li>(B) 638</li>
+<li>(C) 630</li>
+<li>(D) 588</li>
+</ul>
+</div>
+<div class="q">
+<div class="stem">Q59. Find the supplement of an angle measuring 164°.</div>
+<ul class="opts">
+<li>(A) 17°</li>
+<li>(B) 15°</li>
+<li>(C) 16°</li>
+<li>(D) 18°</li>
+</ul>
+</div>
+<div class="q">
+<div class="stem">Q60. 400 is what per cent of 1000?</div>
+<ul class="opts">
+<li>(A) 50%</li>
+<li>(B) 45%</li>
+<li>(C) 35%</li>
+<li>(D) 40%</li>
+</ul>
+</div>
+<div class="q">
+<div class="stem">Q61. A cuboid measures 5 cm × 4 cm × 3 cm. Its volume is:</div>
+<ul class="opts">
+<li>(A) 60 cm³</li>
+<li>(B) 12 cm³</li>
+<li>(C) 94 cm³</li>
+<li>(D) 20 cm³</li>
+</ul>
+</div>
+<div class="q">
+<div class="stem">Q62. Let x be the median of the data 13, 8, 15, 14, 17, 9, 14, 16, 13, 17, 14, 15, 16, 15, 14. If 8 is replaced by 18, then the median of the data is y. What is the sum of the values of x and y?</div>
+<ul class="opts">
+<li>(A) 28</li>
+<li>(B) 29</li>
+<li>(C) 30</li>
+<li>(D) 27</li>
+</ul>
+<div class="prov">PYQ: NDA 2023</div>
+</div>
+<div class="q">
+<div class="stem">Q63. Find the area of a rectangle of length 10 cm and breadth 10 cm.</div>
+<ul class="opts">
+<li>(A) 125 cm²</li>
+<li>(B) 115 cm²</li>
+<li>(C) 88 cm²</li>
+<li>(D) 100 cm²</li>
+</ul>
+</div>
+<div class="q">
+<div class="stem">Q64. Decrease the number 600 by 40%.</div>
+<ul class="opts">
+<li>(A) 352</li>
+<li>(B) 371</li>
+<li>(C) 360</li>
+<li>(D) 378</li>
+</ul>
+</div>
+<div class="q">
+<div class="stem">Q65. Find the volume of a cylinder of radius 28 cm and height 30 cm. (Use π = 22/7)</div>
+<ul class="opts">
+<li>(A) 73832 cm³</li>
+<li>(B) 74030 cm³</li>
+<li>(C) 73920 cm³</li>
+<li>(D) 92400 cm³</li>
+</ul>
+</div>
+<div class="q">
+<div class="stem">Q66. In what ratio must two liquids costing ₹20 per litre and ₹60 per litre be mixed to get a mixture worth ₹50 per litre?</div>
+<ul class="opts">
+<li>(A) 2:3</li>
+<li>(B) 1:3</li>
+<li>(C) 1:1</li>
+<li>(D) 3:1</li>
+</ul>
+</div>
+<div class="q">
+<div class="stem">Q67. A boat's speed in still water is 25 km/h and the stream flows at 5 km/h. The boat's downstream speed is:</div>
+<ul class="opts">
+<li>(A) 35 km/h</li>
+<li>(B) 30 km/h</li>
+<li>(C) 31 km/h</li>
+<li>(D) 25 km/h</li>
+</ul>
+</div>
+<div class="q">
+<div class="stem">Q68. The volume of a cube of side 17 cm is:</div>
+<ul class="opts">
+<li>(A) 4913 cm³</li>
+<li>(B) 51 cm³</li>
+<li>(C) 289 cm³</li>
+<li>(D) 1734 cm³</li>
+</ul>
+</div>
+<div class="q">
+<div class="stem">Q69. The LCM of 27, 48, 276 and 368 is:</div>
+<ul class="opts">
+<li>(A) 9855</li>
+<li>(B) 9927</li>
+<li>(C) 9988</li>
+<li>(D) 9936</li>
+</ul>
+<div class="prov">PYQ: RPF SI 2024</div>
+</div>
+<div class="q">
+<div class="stem">Q70. The HCF of 26 and 39 is:</div>
+<ul class="opts">
+<li>(A) 13</li>
+<li>(B) 14</li>
+<li>(C) 12</li>
+<li>(D) 16</li>
+</ul>
+</div>
+<h2>Reasoning</h2>
+<div class="q">
+<div class="stem">Q71. If ‘P’ stands for ‘×’ , ‘Q’ stands for ‘÷’, ‘R’ stands for ‘-’ and ‘S’ stands for ‘+’ , what will come in place of the question mark (?) in the following equation? 39 Q 3 R 14 S (15 Q 5) P 6 = ?</div>
+<ul class="opts">
+<li>(A) 22</li>
+<li>(B) 24</li>
+<li>(C) 11</li>
+<li>(D) 17</li>
+</ul>
+<div class="prov">PYQ: OSSC CRE 2025</div>
+</div>
+<div class="q">
+<div class="stem">Q72. Which number should come next in the series: 46, 44, 40, 38, 34, ...?</div>
+<ul class="opts">
+<li>(A) 28</li>
+<li>(B) 30</li>
+<li>(C) 32</li>
+<li>(D) 36</li>
+</ul>
+<div class="prov">PYQ: OSSC CGL 2024</div>
+</div>
+<div class="q">
+<div class="stem">Q73. 2 is related to 40 following a certain logic. Following the same logic, 5 is related to 250. To which of the following is 7 related to, following the same logic?</div>
+<ul class="opts">
+<li>(A) 470</li>
+<li>(B) 490</li>
+<li>(C) 450</li>
+<li>(D) 400</li>
+</ul>
+<div class="prov">PYQ: SSC MTS 2023</div>
+</div>
+<div class="q">
+<div class="stem">Q74. In a certain code language: 'he is very fast' is coded as 'pa za kt pu', 'this is computer' is coded as 'fp pu qs', 'machine is fast' is coded as 'pu kt tq' and 'I like computer' is coded as 'fp sp el'. What is the code of 'he'?</div>
+<ul class="opts">
+<li>(A) pa</li>
+<li>(B) za</li>
+<li>(C) Either 1 or 2</li>
+<li>(D) kt</li>
+</ul>
+<div class="prov">PYQ: SBI Clerk 2021</div>
+</div>
+<div class="q">
+<div class="stem">Q75. In a row of 45 persons, a person is 11th from the left. His position from the right is:</div>
+<ul class="opts">
+<li>(A) 35</li>
+<li>(B) 36</li>
+<li>(C) 34</li>
+<li>(D) 39</li>
+</ul>
+</div>
+<div class="q">
+<div class="stem">Q76. If 7th May 2000 is Sunday, then what will be the day of the week on 15th July 2010?</div>
+<ul class="opts">
+<li>(A) Sunday</li>
+<li>(B) Monday</li>
+<li>(C) Friday</li>
+<li>(D) Thursday</li>
+</ul>
+<div class="prov">PYQ: SSC MTS 2023</div>
+</div>
+<div class="q">
+<div class="stem">Q77. Lopamudra walks 12 km towards the south, then 15 km towards the north. How far and in which direction is Lopamudra from the starting point?</div>
+<ul class="opts">
+<li>(A) 3 km, North</li>
+<li>(B) 6 km, North</li>
+<li>(C) 3 km, North-West</li>
+<li>(D) 27 km, North</li>
+</ul>
+</div>
+<div class="q">
+<div class="stem">Q78. Find the WRONG number in the series: 5, 13, 29, 59, 125, 253.</div>
+<ul class="opts">
+<li>(A) 63</li>
+<li>(B) 56</li>
+<li>(C) 61</li>
+<li>(D) 59</li>
+</ul>
+</div>
+<div class="q">
+<div class="stem">Q79. Deepak is the mother of Pooja. Pooja is the mother of Divya. How is Deepak related to Divya?</div>
+<ul class="opts">
+<li>(A) Mother</li>
+<li>(B) Aunt</li>
+<li>(C) Grandmother</li>
+<li>(D) Sister</li>
+</ul>
+</div>
+<div class="q">
+<div class="stem">Q80. Find the odd one out: Lead, Iron, Carbon, Copper</div>
+<ul class="opts">
+<li>(A) Lead</li>
+<li>(B) Iron</li>
+<li>(C) Carbon</li>
+<li>(D) Copper</li>
+</ul>
+</div>
+<div class="q">
+<div class="stem">Q81. Statements: Some signal are frame. All frame are design. Some design are circle. Conclusions: I. Some signal are design. II. No frame is circle. Which conclusion(s) follow?</div>
+<ul class="opts">
+<li>(A) Only conclusion I follows</li>
+<li>(B) Only conclusion II follows</li>
+<li>(C) Either conclusion I or II follows</li>
+<li>(D) Neither conclusion I nor II follows</li>
+</ul>
+<div class="prov">PYQ: IBPS PO 2025</div>
+</div>
+<div class="q">
+<div class="stem">Q82. Find the next letter: E, H, K, N, ?</div>
+<ul class="opts">
+<li>(A) P</li>
+<li>(B) R</li>
+<li>(C) Q</li>
+<li>(D) Z</li>
+</ul>
+</div>
+<div class="q">
+<div class="stem">Q83. Five persons P, Q, R, S and T sit in a row facing north. P sits to the left of R; R sits to the left of S; T sits to the left of P; Q sits to the left of T. Who sits in the middle?</div>
+<ul class="opts">
+<li>(A) T</li>
+<li>(B) S</li>
+<li>(C) P</li>
+<li>(D) R</li>
+</ul>
+</div>
+<div class="q">
+<div class="stem">Q84. Meera is facing the East, then turns right and walks 6 km, then turns right and walks 10 km, then turns left and walks 9 km, then turns right and walks 10 km.
+How far is Meera from the starting point?</div>
+<ul class="opts">
+<li>(A) 27</li>
+<li>(B) 25</li>
+<li>(C) 28</li>
+<li>(D) 24</li>
+</ul>
+</div>
+<div class="q">
+<div class="stem">Q85. Which of the following terms will replace the question mark (?) in the given series? DBOI, FEQL, ?, JKUR, LNWU</div>
+<ul class="opts">
+<li>(A) HISP</li>
+<li>(B) IHSP</li>
+<li>(C) HHSO</li>
+<li>(D) HISO</li>
+</ul>
+<div class="prov">PYQ: SSC CGL 2024</div>
+</div>
+<h2>Computer Fundamentals</h2>
+<div class="q">
+<div class="stem">Q86. Miniaturization of present day computer has been possible due to the use of?</div>
+<ul class="opts">
+<li>(A) Modem</li>
+<li>(B) Integrated circuit chips</li>
+<li>(C) Silicon</li>
+<li>(D) RAM</li>
+</ul>
+<div class="prov">PYQ: UPPCS (Pre) G.S. 2007</div>
+</div>
+<div class="q">
+<div class="stem">Q87. Which folder temporarily stores emails before they are successfully sent?</div>
+<ul class="opts">
+<li>(A) Inbox</li>
+<li>(B) Outbox</li>
+<li>(C) Sent Items</li>
+<li>(D) Drafts</li>
+</ul>
+<div class="prov">PYQ: OSSC CRE 2025</div>
+</div>
+<div class="q">
+<div class="stem">Q88. Which internet service allows users to remotely control another computer over the internet?</div>
+<ul class="opts">
+<li>(A) Remote Desktop Protocol (RDP)</li>
+<li>(B) HTTP</li>
+<li>(C) FTP</li>
+<li>(D) SMTP</li>
+</ul>
+<div class="prov">PYQ: OSSC CRE 2025</div>
+</div>
+<div class="q">
+<div class="stem">Q89. Which of the following is considered application software in Windows 11?</div>
+<ul class="opts">
+<li>(A) Microsoft Word</li>
+<li>(B) BIOS</li>
+<li>(C) Device Driver</li>
+<li>(D) Windows 11</li>
+</ul>
+<div class="prov">PYQ: OSSC CRE 2025</div>
+</div>
+<div class="q">
+<div class="stem">Q90. Application software is primarily used to:</div>
+<ul class="opts">
+<li>(A) develop system software</li>
+<li>(B) help users accomplish specific tasks</li>
+<li>(C) control the operating system</li>
+<li>(D) manage hardware functions</li>
+</ul>
+<div class="prov">PYQ: OSSC CRE 2025</div>
+</div>
+<div class="q">
+<div class="stem">Q91. In MS Word, Print Preview is used to:</div>
+<ul class="opts">
+<li>(A) View how a document will appear when printed</li>
+<li>(B) Insert header and footer while printing</li>
+<li>(C) Add comments for print</li>
+<li>(D) Format text in a particular font</li>
+</ul>
+<div class="prov">PYQ: OSSSC CRE-II 2025</div>
+</div>
+<div class="q">
+<div class="stem">Q92. Who invented the Analytical Engine, a mechanical computing device capable of input, processing, storing, and output, which is considered the basis of modern computers?</div>
+<ul class="opts">
+<li>(A) Blaise Pascal</li>
+<li>(B) Alan Turing</li>
+<li>(C) Gottfried Wilhelm Leibniz</li>
+<li>(D) Charles Babbage</li>
+</ul>
+<div class="prov">PYQ: OSSSC CRE-II 2025</div>
+</div>
+<div class="q">
+<div class="stem">Q93. What is the correct way to change the height of a single row in MS Excel?</div>
+<ul class="opts">
+<li>(A) Drag the bottom boundary of the row heading.</li>
+<li>(B) Use the Delete key on the keyboard.</li>
+<li>(C) Drag the right boundary of the row heading.</li>
+<li>(D) Right-click the cell and select 'Resize'.</li>
+</ul>
+<div class="prov">PYQ: OSSC CRE 2025</div>
+</div>
+<div class="q">
+<div class="stem">Q94. Use the _______ command to close a workbook in MS Excel.</div>
+<ul class="opts">
+<li>(A) Ctrl + W</li>
+<li>(B) Ctrl + Z</li>
+<li>(C) Ctrl + S</li>
+<li>(D) Ctrl + O</li>
+</ul>
+<div class="prov">PYQ: OSSC CRE 2025</div>
+</div>
+<div class="q">
+<div class="stem">Q95. Which feature in MS Word 2020 lets you view how a document will look when printed?</div>
+<ul class="opts">
+<li>(A) Save As</li>
+<li>(B) Zoom</li>
+<li>(C) Page Setup</li>
+<li>(D) Print Preview</li>
+</ul>
+<div class="prov">PYQ: OSSSC CRE-II 2025</div>
+</div>
+<div class="q">
+<div class="stem">Q96. Which combination of keys is used to open File Explorer in a computer?</div>
+<ul class="opts">
+<li>(A) Windows Key + W</li>
+<li>(B) Windows Key + Q</li>
+<li>(C) Windows Key + E</li>
+<li>(D) Windows Key + F</li>
+</ul>
+<div class="prov">PYQ: OSSC CRE 2025</div>
+</div>
+<div class="q">
+<div class="stem">Q97. Which of the following actions cannot be undone after pressing Ctrl + Z in MS Excel?</div>
+<ul class="opts">
+<li>(A) Saving a file.</li>
+<li>(B) Changing the font color of a cell.</li>
+<li>(C) Moving a worksheet.</li>
+<li>(D) Deleting a row.</li>
+</ul>
+<div class="prov">PYQ: OSSC CRE 2025</div>
+</div>
+<div class="q">
+<div class="stem">Q98. What is application software?</div>
+<ul class="opts">
+<li>(A) Software used to manage computer hardware</li>
+<li>(B) Software used to support system software</li>
+<li>(C) Software designed to perform specific user tasks</li>
+<li>(D) Software used to boot the operating system</li>
+</ul>
+<div class="prov">PYQ: OSSC CRE 2025</div>
+</div>
+<div class="q">
+<div class="stem">Q99. Computer virus is a?</div>
+<ul class="opts">
+<li>(A) Bits UP UDA/LDA (M) 2010</li>
+<li>(B) Modem</li>
+<li>(C) Software program</li>
+<li>(D) Silicon</li>
+</ul>
+<div class="prov">PYQ: UPPCS (Pre) GS, 2010</div>
+</div>
+<div class="q">
+<div class="stem">Q100. Which of the following is TRUE about application software, but NOT TRUE about system software?</div>
+<ul class="opts">
+<li>(A) It starts automatically when the computer is powered on.</li>
+<li>(B) It directly manages CPU and memory.</li>
+<li>(C) It is usually developed for a specific user requirement.</li>
+<li>(D) It acts as an interface between hardware and user.</li>
+</ul>
+<div class="prov">PYQ: OSSC CRE 2025</div>
+</div>
+<h2>Answer Key</h2>
+<div class="key"><table>
+<tr><td><b>1</b></td><td>B</td><td><b>2</b></td><td>C</td><td><b>3</b></td><td>A</td><td><b>4</b></td><td>A</td><td><b>5</b></td><td>D</td><td><b>6</b></td><td>B</td><td><b>7</b></td><td>C</td><td><b>8</b></td><td>D</td><td><b>9</b></td><td>A</td><td><b>10</b></td><td>D</td></tr>
+<tr><td><b>11</b></td><td>C</td><td><b>12</b></td><td>A</td><td><b>13</b></td><td>C</td><td><b>14</b></td><td>D</td><td><b>15</b></td><td>C</td><td><b>16</b></td><td>B</td><td><b>17</b></td><td>D</td><td><b>18</b></td><td>D</td><td><b>19</b></td><td>C</td><td><b>20</b></td><td>C</td></tr>
+<tr><td><b>21</b></td><td>D</td><td><b>22</b></td><td>B</td><td><b>23</b></td><td>B</td><td><b>24</b></td><td>C</td><td><b>25</b></td><td>C</td><td><b>26</b></td><td>C</td><td><b>27</b></td><td>D</td><td><b>28</b></td><td>A</td><td><b>29</b></td><td>C</td><td><b>30</b></td><td>B</td></tr>
+<tr><td><b>31</b></td><td>C</td><td><b>32</b></td><td>B</td><td><b>33</b></td><td>B</td><td><b>34</b></td><td>A</td><td><b>35</b></td><td>D</td><td><b>36</b></td><td>A</td><td><b>37</b></td><td>B</td><td><b>38</b></td><td>D</td><td><b>39</b></td><td>D</td><td><b>40</b></td><td>B</td></tr>
+<tr><td><b>41</b></td><td>B</td><td><b>42</b></td><td>B</td><td><b>43</b></td><td>B</td><td><b>44</b></td><td>A</td><td><b>45</b></td><td>D</td><td><b>46</b></td><td>A</td><td><b>47</b></td><td>B</td><td><b>48</b></td><td>B</td><td><b>49</b></td><td>B</td><td><b>50</b></td><td>B</td></tr>
+<tr><td><b>51</b></td><td>C</td><td><b>52</b></td><td>C</td><td><b>53</b></td><td>C</td><td><b>54</b></td><td>D</td><td><b>55</b></td><td>B</td><td><b>56</b></td><td>D</td><td><b>57</b></td><td>D</td><td><b>58</b></td><td>D</td><td><b>59</b></td><td>C</td><td><b>60</b></td><td>D</td></tr>
+<tr><td><b>61</b></td><td>A</td><td><b>62</b></td><td>B</td><td><b>63</b></td><td>D</td><td><b>64</b></td><td>C</td><td><b>65</b></td><td>C</td><td><b>66</b></td><td>B</td><td><b>67</b></td><td>B</td><td><b>68</b></td><td>A</td><td><b>69</b></td><td>D</td><td><b>70</b></td><td>A</td></tr>
+<tr><td><b>71</b></td><td>D</td><td><b>72</b></td><td>C</td><td><b>73</b></td><td>B</td><td><b>74</b></td><td>C</td><td><b>75</b></td><td>A</td><td><b>76</b></td><td>D</td><td><b>77</b></td><td>A</td><td><b>78</b></td><td>D</td><td><b>79</b></td><td>C</td><td><b>80</b></td><td>C</td></tr>
+<tr><td><b>81</b></td><td>A</td><td><b>82</b></td><td>C</td><td><b>83</b></td><td>C</td><td><b>84</b></td><td>B</td><td><b>85</b></td><td>C</td><td><b>86</b></td><td>B</td><td><b>87</b></td><td>B</td><td><b>88</b></td><td>A</td><td><b>89</b></td><td>A</td><td><b>90</b></td><td>B</td></tr>
+<tr><td><b>91</b></td><td>A</td><td><b>92</b></td><td>A</td><td><b>93</b></td><td>A</td><td><b>94</b></td><td>A</td><td><b>95</b></td><td>D</td><td><b>96</b></td><td>C</td><td><b>97</b></td><td>A</td><td><b>98</b></td><td>C</td><td><b>99</b></td><td>C</td><td><b>100</b></td><td>C</td></tr>
+</table></div>
+</body></html>
