@@ -34,27 +34,27 @@
   "active": true,
   "batchId": "peo-batch",
   "name": "OSSSC PEO/JA Paid Batch",
-  "price": 99,
+  "price": 159,
   "tests": "peo-*"
  },
  {
   "active": true,
   "batchId": "osssc-batch",
   "name": "OSSSC / CUSE Batch",
-  "price": 0
+  "price": 159
  },
  {
   "active": true,
   "batchId": "si-batch",
   "name": "Odisha Police SI - 45 Day Batch",
-  "price": 0,
+  "price": 79,
   "tests": "si-*"
  },
  {
   "active": true,
   "batchId": "aso-batch",
   "name": "OPSC ASO - 68 Day Batch",
-  "price": 0,
+  "price": 99,
   "tests": "aso-*"
  },
  {
@@ -68,7 +68,7 @@
   "active": true,
   "batchId": "combo-all",
   "name": "All Batch Combo (SI + ASO + All)",
-  "price": 79,
+  "price": 599,
   "unlocks": "ALL"
  }
 ]
