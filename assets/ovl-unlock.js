@@ -1,7 +1,7 @@
 /* OVL Unlock v3 — public-key verification only. Private signing key is NOT on this site;
    it lives only in the owner's offline generator file. Codes are ECDSA P-256 signatures
    over "deviceId|batchId", base64url. Copy-paste code from Telegram. */
-window.OVL_CONFIG={telegram:"https://t.me/bunnytapas",publicJwk:{"ext":true,"kty":"EC","x":"dw2TgttDkkpIPBthdu03zU2RogMI8_DBwGit1BArnlg","y":"1k19bJSKikb1PjfqpUURxo9UwecvGxMh9nu7bGMm8-8","crv":"P-256"}};
+window.OVL_CONFIG={telegram:"https://t.me/bunnytapas",publicJwks:[{"ext":true,"kty":"EC","x":"dw2TgttDkkpIPBthdu03zU2RogMI8_DBwGit1BArnlg","y":"1k19bJSKikb1PjfqpUURxo9UwecvGxMh9nu7bGMm8-8","crv":"P-256"},{"ext": true, "kty": "EC", "x": "JVCm_OEAWSD0YiY6Rej9pqfBxO4haA6HVwi-vfP29Kk", "y": "ite-4kjx0tsKM9P-0mAn-2JvnTG4NVQkq-ECmMm_l8I", "crv": "P-256"}]};
 function ovlRand(n){const c="ABCDEFGHJKLMNPQRSTUVWXYZ23456789";let s="";crypto.getRandomValues(new Uint8Array(n)).forEach(b=>s+=c[b%c.length]);return s}
 function idbSet(k,v){return new Promise(r=>{const q=indexedDB.open("ovl",1);q.onupgradeneeded=()=>q.result.createObjectStore("kv");q.onsuccess=()=>{const tx=q.result.transaction("kv","readwrite");tx.objectStore("kv").put(v,k);tx.oncomplete=()=>r()};q.onerror=()=>r()})}
 function idbGet(k){return new Promise(r=>{const q=indexedDB.open("ovl",1);q.onupgradeneeded=()=>q.result.createObjectStore("kv");q.onsuccess=()=>{const g=q.result.transaction("kv").objectStore("kv").get(k);g.onsuccess=()=>r(g.result);g.onerror=()=>r()};q.onerror=()=>r()})}
@@ -9,10 +9,24 @@ async function ovlDeviceId(){let id=localStorage.getItem("ovl_device_id")||await
  if(!id){id="OVL-"+ovlRand(4)+"-"+ovlRand(4)}
  localStorage.setItem("ovl_device_id",id);await idbSet("ovl_device_id",id);return id}
 function ovlB64uToBytes(s){s=s.replace(/-/g,"+").replace(/_/g,"/");while(s.length%4)s+="=";const bin=atob(s);const out=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)out[i]=bin.charCodeAt(i);return out}
-async function ovlCheck(deviceId,batchId,code){try{
- const key=await crypto.subtle.importKey("jwk",OVL_CONFIG.publicJwk,{name:"ECDSA",namedCurve:"P-256"},false,["verify"]);
- return await crypto.subtle.verify({name:"ECDSA",hash:"SHA-256"},key,ovlB64uToBytes(code),new TextEncoder().encode(deviceId+"|"+batchId));
-}catch(e){return false}}
+async function ovlCheck(deviceId,batchId,code){for(const jwk of (OVL_CONFIG.publicJwks||[OVL_CONFIG.publicJwk])){try{
+ const key=await crypto.subtle.importKey("jwk",jwk,{name:"ECDSA",namedCurve:"P-256"},false,["verify"]);
+ if(await crypto.subtle.verify({name:"ECDSA",hash:"SHA-256"},key,ovlB64uToBytes(code),new TextEncoder().encode(deviceId+"|"+batchId)))return true;
+}catch(e){}}return false}
+const OVL_PRICES={"aso-batch":99,"si-batch":79,"osssc-batch":159,"peo-batch":159,"grammar-bank":59,"odia-byakarana":29,"computer-4007":29,"skill-test":79,"monthly-ca":29,"combo-all":599};
+const OVL_PAY_WORKER="https://ovl-payments.bunnytapas.workers.dev";
+async function ovlPayOnline(batch,msgEl,coupon){const deviceId=await ovlDeviceId();msgEl.textContent="Payment khuluchi…";
+ try{const r=await fetch(OVL_PAY_WORKER+"/create-order",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({batchId:batch.batchId,deviceId,coupon:coupon||""})});
+ const o=await r.json();if(!r.ok){msgEl.textContent="❌ "+(o.error||"Order failed")+" — QR re pay kari Telegram re pathaantu.";return}
+ const rzp=new Razorpay({key:o.key_id,amount:o.amount,currency:"INR",order_id:o.order_id,name:"Odisha Virtual Library",description:batch.name,theme:{color:"#7b1e2b"},
+ handler:async resp=>{msgEl.textContent="Payment milila, unlock hauchi…";
+  const v=await fetch(OVL_PAY_WORKER+"/verify",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(resp)});
+  const out=await v.json();
+  if(v.ok&&await window.ovlVerify(deviceId,batch.batchId,out.code)){msgEl.textContent="✅ Payment success — Unlocked!";setTimeout(()=>location.reload(),900)}
+  else msgEl.textContent="Payment heichi kintu unlock hela nahin. Payment ID: "+resp.razorpay_payment_id+" — @bunnytapas ku pathaantu."},
+ modal:{ondismiss:()=>{msgEl.textContent="Payment cancel hela. QR option bi achi."}}});rzp.open();
+ }catch(e){msgEl.textContent="❌ Network error — QR re pay kari Telegram re pathaantu."}}
+window.ovlPayOnline=ovlPayOnline;
 async function ovlVerify(deviceId,batchId,code){code=(code||"").trim().replace(/\s+/g,"");
  let okBatch=null;
  if(await ovlCheck(deviceId,batchId,code))okBatch=batchId;
@@ -21,8 +35,9 @@ async function ovlVerify(deviceId,batchId,code){code=(code||"").trim().replace(/
  return false}
 function ovlIsUnlocked(batchId){try{const t=JSON.parse(localStorage.getItem("ovl_unlocked")||"{}");return !!(t[batchId]||t["combo-all"])}catch(e){return false}}
 async function ovlUnlockPanel(el,batch){const id=await ovlDeviceId();
- const price=batch.price>0?("₹"+batch.price):"Price: Contact @bunnytapas";
+ const dispPrice=OVL_PRICES[batch.batchId]||batch.price;const price=dispPrice>0?("₹"+dispPrice+(batch.batchId==="combo-all"?" (Coupon OVL = ₹299)":"")):"Price: Contact @bunnytapas";
  el.innerHTML=`<div class="card"><h2>🔒 ${batch.name}</h2><p><b>${price}</b></p>
+ ${dispPrice>0?`<input type="text" id="ovlCoupon" placeholder="Coupon code (Combo: OVL)" autocomplete="off" style="text-transform:uppercase"><div class="actions"><button class="btn gold" id="ovlPayBtn">💳 Pay Online ₹${dispPrice} — Automatic Unlock</button></div><p style="font-size:13px">UPI / Card / NetBanking — payment pare automatic unlock. (Test mode chalichi)</p><p>— OR —</p>`:""}
  <p>Step 1 – Pay: QR scan କରି pay କରନ୍ତୁ / Scan the QR and pay.</p>
  <img class="qr" src="assets/phonepe-qr.png" alt="PhonePe QR – Odisha Virtual Library">
  <p>Step 2 – Your Device ID:</p><div class="device-id">${id}</div>
@@ -32,6 +47,7 @@ async function ovlUnlockPanel(el,batch){const id=await ovlDeviceId();
  <p>Step 4 – Paste Unlock Code (Telegram ru copy kari paste karantu):</p><input type="text" id="ovlCodeIn" maxlength="200" placeholder="Paste unlock code here" autocomplete="off">
  <div class="actions"><button class="btn" id="ovlUnlockBtn">Unlock</button></div>
  <p id="ovlMsg"></p><p style="font-size:14px">1 code = 1 device. Code share କଲେ କାମ କରିବ ନାହିଁ।</p></div>`;
+ const _pb=el.querySelector("#ovlPayBtn");if(_pb)_pb.onclick=()=>ovlPayOnline(batch,el.querySelector("#ovlMsg"),(el.querySelector("#ovlCoupon")||{}).value);
  el.querySelector("#ovlCopy").onclick=()=>navigator.clipboard.writeText(id);
  el.querySelector("#ovlUnlockBtn").onclick=async()=>{const ok=await ovlVerify(id,batch.batchId,el.querySelector("#ovlCodeIn").value);
   el.querySelector("#ovlMsg").textContent=ok?"✅ Unlocked!":"❌ Wrong code for this device. Check Device ID and try again.";
