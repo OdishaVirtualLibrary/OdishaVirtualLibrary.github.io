@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-13T06:00:00+05:30",
+ "updated": "2026-12-14T06:00:00+05:30",
  "items": [
+  {
+   "id": "osssc-cre-2025-skill-test-2026",
+   "type": "notice",
+   "scope": "odisha",
+   "title": "OSSSC CRE-2025 Practical Skill Test 28 Dec 2026",
+   "org": "Odisha Sub-ordinate Staff Selection Commission (OSSSC)",
+   "advt": "IIE-125/2026-3806/OSSSC dated 11 Dec 2026",
+   "summary": "Practical Skill Test in Basic Computer Skills (50 marks: MCQ + typing) for RI, ICDS Supervisor, VAW, Junior Assistant, ARI, Amin and SFS posts under CRE-2025 will be held on 28 December 2026. Admission letters can be downloaded from 21 December 2026 by logging in at osssc.gov.in.",
+   "official": "https://www.osssc.gov.in/",
+   "apply": "https://www.osssc.gov.in/",
+   "src": "osssc.gov.in",
+   "verified": "2026-12-14",
+   "added": "2026-12-14",
+   "removeAfter": "2026-12-29",
+   "tags": [
+    "OSSSC",
+    "Skill Test",
+    "CRE-2025"
+   ]
+  },
   {
    "id": "ibps-so-spl-xvi-interview-call-letter-2026",
    "type": "admit",
