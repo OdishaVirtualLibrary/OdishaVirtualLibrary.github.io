@@ -22,7 +22,7 @@ async function ovlPayOnline(batch,msgEl,coupon){const deviceId=await ovlDeviceId
  handler:async resp=>{msgEl.textContent="Payment milila, unlock hauchi…";
   const v=await fetch(OVL_PAY_WORKER+"/verify",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(resp)});
   const out=await v.json();
-  if(v.ok&&await window.ovlVerify(deviceId,batch.batchId,out.code)){msgEl.textContent="✅ Payment success — Unlocked!";setTimeout(()=>location.reload(),900)}
+  if(v.ok&&await window.ovlVerify(deviceId,batch.batchId,out.code)){try{for(const k in (out.contentCodes||{}))localStorage.setItem("ovl_pending_code_"+k,out.contentCodes[k])}catch(e){}msgEl.textContent="✅ Payment success — Unlocked!";setTimeout(()=>location.reload(),900)}
   else msgEl.textContent="Payment heichi kintu unlock hela nahin. Payment ID: "+resp.razorpay_payment_id+" — @bunnytapas ku pathaantu."},
  modal:{ondismiss:()=>{msgEl.textContent="Payment cancel hela. QR option bi achi."}}});rzp.open();
  }catch(e){msgEl.textContent="❌ Network error — QR re pay kari Telegram re pathaantu."}}
@@ -37,21 +37,9 @@ function ovlIsUnlocked(batchId){try{const t=JSON.parse(localStorage.getItem("ovl
 async function ovlUnlockPanel(el,batch){const id=await ovlDeviceId();
  const dispPrice=OVL_PRICES[batch.batchId]||batch.price;const price=dispPrice>0?("₹"+dispPrice+(batch.batchId==="combo-all"?" (Coupon OVL = ₹299)":"")):"Price: Contact @bunnytapas";
  el.innerHTML=`<div class="card"><h2>🔒 ${batch.name}</h2><p><b>${price}</b></p>
- ${dispPrice>0?`${batch.batchId==="combo-all"?'<input type="text" id="ovlCoupon" placeholder="Coupon code (OVL = ₹299)" autocomplete="off" style="text-transform:uppercase">':""}<div class="actions"><button class="btn gold" id="ovlPayBtn">💳 Pay Online ₹${dispPrice} — Automatic Unlock</button></div><p style="font-size:13px">UPI / Card / NetBanking — payment pare automatic unlock.</p><p>— OR —</p>`:""}
- <p>Step 1 – Pay: QR scan କରି pay କରନ୍ତୁ / Scan the QR and pay.</p>
- <img class="qr" src="assets/phonepe-qr.png" alt="PhonePe QR – Odisha Virtual Library">
- <p>Step 2 – Your Device ID:</p><div class="device-id">${id}</div>
- <div class="actions"><button class="btn ghost" id="ovlCopy">Copy Device ID</button>
- <a class="btn gold" style="text-align:center;text-decoration:none" target="_blank" href="${OVL_CONFIG.telegram}">Step 3 – Send on Telegram</a></div>
- <p style="font-size:14px">Message: "Payment done for ${batch.name}. Device ID: ${id}. Screenshot attached."</p>
- <p>Step 4 – Paste Unlock Code (Telegram ru copy kari paste karantu):</p><input type="text" id="ovlCodeIn" maxlength="200" placeholder="Paste unlock code here" autocomplete="off">
- <div class="actions"><button class="btn" id="ovlUnlockBtn">Unlock</button></div>
- <p id="ovlMsg"></p><p style="font-size:14px">1 code = 1 device. Code share କଲେ କାମ କରିବ ନାହିଁ।</p></div>`;
- const _pb=el.querySelector("#ovlPayBtn");if(_pb)_pb.onclick=()=>ovlPayOnline(batch,el.querySelector("#ovlMsg"),(el.querySelector("#ovlCoupon")||{}).value);
- el.querySelector("#ovlCopy").onclick=()=>navigator.clipboard.writeText(id);
- el.querySelector("#ovlUnlockBtn").onclick=async()=>{const ok=await ovlVerify(id,batch.batchId,el.querySelector("#ovlCodeIn").value);
-  el.querySelector("#ovlMsg").textContent=ok?"✅ Unlocked!":"❌ Wrong code for this device. Check Device ID and try again.";
-  if(ok)setTimeout(()=>location.reload(),800)}}
+ ${dispPrice>0?`${batch.batchId==="combo-all"?'<input type="text" id="ovlCoupon" placeholder="Coupon code (OVL = ₹299)" autocomplete="off" style="text-transform:uppercase">':""}<div class="actions"><button class="btn gold" id="ovlPayBtn">💳 Pay Online ₹${dispPrice} — Automatic Unlock</button></div><p style="font-size:13px">UPI / Card / NetBanking — payment pare automatic unlock.</p>`:""}
+ <p id="ovlMsg"></p><p style="font-size:14px">Payment pare ei device re automatic unlock heba.</p></div>`;
+ const _pb=el.querySelector("#ovlPayBtn");if(_pb)_pb.onclick=()=>ovlPayOnline(batch,el.querySelector("#ovlMsg"),(el.querySelector("#ovlCoupon")||{}).value);}
 
 /* Single unlock (owner 2026-12-13): day/mock files in batch/ have their own legacy
    Batch Password gate that only checks localStorage ovl_batch_<batch> against the
