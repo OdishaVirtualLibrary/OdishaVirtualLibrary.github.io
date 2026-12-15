@@ -15,17 +15,17 @@ async function ovlCheck(deviceId,batchId,code){for(const jwk of (OVL_CONFIG.publ
 }catch(e){}}return false}
 const OVL_PRICES={"aso-batch":99,"si-batch":79,"osssc-batch":159,"peo-batch":159,"grammar-bank":59,"odia-byakarana":29,"computer-4007":29,"skill-test":79,"monthly-ca":29,"combo-all":599,"combined-fresher":599,"all-in-one":99,"mega-pack":59};
 const OVL_PAY_WORKER="https://ovl-payments.bunnytapas.workers.dev";
-async function ovlPayOnline(batch,msgEl,coupon){const deviceId=await ovlDeviceId();msgEl.textContent="Payment khuluchi…";
+async function ovlPayOnline(batch,msgEl,coupon){if(window.__ovlPaying)return;window.__ovlPaying=true;const _btn=document.getElementById("ovlPayBtn");if(_btn){_btn.disabled=true;_btn.style.opacity=".65"}const _done=()=>{window.__ovlPaying=false;window.__ovlPayDismissAt=Date.now();if(_btn){_btn.disabled=false;_btn.style.opacity=""}};const deviceId=await ovlDeviceId();msgEl.textContent="Payment khuluchi…";
  try{const r=await fetch(OVL_PAY_WORKER+"/create-order",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({batchId:batch.batchId,deviceId,coupon:coupon||""})});
  const o=await r.json();if(!r.ok){msgEl.textContent="❌ "+(o.error||"Order failed")+" — QR re pay kari Telegram re pathaantu.";return}
  const rzp=new Razorpay({key:o.key_id,amount:o.amount,currency:"INR",order_id:o.order_id,name:"Odisha Virtual Library",description:batch.name,theme:{color:"#7b1e2b"},
- handler:async resp=>{msgEl.textContent="Payment milila, unlock hauchi…";
+ handler:async resp=>{msgEl.textContent="Payment milila, unlock hauchi…";try{
   const v=await fetch(OVL_PAY_WORKER+"/verify",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(resp)});
   const out=await v.json();
   if(v.ok&&await window.ovlVerify(deviceId,batch.batchId,out.code)){try{for(const k in (out.contentCodes||{}))localStorage.setItem("ovl_pending_code_"+k,out.contentCodes[k])}catch(e){}msgEl.textContent="✅ Payment success — Unlocked!";setTimeout(()=>location.reload(),900)}
-  else msgEl.textContent="Payment heichi kintu unlock hela nahin. Payment ID: "+resp.razorpay_payment_id+" — @bunnytapas ku pathaantu."},
- modal:{ondismiss:()=>{msgEl.textContent="Payment cancel hela. QR option bi achi."}}});rzp.open();
- }catch(e){msgEl.textContent="❌ Network error — QR re pay kari Telegram re pathaantu."}}
+  else{_done();msgEl.textContent="Payment heichi kintu unlock hela nahin. Payment ID: "+resp.razorpay_payment_id+" — @bunnytapas ku pathaantu."}}catch(e){_done();msgEl.textContent="Payment heichi, network issue. Payment ID: "+resp.razorpay_payment_id+" — @bunnytapas ku pathaantu, unlock heijiba."}},
+ modal:{escape:false,backdropclose:false,ondismiss:()=>{_done();msgEl.textContent="Payment cancel hela. QR option bi achi."}}});rzp.on("payment.failed",r=>{_done();msgEl.textContent="❌ Payment fail hela"+(r&&r.error&&r.error.description?": "+r.error.description:"")+" — puni try karantu ba QR re pay karantu."});rzp.open();
+ }catch(e){_done();msgEl.textContent="❌ Network error — QR re pay kari Telegram re pathaantu."}}
 window.ovlPayOnline=ovlPayOnline;
 async function ovlVerify(deviceId,batchId,code){code=(code||"").trim().replace(/\s+/g,"");
  let okBatch=null;
@@ -37,15 +37,15 @@ function ovlIsUnlocked(batchId){try{const t=JSON.parse(localStorage.getItem("ovl
 async function ovlUnlockPanel(el,batch){const id=await ovlDeviceId();
  const dispPrice=OVL_PRICES[batch.batchId]||batch.price;const couponPrice={"combo-all":299,"combined-fresher":199}[batch.batchId];const price=dispPrice>0?("₹"+dispPrice+(couponPrice?" (Coupon OVL = ₹"+couponPrice+")":"")):"Price: Contact @bunnytapas";
  el.innerHTML=`<div class="card"><h2>🔒 ${batch.name}</h2><p><b>${price}</b></p>
- ${dispPrice>0?`${couponPrice?'<input type="text" id="ovlCoupon" placeholder="Coupon code (OVL = ₹'+couponPrice+')" autocomplete="off" style="text-transform:uppercase">':""}<div class="actions"><button class="btn gold" id="ovlPayBtn">💳 Pay Online ₹${dispPrice} — Automatic Unlock</button></div><p style="font-size:13px">UPI / Card / NetBanking — payment pare automatic unlock.</p><p>— OR —</p>`:""}
+ ${dispPrice>0?`${couponPrice?'<input type="text" id="ovlCoupon" placeholder="Coupon code (OVL = ₹'+couponPrice+')" autocomplete="off" style="text-transform:uppercase">':""}<div class="actions"><button type="button" class="btn gold" id="ovlPayBtn">💳 Pay Online ₹${dispPrice} — Automatic Unlock</button></div><p style="font-size:13px">UPI / Card / NetBanking — payment pare automatic unlock.</p><p>— OR —</p>`:""}
  <p>Step 1 – Pay: QR scan କରି pay କରନ୍ତୁ / Scan the QR and pay.</p>
  <img class="qr" src="assets/phonepe-qr.png" alt="PhonePe QR – Odisha Virtual Library">
  <p>Step 2 – Your Device ID:</p><div class="device-id">${id}</div>
- <div class="actions"><button class="btn ghost" id="ovlCopy">Copy Device ID</button>
+ <div class="actions"><button type="button" class="btn ghost" id="ovlCopy">Copy Device ID</button>
  <a class="btn gold" style="text-align:center;text-decoration:none" target="_blank" href="${OVL_CONFIG.telegram}">Step 3 – Send on Telegram</a></div>
  <p style="font-size:14px">Message: "Payment done for ${batch.name}. Device ID: ${id}. Screenshot attached."</p>
  <p>Step 4 – Paste Unlock Code (Telegram ru copy kari paste karantu):</p><input type="text" id="ovlCodeIn" maxlength="200" placeholder="Paste unlock code here" autocomplete="off">
- <div class="actions"><button class="btn" id="ovlUnlockBtn">Unlock</button></div>
+ <div class="actions"><button type="button" class="btn" id="ovlUnlockBtn">Unlock</button></div>
  <p id="ovlMsg"></p><p style="font-size:14px">1 code = 1 device. Code share କଲେ କାମ କରିବ ନାହିଁ।</p></div>`;
  const _pb=el.querySelector("#ovlPayBtn");if(_pb)_pb.onclick=()=>ovlPayOnline(batch,el.querySelector("#ovlMsg"),(el.querySelector("#ovlCoupon")||{}).value);const _cp=el.querySelector("#ovlCoupon");if(_cp&&_pb)_cp.oninput=()=>{_pb.textContent=_cp.value.trim().toUpperCase()==="OVL"?"💳 Pay Online ₹"+couponPrice+" — Automatic Unlock":"💳 Pay Online ₹"+dispPrice+" — Automatic Unlock"};
  el.querySelector("#ovlCopy").onclick=()=>navigator.clipboard.writeText(id);
