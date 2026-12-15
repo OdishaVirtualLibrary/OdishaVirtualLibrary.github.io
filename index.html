@@ -982,5 +982,134 @@ function init(){inject();var v=document.getElementById('view');if(v&&window.Muta
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
 })();
 </script>
+
+<!-- OVL_PHASE2 animation upgrade 2026-12-15: bigger gradient headline, floating badges, scroll-reveal all sections, pastel rounded cards, price badges, reverse marquee, featured carousel. Insert-only layer. -->
+<style id="ovl-phase2-css">
+.ovl-ah-top h2{font-size:clamp(34px,7vw,58px)!important;line-height:1.08!important;letter-spacing:-.01em}
+.ovl-ah-top h2 span{background:linear-gradient(90deg,#ffd76a,#ff9d5c,#fff3cf,#d4a537,#ffd76a);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:ovlGradShift 5s ease-in-out infinite}
+@keyframes ovlGradShift{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+.ovl-anim-hero{position:relative;overflow:hidden}
+.ovl-fbadges{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.ovl-fbadge{display:inline-flex;align-items:center;gap:6px;background:rgba(255,248,236,.16);border:1px solid rgba(255,220,140,.55);color:#fff8ec;border-radius:999px;padding:7px 13px;font-size:12.5px;font-weight:900;backdrop-filter:blur(3px);animation:ovlFloat 3.6s ease-in-out infinite}
+.ovl-fbadge:nth-child(2){animation-delay:.6s}.ovl-fbadge:nth-child(3){animation-delay:1.2s}.ovl-fbadge:nth-child(4){animation-delay:1.8s}
+.ovl-fbadge b{color:#ffd76a}
+.ovl-ah-stats div{border-radius:20px!important;padding:16px 6px!important;background:linear-gradient(160deg,rgba(255,215,106,.22),rgba(255,248,236,.08))!important}
+.ovl-ah-stats b{font-size:clamp(20px,5.5vw,34px)!important}
+.ovl-marq2{margin-top:8px;overflow:hidden;white-space:nowrap;border-bottom:1px solid rgba(255,220,140,.35);padding:0 0 8px}
+.ovl-marq2 div{display:inline-block;animation:ovlMarqRev 26s linear infinite;font-weight:800;color:#ffd76a;font-size:13px}
+@keyframes ovlMarqRev{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+/* pastel rounded cards */
+#view .card,#view .today,#view .promo{border-radius:24px!important;box-shadow:0 14px 30px -18px rgba(90,15,15,.35);transition:transform .25s ease,box-shadow .25s ease;position:relative}
+#view .card:hover,#view .today:hover,#view .promo:hover{transform:translateY(-5px);box-shadow:0 22px 38px -18px rgba(90,15,15,.45)}
+#view .card.ovl-p1{background:linear-gradient(160deg,#fff8ec,#ffeec9)}
+#view .card.ovl-p2{background:linear-gradient(160deg,#eef7ee,#d9eedb)}
+#view .card.ovl-p3{background:linear-gradient(160deg,#eef3fb,#dbe7f7)}
+#view .card.ovl-p4{background:linear-gradient(160deg,#fbf0f4,#f6dce8)}
+#view .card .tag{border-radius:999px!important;padding:4px 11px!important;font-weight:900}
+.ovl-price-badge{position:absolute;top:12px;right:12px;z-index:3;background:linear-gradient(90deg,#0a7a42,#12a35c);color:#fff;border-radius:999px;padding:5px 12px;font-size:12px;font-weight:900;box-shadow:0 8px 18px -8px rgba(10,122,66,.8);animation:ovlFloat 4s ease-in-out infinite;pointer-events:none}
+.ovl-price-badge s{opacity:.75;font-weight:700}
+/* scroll reveal (class added by JS only; no-JS = fully visible) */
+.ovl-rv{opacity:0;transform:translateY(26px);transition:opacity .6s ease,transform .6s ease;transition-delay:var(--ovl-d,0s)}
+.ovl-rv.ovl-in{opacity:1;transform:none}
+/* featured carousel */
+#ovlCarousel{margin:18px 0 4px}
+#ovlCarousel .ovl-car-head{display:flex;align-items:center;justify-content:space-between;margin:0 2px 10px}
+#ovlCarousel .ovl-car-head h2{margin:0;font-size:20px}
+.ovl-car-track{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 12px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.ovl-car-track::-webkit-scrollbar{display:none}
+.ovl-car-card{scroll-snap-align:start;flex:0 0 min(78%,320px);border-radius:24px;padding:18px;text-decoration:none;color:#2b1608;box-shadow:0 16px 32px -18px rgba(90,15,15,.45);display:block;border:none;text-align:left;cursor:pointer;font-family:inherit;transition:transform .25s ease}
+.ovl-car-card:hover{transform:translateY(-4px)}
+.ovl-car-card .ovl-car-ico{font-size:30px;display:block;margin-bottom:8px}
+.ovl-car-card b{font-size:17px;line-height:1.25;display:block}
+.ovl-car-card small{display:block;margin-top:5px;font-weight:700;color:#7d1622;font-size:13px;line-height:1.4}
+.ovl-car-card .ovl-car-tag{display:inline-block;margin-top:10px;background:#7b1a1a;color:#ffe9b0;border-radius:999px;padding:4px 12px;font-size:12px;font-weight:900}
+.ovl-car-card .ovl-car-tag.free{background:#0a7a42;color:#fff}
+.ovl-car-dots{display:flex;gap:7px;justify-content:center;margin-top:2px}
+.ovl-car-dots button{width:9px;height:9px;border-radius:999px;border:none;background:#d8c9a8;cursor:pointer;padding:0;transition:all .3s ease}
+.ovl-car-dots button.on{width:26px;background:#7b1a1a}
+@media(max-width:560px){.ovl-fbadge{font-size:11.5px;padding:6px 10px}.ovl-car-card{flex-basis:82%}}
+@media(prefers-reduced-motion:reduce){.ovl-ah-top h2 span,.ovl-fbadge,.ovl-marq2 div,.ovl-price-badge{animation:none!important}.ovl-rv{opacity:1;transform:none;transition:none}}
+</style>
+<script id="ovl-phase2-script">
+(function(){
+if(window.__ovlPhase2)return;window.__ovlPhase2=1;
+var reduced=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function isHome(){var h=(location.hash||'').replace('#','');return !h||h==='home'}
+function heroExtras(){
+ var hero=document.getElementById('ovlAnimHero');if(!hero||hero.querySelector('.ovl-fbadges'))return;
+ var b=document.createElement('div');b.className='ovl-fbadges';
+ b.innerHTML='<span class="ovl-fbadge">🆓 <b>FREE</b> Daily Quiz</span><span class="ovl-fbadge">⚡ <b>96</b> Polls / Day</span><span class="ovl-fbadge">🏆 CGL Cut Off Check</span><span class="ovl-fbadge">🎁 Coupon <b>OVL</b> = Big Discount</span>';
+ var mot=hero.querySelector('.ovl-motivation');if(mot&&mot.parentNode)mot.parentNode.insertBefore(b,mot.nextSibling);else hero.appendChild(b);
+ var m=document.createElement('div');m.className='ovl-marq2';m.setAttribute('aria-hidden','true');
+ var items='ASO ₹99 ✦ SI ₹79 ✦ CUSE ₹159 ✦ PEO ₹159 ✦ Combined ₹599 · Coupon OVL = ₹199 ✦ Combo ₹599 · Coupon OVL = ₹299 ✦ Skill Test ₹79 ✦ FREE Daily Quiz ✦ ';
+ m.innerHTML='<div>'+items+items+'</div>';
+ var marq=hero.querySelector('.ovl-ah-marq');if(marq&&marq.parentNode)marq.parentNode.insertBefore(m,marq.nextSibling);else hero.appendChild(m);
+}
+var CARDS=[
+ {ico:'🆓',t:'FREE Daily Quiz',s:'9 Subject · ପ୍ରତିଦିନ New Question',tag:'FREE',free:1,go:'quiz',bg:'linear-gradient(160deg,#e8f6ec,#cdeeda)'},
+ {ico:'📰',t:'Daily Current Affairs',s:'ଆଜିର Important News + MCQ',tag:'FREE',free:1,href:'daily-current-affairs.html',bg:'linear-gradient(160deg,#fff3d6,#ffe3a3)'},
+ {ico:'🏆',t:'OSSC CGL Cut Off',s:'51 Post · Category-wise Marks Check',tag:'FREE',free:1,href:'cgl-cutoff.html',bg:'linear-gradient(160deg,#fdeeda,#ffd9ae)'},
+ {ico:'📚',t:'Combined Fresher Batch',s:'Day-wise Tests + 450 PYQ Mock',tag:'₹599 · Coupon OVL = ₹199',scroll:'combined',bg:'linear-gradient(160deg,#eef3fb,#cfdef5)'},
+ {ico:'🎁',t:'All Batch Combo',s:'SI + ASO + CUSE + PEO — Sabu Batch',tag:'₹599 · Coupon OVL = ₹299',scroll:'combo',bg:'linear-gradient(160deg,#fbf0f4,#f3cfe0)'},
+ {ico:'⌨️',t:'OSSSC Skill Test Mock',s:'100 Sets · Typing + Shortcut',tag:'₹79',href:'osssc-skill-test-mock.html',bg:'linear-gradient(160deg,#eef7ee,#cfe8d2)'}
+];
+function carousel(){
+ if(!isHome()||document.getElementById('ovlCarousel'))return;
+ var hero=document.getElementById('ovlAnimHero');if(!hero||!hero.parentNode)return;
+ var wrap=document.createElement('section');wrap.id='ovlCarousel';wrap.setAttribute('aria-label','Featured');
+ var html='<div class="ovl-car-head"><h2>⭐ Featured</h2><span style="font-size:12px;font-weight:800;color:#7d1622">Swipe →</span></div><div class="ovl-car-track" id="ovlCarTrack">';
+ CARDS.forEach(function(c,i){
+  var inner='<span class="ovl-car-ico">'+c.ico+'</span><b>'+c.t+'</b><small>'+c.s+'</small><span class="ovl-car-tag'+(c.free?' free':'')+'">'+c.tag+'</span>';
+  if(c.href)html+='<a class="ovl-car-card" style="background:'+c.bg+'" href="'+c.href+'">'+inner+'</a>';
+  else if(c.go)html+='<button type="button" class="ovl-car-card" style="background:'+c.bg+'" data-go="'+c.go+'">'+inner+'</button>';
+  else html+='<button type="button" class="ovl-car-card" style="background:'+c.bg+'" data-ovl-scroll="'+c.scroll+'">'+inner+'</button>';
+ });
+ html+='</div><div class="ovl-car-dots" id="ovlCarDots">'+CARDS.map(function(_,i){return '<button type="button" aria-label="Slide '+(i+1)+'" data-i="'+i+'"'+(i===0?' class="on"':'')+'></button>'}).join('')+'</div>';
+ wrap.innerHTML=html;
+ hero.parentNode.insertBefore(wrap,hero.nextSibling);
+ var track=wrap.querySelector('#ovlCarTrack'),dots=wrap.querySelectorAll('#ovlCarDots button'),idx=0,paused=false,timer=null;
+ function cardW(){var c=track.querySelector('.ovl-car-card');return c?c.offsetWidth+12:320}
+ function goTo(i){idx=(i+CARDS.length)%CARDS.length;track.scrollTo({left:idx*cardW(),behavior:reduced?'auto':'smooth'});dots.forEach(function(d,j){d.classList.toggle('on',j===idx)})}
+ dots.forEach(function(d){d.addEventListener('click',function(){goTo(+d.getAttribute('data-i'));restart()})});
+ track.addEventListener('scroll',function(){var i=Math.round(track.scrollLeft/cardW());if(i!==idx&&i>=0&&i<CARDS.length){idx=i;dots.forEach(function(d,j){d.classList.toggle('on',j===idx)})}},{passive:true});
+ ['mouseenter','touchstart','focusin'].forEach(function(ev){wrap.addEventListener(ev,function(){paused=true},{passive:true})});
+ ['mouseleave','touchend','focusout'].forEach(function(ev){wrap.addEventListener(ev,function(){paused=false},{passive:true})});
+ function restart(){if(timer)clearInterval(timer);if(reduced)return;timer=setInterval(function(){if(!paused&&document.getElementById('ovlCarousel')&&!document.hidden)goTo(idx+1)},3500)}
+ restart();
+ wrap.querySelectorAll('[data-ovl-scroll]').forEach(function(btn){btn.addEventListener('click',function(){
+  var kind=btn.getAttribute('data-ovl-scroll'),target=null;
+  if(kind==='combined')target=document.querySelector('#view .today.b-combined');
+  if(!target){var els=document.querySelectorAll('#view .promo,#view .card');for(var i=0;i<els.length;i++){if(/Premium Batch|Combo/.test(els[i].textContent)){target=els[i];break}}}
+  if(target)target.scrollIntoView({behavior:reduced?'auto':'smooth',block:'center'});
+ })});
+}
+var io=null;
+function reveal(){
+ var view=document.getElementById('view');if(!view)return;
+ if(!io&&window.IntersectionObserver&&!reduced){io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('ovl-in');io.unobserve(e.target)}})},{threshold:.08,rootMargin:'0px 0px -30px 0px'})}
+ var els=view.querySelectorAll('.sec,.card,.today,.promo,.hero,#ovlCarousel,#ovl-traffic,#ovl-daily-ca');
+ els.forEach(function(el,i){
+  if(el.id==='ovlAnimHero'||el.classList.contains('ovl-rv'))return;
+  el.classList.add('ovl-rv');el.style.setProperty('--ovl-d',((i%6)*0.07)+'s');
+  if(io)io.observe(el);else el.classList.add('ovl-in');
+ });
+}
+function pastelBadges(){
+ var cards=document.querySelectorAll('#view .card');
+ cards.forEach(function(c,i){if(!/ovl-p[1-4]/.test(c.className))c.classList.add('ovl-p'+((i%4)+1))});
+ var blocks=document.querySelectorAll('#view .today,#view .promo,#view .card');
+ blocks.forEach(function(el){
+  if(el.querySelector(':scope > .ovl-price-badge'))return;
+  var t=el.textContent||'',badge=null;
+  if(/Combined/.test(t)&&/₹199/.test(t))badge='<s>₹599</s> ₹199 · OVL';
+  else if(/Combo/.test(t)&&/₹299/.test(t))badge='<s>₹599</s> ₹299 · OVL';
+  if(badge){var s=document.createElement('span');s.className='ovl-price-badge';s.innerHTML=badge;el.appendChild(s)}
+ });
+}
+function scan(){try{heroExtras()}catch(e){}try{carousel()}catch(e){}try{pastelBadges()}catch(e){}try{reveal()}catch(e){}}
+function init(){scan();var v=document.getElementById('view');if(v&&window.MutationObserver){var t=null;new MutationObserver(function(){if(t)return;t=setTimeout(function(){t=null;scan()},300)}).observe(v,{childList:true,subtree:true})}window.addEventListener('hashchange',function(){setTimeout(scan,80)});setInterval(scan,3000)}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();
+</script>
 </body>
 </html>
