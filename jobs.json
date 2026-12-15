@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-14T06:00:00+05:30",
+ "updated": "2026-12-15T06:00:00+05:30",
  "items": [
+  {
+   "id": "ossc-cglre-2025-result-2026",
+   "type": "result",
+   "scope": "odisha",
+   "title": "OSSC CGLRE-2025 Final Result — 1,578 Candidates Provisionally Recommended",
+   "org": "Odisha Staff Selection Commission (OSSC)",
+   "advt": "5751/OSSC dated 12 Dec 2025 · Notice IIE-(Conf.)-13/2026-130(c)/OSSC dated 14 Dec 2026",
+   "summary": "OSSC has provisionally recommended 1,578 candidates for Group-B and Group-C posts under CGLRE-2025, based on the Main Written Examination, Mathematics/Computer Skill Tests where applicable, and Certificate Verification. Check the provisional recommendation list on ossc.gov.in; appointment orders will be issued by the concerned departments after certificate verification.",
+   "official": "https://www.ossc.gov.in/",
+   "apply": "https://www.ossc.gov.in/",
+   "src": "ossc.gov.in",
+   "verified": "2026-12-15",
+   "added": "2026-12-15",
+   "removeAfter": "2027-01-15",
+   "tags": [
+    "OSSC",
+    "Result",
+    "CGLRE-2025"
+   ]
+  },
   {
    "id": "osssc-cre-2025-skill-test-2026",
    "type": "notice",
