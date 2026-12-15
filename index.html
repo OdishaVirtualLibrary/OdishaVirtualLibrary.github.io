@@ -910,5 +910,77 @@ if("caches" in window)caches.keys().then(ks=>ks.filter(k=>k!=="ovl-shell-v13").f
  window.ovlEditProfile=openForm;
 })();
 </script>
+
+<!-- OVL animated interface 2026-12-15: soft Jagannath theme, no deity pic, logo + daily motivation -->
+<style id="ovl-anim-style">
+body::before{background-image:radial-gradient(90% 60% at 50% 0%,rgba(212,165,55,.22),rgba(125,22,34,.07) 55%,transparent 75%),radial-gradient(rgba(212,165,55,.13) 1px,transparent 1.4px)!important;background-size:cover,22px 22px!important;opacity:.5!important}
+.ovl-anim-hero{position:relative;overflow:hidden;border-radius:26px;margin:4px 0 16px;padding:26px 20px 20px;color:#fff8ec;background:linear-gradient(125deg,#3d0810,#7d1622 45%,#a51f2d 70%,#5a0f16);background-size:220% 220%;animation:ovlGrad 9s ease infinite;box-shadow:0 24px 50px -22px rgba(90,15,22,.75);border:1px solid rgba(212,165,55,.65);box-sizing:border-box}
+.ovl-anim-hero:before{content:"";position:absolute;inset:0;background:radial-gradient(rgba(255,220,140,.20) 1px,transparent 1.5px);background-size:20px 20px;opacity:.5;pointer-events:none}
+.ovl-anim-hero:after{content:"";position:absolute;top:-40%;left:-30%;width:45%;height:190%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.20),transparent);transform:rotate(18deg);animation:ovlShine 4.5s ease-in-out infinite;pointer-events:none}
+@keyframes ovlGrad{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+@keyframes ovlShine{0%{left:-35%}55%,100%{left:115%}}
+@keyframes ovlFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes ovlMarq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes ovlPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+.ovl-ah-in{position:relative;z-index:1}
+.ovl-ah-top{display:flex;align-items:center;gap:14px}
+.ovl-ah-logo{width:76px;height:76px;border-radius:50%;object-fit:cover;border:3px solid #d4a537;box-shadow:0 0 0 5px rgba(212,165,55,.22),0 14px 30px rgba(0,0,0,.35);animation:ovlFloat 3.6s ease-in-out infinite;flex:none;background:#fff8ec}
+.ovl-ah-badge{display:inline-block;background:rgba(212,165,55,.2);border:1px solid rgba(212,165,55,.75);color:#ffe9b0;border-radius:999px;padding:4px 11px;font-size:11px;font-weight:800;letter-spacing:.06em}
+.ovl-ah-top h2{margin:6px 0 2px;font-family:Georgia,serif;font-size:clamp(24px,6vw,42px);line-height:1.08;color:#fff}
+.ovl-ah-top h2 span{background:linear-gradient(90deg,#ffd76a,#fff3cf,#d4a537);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ovl-ah-sub{margin:4px 0 0;font-size:14px;color:#ffe9d2}
+.ovl-ah-rot{color:#ffd76a;font-weight:900}
+.ovl-motivation{margin:16px 0 0;background:rgba(255,248,236,.13);border:1px solid rgba(255,220,140,.45);border-radius:16px;padding:12px 14px;font-size:15px;line-height:1.45}
+.ovl-motivation b{color:#ffd76a}
+.ovl-ah-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+.ovl-ah-card{display:block;text-decoration:none;color:#2b1608;background:linear-gradient(160deg,#fff8ec,#ffe9bd);border-radius:18px;padding:14px 12px;font-weight:900;font-size:14px;line-height:1.3;box-shadow:0 16px 30px -18px rgba(0,0,0,.55);transition:transform .25s ease;animation:ovlFloat 4s ease-in-out infinite;box-sizing:border-box;border:none;text-align:left;cursor:pointer;font-family:inherit;width:100%}
+.ovl-ah-card:nth-child(2){animation-delay:.7s}.ovl-ah-card:nth-child(3){animation-delay:1.4s}
+.ovl-ah-card:hover{transform:translateY(-5px) scale(1.02)}
+.ovl-ah-card small{display:block;font-weight:700;color:#7d1622;margin-top:4px;font-size:12px}
+.ovl-ah-free{color:#0a7a42}
+.ovl-ah-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:14px;text-align:center}
+.ovl-ah-stats div{background:rgba(0,0,0,.20);border:1px solid rgba(255,220,140,.35);border-radius:16px;padding:12px 4px}
+.ovl-ah-stats b{display:block;font-size:clamp(16px,4.5vw,26px);color:#ffd76a;font-variant-numeric:tabular-nums}
+.ovl-ah-stats span{font-size:11px;color:#ffe9d2}
+.ovl-ah-marq{margin-top:14px;overflow:hidden;border-top:1px solid rgba(255,220,140,.35);border-bottom:1px solid rgba(255,220,140,.35);padding:8px 0;white-space:nowrap}
+.ovl-ah-marq div{display:inline-block;animation:ovlMarq 22s linear infinite;font-weight:800;color:#ffe9b0;font-size:13px}
+@media(max-width:560px){.ovl-ah-cards{grid-template-columns:1fr}.ovl-ah-stats{grid-template-columns:repeat(2,1fr)}.ovl-ah-logo{width:60px;height:60px}.ovl-anim-hero{padding:20px 14px 16px}}
+@media(prefers-reduced-motion:reduce){.ovl-anim-hero,.ovl-anim-hero:after,.ovl-ah-logo,.ovl-ah-card,.ovl-ah-marq div{animation:none!important}}
+</style>
+<script id="ovl-anim-script">
+(function(){
+var QUOTES=[
+"ଆଜିର ପରିଶ୍ରମ, କାଲିର Selection. ହାର ମାନନ୍ତୁ ନାହିଁ! 💪",
+"Small daily progress beats big occasional effort. ପ୍ରତିଦିନ ଟିକେ ଆଗକୁ!",
+"ଭୁଲ୍ ହେଲେ ଶିଖନ୍ତୁ, ରୁହନ୍ତୁ ନାହିଁ — Rank ଆପଣଙ୍କ ଅପେକ୍ଷାରେ।",
+"Discipline today, appointment letter tomorrow. ଲାଗି ରୁହନ୍ତୁ!",
+"ସ୍ୱପ୍ନ ବଡ଼ ରଖନ୍ତୁ, ପାଠ ପ୍ରତିଦିନ କରନ୍ତୁ। Jai Jagannath 🙏",
+"One mock, one revision, one step closer. ଆଜି ହିଁ ଆରମ୍ଭ କରନ୍ତୁ!",
+"କଷ୍ଟ ସମୟ ଅସ୍ଥାୟୀ, ସଫଳତା ସ୍ଥାୟୀ। ଚେଷ୍ଟା ଜାରି ରଖନ୍ତୁ।",
+"Your future self is watching you study today. Make them proud!",
+"ପ୍ରଶ୍ନ ଯେତେ କଠିନ, ପ୍ରସ୍ତୁତି ସେତେ ମଜବୁତ।",
+"ଗୋଟିଏ ଦିନ, ଗୋଟିଏ ଲକ୍ଷ୍ୟ — Selection. ଆଗକୁ ବଢ଼ନ୍ତୁ!"];
+function quote(){var d=new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Kolkata'}));var n=Math.floor((d-new Date(d.getFullYear(),0,0))/864e5);return QUOTES[n%QUOTES.length]}
+function fmt(n){return n.toLocaleString('en-IN')}
+function counters(root){root.querySelectorAll('[data-ovl-count]').forEach(function(el){var target=+el.getAttribute('data-ovl-count'),t0=null;function step(ts){if(!t0)t0=ts;var p=Math.min(1,(ts-t0)/1400);el.textContent=fmt(Math.round(target*(1-Math.pow(1-p,3))))+'+';if(p<1)requestAnimationFrame(step)}requestAnimationFrame(step)})}
+function inject(){
+ var view=document.getElementById('view');if(!view||document.getElementById('ovlAnimHero'))return;
+ var hash=(location.hash||'').replace('#','');
+ if(hash&&hash!=='home')return;
+ if(!view.querySelector('.hero'))return;
+ var exams=['OPSC ASO','Odisha Police SI','OSSSC CUSE','PEO / JA','OSSC CGL'];
+ var sec=document.createElement('section');sec.className='ovl-anim-hero';sec.id='ovlAnimHero';
+ sec.innerHTML='<div class="ovl-ah-in"><div class="ovl-ah-top"><img class="ovl-ah-logo" src="logo.png" alt="Odisha Virtual Library logo"><div><span class="ovl-ah-badge">🙏 JAI JAGANNATH · ODISHA VIRTUAL LIBRARY</span><h2>Selection ପାଇଁ <span>ପ୍ରତିଦିନ ପ୍ରସ୍ତୁତି</span></h2><p class="ovl-ah-sub">Target: <span class="ovl-ah-rot" id="ovlAhRot">'+exams[0]+'</span> · Daily Quiz, PYQ, Mock Test au Current Affairs</p></div></div>'
+ +'<div class="ovl-motivation"><b>✨ Daily Motivation:</b> <span id="ovlDailyMotivation">'+quote()+'</span></div>'
+ +'<div class="ovl-ah-cards"><button type="button" class="ovl-ah-card" data-go="quiz">🆓 <span class="ovl-ah-free">FREE</span> Daily Quiz<small>9 Subject · ପ୍ରତିଦିନ New Question</small></button><a class="ovl-ah-card" href="daily-current-affairs.html">📰 <span class="ovl-ah-free">FREE</span> Daily Current Affairs<small>ଆଜିର Important News + MCQ</small></a><a class="ovl-ah-card" href="cgl-cutoff.html">🏆 CGL Cut Off Check<small>51 Post · Category-wise Marks</small></a></div>'
+ +'<div class="ovl-ah-stats"><div><b data-ovl-count="203331">0</b><span>Questions Bank</span></div><div><b data-ovl-count="96">0</b><span>Polls / Day / Channel</span></div><div><b data-ovl-count="9">0</b><span>Daily Quiz Subjects</span></div><div><b data-ovl-count="51">0</b><span>CGL Cutoff Posts</span></div></div>'
+ +'<div class="ovl-ah-marq"><div>ASO ✦ SI ✦ CUSE ✦ PEO ✦ GK ✦ Odia Grammar ✦ English ✦ Maths ✦ Reasoning ✦ Computer ✦ Current Affairs ✦ PYQ ✦ Mock Test ✦&nbsp;ASO ✦ SI ✦ CUSE ✦ PEO ✦ GK ✦ Odia Grammar ✦ English ✦ Maths ✦ Reasoning ✦ Computer ✦ Current Affairs ✦ PYQ ✦ Mock Test ✦&nbsp;</div></div></div>';
+ view.insertBefore(sec,view.firstChild);counters(sec);
+ var i=0;setInterval(function(){var r=document.getElementById('ovlAhRot');if(r){i=(i+1)%exams.length;r.textContent=exams[i]}},2200);
+}
+function init(){inject();var v=document.getElementById('view');if(v&&window.MutationObserver)new MutationObserver(function(){inject()}).observe(v,{childList:true});window.addEventListener('hashchange',function(){setTimeout(inject,50)})}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();
+</script>
 </body>
 </html>
