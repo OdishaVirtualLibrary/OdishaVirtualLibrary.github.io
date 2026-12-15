@@ -15,10 +15,10 @@ async function ovlCheck(deviceId,batchId,code){for(const jwk of (OVL_CONFIG.publ
 }catch(e){}}return false}
 const OVL_PRICES={"aso-batch":99,"si-batch":79,"osssc-batch":159,"peo-batch":159,"grammar-bank":59,"odia-byakarana":29,"computer-4007":29,"skill-test":79,"monthly-ca":29,"combo-all":599,"combined-fresher":599,"all-in-one":99,"mega-pack":59};
 const OVL_PAY_WORKER="https://ovl-payments.bunnytapas.workers.dev";
-async function ovlPayOnline(batch,msgEl,coupon){if(window.__ovlPaying)return;window.__ovlPaying=true;const _btn=document.getElementById("ovlPayBtn");if(_btn){_btn.disabled=true;_btn.style.opacity=".65"}const _done=()=>{window.__ovlPaying=false;window.__ovlPayDismissAt=Date.now();if(_btn){_btn.disabled=false;_btn.style.opacity=""}};const deviceId=await ovlDeviceId();msgEl.textContent="Payment khuluchi…";
+async function ovlPayOnline(batch,msgEl,coupon){if(window.__ovlPaying)return;window.__ovlPaying=true;const _btn=document.getElementById("ovlPayBtn");if(_btn){_btn.disabled=true;_btn.style.opacity=".65"}const _done=()=>{window.__ovlPaying=false;window.__ovlPayDismissAt=Date.now();if(_btn){_btn.disabled=false;_btn.style.opacity="";_btn.textContent=_btn.textContent.replace("⏳ Payment khuluchi…","💳 Pay Online — Automatic Unlock")}};const deviceId=await ovlDeviceId();msgEl.textContent="Payment khuluchi…";if(_btn)_btn.textContent="⏳ Payment khuluchi…";try{msgEl.scrollIntoView({block:"center"})}catch(e){}
  try{const r=await fetch(OVL_PAY_WORKER+"/create-order",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({batchId:batch.batchId,deviceId,coupon:coupon||""})});
- const o=await r.json();if(!r.ok){msgEl.textContent="❌ "+(o.error||"Order failed")+" — QR re pay kari Telegram re pathaantu.";return}
- const rzp=new Razorpay({key:o.key_id,amount:o.amount,currency:"INR",order_id:o.order_id,name:"Odisha Virtual Library",description:batch.name,theme:{color:"#7b1e2b"},
+ const o=await r.json();if(!r.ok){_done();msgEl.textContent="❌ "+(o.error||"Order failed")+" — QR re pay kari Telegram re pathaantu.";return}
+ if(typeof Razorpay==="undefined"){_done();msgEl.textContent="❌ Payment page load hela nahin — internet check kari puni tap karantu, ba QR re pay karantu.";return}const rzp=new Razorpay({key:o.key_id,amount:o.amount,currency:"INR",order_id:o.order_id,name:"Odisha Virtual Library",description:batch.name,theme:{color:"#7b1e2b"},
  handler:async resp=>{msgEl.textContent="Payment milila, unlock hauchi…";try{
   const v=await fetch(OVL_PAY_WORKER+"/verify",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(resp)});
   const out=await v.json();
