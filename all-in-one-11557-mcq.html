@@ -393,7 +393,7 @@ function openWith(S){
     return JSON.parse(txt);
   }catch(e){return null}
 }
-function deviceId(){
+function deviceId(){try{var _oid=localStorage.getItem('ovl_device_id');if(_oid)return _oid}catch(e){}
   var saved=LS.get('dev');if(saved&&/^[0-9A-Z]{8}$/.test(saved))return saved;
   var s=window.screen||{},n=navigator,tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}
   var dims=[s.width||0,s.height||0].sort(function(a,b){return a-b}).join('x');
@@ -510,25 +510,7 @@ function upiLink(){return CFG.upi+'&am='+CFG.price+'.00&cu=INR&tn='+encodeURICom
 function utrMessage(utr){return CFG.title+' - unlock request\nUTR: '+utr+'\nDevice ID: '+dash4(DEV)+'\nPaid: Rs '+CFG.price}
 function tgMessage(){return CFG.title+' - unlock request\nDevice ID: '+dash4(DEV)+'\nPrice: Rs '+CFG.price}
 function unlockModal(){
-  if(CFG.noPay){modal('<h2>Unlock all '+CFG.total+' questions</h2><p class="note">One-time price ₹'+CFG.price+'. After unlocking, the file works offline on this device.</p>'+
-    '<div class="step"><h3><i>1</i>Message us on Telegram</h3><p class="note">Send your Device ID to <b>@'+esc(CFG.tg)+'</b> on Telegram. We will guide you and send your unlock code.</p>'+
-    '<div class="devid">Your Device ID <code>'+dash4(DEV)+'</code><button class="btn sm o" data-act="copy" data-arg="dev">Copy</button></div>'+
-    '<div class="mact" style="justify-content:flex-start"><button class="btn" data-act="sendTg">Message on Telegram</button><button class="btn o" data-act="copyTg">Copy message</button></div><div id="utrMsg"></div>'+
-    '<p class="note">The code is made for this device, so keep opening the file in this same browser.</p></div>'+
-    '<div class="step"><h3><i>2</i>Enter your unlock code</h3><div class="fld"><input id="code" class="codein" type="text" placeholder="XXXX-XXXX-XXXX" maxlength="20" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="Unlock code"></div>'+
-    '<div class="mact" style="justify-content:flex-start"><button class="btn g" data-act="doUnlock">Unlock now</button></div><div id="codeMsg"></div><p class="note" style="margin-top:8px">Keep the code safe. If the file asks again on this device, the same code opens it.</p></div>');return}
-  var auto=!!CFG.verifyUrl;
-  modal('<h2>Unlock all '+CFG.total+' questions</h2><p class="note">One-time payment of ₹'+CFG.price+'. After unlocking, the file works offline on this device.</p>'+
-    '<div class="step"><h3><i>1</i>Pay ₹'+CFG.price+' by UPI</h3><div class="pay"><div class="qr">'+QRSVG+'<span>Scan with any UPI app</span></div><div><div class="amt">₹'+CFG.price+'</div>'+
-    '<div class="kv">Pay to <b>'+esc(CFG.payee)+'</b></div><div class="kv">UPI ID <code>'+esc(CFG.vpa)+'</code> <button class="btn sm o" data-act="copy" data-arg="vpa">Copy</button></div>'+
-    '<a class="btn y" style="margin-top:10px" href="'+esc(upiLink())+'">Open UPI app</a><p class="note">If the app asks for the amount, enter exactly ₹'+CFG.price+'.</p></div></div><p class="note" style="margin-top:10px">Paying from this same phone? Tap Open UPI app. If it does not open, copy the UPI ID and pay to it from any UPI app.</p></div>'+
-    '<div class="step"><h3><i>2</i>'+(auto?'Confirm your payment':'Send your UTR number')+'</h3><p class="note">Open the payment in your UPI app and copy the 12-digit UTR (also shown as UPI Ref No.).</p>'+
-    '<div class="fld"><label for="utr">UTR number</label><input id="utr" type="tel" inputmode="numeric" maxlength="12" placeholder="12 digits" autocomplete="off"></div>'+
-    '<div class="devid">Your Device ID <code>'+dash4(DEV)+'</code><button class="btn sm o" data-act="copy" data-arg="dev">Copy</button></div>'+
-    '<div class="mact" style="justify-content:flex-start">'+(auto?'<button class="btn" data-act="verify">Verify payment</button>':'<button class="btn" data-act="sendUtr">Send on Telegram</button>')+'<button class="btn o" data-act="copyMsg">Copy message</button></div><div id="utrMsg"></div>'+
-    '<p class="note">'+(auto?'Your payment is checked automatically and the questions open as soon as it is confirmed.':'OVL checks the payment and replies with your unlock code.')+' The code is made for this device, so keep opening the file in this same browser.</p></div>'+
-    '<div class="step"><h3><i>3</i>Enter your unlock code</h3><div class="fld"><input id="code" class="codein" type="text" placeholder="XXXX-XXXX-XXXX" maxlength="20" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="Unlock code"></div>'+
-    '<div class="mact" style="justify-content:flex-start"><button class="btn g" data-act="doUnlock">Unlock now</button></div><div id="codeMsg"></div><p class="note" style="margin-top:8px">Keep the code safe. If the file asks again on this device, the same code opens it.</p></div>');
+  modal('<h2>Unlock all '+CFG.total+' questions</h2><p class="note">One-time price ₹'+CFG.price+'. Payment pare automatic open heba.</p><div class="mact"><a class="btn g" href="https://odishavirtuallibrary.in/">💳 Pay Online — Automatic Unlock</a></div><details style="margin-top:14px"><summary style="cursor:pointer;font-size:13px;opacity:.75">Already have an unlock code?</summary><div style="margin-top:10px"><input id="code" placeholder="Paste unlock code" autocomplete="off" style="width:100%;padding:10px;border-radius:10px;border:1px solid #ccc;text-transform:uppercase"><div id="codeMsg"></div><div class="mact"><button class="btn y" data-act="doUnlock">Unlock with code</button></div></div></details>');
 }
 function getUtr(){var v=($('#utr').value||'').replace(/\D/g,''),m=$('#utrMsg');if(v.length!==12){m.innerHTML='<div class="err">Enter the 12-digit UTR number from your UPI app.</div>';$('#utr').focus();return null}m.innerHTML='';return v}
 function copyText(t,msg){var done=function(){toast(msg||'Copied')};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,function(){fallbackCopy(t);done()})}else{fallbackCopy(t);done()}}
@@ -806,7 +788,7 @@ window.addEventListener('beforeunload',function(e){if(SES&&SES.mode==='test'){e.
 
 /* ---------- start ---------- */
 function init(){
-  APP=$('#app');if(CFG.latin)document.body.classList.add('latin');DEV=deviceId();load();applyFs();
+  APP=$('#app');if(CFG.latin)document.body.classList.add('latin');DEV=deviceId();load();applyFs();try{var _p=localStorage.getItem('ovl_pending_code_all-in-one');if(_p){localStorage.removeItem('ovl_pending_code_all-in-one');tryCode(_p)}}catch(e){}
   var s=LS.get('s');if(s&&normCode(s)){var qs=openWith(s);if(qs)setQS(qs);else LS.del('s')}
   if(ST.sess&&(!ST.sess.ids||live(ST.sess.ids).length!==ST.sess.ids.length)){ST.sess=null}
   home();$('#splash').classList.add('hide');
