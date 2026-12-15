@@ -113,5 +113,23 @@
   "batchId": "oav-grammar-bank",
   "name": "OAV Odia + English Grammar Bank",
   "price": 49
+ },
+ {
+  "active": true,
+  "batchId": "math-reasoning-english-set",
+  "name": "OVL Math + Reasoning + English Mastery Set",
+  "price": 119
+ },
+ {
+  "active": true,
+  "batchId": "mre-computer-combo",
+  "name": "OVL Math + Reasoning + English + Computer Combo",
+  "price": 399,
+  "coupon": "COMBO",
+  "couponPrice": 159,
+  "unlocks": [
+   "math-reasoning-english-set",
+   "computer-4007"
+  ]
  }
 ]
