@@ -15,7 +15,7 @@ async function ovlCheck(deviceId,batchId,code){for(const jwk of (OVL_CONFIG.publ
  const key=await crypto.subtle.importKey("jwk",jwk,{name:"ECDSA",namedCurve:"P-256"},false,["verify"]);
  if(await crypto.subtle.verify({name:"ECDSA",hash:"SHA-256"},key,ovlB64uToBytes(code),new TextEncoder().encode(deviceId+"|"+batchId)))return true;
 }catch(e){}}return false}
-const OVL_PRICES={"aso-batch":99,"si-batch":79,"osssc-batch":159,"peo-batch":159,"grammar-bank":59,"odia-byakarana":29,"computer-4007":29,"skill-test":79,"monthly-ca":29,"top400-gk":29,"odisha-ca-2026":39,"combo-all":599,"combined-fresher":599,"all-in-one":99,"mega-pack":59,"gk-master":49,"oav-grammar-bank":49};
+const OVL_PRICES={"aso-batch":99,"si-batch":79,"osssc-batch":159,"peo-batch":159,"grammar-bank":59,"odia-byakarana":29,"computer-4007":29,"skill-test":79,"monthly-ca":29,"top400-gk":29,"odisha-ca-2026":39,"combo-all":599,"combined-fresher":599,"all-in-one":99,"mega-pack":59,"gk-master":49,"oav-grammar-bank":49,"math-reasoning-english-set":119,"mre-computer-combo":399};
 const OVL_PAY_WORKER="https://ovl-payments.bunnytapas.workers.dev";
 /* Unlock sync (2026-12-15): website payment must open in app and vice versa.
    Identity = Gmail login (Firebase token, verified in Worker) or first-open
@@ -56,15 +56,15 @@ window.ovlPayOnline=ovlPayOnline;
 async function ovlVerify(deviceId,batchId,code){code=(code||"").trim().replace(/\s+/g,"");
  let okBatch=null;
  if(await ovlCheck(deviceId,batchId,code))okBatch=batchId;
- else if(batchId!=="combo-all"&&await ovlCheck(deviceId,"combo-all",code))okBatch="combo-all";
- if(okBatch){const t=JSON.parse(localStorage.getItem("ovl_unlocked")||"{}");t[okBatch]=code;if(okBatch==="combo-all")t[batchId]=code;localStorage.setItem("ovl_unlocked",JSON.stringify(t));return true}
+ else if((batchId==="math-reasoning-english-set"||batchId==="computer-4007")&&await ovlCheck(deviceId,"mre-computer-combo",code))okBatch="mre-computer-combo"; else if(batchId!=="combo-all"&&await ovlCheck(deviceId,"combo-all",code))okBatch="combo-all";
+ if(okBatch){const t=JSON.parse(localStorage.getItem("ovl_unlocked")||"{}");t[okBatch]=code;if(okBatch==="combo-all"||okBatch==="mre-computer-combo")t[batchId]=code;localStorage.setItem("ovl_unlocked",JSON.stringify(t));return true}
  return false}
-function ovlIsUnlocked(batchId){try{const t=JSON.parse(localStorage.getItem("ovl_unlocked")||"{}");return !!(t[batchId]||t["combo-all"])}catch(e){return false}}
+function ovlIsUnlocked(batchId){try{const t=JSON.parse(localStorage.getItem("ovl_unlocked")||"{}");return !!(t[batchId]||t["combo-all"]||((batchId==="math-reasoning-english-set"||batchId==="computer-4007")&&t["mre-computer-combo"]))}catch(e){return false}}
 async function ovlUnlockPanel(el,batch){const id=await ovlDeviceId();
- const dispPrice=OVL_PRICES[batch.batchId]||batch.price;const couponPrice={"combo-all":299,"combined-fresher":199}[batch.batchId];const price=dispPrice>0?("₹"+dispPrice+(couponPrice?" (Coupon OVL = ₹"+couponPrice+")":"")):"Price: Contact @bunnytapas";
- el.innerHTML=`<div class="card"><h2>🔒 ${batch.name}</h2><p><b>${price}</b></p>
- ${dispPrice>0?`${couponPrice?'<input type="text" id="ovlCoupon" placeholder="Coupon code (OVL = ₹'+couponPrice+')" autocomplete="off" style="text-transform:uppercase">':""}<div class="actions"><button type="button" class="btn gold" id="ovlPayBtn">💳 Pay Online ₹${dispPrice} — Automatic Unlock</button></div><p style="font-size:13px">UPI / Card / NetBanking — payment pare automatic unlock.</p><p>— OR —</p>`:""}
- <p>Step 1 – Pay: QR scan କରି pay କରନ୍ତୁ / Scan the QR and pay.</p>
+ const dispPrice=OVL_PRICES[batch.batchId]||batch.price;const couponPrice={"combo-all":299,"combined-fresher":199,"mre-computer-combo":159}[batch.batchId];const couponCode={"combo-all":"OVL","combined-fresher":"OVL","mre-computer-combo":"COMBO"}[batch.batchId];const price=dispPrice>0?("₹"+dispPrice+(couponPrice?" (Coupon OVL = ₹"+couponPrice+")":"")):"Price: Contact @bunnytapas";
+ el.innerHTML=`<div class="card"><h2>🔒 ${batch.name}</h2><p><b>${price}</b></p>${batch.batchId==="mre-computer-combo"?'<span class="ovl-combo-badge ovl-combo-modal">🎁 Coupon <b>COMBO</b> : <s>₹399</s> → ₹159 Matra!</span>':""}
+ ${dispPrice>0?`${couponPrice?'<input type="text" id="ovlCoupon" placeholder="Coupon code ('+couponCode+' = ₹'+couponPrice+')" autocomplete="off" style="text-transform:uppercase">':""}<div class="actions"><button type="button" class="btn gold" id="ovlPayBtn">💳 Pay Online ₹${dispPrice} — Automatic Unlock</button></div><p style="font-size:13px">UPI / Card / NetBanking — payment pare automatic unlock.</p><p>— OR —</p>`:""}
+ <p>Step 1 – Pay: QR scan କରି pay କରନ୍ତୁ / Scan the QR and pay.${batch.batchId==="mre-computer-combo"?" <b>Coupon COMBO — QR re ₹159 pay karantu (₹399 nuhen), Telegram message re COMBO lekhibe.</b>":""}</p>
  <img class="qr" src="assets/phonepe-qr.png" alt="PhonePe QR – Odisha Virtual Library">
  <p>Step 2 – Your Device ID:</p><div class="device-id">${id}</div>
  <div class="actions"><button type="button" class="btn ghost" id="ovlCopy">Copy Device ID</button>
@@ -76,7 +76,7 @@ async function ovlUnlockPanel(el,batch){const id=await ovlDeviceId();
  <input type="text" id="ovlPayIdIn" maxlength="60" placeholder="Payment ID (pay_...)" autocomplete="off">
  <div class="actions"><button type="button" class="btn ghost" id="ovlRestoreBtn">Restore Unlock</button></div>
  <p id="ovlMsg"></p><p style="font-size:14px">1 code = 1 device. Code share କଲେ କାମ କରିବ ନାହିଁ।</p></div>`;
- const _pb=el.querySelector("#ovlPayBtn");if(_pb)_pb.onclick=()=>ovlPayOnline(batch,el.querySelector("#ovlMsg"),(el.querySelector("#ovlCoupon")||{}).value);const _cp=el.querySelector("#ovlCoupon");if(_cp&&_pb)_cp.oninput=()=>{_pb.textContent=_cp.value.trim().toUpperCase()==="OVL"?"💳 Pay Online ₹"+couponPrice+" — Automatic Unlock":"💳 Pay Online ₹"+dispPrice+" — Automatic Unlock"};
+ const _pb=el.querySelector("#ovlPayBtn");if(_pb)_pb.onclick=()=>ovlPayOnline(batch,el.querySelector("#ovlMsg"),(el.querySelector("#ovlCoupon")||{}).value);const _cp=el.querySelector("#ovlCoupon");if(_cp&&_pb)_cp.oninput=()=>{_pb.textContent=_cp.value.trim().toUpperCase()===couponCode?"💳 Pay Online ₹"+couponPrice+" — Automatic Unlock":"💳 Pay Online ₹"+dispPrice+" — Automatic Unlock"};
  el.querySelector("#ovlCopy").onclick=()=>navigator.clipboard.writeText(id);
  const _rb=el.querySelector("#ovlRestoreBtn");if(_rb)_rb.onclick=async()=>{const pid=(el.querySelector("#ovlPayIdIn").value||"").trim();const m=el.querySelector("#ovlMsg");m.textContent="Restore hauchi…";const out=await ovlSyncUnlocks(pid?{paymentId:pid}:{});if(out.ok&&(out.batches||[]).length){m.textContent="✅ Unlock restore hela!";setTimeout(()=>location.reload(),800)}else m.textContent="❌ "+(out.error||"Restore hela nahin")+" — Gmail login kari try karantu, ba Payment ID check karantu."};
  el.querySelector("#ovlUnlockBtn").onclick=async()=>{const codeIn=el.querySelector("#ovlCodeIn").value;const ok=await window.ovlVerify(id,batch.batchId,codeIn);
