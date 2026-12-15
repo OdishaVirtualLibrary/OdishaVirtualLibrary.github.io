@@ -47,7 +47,7 @@ async function ovlUnlockPanel(el,batch){const id=await ovlDeviceId();
  <p>Step 4 – Paste Unlock Code (Telegram ru copy kari paste karantu):</p><input type="text" id="ovlCodeIn" maxlength="200" placeholder="Paste unlock code here" autocomplete="off">
  <div class="actions"><button class="btn" id="ovlUnlockBtn">Unlock</button></div>
  <p id="ovlMsg"></p><p style="font-size:14px">1 code = 1 device. Code share କଲେ କାମ କରିବ ନାହିଁ।</p></div>`;
- const _pb=el.querySelector("#ovlPayBtn");if(_pb)_pb.onclick=()=>ovlPayOnline(batch,el.querySelector("#ovlMsg"),(el.querySelector("#ovlCoupon")||{}).value);
+ const _pb=el.querySelector("#ovlPayBtn");if(_pb)_pb.onclick=()=>ovlPayOnline(batch,el.querySelector("#ovlMsg"),(el.querySelector("#ovlCoupon")||{}).value);const _cp=el.querySelector("#ovlCoupon");if(_cp&&_pb)_cp.oninput=()=>{_pb.textContent=_cp.value.trim().toUpperCase()==="OVL"?"💳 Pay Online ₹299 — Automatic Unlock":"💳 Pay Online ₹"+dispPrice+" — Automatic Unlock"};
  el.querySelector("#ovlCopy").onclick=()=>navigator.clipboard.writeText(id);
  el.querySelector("#ovlUnlockBtn").onclick=async()=>{const codeIn=el.querySelector("#ovlCodeIn").value;const ok=await window.ovlVerify(id,batch.batchId,codeIn);
   if(ok){el.querySelector("#ovlMsg").textContent="✅ Unlocked!";try{const r=await fetch(OVL_PAY_WORKER+"/content-code",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({deviceId:id,batchId:batch.batchId,code:(codeIn||"").trim().replace(/\s+/g,"")})});const out=await r.json().catch(()=>({}));if(r.ok){for(const k in (out.contentCodes||{}))localStorage.setItem("ovl_pending_code_"+k,out.contentCodes[k])}}catch(e){}setTimeout(()=>location.reload(),800)}
