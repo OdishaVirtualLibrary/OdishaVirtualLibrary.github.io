@@ -1111,5 +1111,267 @@ function init(){scan();var v=document.getElementById('view');if(v&&window.Mutati
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
 })();
 </script>
+
+<!-- OVL_PHASE3 highlight upgrade 2026-12-15: hero CTAs, Today's Highlights spotlight + exam countdown, trust strip, share, sticky mobile CTA. Insert-only; honest prices/numbers only. -->
+<style id="ovl-phase3-css">
+.ovl-p3-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px;position:relative;z-index:1}
+.ovl-p3-cta a,.ovl-p3-cta button{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;padding:14px 20px;font-weight:900;font-size:15px;text-decoration:none;cursor:pointer;border:2px solid transparent;transition:transform .2s ease,filter .2s ease;min-height:50px}
+.ovl-p3-cta a:hover,.ovl-p3-cta button:hover{transform:translateY(-2px);filter:brightness(1.07)}
+.ovl-p3-main{flex:1 1 220px;background:linear-gradient(90deg,#ffd76a,#ffb03a);color:#4a0d0d;box-shadow:0 14px 30px -12px rgba(255,176,58,.85);animation:ovlP3Pulse 2.2s ease-in-out infinite;font-size:16.5px!important}
+.ovl-p3-cut{flex:1 1 180px;background:#fff8ec;color:#7b1a1a;border-color:#d4a537!important}
+.ovl-p3-tg{flex:1 1 180px;background:linear-gradient(90deg,#229ed9,#1b7fb8);color:#fff}
+@keyframes ovlP3Pulse{0%,100%{box-shadow:0 14px 30px -12px rgba(255,176,58,.85)}50%{box-shadow:0 14px 38px -8px rgba(255,215,106,1)}}
+.ovl-p3-spot{margin:18px 12px 0;box-sizing:border-box}
+.ovl-p3-spot *{box-sizing:border-box}
+.ovl-p3-spot h2{font-family:Georgia,'Times New Roman',serif;font-size:clamp(22px,5vw,32px);margin:0 0 4px;color:var(--ink,#23160f)}
+.ovl-p3-spot .ovl-p3-sub{margin:0 0 14px;opacity:.8;font-size:14px}
+.ovl-p3-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:12px}
+.ovl-p3-card{position:relative;overflow:hidden;border-radius:24px;padding:18px;color:#fff8ec;text-decoration:none;display:block;box-shadow:0 18px 36px -20px rgba(90,15,15,.6);transition:transform .25s ease,box-shadow .25s ease;border:1px solid rgba(212,165,55,.5)}
+.ovl-p3-card:hover{transform:translateY(-5px);box-shadow:0 26px 44px -20px rgba(90,15,15,.7)}
+.ovl-p3-card::after{content:"";position:absolute;top:0;left:-80%;width:55%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.28),transparent);transform:skewX(-18deg);animation:ovlP3Shine 4.5s ease-in-out infinite;pointer-events:none}
+@keyframes ovlP3Shine{0%,55%{left:-80%}85%,100%{left:130%}}
+.ovl-p3-c1{background:linear-gradient(150deg,#7b1a1a,#a31f2b 60%,#5a0f16)}
+.ovl-p3-c2{background:linear-gradient(150deg,#0a5c36,#0f8a4d 60%,#073d24)}
+.ovl-p3-c3{background:linear-gradient(150deg,#8a5a00,#c98a12 60%,#6b4400)}
+.ovl-p3-c4{background:linear-gradient(150deg,#1d3a6e,#2b55a3 60%,#12264a)}
+.ovl-p3-c5{background:linear-gradient(150deg,#5b2a86,#7d3fb5 60%,#3d1a5c)}
+.ovl-p3-c6{background:linear-gradient(150deg,#7b1a1a,#c0392b 55%,#8a5a00)}
+.ovl-p3-tag{display:inline-block;background:#ffd76a;color:#4a0d0d;font-weight:900;font-size:11.5px;letter-spacing:.06em;border-radius:999px;padding:4px 11px;margin-bottom:10px}
+.ovl-p3-tag.free{background:#12a35c;color:#fff;animation:ovlP3Pulse 2.2s ease-in-out infinite}
+.ovl-p3-card h3{margin:0 0 6px;font-size:19px;line-height:1.25;color:#fff}
+.ovl-p3-card p{margin:0;font-size:13.5px;line-height:1.5;opacity:.94}
+.ovl-p3-price{margin-top:10px;font-size:15px;font-weight:800}
+.ovl-p3-price s{opacity:.7;font-weight:600}
+.ovl-p3-price b{font-size:21px;color:#ffd76a}
+.ovl-p3-cd{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.ovl-p3-cd>div{background:rgba(255,248,236,.14);border:1px solid rgba(255,215,106,.55);border-radius:16px;padding:10px 8px;text-align:center;min-width:0}
+.ovl-p3-cd b{display:block;font-size:14px;color:#fff}
+.ovl-p3-cd .ovl-p3-time{font-size:clamp(15px,4.4vw,21px);font-weight:900;color:#ffd76a;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ovl-p3-cd small{display:block;opacity:.85;font-size:11px;margin-top:2px}
+.ovl-p3-tent{background:#ffd76a;color:#4a0d0d;border-radius:999px;padding:1px 8px;font-size:10.5px;font-weight:900;margin-left:4px;vertical-align:2px}
+.ovl-p3-trust{margin:14px 12px 0;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;box-sizing:border-box}
+.ovl-p3-trust span{background:linear-gradient(160deg,#fff8ec,#ffeec9);border:1px solid rgba(212,165,55,.65);color:#5a0f16;border-radius:999px;padding:8px 14px;font-size:13px;font-weight:800;box-shadow:0 10px 22px -14px rgba(90,15,15,.5)}
+.ovl-p3-trust b{color:#a31f2b}
+.ovl-p3-share{margin:14px 12px 0;display:flex;flex-wrap:wrap;gap:10px;box-sizing:border-box}
+.ovl-p3-share button{flex:1 1 200px;box-sizing:border-box;border:2px solid #d4a537;background:#fff8ec;color:#7b1a1a;font-weight:900;font-size:14.5px;border-radius:999px;padding:12px 16px;cursor:pointer;min-height:48px}
+.ovl-p3-share button:hover{filter:brightness(1.04)}
+.ovl-p3-sharemenu{flex:1 1 100%;display:flex;flex-wrap:wrap;gap:8px}
+.ovl-p3-sharemenu a,.ovl-p3-sharemenu button{flex:1 1 110px;text-align:center;box-sizing:border-box;padding:10px 8px;border-radius:12px;border:1px solid #d4a537;background:#7b1a1a;color:#fff8ec;text-decoration:none;font-weight:800;font-size:14px;cursor:pointer;min-height:44px}
+.ovl-p3-best{position:absolute;top:12px;right:12px;z-index:3;background:linear-gradient(90deg,#ffb03a,#ffd76a);color:#4a0d0d;border-radius:999px;padding:5px 12px;font-size:11.5px;font-weight:900;box-shadow:0 8px 18px -8px rgba(255,176,58,.9);pointer-events:none}
+.ovl-p3-rv{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+.ovl-p3-rv.ovl-p3-in{opacity:1;transform:none}
+#ovlP3Sticky{display:none}
+@media(max-width:760px){
+ #ovlP3Sticky{position:fixed;left:10px;right:10px;bottom:calc(92px + env(safe-area-inset-bottom));z-index:5;display:flex;gap:8px;align-items:stretch;background:rgba(58,8,14,.94);border:1px solid rgba(212,165,55,.7);border-radius:18px;padding:8px;box-shadow:0 18px 38px -14px rgba(0,0,0,.65);box-sizing:border-box}
+ #ovlP3Sticky button{box-sizing:border-box;border:0;border-radius:12px;font-weight:900;font-size:13.5px;padding:11px 8px;cursor:pointer;min-height:46px}
+ #ovlP3Sticky .ovl-p3-sq{flex:1.25;background:linear-gradient(90deg,#ffd76a,#ffb03a);color:#4a0d0d}
+ #ovlP3Sticky .ovl-p3-sc{flex:1;background:#fff8ec;color:#7b1a1a}
+ #ovlP3Sticky .ovl-p3-sx{flex:0 0 40px;background:transparent;color:#ffd76a;font-size:18px;padding:0}
+ #ovlP3Sticky.ovl-p3-hide{display:none}
+}
+@media(prefers-reduced-motion:reduce){
+ .ovl-p3-main,.ovl-p3-tag.free,.ovl-p3-card::after{animation:none}
+ .ovl-p3-rv{opacity:1;transform:none;transition:none}
+ .ovl-p3-card,.ovl-p3-cta a,.ovl-p3-cta button{transition:none}
+}
+</style>
+<script id="ovl-phase3-script">
+(function(){
+if(window.__ovlPhase3)return;window.__ovlPhase3=1;
+var SITE='https://odishavirtuallibrary.in';
+var CUT=SITE+'/cgl-cutoff.html';
+function home(){var h=(location.hash||'').replace('#','');return !h||h==='home'||h==='/home'}
+function pad(n){return(n<10?'0':'')+n}
+function tick(){
+ document.querySelectorAll('[data-ovl-p3-target]').forEach(function(el){
+  var diff=new Date(el.getAttribute('data-ovl-target')).getTime()-Date.now();
+  if(diff<=0){el.textContent='Exam day!';return}
+  var s=Math.floor(diff/1000);
+  el.textContent=Math.floor(s/86400)+'d '+pad(Math.floor(s%86400/3600))+'h '+pad(Math.floor(s%3600/60))+'m '+pad(s%60)+'s';
+ });
+}
+function share(btn,title,text,url){
+ function menu(){
+  var old=btn.parentNode.querySelector('.ovl-p3-sharemenu[data-for="'+btn.id+'"]');
+  if(old){old.remove();return}
+  var m=document.createElement('div');m.className='ovl-p3-sharemenu';m.setAttribute('data-for',btn.id);
+  m.innerHTML='<a target="_blank" rel="noopener" href="https://wa.me/?text='+encodeURIComponent(text+' '+url)+'">WhatsApp</a>'
+   +'<a target="_blank" rel="noopener" href="https://t.me/share/url?url='+encodeURIComponent(url)+'&text='+encodeURIComponent(text)+'">Telegram</a>'
+   +'<button type="button">Copy link</button>';
+  var cp=m.querySelector('button');
+  cp.onclick=function(){
+   function done(){cp.textContent='✓ Copied!'}
+   function fb(){var ta=document.createElement('textarea');ta.value=url;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done()}catch(e){cp.textContent=url}ta.remove()}
+   if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(url).then(done,fb);else fb();
+  };
+  btn.parentNode.appendChild(m);
+ }
+ if(navigator.share){navigator.share({title:title,text:text,url:url}).catch(function(e){if(!e||e.name!=='AbortError')menu()})}
+ else menu();
+}
+function scrollToCard(re){
+ var els=document.querySelectorAll('#view .card,#view article,#view .promo');
+ for(var i=0;i<els.length;i++){if(re.test(els[i].textContent||'')){els[i].scrollIntoView({behavior:'smooth',block:'center'});return true}}
+ return false;
+}
+function heroCta(){
+ var hero=document.getElementById('ovlAnimHero');if(!hero||document.getElementById('ovlP3Cta'))return;
+ var host=hero.querySelector('.ovl-ah-in')||hero;
+ var d=document.createElement('div');d.className='ovl-p3-cta';d.id='ovlP3Cta';
+ d.innerHTML='<button type="button" class="ovl-p3-main" data-go="quiz">▶ FREE Daily Quiz — Start</button>'
+  +'<a class="ovl-p3-cut" href="cgl-cutoff.html">🏆 CGL Cut Off Check</a>'
+  +'<a class="ovl-p3-tg" href="https://t.me/Target_ASO" target="_blank" rel="noopener">✈ Join Telegram</a>';
+ var mot=host.querySelector('.ovl-motivation');
+ if(mot&&mot.nextSibling)host.insertBefore(d,mot.nextSibling);else host.appendChild(d);
+}
+function spotlight(){
+ if(document.getElementById('ovlP3Spot'))return;
+ var hero=document.getElementById('ovlAnimHero');if(!hero||!hero.parentNode)return;
+ var s=document.createElement('section');s.className='ovl-p3-spot ovl-p3-rv';s.id='ovlP3Spot';
+ s.setAttribute('aria-label',"Today's highlights");
+ s.innerHTML='<h2>⭐ Today\u2019s Highlights</h2><p class="ovl-p3-sub">Sabu best jinisa gote jagare — FREE ru start karantu!</p>'
+ +'<div class="ovl-p3-grid">'
+ +'<a class="ovl-p3-card ovl-p3-c1" href="#quiz" data-go="quiz"><span class="ovl-p3-tag free">🆓 FREE · MOST POPULAR</span><h3>Daily Quiz — 9 Subjects</h3><p>Odia, English, Maths, Reasoning, GK, CA, Computer, Odisha GK + ASO Special. Pratidina nua question, explanation sahita.</p><div class="ovl-p3-price"><b>FREE</b> · ebe start karantu →</div></a>'
+ +'<a class="ovl-p3-card ovl-p3-c2" href="daily-current-affairs.html"><span class="ovl-p3-tag free">📰 FREE</span><h3>Daily Current Affairs</h3><p>15 exam-ready updates — Odisha, National, Economy, Sports, Awards. ASO, SI, OSSSC pain.</p><div class="ovl-p3-price"><b>FREE</b> · aji ra CA padhantu →</div></a>'
+ +'<a class="ovl-p3-card ovl-p3-c3" href="cgl-cutoff.html"><span class="ovl-p3-tag">🏆 NEW</span><h3>OSSC CGL Cut Off Check</h3><p>51 posts ra post-wise + category-wise last selection marks. Nijara post search kari check karantu.</p><div class="ovl-p3-price"><b>FREE</b> · cut off dekha →</div></a>'
+ +'<div class="ovl-p3-card ovl-p3-c4"><span class="ovl-p3-tag">⏳ EXAM COUNTDOWN</span><h3>Exam ku kete din?</h3><div class="ovl-p3-cd">'
+ +'<div><b>Odisha Police SI</b><span class="ovl-p3-time" data-ovl-p3-target="2026-12-26T10:00:00+05:30">—</span><small>26 Dec 2026</small></div>'
+ +'<div><b>OPSC ASO<span class="ovl-p3-tent">Tentative</span></b><span class="ovl-p3-time" data-ovl-p3-target="2027-01-17T10:00:00+05:30">—</span><small>17 Jan 2027 (tentative)</small></div>'
+ +'</div></div>'
+ +'<a class="ovl-p3-card ovl-p3-c5" href="#" id="ovlP3Combined"><span class="ovl-p3-tag">🎁 COUPON OVL</span><h3>Combined Fresher Batch</h3><p>Day 10–25 (3,680 MCQ) + 450 PYQ Revision Mock. ASO + SI duhein pain.</p><div class="ovl-p3-price"><s>₹599</s> <b>₹199</b> · coupon OVL</div></a>'
+ +'<a class="ovl-p3-card ovl-p3-c6" href="#" id="ovlP3Combo"><span class="ovl-p3-best">⭐ BEST VALUE</span><span class="ovl-p3-tag">🎁 COUPON OVL</span><h3>All Batch Combo</h3><p>SI + ASO + CUSE + PEO — sabu batch gote payment re khuliba.</p><div class="ovl-p3-price"><s>₹599</s> <b>₹299</b> · coupon OVL</div></a>'
+ +'</div>';
+ hero.parentNode.insertBefore(s,hero.nextSibling);
+ var cb=document.getElementById('ovlP3Combined'),co=document.getElementById('ovlP3Combo');
+ if(cb)cb.onclick=function(e){e.preventDefault();scrollToCard(/Combined Fresher/)};
+ if(co)co.onclick=function(e){e.preventDefault();scrollToCard(/All Batch Combo|Combo \(SI/)};
+ /* trust strip + share */
+ var t=document.createElement('div');t.className='ovl-p3-trust ovl-p3-rv';t.id='ovlP3Trust';
+ t.innerHTML='<span><b>2,03,331+</b> Questions Bank</span><span><b>96</b> Polls/Day/Channel</span><span><b>9</b> Daily Quiz Subjects</span><span><b>51</b> CGL Cut Off Posts</span><span>PYQ-First + <b>Explanation</b> Sahita</span>';
+ s.parentNode.insertBefore(t,s.nextSibling);
+ var sh=document.createElement('div');sh.className='ovl-p3-share';sh.id='ovlP3Share';
+ sh.innerHTML='<button type="button" id="ovlP3ShareSite">↗ Share OVL Website</button><button type="button" id="ovlP3ShareCut">↗ Share CGL Cut Off</button>';
+ t.parentNode.insertBefore(sh,t.nextSibling);
+ document.getElementById('ovlP3ShareSite').onclick=function(){share(this,'Odisha Virtual Library','FREE Daily Quiz, Current Affairs au ASO/SI/CUSE batch — Odisha Virtual Library',SITE)};
+ document.getElementById('ovlP3ShareCut').onclick=function(){share(this,'OSSC CGL Cut Off','OSSC CGL Cut Off check karantu — 51 posts, category-wise',CUT)};
+ reveal(s);reveal(t);tick();
+}
+function reveal(el){
+ if(!window.IntersectionObserver||window.matchMedia('(prefers-reduced-motion: reduce)').matches){el.classList.add('ovl-p3-in');return}
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('ovl-p3-in');io.unobserve(e.target)}})},{threshold:.08});
+ io.observe(el);
+}
+function sticky(){
+ if(document.getElementById('ovlP3Sticky'))return;
+ try{if(sessionStorage.getItem('ovl_p3_sticky_off'))return}catch(e){}
+ var b=document.createElement('div');b.id='ovlP3Sticky';
+ b.innerHTML='<button type="button" class="ovl-p3-sq" data-go="quiz">▶ Daily Quiz FREE</button>'
+  +'<button type="button" class="ovl-p3-sc" id="ovlP3StickyCombo">Combo OVL ₹299</button>'
+  +'<button type="button" class="ovl-p3-sx" id="ovlP3StickyX" aria-label="Close">×</button>';
+ document.body.appendChild(b);
+ document.getElementById('ovlP3StickyX').onclick=function(){b.remove();try{sessionStorage.setItem('ovl_p3_sticky_off','1')}catch(e){}};
+ document.getElementById('ovlP3StickyCombo').onclick=function(){if(!scrollToCard(/All Batch Combo|Combo \(SI/))location.hash='#home'};
+}
+function stickyVis(){
+ var b=document.getElementById('ovlP3Sticky');if(!b)return;
+ var modal=document.getElementById('ovlGateModal')||document.getElementById('ovlProfileModal');
+ var hide=!home()||!!modal||document.body.classList.contains('exam-on');
+ b.classList.toggle('ovl-p3-hide',hide);
+}
+function inject(){
+ if(!home()){stickyVis();return}
+ try{heroCta()}catch(e){}
+ try{spotlight()}catch(e){}
+ try{sticky()}catch(e){}
+ stickyVis();
+}
+function init(){
+ inject();
+ var v=document.getElementById('view');
+ if(v&&window.MutationObserver)new MutationObserver(function(){inject()}).observe(v,{childList:true});
+ if(window.MutationObserver)new MutationObserver(function(){stickyVis()}).observe(document.body,{childList:true});
+ window.addEventListener('hashchange',inject);
+ setInterval(tick,1000);
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();
+</script>
+<!-- OVL_PHASE3_FIX 2026-12-15: visible badge float, reveal/contrast safety, badge overlap. Insert-only overrides. -->
+<style id="ovl-phase3-fix-css">
+/* (a) clearly visible floating badges */
+@keyframes ovlP3Float{0%,100%{transform:translateY(4px) rotate(-.6deg)}50%{transform:translateY(-8px) rotate(.6deg)}}
+.ovl-fbadge{animation:ovlP3Float 3.2s ease-in-out infinite!important;will-change:transform}
+.ovl-fbadge:nth-child(2){animation-delay:.55s!important}
+.ovl-fbadge:nth-child(3){animation-delay:1.1s!important}
+.ovl-fbadge:nth-child(4){animation-delay:1.65s!important}
+.ovl-price-badge{animation:ovlP3Float 3.8s ease-in-out infinite!important;will-change:transform}
+/* (b) Today's Batch cards: PEO/Combined had no background (white text on pale) */
+#view .today{background:linear-gradient(135deg,#7b1a1a,#4a0d0d);color:#fff}
+#view .today.b-peo{background:linear-gradient(135deg,#0f766e,#134e4a 60%,#042f2e)!important;color:#fff}
+#view .today.b-combined{background:linear-gradient(135deg,#a31f2b,#7b1a1a 55%,#8a5a00)!important;color:#fff}
+#view .today h3,#view .today p,#view .today .tt{color:#fff}
+/* (b) reveal can never leave content faded */
+.ovl-rv.ovl-in,.ovl-p3-rv.ovl-p3-in{opacity:1!important;transform:none!important}
+#view .hs .ovl-rv{opacity:1!important;transform:none!important}
+/* (b) dark text on pastel cards */
+#view .card.ovl-p1,#view .card.ovl-p2,#view .card.ovl-p3,#view .card.ovl-p4{color:#2b1608}
+#view .card.ovl-p1 h3,#view .card.ovl-p2 h3,#view .card.ovl-p3 h3,#view .card.ovl-p4 h3,
+#view .card.ovl-p1 p,#view .card.ovl-p2 p,#view .card.ovl-p3 p,#view .card.ovl-p4 p,
+#view .card.ovl-p1 small,#view .card.ovl-p2 small,#view .card.ovl-p3 small,#view .card.ovl-p4 small,
+#view .card.ovl-p1 li,#view .card.ovl-p2 li,#view .card.ovl-p3 li,#view .card.ovl-p4 li{color:#3a2410}
+/* (c) price badge gets its own reserved strip: no overlap with Telegram/PAID pill */
+#view .promo.ovl-has-badge,#view .today.ovl-has-badge,#view .card.ovl-has-badge{padding-top:48px!important}
+#view .promo .ovl-price-badge,#view .today .ovl-price-badge,#view .card .ovl-price-badge{top:10px;right:12px;max-width:calc(100% - 24px);white-space:nowrap}
+/* (c) PAID pills never clipped */
+#view .today .tt{flex-wrap:wrap}
+#view .today .nw{white-space:normal;text-align:center;max-width:100%;overflow-wrap:anywhere;line-height:1.35}
+#view .card .tag{max-width:100%;white-space:normal;overflow-wrap:anywhere;line-height:1.35}
+#view .hs{padding-top:14px;padding-bottom:12px}
+@media(prefers-reduced-motion:reduce){
+ .ovl-fbadge,.ovl-price-badge{animation:none!important}
+ .ovl-rv,.ovl-p3-rv{opacity:1!important;transform:none!important;transition:none!important}
+}
+</style>
+<script id="ovl-phase3-fix-script">
+(function(){
+if(window.__ovlPhase3Fix)return;window.__ovlPhase3Fix=1;
+var reduced=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function show(el){
+ if(el.classList.contains('ovl-rv'))el.classList.add('ovl-in');
+ if(el.classList.contains('ovl-p3-rv'))el.classList.add('ovl-p3-in');
+}
+var io=null;
+if(window.IntersectionObserver&&!reduced){
+ io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){show(e.target);io.unobserve(e.target)}})},{threshold:0,rootMargin:'240px 0px 240px 0px'});
+}
+function scan(){
+ /* (c) mark badge parents so CSS reserves space */
+ document.querySelectorAll('#view .ovl-price-badge').forEach(function(b){
+  if(b.parentNode&&b.parentNode.classList)b.parentNode.classList.add('ovl-has-badge');
+ });
+ var now=Date.now();
+ document.querySelectorAll('.ovl-rv:not(.ovl-in),.ovl-p3-rv:not(.ovl-p3-in)').forEach(function(el){
+  if(reduced||!io){show(el);return}
+  if(el.closest&&el.closest('.hs')){show(el);return}
+  if(!el.__ovlRvSince)el.__ovlRvSince=now;
+  var r=el.getBoundingClientRect();
+  var near=r.top<window.innerHeight+240&&r.bottom>-240;
+  if(near)io.observe(el);
+  /* fallback: anything in/above the viewport still faded after 1.5s is forced visible */
+  if(now-el.__ovlRvSince>1500&&r.top<window.innerHeight)show(el);
+ });
+}
+function init(){
+ scan();
+ var v=document.getElementById('view');
+ if(v&&window.MutationObserver){var t=null;new MutationObserver(function(){if(t)return;t=setTimeout(function(){t=null;scan()},250)}).observe(v,{childList:true,subtree:true})}
+ window.addEventListener('hashchange',function(){setTimeout(scan,80)});
+ window.addEventListener('scroll',scan,{passive:true});
+ setInterval(scan,700);
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();
+</script>
+
 </body>
 </html>
