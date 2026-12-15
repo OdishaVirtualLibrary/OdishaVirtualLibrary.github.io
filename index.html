@@ -1184,7 +1184,9 @@ function home(){var h=(location.hash||'').replace('#','');return !h||h==='home'|
 function pad(n){return(n<10?'0':'')+n}
 function tick(){
  document.querySelectorAll('[data-ovl-p3-target]').forEach(function(el){
-  var diff=new Date(el.getAttribute('data-ovl-target')).getTime()-Date.now();
+  var target=new Date(el.getAttribute('data-ovl-p3-target')).getTime();
+  if(!isFinite(target)){el.textContent='—';return}
+  var diff=target-Date.now();
   if(diff<=0){el.textContent='Exam day!';return}
   var s=Math.floor(diff/1000);
   el.textContent=Math.floor(s/86400)+'d '+pad(Math.floor(s%86400/3600))+'h '+pad(Math.floor(s%3600/60))+'m '+pad(s%60)+'s';
