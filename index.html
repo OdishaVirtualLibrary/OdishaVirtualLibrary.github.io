@@ -1447,5 +1447,9 @@ document.addEventListener('click',function(e){
 },true);
 })();
 </script>
+<!-- OVL ?pay= direct gate open 2026-12-15: Skill page Pay button lands here, open that product modal (not Combo). -->
+<script id="ovl-pay-param">
+(function(){try{var p=new URLSearchParams(location.search).get('pay');var ok={'skill-test':1,'si-batch':1,'aso-batch':1,'osssc-batch':1,'peo-batch':1,'combined-fresher':1,'combo-all':1,'all-in-one':1};if(!p||!ok[p])return;history.replaceState(null,'',location.pathname+location.hash);setTimeout(function(){if(typeof window.ovlIsUnlocked==='function'&&window.ovlIsUnlocked(p))return;var a=document.createElement('a');a.href='#';a.setAttribute('data-gate-batch',p);a.style.display='none';document.body.appendChild(a);a.click();a.remove();},400);}catch(e){}})();
+</script>
 </body>
 </html>

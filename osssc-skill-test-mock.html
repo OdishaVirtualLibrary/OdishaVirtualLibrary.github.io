@@ -96,7 +96,7 @@ function bootLock(){DEV=deviceId();try{var _p=localStorage.getItem('ovl_pending_
 function lockCard(){if(UNLOCKED)return '<div class="card unl">✅ <b>Full access unlocked</b> on this device · '+DATA.sets.length+' sets · '+(DATA.sets.length*20).toLocaleString('en-IN')+' MCQ · '+DATA.passages.length+' typing passages</div>';
  return '<div class="card lockc"><h2>🔒 Free Demo · Set 1 only</h2><p><b>Full access: 100 Full Mock Sets · 2,000 unique MCQ · 300 typing passages · Topic bank · Speed builder · 100 flashcards</b></p>'
  +'<div class="price">₹79 <small>one-time · this device</small></div>'
- +'<p class="c"><a class="btn green wide" href="https://odishavirtuallibrary.in/">💳 Pay Online ₹79 — Automatic Unlock</a></p>'
+ +'<p class="c"><a class="btn green wide" href="https://odishavirtuallibrary.in/?pay=skill-test">💳 Pay Online ₹79 — Automatic Unlock</a></p>'
  +'<p class="muted">Home page ru Pay Online kari Skill Test unlock karantu. Payment pare automatic open heba.</p></div>'}
 function copyDev(){var t=dash4(DEV);try{navigator.clipboard.writeText(t)}catch(e){}var b=document.getElementById('devid');if(b){b.textContent=t+' ✓ copied'}}
 function doUnlock(){var v=document.getElementById('ucode').value,m=document.getElementById('umsg');m.innerHTML='<p class="muted">Checking…</p>';
