@@ -882,40 +882,43 @@ if("caches" in window)caches.keys().then(ks=>ks.filter(k=>k!=="ovl-shell-v13").f
 <div id="ovlProfileModal" hidden role="dialog" aria-modal="true" aria-labelledby="ovlpTitle">
  <div class="ovlp-card">
   <h2 id="ovlpTitle">🙏 Welcome to OVL</h2>
-  <p>Please tell us about yourself, then tap Enter.</p>
+  <p>Please fill your details, then tap Enter. Your name will show on the home page.</p>
   <form id="ovl-profile-form" novalidate>
    <label for="ovlpName">What is your name?</label>
    <input id="ovlpName" name="name" autocomplete="name" maxlength="60" required placeholder="Your full name">
-   <label for="ovlpAge">Age</label>
-   <input id="ovlpAge" name="age" type="number" inputmode="numeric" min="10" max="80" required placeholder="e.g. 24">
+   <label for="ovlpPhone">Phone Number (WhatsApp)</label>
+   <input id="ovlpPhone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" maxlength="13" required placeholder="10-digit mobile number">
+   <label for="ovlpEmail">Email ID</label>
+   <input id="ovlpEmail" name="email" type="email" inputmode="email" autocomplete="email" maxlength="80" required placeholder="you@example.com">
    <label for="ovlpExam">What are you preparing for?</label>
    <select id="ovlpExam" name="exam" required>
     <option value="">Select exam</option><option>OPSC ASO</option><option>Odisha Police SI</option><option>CUSE</option><option>PEO / JA</option><option>OSSSC</option><option>OSSC</option><option>Other</option>
    </select>
    <div class="ovlp-err" id="ovlpErr"></div>
    <button class="ovlp-enter" type="submit">Enter →</button>
-   <button class="ovlp-skip" type="button" id="ovlpSkip">Skip for now</button>
+   <p style="margin:12px 0 0;font-size:12px;text-align:center;opacity:.8">No OTP needed. We may send exam updates &amp; offers on your phone / email.</p>
   </form>
  </div>
 </div>
 <script>
 (function(){
  if(window.__ovlProfile)return;window.__ovlProfile=1;
- var KEY='ovl_profile',SKIP='ovl_profile_skip_session';
+ var KEY='ovl_profile',PENDING='ovl_lead_pending',LEAD_URL='https://ovl-payments.bunnytapas.workers.dev/lead';
  function get(){try{return JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){return null}}
- function applyName(){var p=get();if(!p||!p.name)return;var who=document.getElementById('who'),av=document.getElementById('avBtn');if(who&&who.textContent!==p.name)who.textContent=p.name;if(av)av.textContent=p.name.trim()[0].toUpperCase();}
+ function applyName(){var p=get();if(!p||!p.name)return;var who=document.getElementById('who'),av=document.getElementById('avBtn');if(who&&who.textContent!==p.name)who.textContent=p.name;if(av)av.textContent=p.name.trim()[0].toUpperCase();var hs=document.querySelectorAll('h1,h2');for(var i=0;i<hs.length;i++){if((hs[i].textContent||'').trim()==='Guest')hs[i].textContent=p.name;}}
+ function sendLead(p){try{return fetch(LEAD_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:p.name,phone:p.phone,email:p.email,exam:p.exam,source:'website-first-open'}),keepalive:true}).then(function(r){if(r.ok){try{localStorage.removeItem(PENDING)}catch(e){}}else{try{localStorage.setItem(PENDING,'1')}catch(e){}}}).catch(function(){try{localStorage.setItem(PENDING,'1')}catch(e){}})}catch(e){try{localStorage.setItem(PENDING,'1')}catch(x){}return Promise.resolve()}}
  // IST clock in header right side (before search/theme/avatar)
  function addClock(){var bar=document.querySelector('.bar');if(!bar||document.getElementById('ovl-ist-clock'))return;var d=document.createElement('div');d.id='ovl-ist-clock';d.setAttribute('aria-label','Indian Standard Time');d.innerHTML='<b id="ovl-ist-time">--:--:-- IST</b><small id="ovl-ist-date"></small>';var sx=document.getElementById('sxBtn');if(sx)bar.insertBefore(d,sx);else bar.appendChild(d);tick();}
  function tick(){var t=document.getElementById('ovl-ist-time'),dt=document.getElementById('ovl-ist-date');if(!t)return;var now=new Date();try{t.textContent=now.toLocaleTimeString('en-IN',{timeZone:'Asia/Kolkata',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:true}).toUpperCase()+' IST';dt.textContent=now.toLocaleDateString('en-IN',{timeZone:'Asia/Kolkata',weekday:'short',day:'numeric',month:'short',year:'numeric'});}catch(e){t.textContent=now.toLocaleTimeString()+' IST'}}
  setInterval(tick,1000);
  var modal=document.getElementById('ovlProfileModal');
- function openForm(prefill){var p=get();if(p){document.getElementById('ovlpName').value=p.name||'';document.getElementById('ovlpAge').value=p.age||'';document.getElementById('ovlpExam').value=p.exam||'';}modal.hidden=false;document.body.style.overflow='hidden';setTimeout(function(){document.getElementById('ovlpName').focus()},50);}
+ function openForm(prefill){var p=get();if(p){document.getElementById('ovlpName').value=p.name||'';document.getElementById('ovlpPhone').value=p.phone||'';document.getElementById('ovlpEmail').value=p.email||'';document.getElementById('ovlpExam').value=p.exam||'';}modal.hidden=false;document.body.style.overflow='hidden';setTimeout(function(){document.getElementById('ovlpName').focus()},50);}
  function closeForm(){modal.hidden=true;document.body.style.overflow='';}
- document.getElementById('ovl-profile-form').addEventListener('submit',function(e){e.preventDefault();var name=document.getElementById('ovlpName').value.trim(),age=parseInt(document.getElementById('ovlpAge').value,10),exam=document.getElementById('ovlpExam').value,err=document.getElementById('ovlpErr');if(name.length<2){err.textContent='Please enter your name.';return}if(!(age>=10&&age<=80)){err.textContent='Please enter a valid age (10–80).';return}if(!exam){err.textContent='Please select your exam.';return}try{localStorage.setItem(KEY,JSON.stringify({name:name,age:age,exam:exam,savedAt:new Date().toISOString()}));sessionStorage.removeItem(SKIP);}catch(x){}err.textContent='';closeForm();applyName();});
- document.getElementById('ovlpSkip').addEventListener('click',function(){try{sessionStorage.setItem(SKIP,'1')}catch(e){}closeForm();});
+ document.getElementById('ovl-profile-form').addEventListener('submit',function(e){e.preventDefault();var name=document.getElementById('ovlpName').value.trim(),phone=document.getElementById('ovlpPhone').value.replace(/\D/g,'').replace(/^91(?=\d{10}$)/,''),email=document.getElementById('ovlpEmail').value.trim().toLowerCase(),exam=document.getElementById('ovlpExam').value,err=document.getElementById('ovlpErr');if(name.length<2){err.textContent='Please enter your name.';return}if(!/^[6-9]\d{9}$/.test(phone)){err.textContent='Please enter a valid 10-digit mobile number.';return}if(!/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(email)){err.textContent='Please enter a valid Email ID.';return}if(!exam){err.textContent='Please select what you are preparing for.';return}var old=get()||{};var prof={name:name,phone:phone,email:email,exam:exam,savedAt:new Date().toISOString()};if(old.age)prof.age=old.age;try{localStorage.setItem(KEY,JSON.stringify(prof));localStorage.setItem(PENDING,'1');}catch(x){}err.textContent='';closeForm();applyName();sendLead(prof);});
  // Edit profile button injected on Profile view
- function scanEdit(){var view=document.getElementById('view');if(!view)return;var isProfile=/Profile|Logout|Guest/.test(view.textContent||'')&&location.hash.indexOf('me')!==-1;if(!isProfile)return;if(document.getElementById('ovlEditProfile'))return;var p=get();var b=document.createElement('button');b.id='ovlEditProfile';b.type='button';b.textContent=p?('✏️ Edit Profile — '+p.name+' · '+p.exam):'✏️ Add Name / Age / Exam';b.onclick=function(){openForm(true)};view.appendChild(b);}
- function init(){addClock();applyName();scanEdit();var p=get(),skipped=false;try{skipped=sessionStorage.getItem(SKIP)==='1'}catch(e){}if(!p&&!skipped){setTimeout(function(){if(!get())openForm(false)},600);}}
+ function scanEdit(){var view=document.getElementById('view');if(!view)return;var isProfile=/Profile|Logout|Guest/.test(view.textContent||'')&&location.hash.indexOf('me')!==-1;if(!isProfile)return;if(document.getElementById('ovlEditProfile'))return;var p=get();var b=document.createElement('button');b.id='ovlEditProfile';b.type='button';b.textContent=p?('✏️ Edit Profile — '+p.name+' · '+p.exam):'✏️ Add Name / Phone / Email / Exam';b.onclick=function(){openForm(true)};view.appendChild(b);}
+ function complete(p){return !!(p&&p.name&&p.phone&&p.email&&p.exam)}
+ function init(){addClock();applyName();scanEdit();var p=get();if(complete(p)){var pend=false;try{pend=localStorage.getItem(PENDING)==='1'}catch(e){}if(pend)sendLead(p);}else{setTimeout(function(){if(!complete(get()))openForm(false)},600);}}
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
  setInterval(function(){addClock();applyName();scanEdit();},1500);
  window.ovlEditProfile=openForm;
