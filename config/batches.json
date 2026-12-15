@@ -89,5 +89,29 @@
   "name": "Combined Fresher Batch",
   "price": 599,
   "tests": "combined-fresher-*"
+ },
+ {
+  "active": true,
+  "batchId": "gk-master",
+  "name": "OVL GK Master Mock",
+  "price": 49
+ },
+ {
+  "active": true,
+  "batchId": "odisha-ca-2026",
+  "name": "Odisha Current Affairs 2026",
+  "price": 39
+ },
+ {
+  "active": true,
+  "batchId": "top400-gk",
+  "name": "TOP 400 One-Liner GK Mock",
+  "price": 29
+ },
+ {
+  "active": true,
+  "batchId": "oav-grammar-bank",
+  "name": "OAV Odia + English Grammar Bank",
+  "price": 49
  }
 ]
