@@ -82,5 +82,12 @@
   "batchId": "mega-pack",
   "name": "OVL Mega MCQ Test Series",
   "price": 59
+ },
+ {
+  "active": true,
+  "batchId": "combined-fresher",
+  "name": "Combined Fresher Batch",
+  "price": 599,
+  "tests": "combined-fresher-*"
  }
 ]
