@@ -684,7 +684,7 @@ const BATCH=[
 ];
 let BSEL="si";
 function batchHead(b){const x=latest(b),last=x.d,pct=Math.min(100,Math.round(last/b.total*100));
- return `<div class="bhead">${ring(pct)}<div style="position:relative;z-index:1"><h3>${esc(b.n)}</h3><p>${esc(b.plan)} · Day ${last} of ${b.total}</p><p>${b.days.length} days uploaded${b.mocks?` · ${b.mocks.length} full mock papers`:""}</p><span class="lk">🔒 Paid Batch · Password ଦରକାର</span><div style="margin-top:10px"><a class="btn gd" href="#" data-gate-batch="${({si:"si-batch",aso:"aso-batch",cuse:"osssc-batch",peo:"peo-batch",combined:"combined-fresher"}[b.id]||"combo-all")}" data-open-batch="${b.id}">💳 Pay Online ₹${({si:79,aso:99,cuse:159,peo:159,combined:599}[b.id]||"")}${b.id==="combined"?" · Coupon OVL = ₹199":""} — Unlock</a></div></div></div>`}
+ return `<div class="bhead">${ring(pct)}<div style="position:relative;z-index:1"><h3>${esc(b.n)}</h3><p>${esc(b.plan)} · Day ${last} of ${b.total}</p><p>${b.days.length} days uploaded${b.mocks?` · ${b.mocks.length} full mock papers`:""}</p><span class="lk">🔒 Paid Batch</span><div style="margin-top:10px"><a class="btn gd" href="#" data-gate-batch="${({si:"si-batch",aso:"aso-batch",cuse:"osssc-batch",peo:"peo-batch",combined:"combined-fresher"}[b.id]||"combo-all")}" data-open-batch="${b.id}">💳 Pay Online ₹${({si:79,aso:99,cuse:159,peo:159,combined:599}[b.id]||"")}${b.id==="combined"?" · Coupon OVL = ₹199":""} — Unlock</a></div></div></div>`}
 function dayCard(b,x,isNew){return `<a class="day${isNew?" latest":""}" href="${esc(x.link)}" data-gate-batch="${({si:"si-batch",aso:"aso-batch",cuse:"osssc-batch",peo:"peo-batch",combined:"combined-fresher"}[b.id]||"combo-all")}"><span class="dn"><small>DAY</small>${x.d}</span><div><b>${esc(b.short)} · Day ${x.d}</b><p>${x.tests} Tests · ${x.q} Q · ${esc(x.t)}</p></div><em>Start</em></a>`}
 const VIEWS={
  home(){
@@ -745,7 +745,7 @@ const VIEWS={
   <div class="sec"><h2>Daily Tests</h2><span class="od">${b.days.length} days</span></div>
   <div class="srch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="dq" type="search" inputmode="numeric" placeholder="Day number ଲେଖନ୍ତୁ (ଯେପରି 12)"></div>
   <div class="days" id="dl"></div>
-  <div class="lockn"><p>🔒 ଏହା <b>Paid Batch</b>। Test ଖୋଲିଲେ Batch Password ମାଗିବ।</p><p class="od">Join କରି Password ପାଇବା ପାଇଁ Telegram</p><a class="btn gd" style="margin-top:10px" href="${TG}">@bunnytapas</a></div>`;
+  <div class="lockn"><p>🔒 ଏହା <b>Paid Batch</b>। Payment ପରେ direct open ହେବ।</p><p class="od">Help ପାଇଁ Telegram</p><a class="btn gd" style="margin-top:10px" href="${TG}">@bunnytapas</a></div>`;
   let all=false;const r=()=>{const t=$("dq").value.replace(/\D/g,"");let D=[...b.days].sort((p,q)=>q.d-p.d).filter(x=>!t||String(x.d).startsWith(t));const more=!t&&!all&&D.length>8;if(more)D=D.slice(0,8);$("dl").innerHTML=(D.length?D.map(x=>dayCard(b,x,x===L)).join(""):`<div class="empty">Day ${esc(t)} ଏପର୍ଯ୍ୟନ୍ତ upload ହୋଇନାହିଁ।</div>`)+(more?`<button class="btn o full" id="dall" style="grid-column:1/-1">ସବୁ ${b.days.length} Day ଦେଖନ୍ତୁ</button>`:"");const m=$("dall");if(m)m.onclick=()=>{all=true;r()}};
   $("dq").oninput=r;r();
   $("view").onclick=e=>{const c=e.target.closest("[data-b]");if(c){BSEL=c.dataset.b;VIEWS.batch()}};
@@ -1491,5 +1491,10 @@ document.addEventListener('click',function(e){
 <script id="ovl-pay-param">
 (function(){try{var p=new URLSearchParams(location.search).get('pay');var ok={'skill-test':1,'si-batch':1,'aso-batch':1,'osssc-batch':1,'peo-batch':1,'combined-fresher':1,'combo-all':1,'all-in-one':1};if(!p||!ok[p])return;history.replaceState(null,'',location.pathname+location.hash);setTimeout(function(){if(typeof window.ovlIsUnlocked==='function'&&window.ovlIsUnlocked(p))return;var a=document.createElement('a');a.href='#';a.setAttribute('data-gate-batch',p);a.style.display='none';document.body.appendChild(a);a.click();a.remove();},400);}catch(e){}})();
 </script>
-</body>
+<script>/* OVL payment-then-open seed (2026-12-15): paid/unlocked device par batch password page na aaye */
+(function(){var H={aso:"7756c616a31c4bf49bce190cb403f931abb32f8eeadb7d13980dce41c4278d6e",si:"7756c616a31c4bf49bce190cb403f931abb32f8eeadb7d13980dce41c4278d6e",cuse:"0dde716c9de02f8b72467964d1cc60ea300ccee23ada63bbd4057af86ffb4276"};
+var M={"aso-batch":"aso","si-batch":"si","osssc-batch":"cuse","combined-fresher":"aso"};
+function seed(){try{if(typeof window.ovlIsUnlocked!=="function")return;var combo=window.ovlIsUnlocked("combo-all");
+Object.keys(M).forEach(function(b){if(combo||window.ovlIsUnlocked(b)){localStorage.setItem("ovl_batch_"+M[b],H[M[b]]);if(b==="combined-fresher"){localStorage.setItem("ovl_batch_si",H.si);localStorage.setItem("ovl_batch_cuse",H.cuse)}}})}catch(e){}}
+seed();setInterval(seed,3000);document.addEventListener("click",function(){setTimeout(seed,500)},true)})();</script></body>
 </html>
