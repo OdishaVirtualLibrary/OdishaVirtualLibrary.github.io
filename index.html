@@ -1375,5 +1375,41 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 })();
 </script>
 
+<!-- OVL payment auto-back guard 2026-12-15: gate modal must not close while paying / on ghost click after Razorpay dismiss. Insert-only. -->
+<script id="ovl-pay-guard">
+(function(){
+if(window.__ovlPayGuard)return;window.__ovlPayGuard=1;
+function paying(){return !!window.__ovlPaying}
+function recentDismiss(){return window.__ovlPayDismissAt&&(Date.now()-window.__ovlPayDismissAt<1500)}
+/* Backdrop ghost-click: tap that dismisses Razorpay can fall through to gate wrap -> closeModal. Block it. */
+document.addEventListener('click',function(e){
+ var wrap=document.getElementById('ovlGateModal');
+ if(wrap&&e.target===wrap&&(paying()||recentDismiss())){e.preventDefault();e.stopPropagation();if(e.stopImmediatePropagation)e.stopImmediatePropagation()}
+},true);
+/* Escape / Android-back key must not close gate mid-payment (gate script closes on Escape). */
+document.addEventListener('keydown',function(e){
+ if(e.key==='Escape'&&document.getElementById('ovlGateModal')&&paying()){e.preventDefault();e.stopPropagation();if(e.stopImmediatePropagation)e.stopImmediatePropagation()}
+},true);
+/* If Razorpay container is removed without ondismiss firing, clear paying flag + re-enable button. */
+if(window.MutationObserver){
+ var hadRzp=false;
+ new MutationObserver(function(){
+  var has=!!document.querySelector('.razorpay-container');
+  if(has)hadRzp=true;
+  else if(hadRzp){hadRzp=false;window.__ovlPayDismissAt=Date.now();
+   setTimeout(function(){if(!document.querySelector('.razorpay-container')){window.__ovlPaying=false;var b=document.getElementById('ovlPayBtn');if(b){b.disabled=false;b.style.opacity=''}}},600)}
+ }).observe(document.body,{childList:true});
+}
+/* Phase-3 sticky bug: profile modal element always exists (hidden) so stickyVis always hid the bar.
+   Unhide when home, no gate modal, profile form actually hidden, not in exam. */
+setInterval(function(){
+ var b=document.getElementById('ovlP3Sticky');if(!b)return;
+ var prof=document.getElementById('ovlProfileModal');
+ var hash=(location.hash||'').replace('#','');
+ var home=!hash||hash==='home'||hash==='/home';
+ if(home&&!document.getElementById('ovlGateModal')&&(!prof||prof.hidden)&&!document.body.classList.contains('exam-on'))b.classList.remove('ovl-p3-hide');
+},600);
+})();
+</script>
 </body>
 </html>
