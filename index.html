@@ -17,7 +17,7 @@
 <link rel="manifest" href="/manifest.json">
 <script>try{var t=localStorage.getItem("ovl_theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaina+2:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaina+2:wght@400;500;600;700;800&family=Inter:wght@400;600;700;800&family=Noto+Sans+Oriya:wght@400;600;700;800&family=Noto+Serif+Oriya:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
 /* ================= OVL PREMIUM THEME ================= */
 :root{--bg:#f3f5fb;--surf:#fff;--surf2:#f7f8fd;--ink:#0f1730;--soft:#5d6785;--line:#e3e8f3;--chip:#edf1ff;
@@ -386,6 +386,43 @@ input{min-height:42px;padding:8px 12px;font-size:15px}
 #ovlGateModal #ovlPayBtn:disabled{animation:none;transform:none}
 #ovlGateModal #ovlPayBtn:disabled::after{animation:none;display:none}
 @media(prefers-reduced-motion:reduce){#ovlGateModal #ovlPayBtn,a.btn.gd[data-gate-batch],.ovl-pay-flash .opf-cta{animation:none;transform:none}#ovlGateModal #ovlPayBtn::after,a.btn.gd[data-gate-batch]::after,.ovl-pay-flash .opf-cta::after{animation:none;display:none}}
+</style>
+
+<style id="ovlWebsiteFix20261215">
+/* Total fillup: no blue blank sides on laptop/computer/tablet */
+html{background:var(--bg,#fff8ec)!important}
+body{background:var(--bg,#fff8ec)!important;font-family:Inter,"Noto Sans Oriya","Baloo Bhaina 2",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif!important;font-size:16.5px;line-height:1.6}
+h1,h2,h3,.sec h2,.ovlp-card h2{font-family:Georgia,"Noto Serif Oriya","Noto Sans Oriya","Times New Roman",serif!important}
+#app,#login{width:100%!important;max-width:none!important;margin:0!important;box-shadow:none!important;min-height:100vh}
+main{width:100%!important;max-width:none!important;margin:0 auto!important;box-sizing:border-box}
+.bar{width:100%;box-sizing:border-box}
+@media(min-width:700px){
+ main{padding:24px clamp(20px,3vw,48px) 40px!important}
+ .bar{padding-left:clamp(20px,3vw,48px)!important;padding-right:clamp(20px,3vw,48px)!important}
+ .drawer{width:min(100%,1400px)!important}
+ #sx{width:min(100%,1100px)!important}
+ .xwrap{max-width:980px!important}
+ .xbot{width:min(980px,100%)!important}
+ .exam-on main{max-width:none!important}
+ h2,.sec h2{font-size:24px!important}
+ .sub{font-size:16px!important}
+ .card h3,.today h3,.batch h3,.tile h3{font-size:18px!important;line-height:1.35}
+ .card p,.today p,.batch p,.tile p{font-size:15.5px!important;line-height:1.55}
+}
+@media(max-width:699px){body{font-size:15.5px}main{padding-left:14px!important;padding-right:14px!important}}
+/* Welcome glow / flash */
+.ovlp-card{animation:ovlWelcomeCardGlow 1.6s ease-in-out infinite alternate}
+#ovlpTitle{font-size:clamp(28px,7vw,36px)!important;text-align:center;animation:ovlWelcomeGlow 1.2s ease-in-out infinite alternate}
+@keyframes ovlWelcomeGlow{from{text-shadow:0 0 2px rgba(212,160,23,.35),0 0 10px rgba(212,160,23,.25);transform:scale(1)}to{text-shadow:0 0 8px rgba(255,190,40,.95),0 0 24px rgba(212,160,23,.85),0 0 42px rgba(122,18,32,.45);transform:scale(1.035)}}
+@keyframes ovlWelcomeCardGlow{from{box-shadow:0 18px 50px rgba(0,0,0,.35),0 0 0 rgba(212,160,23,0)}to{box-shadow:0 18px 50px rgba(0,0,0,.35),0 0 38px rgba(212,160,23,.75)}}
+@media(prefers-reduced-motion:reduce){.ovlp-card,#ovlpTitle{animation:none!important}}
+/* Select Exam dropdown — big, clear, obvious tap target */
+.ovlp-card label[for="ovlpExam"]{font-size:16px!important;color:#7a1220;margin-top:16px}
+.ovlp-card select#ovlpExam{appearance:none;-webkit-appearance:none;min-height:58px;padding:14px 48px 14px 14px!important;border:3px solid #d4a017!important;border-radius:14px!important;background:#fffdf4 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='22' viewBox='0 0 24 24'%3E%3Cpath d='M4 8l8 8 8-8' fill='none' stroke='%237a1220' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 14px center!important;font-size:17px!important;font-weight:800;color:#2b1608;cursor:pointer;box-shadow:0 0 0 3px rgba(212,160,23,.18)}
+.ovlp-card select#ovlpExam:focus{outline:3px solid rgba(122,18,32,.35);border-color:#7a1220!important}
+.ovlp-card select#ovlpExam option{font-size:17px;font-weight:700;padding:10px}
+.ovlp-card input{font-size:17px!important;min-height:54px}
+.ovlp-card label{font-size:15px!important}
 </style>
 </head>
 <style id="ovl-premium">/* OVL premium interface 2026-12-13: maroon/cream/gold, soft Jagannath watermark (asset reused from portal.html --jag) */ :root{--ovl-maroon:#5a0f16;--ovl-maroon2:#7d1622;--ovl-cream:#fff8ec;--ovl-gold:#d4a537}body::before{content:"";position:fixed;inset:0;z-index:2;pointer-events:none;background-image:var(--ovl-jag,none),radial-gradient(90% 60% at 50% 0%,rgba(212,165,55,.20),rgba(125,22,34,.06) 55%,transparent 75%);background-repeat:no-repeat;background-position:center 58px,center;background-size:min(780px,140vw) auto,cover;opacity:.075}:root[data-theme=dark] body::before{opacity:.05}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) body::before{opacity:.05}}#app{position:relative;z-index:1;background:transparent!important}#login{position:relative;z-index:1}@media(min-width:540px){#app{background:color-mix(in srgb,var(--bg) 84%,transparent)!important}}.bar{box-shadow:0 12px 28px -18px rgba(90,15,22,.55)}.bar::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:linear-gradient(90deg,transparent,var(--ovl-gold),var(--ovl-maroon2),var(--ovl-gold),transparent)}.hero{border:1px solid rgba(212,165,55,.45);box-shadow:var(--sh2),inset 0 0 0 1px rgba(255,248,236,.14)}.card,.today,.promo,.prof,.day,.mset,.tile,.batch,.prod,.plan{border-radius:20px;box-shadow:0 14px 34px -22px rgba(15,23,48,.45),var(--sh1);transition:transform .25s ease,box-shadow .25s ease}.btn{box-shadow:0 10px 22px -12px rgba(15,23,48,.55);transition:transform .2s ease,filter .2s ease}@media(hover:hover){.card:hover,.today:hover,.promo:hover,.tile:hover,.batch:hover{transform:translateY(-3px);box-shadow:0 22px 42px -22px rgba(90,15,22,.5),var(--sh1)}.btn:hover{transform:translateY(-1px);filter:brightness(1.06)}}.sec h2,.sechead h2,.sec-title{font-family:Georgia,'Times New Roman',serif;letter-spacing:.2px}.sec h2::after,.sechead h2::after,.sec-title::after{content:" \2726";color:var(--ovl-gold);font-size:.72em}.exam-on .ovl-ticker{display:none}body.exam-on::before{opacity:.04}.ovl-ticker{margin:10px 12px 0;border-radius:14px;background:linear-gradient(90deg,var(--ovl-maroon),var(--ovl-maroon2) 55%,var(--ovl-maroon));border:1px solid rgba(212,165,55,.65);box-shadow:0 14px 30px -18px rgba(90,15,22,.7);overflow:hidden;max-width:100%}.ovl-ticker-track{display:flex;width:max-content;animation:ovlTick 30s linear infinite;will-change:transform}.ovl-ticker:hover .ovl-ticker-track,.ovl-ticker:focus-within .ovl-ticker-track,.ovl-ticker:active .ovl-ticker-track{animation-play-state:paused}.ovl-tick-group{display:flex;align-items:center}.ovl-tick{display:inline-flex;align-items:center;gap:8px;padding:9px 24px;white-space:nowrap;font:600 13.5px Georgia,'Times New Roman',serif;color:var(--ovl-cream);text-decoration:none}.ovl-tick::before{content:"\2726";color:var(--ovl-gold);font-size:11px}a.ovl-tick:hover{text-decoration:underline;text-underline-offset:3px}@keyframes ovlTick{to{transform:translateX(-50%)}}@media(prefers-reduced-motion:reduce){.ovl-ticker{overflow-x:auto}.ovl-ticker-track{animation:none;width:auto;flex-wrap:wrap}.ovl-tick{white-space:normal}}.ovl-yt{margin-top:14px;background:linear-gradient(135deg,var(--ovl-maroon),var(--ovl-maroon2) 55%,#3d0a10);color:var(--ovl-cream);border:1px solid rgba(212,165,55,.65);border-radius:22px;padding:20px;box-shadow:0 22px 44px -24px rgba(90,15,22,.75);display:flex;gap:16px;align-items:center;flex-wrap:wrap}.ovl-yt-play{width:56px;height:56px;flex:0 0 auto;border-radius:16px;background:linear-gradient(135deg,#ff3b30,#b3001b);display:grid;place-items:center;font-size:24px;color:#fff;box-shadow:0 12px 24px -10px rgba(0,0,0,.6)}.ovl-yt-txt{flex:1 1 220px;min-width:0}.ovl-yt-kicker{font:700 11px Georgia,serif;letter-spacing:2.5px;color:#f6d77e}.ovl-yt h2{margin:2px 0 4px;font:700 24px/1.15 Georgia,'Times New Roman',serif;color:var(--ovl-cream)}.ovl-yt p{margin:0;font-size:14px;opacity:.93}.ovl-yt-btn{margin-left:auto;background:linear-gradient(135deg,#f6d77e,var(--ovl-gold));color:#3d0a10;font-weight:800;padding:13px 22px;border-radius:999px;text-decoration:none;box-shadow:0 14px 28px -12px rgba(0,0,0,.65);transition:transform .2s ease,filter .2s ease}.ovl-yt-btn:hover{transform:translateY(-1px);filter:brightness(1.05)}@media(max-width:520px){.ovl-yt{padding:16px}.ovl-yt h2{font-size:21px}.ovl-yt-btn{margin-left:0;width:100%;text-align:center}}</style><script>(function(){try{fetch('portal.html',{credentials:'same-origin'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/--jag:url\("([^"]+)"\)/);if(m)document.documentElement.style.setProperty('--ovl-jag','url("'+m[1]+'")')}).catch(function(){})}catch(e){}var ITEMS=[['\u25B6 Subscribe Odisha Virtual Library on YouTube','https://shorturl.at/Ulwjw'],['\uD83D\uDD14 Daily Quiz FREE \u2014 pratidina nua quiz',''],['\uD83D\uDCDA ASO \u00B7 SI \u00B7 OSSSC Paid Batch \u2014 Pay Online Automatic Unlock',''],['\u2708 Join Telegram @Target_ASO','https://t.me/Target_ASO']];function group(hidden){var h='<div class="ovl-tick-group"'+(hidden?' aria-hidden="true"':'')+'>';ITEMS.forEach(function(it){h+=it[1]?'<a class="ovl-tick" href="'+it[1]+'" target="_blank" rel="noopener"'+(hidden?' tabindex="-1"':'')+'>'+it[0]+'</a>':'<span class="ovl-tick">'+it[0]+'</span>'});return h+'</div>'}function ticker(){if(document.querySelector('.ovl-ticker'))return;var v=document.getElementById('view');if(!v||!v.parentNode)return;var d=document.createElement('div');d.className='ovl-ticker';d.setAttribute('aria-label','Latest updates');d.innerHTML='<div class="ovl-ticker-track">'+group(false)+group(true)+'</div>';v.parentNode.insertBefore(d,v)}function yt(){var hero=document.querySelector('#view .hero');if(!hero||document.getElementById('ovlYt'))return;var s=document.createElement('section');s.id='ovlYt';s.className='ovl-yt';s.innerHTML='<div class="ovl-yt-play" aria-hidden="true">\u25B6</div><div class="ovl-yt-txt"><div class="ovl-yt-kicker">YOUTUBE CHANNEL</div><h2>Odisha Virtual Library</h2><p>Free classes, exam updates au daily quiz videos \u2014 subscribe kari bell icon dabantu!</p></div><a class="ovl-yt-btn" href="https://shorturl.at/Ulwjw" target="_blank" rel="noopener">\u25B6 Subscribe Now</a>';hero.after(s)}function init(){ticker();yt();var v=document.getElementById('view');if(v&&window.MutationObserver)new MutationObserver(function(){yt()}).observe(v,{childList:true})}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init()})();</script> <body>
@@ -882,7 +919,7 @@ if("caches" in window)caches.keys().then(ks=>ks.filter(k=>k!=="ovl-shell-v13").f
 <div id="ovlProfileModal" hidden role="dialog" aria-modal="true" aria-labelledby="ovlpTitle">
  <div class="ovlp-card">
   <h2 id="ovlpTitle">🙏 Welcome to OVL</h2>
-  <p>Please fill your details, then tap Enter. Your name will show on the home page.</p>
+  <p>Please fill your details, then tap Enter.</p>
   <form id="ovl-profile-form" novalidate>
    <label for="ovlpName">What is your name?</label>
    <input id="ovlpName" name="name" autocomplete="name" maxlength="60" required placeholder="Your full name">
@@ -890,9 +927,9 @@ if("caches" in window)caches.keys().then(ks=>ks.filter(k=>k!=="ovl-shell-v13").f
    <input id="ovlpPhone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" maxlength="13" required placeholder="10-digit mobile number">
    <label for="ovlpEmail">Email ID</label>
    <input id="ovlpEmail" name="email" type="email" inputmode="email" autocomplete="email" maxlength="80" required placeholder="you@example.com">
-   <label for="ovlpExam">What are you preparing for?</label>
+   <label for="ovlpExam">Select Exam — What are you preparing for? 👇</label>
    <select id="ovlpExam" name="exam" required>
-    <option value="">Select exam</option><option>OPSC ASO</option><option>Odisha Police SI</option><option>CUSE</option><option>PEO / JA</option><option>OSSSC</option><option>OSSC</option><option>Other</option>
+    <option value="" selected disabled>👇 Tap here — Select your exam</option><option>OPSC ASO</option><option>Odisha Police SI</option><option>CUSE</option><option>PEO / JA</option><option>OSSSC</option><option>OSSC</option><option>Other</option>
    </select>
    <div class="ovlp-err" id="ovlpErr"></div>
    <button class="ovlp-enter" type="submit">Enter →</button>
