@@ -15,18 +15,40 @@ async function ovlCheck(deviceId,batchId,code){for(const jwk of (OVL_CONFIG.publ
  const key=await crypto.subtle.importKey("jwk",jwk,{name:"ECDSA",namedCurve:"P-256"},false,["verify"]);
  if(await crypto.subtle.verify({name:"ECDSA",hash:"SHA-256"},key,ovlB64uToBytes(code),new TextEncoder().encode(deviceId+"|"+batchId)))return true;
 }catch(e){}}return false}
-const OVL_PRICES={"aso-batch":99,"si-batch":79,"osssc-batch":159,"peo-batch":159,"grammar-bank":59,"odia-byakarana":29,"computer-4007":29,"skill-test":79,"monthly-ca":29,"combo-all":599,"combined-fresher":599,"all-in-one":99,"mega-pack":59};
+const OVL_PRICES={"aso-batch":99,"si-batch":79,"osssc-batch":159,"peo-batch":159,"grammar-bank":59,"odia-byakarana":29,"computer-4007":29,"skill-test":79,"monthly-ca":29,"top400-gk":29,"odisha-ca-2026":39,"combo-all":599,"combined-fresher":599,"all-in-one":99,"mega-pack":59,"gk-master":49,"oav-grammar-bank":49};
 const OVL_PAY_WORKER="https://ovl-payments.bunnytapas.workers.dev";
+/* Unlock sync (2026-12-15): website payment must open in app and vice versa.
+   Identity = Gmail login (Firebase token, verified in Worker) or first-open
+   form email/phone recorded at payment; /sync re-issues codes for THIS device. */
+function ovlIdentity(){try{const p=JSON.parse(localStorage.getItem("ovl_profile")||"null")||{};return{email:(p.email||"").toLowerCase(),phone:(p.phone||"").replace(/\D/g,"")}}catch(e){return{email:"",phone:""}}}
+async function ovlSyncUnlocks(extra){try{
+ const deviceId=await ovlDeviceId();let idToken="";
+ try{if(window.ovlGetIdToken)idToken=await window.ovlGetIdToken()||""}catch(e){}
+ const idn=ovlIdentity();
+ const body=Object.assign({deviceId,idToken,email:idn.email,phone:idn.phone},extra||{});
+ if(!idToken&&!body.paymentId)return{ok:false,error:"no identity yet"};
+ const r=await ovlFetchTimeout(OVL_PAY_WORKER+"/sync",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)},15000);
+ const out=await r.json().catch(()=>({}));
+ if(!r.ok||!out.codes)return{ok:false,error:out.error||"sync failed"};
+ const t=JSON.parse(localStorage.getItem("ovl_unlocked")||"{}");let added=0;
+ for(const b in out.codes){if(!t[b])added++;t[b]=out.codes[b]}
+ localStorage.setItem("ovl_unlocked",JSON.stringify(t));
+ for(const k in (out.contentCodes||{}))localStorage.setItem("ovl_pending_code_"+k,out.contentCodes[k]);
+ if(window.ovlSyncBatchFlags)ovlSyncBatchFlags();
+ return{ok:true,batches:out.batches||[],added};
+}catch(e){return{ok:false,error:"network"}}}
+window.ovlSyncUnlocks=ovlSyncUnlocks;
 function ovlLoadCheckout(){return new Promise(res=>{if(typeof Razorpay!=="undefined")return res(true);let done=false;const fin=v=>{if(!done){done=true;res(v)}};setTimeout(()=>fin(typeof Razorpay!=="undefined"),15000);const sc=document.createElement("script");sc.src="https://checkout.razorpay.com/v1/checkout.js";sc.onload=()=>fin(typeof Razorpay!=="undefined");sc.onerror=()=>fin(false);document.head.appendChild(sc)})}
 async function ovlFetchTimeout(url,opts,ms){const ctl=("AbortController" in window)?new AbortController():null;const t=ctl?setTimeout(()=>ctl.abort(),ms||15000):null;try{return await fetch(url,Object.assign({},opts,ctl?{signal:ctl.signal}:{}))}finally{if(t)clearTimeout(t)}}
 async function ovlPayOnline(batch,msgEl,coupon){if(window.__ovlPaying)return;window.__ovlPaying=true;const _btn=document.getElementById("ovlPayBtn");if(_btn){_btn.disabled=true;_btn.style.opacity=".65"}const _done=()=>{window.__ovlPaying=false;window.__ovlPayDismissAt=Date.now();if(_btn){_btn.disabled=false;_btn.style.opacity="";_btn.textContent=_btn.textContent.replace("⏳ Payment khuluchi…","💳 Pay Online — Automatic Unlock")}};if(!msgEl)msgEl={textContent:""};msgEl.textContent="Payment khuluchi…";if(_btn)_btn.textContent="⏳ Payment khuluchi…";try{msgEl.scrollIntoView&&msgEl.scrollIntoView({block:"center"})}catch(e){}
- try{const deviceId=await ovlDeviceId();const r=await ovlFetchTimeout(OVL_PAY_WORKER+"/create-order",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({batchId:batch.batchId,deviceId,coupon:coupon||""})},15000);
+ try{const deviceId=await ovlDeviceId();const r=await ovlFetchTimeout(OVL_PAY_WORKER+"/create-order",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(Object.assign({batchId:batch.batchId,deviceId,coupon:coupon||""},ovlIdentity()))},15000);
  const o=await r.json();if(!r.ok){_done();msgEl.textContent="❌ "+(o.error||"Order failed")+" — QR re pay kari Telegram re pathaantu.";return}
  if(!o.key_id||!o.order_id||!o.amount){_done();msgEl.textContent="❌ Order banila nahin — puni tap karantu, ba QR re pay karantu.";return}if(!(await ovlLoadCheckout())){_done();msgEl.textContent="❌ Payment page load hela nahin — internet check kari puni tap karantu, ba QR re pay karantu.";return}const rzp=new Razorpay({key:o.key_id,amount:o.amount,currency:"INR",order_id:o.order_id,name:"Odisha Virtual Library",image:"https://odishavirtuallibrary.in/logo.png",description:batch.name,theme:{color:"#7b1e2b"},
  handler:async resp=>{msgEl.textContent="Payment milila, unlock hauchi…";try{
   const v=await ovlFetchTimeout(OVL_PAY_WORKER+"/verify",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(resp)},20000);
   const out=await v.json();
-  if(v.ok&&await window.ovlVerify(deviceId,batch.batchId,out.code)){try{for(const k in (out.contentCodes||{}))localStorage.setItem("ovl_pending_code_"+k,out.contentCodes[k])}catch(e){}msgEl.textContent="✅ Payment success — Unlocked!";setTimeout(()=>location.reload(),900)}
+  if(v.ok&&await window.ovlVerify(deviceId,batch.batchId,out.code)){try{for(const k in (out.contentCodes||{}))localStorage.setItem("ovl_pending_code_"+k,out.contentCodes[k])}catch(e){}try{const _p=JSON.parse(localStorage.getItem("ovl_payment_ids")||"[]");if(resp.razorpay_payment_id&&!_p.includes(resp.razorpay_payment_id)){_p.push(resp.razorpay_payment_id);localStorage.setItem("ovl_payment_ids",JSON.stringify(_p))}}catch(e){}
+  msgEl.textContent="✅ Payment success — Unlocked!";ovlSyncUnlocks({paymentId:resp.razorpay_payment_id}).finally(()=>setTimeout(()=>location.reload(),900))}
   else{_done();msgEl.textContent="Payment heichi kintu unlock hela nahin. Payment ID: "+resp.razorpay_payment_id+" — @bunnytapas ku pathaantu."}}catch(e){_done();msgEl.textContent="Payment heichi, network issue. Payment ID: "+resp.razorpay_payment_id+" — @bunnytapas ku pathaantu, unlock heijiba."}},
  modal:{escape:false,backdropclose:false,ondismiss:()=>{_done();msgEl.textContent="Payment cancel hela. QR option bi achi."}}});rzp.on("payment.failed",r=>{_done();msgEl.textContent="❌ Payment fail hela"+(r&&r.error&&r.error.description?": "+r.error.description:"")+" — puni try karantu ba QR re pay karantu."});rzp.open();setTimeout(()=>{if(window.__ovlPaying&&!document.querySelector(".razorpay-container")){msgEl.textContent="Payment page asuni — internet check kari puni tap karantu, ba QR re pay karantu.";_done()}},20000);
  }catch(e){_done();msgEl.textContent="❌ Network error — QR re pay kari Telegram re pathaantu."}}
@@ -50,11 +72,15 @@ async function ovlUnlockPanel(el,batch){const id=await ovlDeviceId();
  <p style="font-size:14px">Message: "Payment done for ${batch.name}. Device ID: ${id}. Screenshot attached."</p>
  <p>Step 4 – Paste Unlock Code (Telegram ru copy kari paste karantu):</p><input type="text" id="ovlCodeIn" maxlength="200" placeholder="Paste unlock code here" autocomplete="off">
  <div class="actions"><button type="button" class="btn" id="ovlUnlockBtn">Unlock</button></div>
+ <p style="font-size:14px"><b>Already paid on website / app?</b> Payment dobara mat karo — Gmail login karo, ya Payment ID dalke restore karo:</p>
+ <input type="text" id="ovlPayIdIn" maxlength="60" placeholder="Payment ID (pay_...)" autocomplete="off">
+ <div class="actions"><button type="button" class="btn ghost" id="ovlRestoreBtn">Restore Unlock</button></div>
  <p id="ovlMsg"></p><p style="font-size:14px">1 code = 1 device. Code share କଲେ କାମ କରିବ ନାହିଁ।</p></div>`;
  const _pb=el.querySelector("#ovlPayBtn");if(_pb)_pb.onclick=()=>ovlPayOnline(batch,el.querySelector("#ovlMsg"),(el.querySelector("#ovlCoupon")||{}).value);const _cp=el.querySelector("#ovlCoupon");if(_cp&&_pb)_cp.oninput=()=>{_pb.textContent=_cp.value.trim().toUpperCase()==="OVL"?"💳 Pay Online ₹"+couponPrice+" — Automatic Unlock":"💳 Pay Online ₹"+dispPrice+" — Automatic Unlock"};
  el.querySelector("#ovlCopy").onclick=()=>navigator.clipboard.writeText(id);
+ const _rb=el.querySelector("#ovlRestoreBtn");if(_rb)_rb.onclick=async()=>{const pid=(el.querySelector("#ovlPayIdIn").value||"").trim();const m=el.querySelector("#ovlMsg");m.textContent="Restore hauchi…";const out=await ovlSyncUnlocks(pid?{paymentId:pid}:{});if(out.ok&&(out.batches||[]).length){m.textContent="✅ Unlock restore hela!";setTimeout(()=>location.reload(),800)}else m.textContent="❌ "+(out.error||"Restore hela nahin")+" — Gmail login kari try karantu, ba Payment ID check karantu."};
  el.querySelector("#ovlUnlockBtn").onclick=async()=>{const codeIn=el.querySelector("#ovlCodeIn").value;const ok=await window.ovlVerify(id,batch.batchId,codeIn);
-  if(ok){el.querySelector("#ovlMsg").textContent="✅ Unlocked!";try{const r=await fetch(OVL_PAY_WORKER+"/content-code",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({deviceId:id,batchId:batch.batchId,code:(codeIn||"").trim().replace(/\s+/g,"")})});const out=await r.json().catch(()=>({}));if(r.ok){for(const k in (out.contentCodes||{}))localStorage.setItem("ovl_pending_code_"+k,out.contentCodes[k])}}catch(e){}setTimeout(()=>location.reload(),800)}
+  if(ok){el.querySelector("#ovlMsg").textContent="✅ Unlocked!";try{const r=await fetch(OVL_PAY_WORKER+"/content-code",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(Object.assign({deviceId:id,batchId:batch.batchId,code:(codeIn||"").trim().replace(/\s+/g,"")},ovlIdentity()))});const out=await r.json().catch(()=>({}));if(r.ok){for(const k in (out.contentCodes||{}))localStorage.setItem("ovl_pending_code_"+k,out.contentCodes[k])}}catch(e){}setTimeout(()=>location.reload(),800)}
   else el.querySelector("#ovlMsg").textContent="❌ Wrong code for this device. Check Device ID and try again."}}
 
 /* Single unlock (owner 2026-12-13): day/mock files in batch/ have their own legacy
@@ -73,8 +99,12 @@ if(combo||has("aso-batch","aso","combined-fresher"))localStorage.setItem("ovl_ba
 if(combo||has("si-batch","si"))localStorage.setItem("ovl_batch_si",mainHash);
 if(combo||has("ssb-batch","ssb"))localStorage.setItem("ovl_batch_ssb",mainHash);
 if(combo||has("osssc-batch","osssc","cuse"))localStorage.setItem("ovl_batch_cuse",cuseHash);
+if(combo||has("aso-batch","aso","combined-fresher"))localStorage.setItem("ovl_batch_aso_",mainHash);
+if(combo||has("combined-fresher")){localStorage.setItem("ovl_batch_si",mainHash);localStorage.setItem("ovl_batch_cuse",cuseHash);}
+
 }catch(e){}}
 window.ovlSyncBatchFlags=ovlSyncBatchFlags;
 ovlSyncBatchFlags();
 const _ovlVerifyOrig=ovlVerify;
 window.ovlVerify=async function(deviceId,batchId,code){const ok=await _ovlVerifyOrig(deviceId,batchId,code);if(ok)ovlSyncBatchFlags();return ok};
+setTimeout(()=>{ovlSyncUnlocks().then(out=>{if(out.ok&&out.added>0&&!sessionStorage.getItem("ovl_synced_reload")){try{sessionStorage.setItem("ovl_synced_reload","1")}catch(e){}location.reload()}})},1200);
