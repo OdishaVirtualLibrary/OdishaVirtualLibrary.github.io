@@ -1683,5 +1683,60 @@ setInterval(tick,2000);
 if((location.hash||"")==="#mybatch")setTimeout(goMyBatch,400);
 })();
 </script>
+
+<script id="ovl-pay-unlock-label">/* Pay & Unlock labels 2026-12-16: locked paid card = 🔓 Pay & Unlock, unlocked = ▶ Open. FREE Demo/Daily Quiz/MY BATCH unchanged. */
+(function(){
+function unlocked(id){try{return typeof window.ovlIsUnlocked==='function'&&window.ovlIsUnlocked(id)}catch(e){return false}}
+function gateForHref(h){
+ h=(h||'').toLowerCase();
+ if(!h||h.indexOf('-demo.html')>-1||/daily|current-affairs|cgl-cutoff|jobs|pyq/.test(h))return null;
+ if(h.indexOf('all-in-one-11557')>-1)return 'all-in-one';
+ if(h.indexOf('math-reasoning-english-set')>-1)return 'math-reasoning-english-set';
+ if(h.indexOf('computer-chapterwise')>-1||h.indexOf('computer-knowledge')>-1)return 'computer-4007';
+ if(h.indexOf('english-vocabulary-ebook')>-1)return 'english-vocabulary-ebook';
+ if(h.indexOf('oav-grammar-bank')>-1)return 'oav-grammar-bank';
+ if(h.indexOf('gk-master')>-1)return 'gk-master';
+ if(h.indexOf('odia-english-grammar')>-1)return 'grammar-bank';
+ if(h.indexOf('odia-grammar')>-1)return 'odia-byakarana';
+ if(h.indexOf('osssc-skill-test')>-1)return 'skill-test';
+ if(h.indexOf('odisha-current-affairs')>-1)return 'odisha-ca-2026';
+ return null;
+}
+var LABELS={'Start Now':1,'Open':1,'Unlock Now':1,'▶ Open':1,'🔓 Pay & Unlock':1};
+function relabel(el,gate){
+ if(!gate||!el)return;
+ var t=(el.textContent||'').trim();
+ if(!LABELS[t]&&!/^💳 Pay Online/.test(t))return;
+ var want=unlocked(gate)?'▶ Open':'🔓 Pay & Unlock';
+ if(el.textContent!==want)el.textContent=want;
+}
+function scan(){
+ try{
+  document.querySelectorAll('a[data-gate-batch]').forEach(function(a){
+   if(a.closest('#ovlGateModal,#ovl-float-combo,.ovl-pay-flash,#ovl-my-batch'))return;
+   if(a.classList.contains('day')||a.classList.contains('mrow')){
+     var em=a.querySelector('em'); if(em&&(em.textContent.trim()==='Start'||LABELS[em.textContent.trim()]))relabel(em,a.getAttribute('data-gate-batch'));
+     return;
+   }
+   relabel(a,a.getAttribute('data-gate-batch'));
+  });
+  document.querySelectorAll('a.btn[href]:not([data-gate-batch])').forEach(function(a){
+   if(a.closest('#ovl-my-batch'))return;
+   relabel(a,gateForHref(a.getAttribute('href')));
+  });
+  document.querySelectorAll('button.btn[data-set]:not(.chip)').forEach(function(b){
+   var id=(b.getAttribute('data-set')||'').toLowerCase();
+   if(id==='daily'||id.indexOf('daily')===0)return; /* Daily Quiz FREE Start unchanged */
+   relabel(b,'all-batch-combo');
+  });
+ }catch(e){}
+}
+scan();
+if(window.MutationObserver){var t=null;new MutationObserver(function(){if(t)return;t=setTimeout(function(){t=null;scan()},200)}).observe(document.body,{childList:true,subtree:true})}
+window.addEventListener('storage',scan);window.addEventListener('focus',scan);
+document.addEventListener('click',function(){setTimeout(scan,600);setTimeout(scan,2000)},true);
+setInterval(scan,2000);
+})();
+</script>
 </body>
 </html>
