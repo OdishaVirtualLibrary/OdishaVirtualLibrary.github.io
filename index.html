@@ -899,7 +899,7 @@ function card(p){let tag=p.price==="🔒 PAID"?`<span class="tag">🔒 PAID</spa
  return `<article class="card"><div class="top"><img src="logo.png" alt=""><div style="flex:1"><div class="row"><h3>${esc(p.n)}</h3>${tag}</div><div class="meta">${p.mcq?`<span>${p.mcq.toLocaleString("en-IN")} Questions</span>`:""}<span>English, Odia</span></div></div></div>
  <p class="od">${esc(p.o)}</p><div class="badges">${p.ex.map(e=>`<span class="badge">${esc(e)}</span>`).join("")}</div>
  <ul>${p.f.slice(0,3).map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
- <div class="act">${p.link?`<a class="btn" href="${esc(p.link)}"${p.id==="yt"?"":' data-gate-batch="'+({peo:"peo-batch",skill:"skill-test",oeg:"grammar-bank",odia:"odia-byakarana",comp:"computer-4007",aio:"all-in-one",gkm:"gk-master",oav:"oav-grammar-bank",engvocab:"english-vocabulary-ebook",mre:"math-reasoning-english-set",mre4:"mre-computer-combo",odca:"odisha-ca-2026",ca:"combo-all",allbatch:"all-batch-combo",batchcombo:"combo-all"}[p.id]||"combo-all")+'"'}>${(p.price==="🔒 PAID"||["oeg","odia","comp","skill","ca1","gkm","gk400","oav","mre","mre4","allbatch","batchcombo"].indexOf(p.id)>-1)?"Start Now":"Open"}</a>${p.demo?`<a class="btn o" style="background:#1e7b34;color:#fff;border-color:#1e7b34" href="${esc(p.demo)}">FREE Demo</a>`:""}${p.pw?`<a class="btn o" href="${TG}">Password</a>`:""}`:p.st==="Coming soon"?`<a class="btn o" href="${TG}">Notify me</a>`:`<a class="btn" href="#" data-gate-batch="${({mega:"mega-pack",ca1:"monthly-ca",si:"si-batch",gk400:"top400-gk",odca:"odisha-ca-2026",allbatch:"all-batch-combo",batchcombo:"combo-all"}[p.id]||"combo-all")}"${p.id==="si"?" data-open-batch=\"si\"":""}>Unlock Now</a>`}</div></article>`}
+ <div class="act">${p.link?`<a class="btn" href="${esc(p.link)}"${p.id==="yt"?"":' data-gate-batch="'+({peo:"peo-batch",skill:"skill-test",oeg:"grammar-bank",odia:"odia-byakarana",comp:"computer-4007",aio:"all-in-one",gkm:"gk-master",oav:"oav-grammar-bank",engvocab:"english-vocabulary-ebook",mre:"math-reasoning-english-set",mre4:"mre-computer-combo",odca:"odisha-ca-2026",ca:"combo-all",allbatch:"all-batch-combo",batchcombo:"combo-all"}[p.id]||"combo-all")+'"'}>${(p.price==="🔒 PAID"||["oeg","odia","comp","skill","ca1","gkm","gk400","oav","mre","mre4","odca","allbatch","batchcombo"].indexOf(p.id)>-1)?"Start Now":"Open"}</a>${p.demo?`<a class="btn o" style="background:#1e7b34;color:#fff;border-color:#1e7b34" href="${esc(p.demo)}">FREE Demo</a>`:""}${p.pw?`<a class="btn o" href="${TG}">Password</a>`:""}`:p.st==="Coming soon"?`<a class="btn o" href="${TG}">Notify me</a>`:`<a class="btn" href="#" data-gate-batch="${({mega:"mega-pack",ca1:"monthly-ca",si:"si-batch",gk400:"top400-gk",odca:"odisha-ca-2026",allbatch:"all-batch-combo",batchcombo:"combo-all"}[p.id]||"combo-all")}"${p.id==="si"?" data-open-batch=\"si\"":""}>Unlock Now</a>`}</div></article>`}
 document.addEventListener("click",e=>{const g=e.target.closest("[data-go]");if(g&&user)go(g.dataset.go)});
 if("caches" in window)caches.keys().then(ks=>ks.filter(k=>k!=="ovl-shell-v13").forEach(k=>caches.delete(k))).catch(()=>{});if("serviceWorker" in navigator&&location.protocol==="https:")navigator.serviceWorker.register("sw.js").catch(()=>{});
 }
@@ -1689,6 +1689,7 @@ if((location.hash||"")==="#mybatch")setTimeout(goMyBatch,400);
 function unlocked(id){try{return typeof window.ovlIsUnlocked==='function'&&window.ovlIsUnlocked(id)}catch(e){return false}}
 function gateForHref(h){
  h=(h||'').toLowerCase();
+ if(h.indexOf('odisha-current-affairs')>-1)return 'odisha-ca-2026';
  if(!h||h.indexOf('-demo.html')>-1||/daily|current-affairs|cgl-cutoff|jobs|pyq/.test(h))return null;
  if(h.indexOf('all-in-one-11557')>-1)return 'all-in-one';
  if(h.indexOf('math-reasoning-english-set')>-1)return 'math-reasoning-english-set';
@@ -1699,7 +1700,6 @@ function gateForHref(h){
  if(h.indexOf('odia-english-grammar')>-1)return 'grammar-bank';
  if(h.indexOf('odia-grammar')>-1)return 'odia-byakarana';
  if(h.indexOf('osssc-skill-test')>-1)return 'skill-test';
- if(h.indexOf('odisha-current-affairs')>-1)return 'odisha-ca-2026';
  return null;
 }
 var LABELS={'Start Now':1,'Open':1,'Unlock Now':1,'▶ Open':1,'🔓 Pay & Unlock':1};
