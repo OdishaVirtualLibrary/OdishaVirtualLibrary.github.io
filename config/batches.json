@@ -87,7 +87,7 @@
   "active": true,
   "batchId": "combined-fresher",
   "name": "Combined Fresher Batch",
-  "price": 599,
+  "price": 399,
   "tests": "combined-fresher-*"
  },
  {
