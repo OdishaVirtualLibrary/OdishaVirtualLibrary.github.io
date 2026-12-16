@@ -1171,9 +1171,10 @@ function pastelBadges(){
  blocks.forEach(function(el){
   if(el.querySelector(':scope > .ovl-price-badge'))return;
   var t=el.textContent||'',badge=null;
-  if(/Combined/.test(t)&&/₹199/.test(t))badge='<s>₹399</s> ₹199 · OVL';
+  if(/Math \+ Reasoning \+ English \+ Computer Combo/.test(t)&&/₹159/.test(t))badge='<s>₹399</s> ₹159 · COMBO';
+  else if(/Combined/.test(t)&&/₹199/.test(t))badge='<s>₹399</s> ₹199 · OVL';
   else if(/All Batch Combo/.test(t)&&/₹599/.test(t))badge='<s>₹799</s> ₹599 · OVL';
-  else if(/Combo/.test(t)&&/₹399/.test(t))badge='<s>₹599</s> ₹399 · OVL';
+  else if(/SI \+ CUSE \+ ASO \+ PEO Combo/.test(t)&&/₹399/.test(t))badge='<s>₹599</s> ₹399 · OVL';
   if(badge){var s=document.createElement('span');s.className='ovl-price-badge';s.innerHTML=badge;el.appendChild(s)}
  });
 }
