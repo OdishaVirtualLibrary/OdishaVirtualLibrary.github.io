@@ -1,64 +1,565 @@
 {
-  "date": "2026-12-15",
-  "label": "15 Dec 2026",
+  "date": "2026-12-16",
+  "label": "16 Dec 2026",
   "items": [
-    {"category": "Odisha", "examPoint": "CM PRAGATI: Odisha's PM PRAGATI-style monthly project monitoring, launched 14 December 2026.", "headline": "Odisha launches CM PRAGATI to monitor major infrastructure projects", "icon": "📊", "source": "Sambad English", "sourceUrl": "https://sambadenglish.com/latest-news/odisha-launches-cm-pragati-for-high-level-monitoring-of-infra-projects-12909295/amp", "summary": "The Odisha government has launched CM PRAGATI, a high-level monitoring mechanism modelled on the Centre's PM PRAGATI framework, with its first committee meeting chaired by Chief Minister Mohan Charan Majhi at Lok Seva Bhawan on 14 December. Projects reviewed included the Maa Tarini Temple development at Ghatagaon, the Jaydev Vihar-Nandankanan road expansion, the second high-level bridge over the Kathajodi in Kataka and the Godabarish Mishra Model Primary Schools. The Chief Minister set November 2028 for the Jaydev Vihar-Nandankanan road and directed that 15 model schools be completed by April 2027, with monthly CM PRAGATI reviews."},
-    {"category": "Odisha", "examPoint": "IB Thermal expansion: 2 x 660 MW ultra-supercritical, BHEL BTG package Rs 10,049.36 crore, Banharpali, Jharsuguda.", "headline": "BHEL gets Rs 10,049 crore package for IB Thermal expansion in Jharsuguda", "icon": "⚡", "source": "The Samaja / PTI", "sourceUrl": "https://thesamaja.com/en/jobs/odisha-cabinet-clears-rs-1500-crore-river-projects-shrimp-mission-to-boost-exports", "summary": "The Odisha Cabinet has approved awarding the main Boiler-Turbine-Generator package worth Rs 10,049.36 crore to BHEL for expanding the IB Thermal Power Station at Banharpali in Jharsuguda district. The project will add two 660 MW ultra-supercritical units, a total of 1,320 MW, lifting OPGC's capacity from 1,740 MW to 3,060 MW. The Cabinet also cleared a Rs 281.89 crore transmission upgrade to meet power demand from Infocity-II in Bhubaneswar."},
-    {"category": "Odisha", "examPoint": "YATS 20th edition: 30 Odisha students to visit ISRO; over 1 lakh participants from 270 schools, 30 districts.", "headline": "30 Odisha school students selected to visit ISRO facility under YATS", "icon": "🚀", "source": "Careers360", "sourceUrl": "https://news.careers360.com/odisha-30-school-students-visit-isro-facility", "summary": "Thirty school students from across Odisha will visit an ISRO facility after being selected through Tata Steel's Young Astronomer Talent Search, YATS, run with the Pathani Samanta Planetarium. State Science and Technology Minister Krushna Chandra Patra felicitated the winners, who will interact with scientists and learn about India's space research programmes. More than one lakh students from 270 schools in all 30 districts took part in the 20th edition of YATS."},
-    {"category": "Odisha", "examPoint": "8th Odisha State Book Festival: IDCO Exhibition Ground, Bhubaneswar, extended to 16 December 2026.", "headline": "Eighth Odisha State Book Festival extended till 16 December", "icon": "📚", "source": "Sambad English", "sourceUrl": "https://dev.samajaepaper.in/article/latest-news/odisha-state-book-fair-extended-by-two-days-till-december-16-12903927/12218788", "summary": "The eighth Odisha State Book Festival at IDCO Exhibition Ground, Unit-3, Bhubaneswar, has been extended by two days till 16 December following a large turnout, particularly of students. Chief Minister Mohan Charan Majhi announced the extension on Sunday; the fair was earlier to close on 14 December. Attractions include an open stage, a children's corner and the Maharaja Kapilendra Deva Pavilion."},
-    {"category": "National", "examPoint": "Rajasthan UCC Bill 2026: fifth state; committee head Justice Ranjana Prakash Desai; President's assent pending.", "headline": "Rajasthan becomes fifth state to pass Uniform Civil Code Bill", "icon": "⚖️", "source": "ANI", "sourceUrl": "https://gradientebusiness.com/news/rajasthan-assembly-passes-uniform-civil-code-bill-becomes-fifth-state-to-adopt-legislation", "summary": "The Rajasthan Legislative Assembly passed the Rajasthan Uniform Civil Code Bill, 2026 on 14 December, making Rajasthan the fifth state to pass UCC legislation after Uttarakhand, Gujarat, Assam and Madhya Pradesh. Based on a committee headed by former Supreme Court judge Ranjana Prakash Desai, the Bill sets common rules for marriage, divorce, inheritance and live-in relationships, while exempting Scheduled Tribes. It still needs the President's assent before it can come into force."},
-    {"category": "National", "examPoint": "e-DRT 2.0: Department of Financial Services, for DRTs and DRATs, launched 14 December 2026.", "headline": "Finance Ministry launches e-DRT 2.0 for debt recovery tribunals", "icon": "🏛️", "source": "PIB", "sourceUrl": "https://prelims.ai/upsc-current-affairs/2026-12-14", "summary": "The Department of Financial Services in the Ministry of Finance launched e-DRT 2.0 on 14 December to modernise Debts Recovery Tribunals and Debts Recovery Appellate Tribunals across India. The upgraded platform offers easier e-filing, streamlined case workflows, online record inspection, MIS reporting and stronger security. Faster debt recovery is expected to help banks reduce non-performing assets and improve ease of doing business."},
-    {"category": "International", "examPoint": "India-US Interim Bilateral Trade Agreement: substantial conclusion at Miami G20; USD 500 billion trade target by 2030; final signing pending.", "headline": "India and US announce substantial conclusion of interim trade agreement", "icon": "🤝", "source": "PIB", "sourceUrl": "https://www.thenewshour.org/news-plus/pib-news-and-releases/india-united-states-interim-bilateral-trade-agreement/", "summary": "India and the United States have announced the substantial conclusion of negotiations on an Interim Bilateral Trade Agreement on the sidelines of the G20 Summit in Miami. The Commerce Ministry said the agreement aims to open opportunities for Indian MSMEs, farmers and industry and take bilateral trade towards USD 500 billion by 2030. It will take effect only after the final text is signed and domestic legal procedures are completed in both countries."},
-    {"category": "International", "examPoint": "G20 DEEP, FAIR, FAST proposed by India at 21st G20 Summit, Miami; next chair United Kingdom.", "headline": "PM Modi proposes G20 DEEP, FAIR and FAST at Miami summit", "icon": "🌍", "source": "ANI", "sourceUrl": "https://anine.ws/en/world/modi-g20-miami-deep-fair-fast-initiatives", "summary": "Addressing the opening plenary of the 21st G20 Leaders' Summit in Miami, Prime Minister Narendra Modi proposed three initiatives for the Global South: G20 DEEP to share deregulation experience, G20 FAIR for transparent international credit ratings, and G20 FAST for faster, cheaper and safer cross-border remittances. The two-day summit at Trump National Doral closes today, 15 December, with the United States handing the G20 presidency to the United Kingdom."},
-    {"category": "Economy", "examPoint": "November 2026 CPI: 6.17%, food 9.04%, base 2024=100, compiled by NSO under MoSPI.", "headline": "Retail inflation rises to 6.17 per cent in November, above RBI limit", "icon": "📈", "source": "Forbes India / MoSPI", "sourceUrl": "https://www.forbesindia.com/business/economy/retail-inflation-stays-above-rbis-6-percent-limit-for-second-straight-month-article/3001613", "summary": "India's retail inflation measured by the Consumer Price Index rose to 6.17 per cent in November 2026 from 6.09 per cent in October, provisional MoSPI data released on 14 December showed. It stayed above the RBI's 6 per cent upper tolerance limit for a second straight month, with rural inflation at 6.74 per cent, urban at 5.46 per cent and food inflation at 9.04 per cent. The CPI series uses 2024 as the base year, and December data is due on 12 January 2027."},
-    {"category": "Economy", "examPoint": "November 2026: exports USD 42.08 bn, imports USD 91.71 bn, record goods deficit USD 49.63 bn.", "headline": "Goods trade deficit hits record USD 49.63 billion in November", "icon": "🚢", "source": "The Hindu BusinessLine", "sourceUrl": "https://www.thehindubusinessline.com/economy/goods-trade-deficit-hits-record-high-in-nov-as-crude-gold-imports-surge/article71814135.ece", "summary": "India's merchandise trade deficit widened to a record USD 49.63 billion in November 2026, Commerce Ministry data released on 14 December showed. Goods exports grew 11.2 per cent to USD 42.08 billion, but imports surged 45.6 per cent to USD 91.71 billion, driven by crude oil, gold, silver and electronics. Counting services, total exports in April-November 2026-27 were estimated at USD 645.07 billion, up 15.26 per cent."},
-    {"category": "Sports", "examPoint": "Vaibhav Sooryavanshi: youngest men's List A captain, 15 years 262 days, 102 off 42 balls, Vijay Hazare Trophy.", "headline": "Vaibhav Sooryavanshi, 15, becomes youngest men's List A captain with 42-ball hundred", "icon": "🏏", "source": "Rajasthan Royals", "sourceUrl": "https://www.rajasthanroyals.com/latest-news/vijay-hazare-trophy-2026-27-vaibhav-sooryavanshi-youngest-captain-men-list-a-cricket", "summary": "Bihar's Vaibhav Sooryavanshi became the youngest captain in men's List A cricket at 15 years and 262 days during the Vijay Hazare Trophy match against Tamil Nadu in Rajkot on 14 December. He marked the occasion with 102 off 42 balls, reaching his century in 41 balls with 13 sixes, though Bihar fell four runs short chasing 423. He broke Mahipal Lomror's record of captaining at 18 years and 85 days in 2018."},
-    {"category": "Sports", "examPoint": "ISSF General Assembly, Rome: Kalikesh Narayan Singh Deo on Executive Committee; Pawankumar Singh chairs Judges Committee.", "headline": "Kalikesh Narayan Singh Deo elected to ISSF Executive Committee", "icon": "🎯", "source": "IANS", "sourceUrl": "https://ianslive.in/nrai-chief-kalikesh-narayan-singh-deo-elected-to-issf-executive-committee--20261214195544", "summary": "National Rifle Association of India president Kalikesh Narayan Singh Deo has been elected a member of the Executive Committee of the International Shooting Sport Federation, ISSF. The elections were held during the ISSF General Assembly in Rome, Italy, on 13 and 14 December 2026. NRAI Secretary General Pawankumar Singh was elected unopposed as chairperson of the ISSF Judges Committee."},
-    {"category": "Sports", "examPoint": "6th Hockey India Senior Women Inter-Department Championship: RSPB champions, Shivaji Stadium, New Delhi.", "headline": "Railways win Hockey India Senior Women Inter-Department title", "icon": "🏑", "source": "Hockey India", "sourceUrl": "https://mapmytimes.com/articles/rspb-win-hockey-india-senior-women-inter-department-championship-14-december-2026", "summary": "Railway Sports Promotion Board won the 6th Hockey India Senior Women Inter-Department National Championship 2026 in New Delhi on 14 December, beating Indian Oil Corporation 3-0 in a shootout after the final ended 1-1 at Shivaji Stadium. Sports Authority of India finished third, defeating Central Board of Direct Taxes 2-0. RSPB's Nidhi was named Player of the Match in the final and Player of the Tournament."},
-    {"category": "Awards", "examPoint": "7th National Water Awards 2025: 69 winners; UP first in water resource management; ceremony 28 December 2026.", "headline": "7th National Water Awards: 69 winners announced, UP best state", "icon": "💧", "source": "PIB", "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349455&reg=48&lang=2", "summary": "Union Jal Shakti Minister C R Patil announced 69 winners of the 7th National Water Awards, 2025, in New Delhi on 14 December. Uttar Pradesh ranked first among states for water resource management, while Tamil Nadu led in Jal Jeevan Mission and Andhra Pradesh in Jal Sanchay Jan Bhagidari. President Droupadi Murmu will confer the awards on 28 December 2026 at Vigyan Bhawan."},
-    {"category": "Science", "examPoint": "First Korea-India space JWG: Bengaluru, ISRO-KASA, NavIC and lunar lander cooperation.", "headline": "India and South Korea hold first space Joint Working Group in Bengaluru", "icon": "🛰️", "source": "KASA", "sourceUrl": "https://amaravatipatrika.in/article/india-isro-south-korea-3-track-space-jwg-bengaluru-navic/", "summary": "The first Korea-India space Joint Working Group met in Bengaluru with ISRO, NewSpace India Limited and South Korea's space agency KASA, which announced the meeting on 14 December. The two sides detailed cooperation in satellite navigation, lunar lander technology and deep-space antennas. South Korea plans positioning-system monitoring stations in India, while India plans a NavIC receiver in South Korea, with an implementing arrangement expected in 2027."}
+    {
+      "category": "Odisha",
+      "icon": "🏆",
+      "headline": "Odisha wins first prize at National Energy Conservation Awards 2026",
+      "summary": "Odisha has won First Prize in the State Performance Award (Institutions) category at the National Energy Conservation Awards 2026, organised by the Bureau of Energy Efficiency under the Union Ministry of Power. The awards were presented at Vigyan Bhawan in New Delhi on 14 December, observed every year as National Energy Conservation Day. The honour recognises the state's Designated Agency for energy efficiency, with Odisha also meeting its target of three lakh rooftop solar installations ahead of schedule.",
+      "examPoint": "NECA 2026: Odisha first prize, State Performance (Institutions); BEE, Ministry of Power; 14 December, Vigyan Bhawan.",
+      "source": "Industry Odisha",
+      "sourceUrl": "https://www.industryodisha.com/odisha-1/odisha-wins-top-national-award-for-energy-efficiency-among-big-states"
+    },
+    {
+      "category": "Odisha",
+      "icon": "🩺",
+      "headline": "Odisha government assures ASHA workers, appeals to resume duty",
+      "summary": "Odisha Health Minister Mukesh Mahaling on 15 December assured protesting ASHA workers that the state government will accept key demands and appealed to them to resume duty from Wednesday, 16 December. After talks with the Odisha State ASHA Karmi Sangh, he said Chief Minister Mohan Charan Majhi will announce the decisions soon. Thousands of ASHA workers had been demonstrating in Bhubaneswar with a nine-point charter including minimum wages, maternity benefits and higher retirement benefits.",
+      "examPoint": "ASHA = Accredited Social Health Activist; nine-point charter; assurance by Health Minister Mukesh Mahaling, 15 December 2026.",
+      "source": "New Kerala / IANS",
+      "sourceUrl": "https://www.newkerala.com/news/a/odisha-govt-assures-action-asha-demands-health-minister-316.htm"
+    },
+    {
+      "category": "Odisha",
+      "icon": "🛣️",
+      "headline": "Work begins on Rs 1,521 crore Sambalpur bypass greenfield highway",
+      "summary": "The National Highways Authority of India has begun construction of the 35.384-km Sambalpur Bypass Greenfield Highway in Odisha at an estimated cost of Rs 1,521.19 crore, the Union Road Transport Ministry said on 14 December. The four-lane road will run from Kalamati on NH-53 to Debeipali on SH-10, the Biju Expressway, and is targeted for completion by April 2029. It will divert heavy vehicles away from Sambalpur city and forms part of the Sambalpur-Angul-Cuttack-Paradip Economic Corridor.",
+      "examPoint": "Sambalpur bypass: 35.384 km, Rs 1,521.19 crore, Kalamati (NH-53) to Debeipali (SH-10), target April 2029.",
+      "source": "Citizen Square Odisha / MoRTH",
+      "sourceUrl": "https://odisha.citizensquare.in/en/story/work-begins-on-1-521-crore-sambalpur-bypass-highway-due-by-april-2029-685629"
+    },
+    {
+      "category": "Odisha",
+      "icon": "🌺",
+      "headline": "Odisha and Bali plan Kalinga Chair and Cuttack cultural centre",
+      "summary": "Odisha and Indonesia's Bali are exploring closer ties in education, tourism, handicrafts, trade and culture, following Chief Minister Mohan Charan Majhi's meeting with a Bali delegation led by Padma Shri awardee Agus Indra Udayana at Lok Seva Bhawan on 15 December. Proposals include a Kalinga Chair at a university in Bali for research on shared maritime heritage and a dedicated Indonesian cultural centre along the Mahanadi riverfront in Cuttack. The two sides also discussed raising exports of Odisha handloom and processed food to Indonesia.",
+      "examPoint": "Kalinga Chair proposed at a Bali university; Indonesian cultural centre on Mahanadi riverfront, Cuttack; delegation led by Agus Indra Udayana.",
+      "source": "Sambad English",
+      "sourceUrl": "https://sambadenglish.com/latest-news/odisha-indonesias-bali-explore-cooperation-in-education-tourism-trade-and-culture-12912693"
+    },
+    {
+      "category": "National",
+      "icon": "⚓",
+      "headline": "Union Cabinet approves Sagarmala 2.0 with Rs 8,872.85 crore outlay",
+      "summary": "The Union Cabinet chaired by Prime Minister Narendra Modi has approved the Sagarmala 2.0 scheme with a budgetary outlay of Rs 8,872.85 crore for ten years, from 2026-27 to 2035-36, the Ports Ministry announced on 15 December. The scheme will support port-led development, island development, coastal community development and coastal shipping, port modernisation and port connectivity. It targets about 160 MTPA of additional port capacity, with financial assistance up to 50 per cent of project cost and up to 100 per cent for island projects.",
+      "examPoint": "Sagarmala 2.0: Rs 8,872.85 crore, FY2026-27 to FY2035-36, five pillars, 160 MTPA capacity target.",
+      "source": "PIB / IANS",
+      "sourceUrl": "https://hiindia.com/sagarmala-2-0-project-to-boost-maritime-sector-across-five-pillars-spur-coastal-development/"
+    },
+    {
+      "category": "National",
+      "icon": "🇮🇳",
+      "headline": "President Murmu begins nine-day visit to Tamil Nadu, Puducherry and Telangana",
+      "summary": "President Droupadi Murmu will visit Tamil Nadu, Puducherry and Telangana from 16 to 24 December 2026, the President's Secretariat announced on 15 December. She will offer prayers at Rameshwaram and the Meenakshi Amman Temple in Madurai on 16 December and attend the Kalakshetra Foundation's 73rd Annual Art Festival in Chennai on 17 December. On 18 December she will inaugurate the 53rd Rashtriya Bal Vaigyanik Pradarshani in Puducherry, then stay at Rashtrapati Nilayam, Secunderabad, until 24 December.",
+      "examPoint": "President's southern tour: 16-24 December 2026; 53rd Rashtriya Bal Vaigyanik Pradarshani, Puducherry; winter stay at Rashtrapati Nilayam, Secunderabad.",
+      "source": "PIB",
+      "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349982&reg=3&lang=1"
+    },
+    {
+      "category": "International",
+      "icon": "🌍",
+      "headline": "G20 Miami summit closes with Doral Declaration, Brazil dissents",
+      "summary": "The 21st G20 Leaders' Summit in Miami closed on 15 December with the Doral Declaration, endorsed by the other participating members including India, the United States, China, Russia, the European Union and the African Union. Brazil refused to endorse the text, saying it does not recognise it as a G20 leaders' declaration and objecting to the omission of climate change; South Africa had not been invited. The declaration stresses economic growth, deregulation, energy abundance and innovation, and G20 declarations are not legally binding.",
+      "examPoint": "21st G20 Summit, Miami (Doral), 14-15 December 2026; Brazil lone non-endorser; next presidency United Kingdom (2027).",
+      "source": "White House / Itamaraty reports",
+      "sourceUrl": "https://www.567politics.com/news/brazil-refuses-g20-doral-declaration-itamaraty-climate-forced-labor-section-301-tariff-south-africa-lula-december-2026"
+    },
+    {
+      "category": "International",
+      "icon": "🤝",
+      "headline": "India hosts first ACITI Leaders' Summit with Australia and Canada",
+      "summary": "India hosted the first Leaders' Summit of the Australia-Canada-India Technology and Innovation Partnership, ACITI, in Miami on 15 December on the margins of the G20 Summit. Prime Ministers Narendra Modi, Anthony Albanese and Mark Carney agreed to advance cooperation in trusted artificial intelligence, semiconductor supply chains and innovation and talent development. ACITI was launched in Johannesburg in November 2025, and India offered to host the inaugural ACITI Innovates platform in the first half of 2027.",
+      "examPoint": "ACITI = Australia-Canada-India Technology and Innovation Partnership; launched Johannesburg, November 2025; first leaders' summit Miami, 15 December 2026.",
+      "source": "PIB / MEA",
+      "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350125&reg=3&lang=1"
+    },
+    {
+      "category": "Economy",
+      "icon": "📊",
+      "headline": "Unemployment rate eases to 4.7 per cent in November: PLFS",
+      "summary": "India's overall unemployment rate for persons aged 15 years and above declined to 4.7 per cent in November 2026 from 4.9 per cent in October, the Periodic Labour Force Survey monthly bulletin released on 15 December showed. Urban unemployment fell to 6.3 per cent, its lowest since November 2025, while the labour force participation rate rose to 56.3 per cent and female participation reached 36.1 per cent. The PLFS is conducted by the National Statistics Office under the Ministry of Statistics and Programme Implementation.",
+      "examPoint": "PLFS November 2026: unemployment 4.7%, urban 6.3%, LFPR 56.3%, female LFPR 36.1%; NSO under MoSPI, Current Weekly Status.",
+      "source": "PIB / MoSPI",
+      "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349810&reg=3&lang=1"
+    },
+    {
+      "category": "Economy",
+      "icon": "🏦",
+      "headline": "India and ADB sign USD 516.83 million loans for Karnataka and Tripura",
+      "summary": "The Government of India and the Asian Development Bank signed two loan agreements totalling USD 516.83 million on 15 December 2026. The USD 341.33 million Karnataka Rural Roads Improvement Project will upgrade over 5,000 km of rural roads across all 31 districts of Karnataka. The USD 175.5 million Transforming Renewable Energy Acceleration in Tripura Programme will provide affordable clean electricity to low-income households while modernising the grid and supporting green livelihoods.",
+      "examPoint": "ADB loans: USD 516.83 million total; Karnataka roads USD 341.33 million (5,000 km, 31 districts); Tripura clean energy USD 175.5 million; ADB HQ Manila.",
+      "source": "PIB / Ministry of Finance",
+      "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349931&reg=3&lang=1"
+    },
+    {
+      "category": "Sports",
+      "icon": "🏑",
+      "headline": "India win both titles at inaugural FIH Youth Hockey5s World Cup",
+      "summary": "India achieved a double triumph at the inaugural FIH Youth Hockey5s World Cup 2026 in Cairo, Egypt, winning both the men's and women's under-18 titles. The Indian men's team defeated South Africa 8-5 in the final, while the women's team beat Ukraine 3-2 to claim the championship. Hockey5s is the shorter five-a-side format of hockey promoted by the International Hockey Federation.",
+      "examPoint": "Inaugural FIH Youth Hockey5s World Cup, Cairo: India men beat South Africa 8-5, women beat Ukraine 3-2 (U-18).",
+      "source": "CivilGyan / FIH reports",
+      "sourceUrl": "https://www.civilgyantests.com/current-affairs/india-wins-double-titles-at-inaugural-fih-youth-hockey5s-wor-6b20ed020016c2ed96e28857"
+    },
+    {
+      "category": "Sports",
+      "icon": "🏏",
+      "headline": "India beat Thailand by 104 runs to top Women's U19 Asia Cup group",
+      "summary": "India defeated Thailand by 104 runs in Dubai on 15 December to finish the group stage of the ACC Women's Under-19 Asia Cup unbeaten with three wins from three matches. Batting first, India made 182 for 4 with half-centuries from Kumari Palak and Nidhi Mahto, and Uma Kashvi took three wickets for nine runs. The defending champions had already reached the semi-finals of the T20 tournament.",
+      "examPoint": "ACC Women's U19 Asia Cup, Dubai: India 182/4 beat Thailand by 104 runs; India defending champions, into semi-finals.",
+      "source": "Citizen Square",
+      "sourceUrl": "https://citizensquare.in/en/story/india-beat-thailand-by-104-runs-to-finish-unbeaten-in-women-s-u19-asia-142f6d"
+    },
+    {
+      "category": "Awards",
+      "icon": "🎼",
+      "headline": "Jayanthi Kumaresh receives M.S. Subbulakshmi Award at Music Academy centenary",
+      "summary": "Veena exponent Jayanthi Kumaresh received the M.S. Subbulakshmi Award, instituted by The Hindu, at the inauguration of the Music Academy's 100th Annual Conference and Concerts in Chennai on 15 December. She is the Sangita Kalanidhi designate for 2026 and will preside over the conference's morning academic sessions. The Academy said the Saraswati veena was being honoured with its highest award after a gap of 34 years, the last veena artiste so honoured being Thanjavur K.P. Sivanandam in 1992.",
+      "examPoint": "Sangita Kalanidhi 2026: Jayanthi Kumaresh (Saraswati veena); Music Academy, Chennai, 100th conference; first veena honour in 34 years.",
+      "source": "The Hindu reports",
+      "sourceUrl": "https://mapmytimes.com/articles/chennai-music-academy-100th-annual-festival-jayanthi-kumaresh-2026"
+    },
+    {
+      "category": "Science",
+      "icon": "🧲",
+      "headline": "India's first commercial rare earth magnet plant opens near Hyderabad",
+      "summary": "Union Heavy Industries Minister H. D. Kumaraswamy inaugurated India's first commercial-scale sintered neodymium-iron-boron rare earth permanent magnet plant at IDA Bollaram near Hyderabad on 14 December. The Rs 250 crore Midwest Energy facility has begun trial runs at 500 tonnes per annum, with commercial sales expected from January 2027. Such magnets are used in electric vehicle motors, wind turbines and defence systems, and the plant supports the Centre's Rs 7,280 crore scheme targeting 6,000 tonnes per annum of domestic capacity.",
+      "examPoint": "First commercial NdFeB magnet plant: IDA Bollaram, Hyderabad; Midwest Energy, Rs 250 crore, 500 TPA; REPM scheme Rs 7,280 crore, 6,000 MTPA target.",
+      "source": "PIB",
+      "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2349783&reg=48&lang=2"
+    },
+    {
+      "category": "Science",
+      "icon": "🌡️",
+      "headline": "IMD: current El Nino is strongest since 1950, may last till May",
+      "summary": "The India Meteorological Department said at a media workshop in New Delhi on 15 December that the ongoing El Nino is the strongest since 1950, as described by the World Meteorological Organization, with sea surface temperature anomalies of +2.4 degrees Celsius in the Nino 3.4 region. El Nino conditions are near-certain to continue through March 2027 and may persist till May, easing by June. The IMD said the 2027 monsoon could then be normal to above normal, though this is not yet a formal forecast.",
+      "examPoint": "El Nino 2026: strongest since 1950 (WMO); Nino 3.4 anomaly +2.4°C; likely till May 2027; IMD under Ministry of Earth Sciences.",
+      "source": "PIB / IMD",
+      "sourceUrl": "https://citizensquare.in/en/story/el-nino-likely-to-last-till-may-but-2027-monsoon-should-not-be-weak-4634e6"
+    }
   ],
   "archive": [
+    {
+      "date": "2026-12-15",
+      "label": "15 Dec 2026",
+      "items": [
+        {
+          "category": "Odisha",
+          "examPoint": "CM PRAGATI: Odisha's PM PRAGATI-style monthly project monitoring, launched 14 December 2026.",
+          "headline": "Odisha launches CM PRAGATI to monitor major infrastructure projects",
+          "icon": "📊",
+          "source": "Sambad English",
+          "sourceUrl": "https://sambadenglish.com/latest-news/odisha-launches-cm-pragati-for-high-level-monitoring-of-infra-projects-12909295/amp",
+          "summary": "The Odisha government has launched CM PRAGATI, a high-level monitoring mechanism modelled on the Centre's PM PRAGATI framework, with its first committee meeting chaired by Chief Minister Mohan Charan Majhi at Lok Seva Bhawan on 14 December. Projects reviewed included the Maa Tarini Temple development at Ghatagaon, the Jaydev Vihar-Nandankanan road expansion, the second high-level bridge over the Kathajodi in Kataka and the Godabarish Mishra Model Primary Schools. The Chief Minister set November 2028 for the Jaydev Vihar-Nandankanan road and directed that 15 model schools be completed by April 2027, with monthly CM PRAGATI reviews."
+        },
+        {
+          "category": "Odisha",
+          "examPoint": "IB Thermal expansion: 2 x 660 MW ultra-supercritical, BHEL BTG package Rs 10,049.36 crore, Banharpali, Jharsuguda.",
+          "headline": "BHEL gets Rs 10,049 crore package for IB Thermal expansion in Jharsuguda",
+          "icon": "⚡",
+          "source": "The Samaja / PTI",
+          "sourceUrl": "https://thesamaja.com/en/jobs/odisha-cabinet-clears-rs-1500-crore-river-projects-shrimp-mission-to-boost-exports",
+          "summary": "The Odisha Cabinet has approved awarding the main Boiler-Turbine-Generator package worth Rs 10,049.36 crore to BHEL for expanding the IB Thermal Power Station at Banharpali in Jharsuguda district. The project will add two 660 MW ultra-supercritical units, a total of 1,320 MW, lifting OPGC's capacity from 1,740 MW to 3,060 MW. The Cabinet also cleared a Rs 281.89 crore transmission upgrade to meet power demand from Infocity-II in Bhubaneswar."
+        },
+        {
+          "category": "Odisha",
+          "examPoint": "YATS 20th edition: 30 Odisha students to visit ISRO; over 1 lakh participants from 270 schools, 30 districts.",
+          "headline": "30 Odisha school students selected to visit ISRO facility under YATS",
+          "icon": "🚀",
+          "source": "Careers360",
+          "sourceUrl": "https://news.careers360.com/odisha-30-school-students-visit-isro-facility",
+          "summary": "Thirty school students from across Odisha will visit an ISRO facility after being selected through Tata Steel's Young Astronomer Talent Search, YATS, run with the Pathani Samanta Planetarium. State Science and Technology Minister Krushna Chandra Patra felicitated the winners, who will interact with scientists and learn about India's space research programmes. More than one lakh students from 270 schools in all 30 districts took part in the 20th edition of YATS."
+        },
+        {
+          "category": "Odisha",
+          "examPoint": "8th Odisha State Book Festival: IDCO Exhibition Ground, Bhubaneswar, extended to 16 December 2026.",
+          "headline": "Eighth Odisha State Book Festival extended till 16 December",
+          "icon": "📚",
+          "source": "Sambad English",
+          "sourceUrl": "https://dev.samajaepaper.in/article/latest-news/odisha-state-book-fair-extended-by-two-days-till-december-16-12903927/12218788",
+          "summary": "The eighth Odisha State Book Festival at IDCO Exhibition Ground, Unit-3, Bhubaneswar, has been extended by two days till 16 December following a large turnout, particularly of students. Chief Minister Mohan Charan Majhi announced the extension on Sunday; the fair was earlier to close on 14 December. Attractions include an open stage, a children's corner and the Maharaja Kapilendra Deva Pavilion."
+        },
+        {
+          "category": "National",
+          "examPoint": "Rajasthan UCC Bill 2026: fifth state; committee head Justice Ranjana Prakash Desai; President's assent pending.",
+          "headline": "Rajasthan becomes fifth state to pass Uniform Civil Code Bill",
+          "icon": "⚖️",
+          "source": "ANI",
+          "sourceUrl": "https://gradientebusiness.com/news/rajasthan-assembly-passes-uniform-civil-code-bill-becomes-fifth-state-to-adopt-legislation",
+          "summary": "The Rajasthan Legislative Assembly passed the Rajasthan Uniform Civil Code Bill, 2026 on 14 December, making Rajasthan the fifth state to pass UCC legislation after Uttarakhand, Gujarat, Assam and Madhya Pradesh. Based on a committee headed by former Supreme Court judge Ranjana Prakash Desai, the Bill sets common rules for marriage, divorce, inheritance and live-in relationships, while exempting Scheduled Tribes. It still needs the President's assent before it can come into force."
+        },
+        {
+          "category": "National",
+          "examPoint": "e-DRT 2.0: Department of Financial Services, for DRTs and DRATs, launched 14 December 2026.",
+          "headline": "Finance Ministry launches e-DRT 2.0 for debt recovery tribunals",
+          "icon": "🏛️",
+          "source": "PIB",
+          "sourceUrl": "https://prelims.ai/upsc-current-affairs/2026-12-14",
+          "summary": "The Department of Financial Services in the Ministry of Finance launched e-DRT 2.0 on 14 December to modernise Debts Recovery Tribunals and Debts Recovery Appellate Tribunals across India. The upgraded platform offers easier e-filing, streamlined case workflows, online record inspection, MIS reporting and stronger security. Faster debt recovery is expected to help banks reduce non-performing assets and improve ease of doing business."
+        },
+        {
+          "category": "International",
+          "examPoint": "India-US Interim Bilateral Trade Agreement: substantial conclusion at Miami G20; USD 500 billion trade target by 2030; final signing pending.",
+          "headline": "India and US announce substantial conclusion of interim trade agreement",
+          "icon": "🤝",
+          "source": "PIB",
+          "sourceUrl": "https://www.thenewshour.org/news-plus/pib-news-and-releases/india-united-states-interim-bilateral-trade-agreement/",
+          "summary": "India and the United States have announced the substantial conclusion of negotiations on an Interim Bilateral Trade Agreement on the sidelines of the G20 Summit in Miami. The Commerce Ministry said the agreement aims to open opportunities for Indian MSMEs, farmers and industry and take bilateral trade towards USD 500 billion by 2030. It will take effect only after the final text is signed and domestic legal procedures are completed in both countries."
+        },
+        {
+          "category": "International",
+          "examPoint": "G20 DEEP, FAIR, FAST proposed by India at 21st G20 Summit, Miami; next chair United Kingdom.",
+          "headline": "PM Modi proposes G20 DEEP, FAIR and FAST at Miami summit",
+          "icon": "🌍",
+          "source": "ANI",
+          "sourceUrl": "https://anine.ws/en/world/modi-g20-miami-deep-fair-fast-initiatives",
+          "summary": "Addressing the opening plenary of the 21st G20 Leaders' Summit in Miami, Prime Minister Narendra Modi proposed three initiatives for the Global South: G20 DEEP to share deregulation experience, G20 FAIR for transparent international credit ratings, and G20 FAST for faster, cheaper and safer cross-border remittances. The two-day summit at Trump National Doral closes today, 15 December, with the United States handing the G20 presidency to the United Kingdom."
+        },
+        {
+          "category": "Economy",
+          "examPoint": "November 2026 CPI: 6.17%, food 9.04%, base 2024=100, compiled by NSO under MoSPI.",
+          "headline": "Retail inflation rises to 6.17 per cent in November, above RBI limit",
+          "icon": "📈",
+          "source": "Forbes India / MoSPI",
+          "sourceUrl": "https://www.forbesindia.com/business/economy/retail-inflation-stays-above-rbis-6-percent-limit-for-second-straight-month-article/3001613",
+          "summary": "India's retail inflation measured by the Consumer Price Index rose to 6.17 per cent in November 2026 from 6.09 per cent in October, provisional MoSPI data released on 14 December showed. It stayed above the RBI's 6 per cent upper tolerance limit for a second straight month, with rural inflation at 6.74 per cent, urban at 5.46 per cent and food inflation at 9.04 per cent. The CPI series uses 2024 as the base year, and December data is due on 12 January 2027."
+        },
+        {
+          "category": "Economy",
+          "examPoint": "November 2026: exports USD 42.08 bn, imports USD 91.71 bn, record goods deficit USD 49.63 bn.",
+          "headline": "Goods trade deficit hits record USD 49.63 billion in November",
+          "icon": "🚢",
+          "source": "The Hindu BusinessLine",
+          "sourceUrl": "https://www.thehindubusinessline.com/economy/goods-trade-deficit-hits-record-high-in-nov-as-crude-gold-imports-surge/article71814135.ece",
+          "summary": "India's merchandise trade deficit widened to a record USD 49.63 billion in November 2026, Commerce Ministry data released on 14 December showed. Goods exports grew 11.2 per cent to USD 42.08 billion, but imports surged 45.6 per cent to USD 91.71 billion, driven by crude oil, gold, silver and electronics. Counting services, total exports in April-November 2026-27 were estimated at USD 645.07 billion, up 15.26 per cent."
+        },
+        {
+          "category": "Sports",
+          "examPoint": "Vaibhav Sooryavanshi: youngest men's List A captain, 15 years 262 days, 102 off 42 balls, Vijay Hazare Trophy.",
+          "headline": "Vaibhav Sooryavanshi, 15, becomes youngest men's List A captain with 42-ball hundred",
+          "icon": "🏏",
+          "source": "Rajasthan Royals",
+          "sourceUrl": "https://www.rajasthanroyals.com/latest-news/vijay-hazare-trophy-2026-27-vaibhav-sooryavanshi-youngest-captain-men-list-a-cricket",
+          "summary": "Bihar's Vaibhav Sooryavanshi became the youngest captain in men's List A cricket at 15 years and 262 days during the Vijay Hazare Trophy match against Tamil Nadu in Rajkot on 14 December. He marked the occasion with 102 off 42 balls, reaching his century in 41 balls with 13 sixes, though Bihar fell four runs short chasing 423. He broke Mahipal Lomror's record of captaining at 18 years and 85 days in 2018."
+        },
+        {
+          "category": "Sports",
+          "examPoint": "ISSF General Assembly, Rome: Kalikesh Narayan Singh Deo on Executive Committee; Pawankumar Singh chairs Judges Committee.",
+          "headline": "Kalikesh Narayan Singh Deo elected to ISSF Executive Committee",
+          "icon": "🎯",
+          "source": "IANS",
+          "sourceUrl": "https://ianslive.in/nrai-chief-kalikesh-narayan-singh-deo-elected-to-issf-executive-committee--20261214195544",
+          "summary": "National Rifle Association of India president Kalikesh Narayan Singh Deo has been elected a member of the Executive Committee of the International Shooting Sport Federation, ISSF. The elections were held during the ISSF General Assembly in Rome, Italy, on 13 and 14 December 2026. NRAI Secretary General Pawankumar Singh was elected unopposed as chairperson of the ISSF Judges Committee."
+        },
+        {
+          "category": "Sports",
+          "examPoint": "6th Hockey India Senior Women Inter-Department Championship: RSPB champions, Shivaji Stadium, New Delhi.",
+          "headline": "Railways win Hockey India Senior Women Inter-Department title",
+          "icon": "🏑",
+          "source": "Hockey India",
+          "sourceUrl": "https://mapmytimes.com/articles/rspb-win-hockey-india-senior-women-inter-department-championship-14-december-2026",
+          "summary": "Railway Sports Promotion Board won the 6th Hockey India Senior Women Inter-Department National Championship 2026 in New Delhi on 14 December, beating Indian Oil Corporation 3-0 in a shootout after the final ended 1-1 at Shivaji Stadium. Sports Authority of India finished third, defeating Central Board of Direct Taxes 2-0. RSPB's Nidhi was named Player of the Match in the final and Player of the Tournament."
+        },
+        {
+          "category": "Awards",
+          "examPoint": "7th National Water Awards 2025: 69 winners; UP first in water resource management; ceremony 28 December 2026.",
+          "headline": "7th National Water Awards: 69 winners announced, UP best state",
+          "icon": "💧",
+          "source": "PIB",
+          "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349455&reg=48&lang=2",
+          "summary": "Union Jal Shakti Minister C R Patil announced 69 winners of the 7th National Water Awards, 2025, in New Delhi on 14 December. Uttar Pradesh ranked first among states for water resource management, while Tamil Nadu led in Jal Jeevan Mission and Andhra Pradesh in Jal Sanchay Jan Bhagidari. President Droupadi Murmu will confer the awards on 28 December 2026 at Vigyan Bhawan."
+        },
+        {
+          "category": "Science",
+          "examPoint": "First Korea-India space JWG: Bengaluru, ISRO-KASA, NavIC and lunar lander cooperation.",
+          "headline": "India and South Korea hold first space Joint Working Group in Bengaluru",
+          "icon": "🛰️",
+          "source": "KASA",
+          "sourceUrl": "https://amaravatipatrika.in/article/india-isro-south-korea-3-track-space-jwg-bengaluru-navic/",
+          "summary": "The first Korea-India space Joint Working Group met in Bengaluru with ISRO, NewSpace India Limited and South Korea's space agency KASA, which announced the meeting on 14 December. The two sides detailed cooperation in satellite navigation, lunar lander technology and deep-space antennas. South Korea plans positioning-system monitoring stations in India, while India plans a NavIC receiver in South Korea, with an implementing arrangement expected in 2027."
+        }
+      ]
+    },
     {
       "date": "2026-12-14",
       "label": "14 Dec 2026",
       "items": [
-    {"category": "Odisha", "icon": "🌊", "headline": "Odisha Cabinet approves Rs 1,000 crore Sanjeevani river rejuvenation programme", "summary": "The Odisha Cabinet chaired by Chief Minister Mohan Charan Majhi has approved the Rs 1,000 crore Sanjeevani River Rejuvenation Programme. Over five years it will dredge 374 km of critical stretches of nine rivers including the Rushikulya, Salandi, Kuakhai, Birupa and Kharasrota, along with seven major drainage channels. A separate Rs 500 crore River Mouth Dredging Programme will clear 20 river-mouth and estuary stretches to curb coastal flooding and saline ingress.", "examPoint": "Sanjeevani programme: Rs 1,000 crore, 374 km, nine rivers; river-mouth dredging Rs 500 crore.", "source": "Swabhimani Odia", "sourceUrl": "https://swabhimaniodia.in/news/odisha-cabinet-approves-1500-crore-river-projects-10331-crore-power-infrastructure-investments"},
-    {"category": "Odisha", "icon": "🏠", "headline": "Antyodaya Gruha Jojana target raised to 5.16 lakh houses in Odisha", "summary": "The Odisha Cabinet has expanded the Antyodaya Gruha Jojana housing target from 2.25 lakh to about 5.16 lakh houses. Around 2.91 lakh additional pucca houses will be built by using Rs 3,500 crore earlier earmarked for house repair, within the existing Rs 7,550 crore outlay. Housing assistance stays at Rs 1.20 lakh per household, with a higher Rs 35,000 incentive for completion within five months.", "examPoint": "Antyodaya Gruha Jojana: target 5.16 lakh houses, Rs 1.20 lakh assistance, Rs 35,000 early-completion incentive.", "source": "Sambad English", "sourceUrl": "https://sambadenglish.com/latest-news/odisha-cabinet-expands-antyodaya-gruha-jojana-target-to-516-lakh-houses-raises-early-completion-incentives-12902202"},
-    {"category": "Odisha", "icon": "🦐", "headline": "Odisha Shrimp Mission targets Rs 15,000 crore exports by 2036", "summary": "The Odisha Cabinet has approved the Odisha Shrimp Mission along with four new components under the Mukhyamantri Matsyajibi Kalyan Yojana, with a three-year outlay of Rs 459.5 crore. The mission aims to add 25,000 hectares under scientific shrimp farming and raise annual production to nine lakh metric tonnes. Its headline target is shrimp exports worth Rs 15,000 crore by 2036, supported by an Odisha Blue Economy Hub.", "examPoint": "Odisha Shrimp Mission: Rs 15,000 crore export target by 2036, 25,000 hectares, nine lakh MT production.", "source": "Indian Opinion", "sourceUrl": "https://indianopinion.org/odisha-clears-rs-459-5-crore-shrimp-mission-targeting-2036-exports/"},
-    {"category": "Odisha", "icon": "🎓", "headline": "Odisha scholarship third phase open; fresh applications close 28 December", "summary": "The Odisha Higher Education Department has opened the third phase of fresh applications under the Mukhyamantri Medhabi Chhatra Protsahan Yojana for 2026-27. Five schemes are covered, including e-Medhabruti UG, PG and Technical merit scholarships, Vyasakabi Fakir Mohan Bhasabruti and Gopabandhu Sikhya Sahayata Yojana. Eligible fresh students must apply on the Odisha State Scholarship Portal by 28 December 2026, and institutions will validate applications by 11 January 2027.", "examPoint": "MMCPY third phase: five schemes, last date 28 December 2026, portal scholarship.odisha.gov.in.", "source": "Careers360", "sourceUrl": "https://news.careers360.com/odisha-scholarship-2026-27-fresh-applications-open-mukhyamantri-medhabi-chhatra-protsahan-yojana-e-medhabruti-ug-pg-merit"},
-    {"category": "Odisha", "icon": "🚲", "headline": "Class 9 bicycle assistance raised to Rs 4,000 under Gangadhar Meher scheme", "summary": "The Odisha Cabinet has approved continuation of the Gangadhar Meher Shiksha Manak Brudhi Yojana, the free bicycle scheme for Class 9 students, with a total outlay of Rs 1,003.08 crore up to 2027-28. Financial assistance per student rises from Rs 3,500 to Rs 4,000 for 2026-27 and 2027-28. The scheme covers government, government-aided and SSD high schools and Odisha Adarsha Vidyalayas.", "examPoint": "Gangadhar Meher Shiksha Manak Brudhi Yojana: Class 9, Rs 4,000 bicycle assistance, outlay Rs 1,003.08 crore.", "source": "Sambad English", "sourceUrl": "https://sambadenglish.com/latest-news/free-bicycle-scheme-odisha-cabinet-approves-enhanced-assistance-of-rs-4000-per-student-12902272"},
-    {"category": "National", "icon": "🍲", "headline": "First National Tribal Food Festival concludes in Ooty", "summary": "The first-ever National Tribal Food Festival, organised by the Ministry of Tribal Affairs with the Tamil Nadu government and Nilgiris district administration, concluded at Ooty on 13 December. The two-day event featured a tribal food bazaar, state pavilions and a panel on tribal food and nutrition security. Recipes and food stories collected will feed a National Tribal Cuisine Repository Portal and a National Tribal Recipe Book.", "examPoint": "First National Tribal Food Festival: Ooty, Nilgiris, Ministry of Tribal Affairs, plastic-free event.", "source": "PIB", "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349177&reg=3&lang=1"},
-    {"category": "Economy", "icon": "🏭", "headline": "National RAMP Conclave and sixth MSME Council meeting in New Delhi today", "summary": "The Ministry of MSME is holding the National RAMP Conclave together with the sixth meeting of the National MSME Council at Dr Ambedkar International Centre, New Delhi, on 14 December. RAMP, Raising and Accelerating MSME Performance, is a World Bank-supported Central Sector Scheme running from 2022-23 to 2026-27. The conclave showcases state innovations, and a National Compendium of RAMP Innovations and Best Practices will be compiled.", "examPoint": "RAMP: Raising and Accelerating MSME Performance, World Bank-supported, 2022-23 to 2026-27.", "source": "PIB", "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349013&reg=3&lang=1"},
-    {"category": "International", "icon": "🌍", "headline": "21st G20 Leaders Summit opens in Miami; PM Modi to address all three sessions", "summary": "The 21st G20 Leaders Summit opens today, 14 December, at Trump National Doral in Miami, Florida, and continues till 15 December under the United States presidency. Prime Minister Narendra Modi will address all three sessions: growth and deregulation, energy abundance, and innovation. This is his 13th G20 summit, and the US will hand over the G20 chairmanship to the United Kingdom at the close.", "examPoint": "21st G20 Summit: Miami, 14-15 December 2026, US presidency, next chair United Kingdom.", "source": "New Kerala / IANS", "sourceUrl": "https://www.newkerala.com/news/a/pm-modi-address-all-three-miami-g20-sessions-762.htm"},
-    {"category": "International", "icon": "🤝", "headline": "India clears one million litres of Scotch whisky after UK tariff truce", "summary": "India has released around one million litres of Scotch whisky shipments in the last two days following a temporary solution to a trade dispute with the United Kingdom. British Prime Minister Andy Burnham said talks with Prime Minister Narendra Modi would focus on resolving the import-duty disagreement permanently. The development shows how tariff disputes can directly affect bilateral trade flows.", "examPoint": "India-UK tariff truce: about one million litres of Scotch whisky shipments released.", "source": "The Hindu BusinessLine", "sourceUrl": "https://www.thehindubusinessline.com/news/india-clears-1-million-litres-of-scotch-whisky-shipments-after-tariff-truce-with-uk/article71812599.ece"},
-    {"category": "Economy", "icon": "🚆", "headline": "IRFC becomes India's 15th Maharatna and first under Railway Ministry", "summary": "The Department of Public Enterprises has conferred Maharatna status on the Indian Railway Finance Corporation, IRFC, the dedicated market-borrowing arm of Indian Railways. IRFC is the 15th Maharatna central public sector enterprise in India and the first under the Ministry of Railways. It moved from Navratna in March 2025 to Maharatna in about 21 months, the fastest such progression since the category began in 2010.", "examPoint": "IRFC: 15th Maharatna CPSE, first under Ministry of Railways, DPE order 10 December 2026.", "source": "GKToday", "sourceUrl": "https://www.gktoday.in/irfc-becomes-indias-15th-maharatna-cpse/"},
-    {"category": "Sports", "icon": "🏃", "headline": "Nearly 16,000 runners join India's first road-plus-sand marathon in Puri", "summary": "The inaugural OMC Puri Coastal Marathon 2026, described as India's first road-plus-sand marathon, concluded in Puri on 13 December with nearly 16,000 participants. Organised by the Odisha Tourism Department, the route combined a 5 km golden-sand stretch with coastal roads along the Puri-Konark Marine Drive across 42K, 21K, 10K and 5K categories. Amos Kiplimo Miteh and Shyline Jepkorir Toroitich won the international elite titles, with a total prize purse of Rs 1 crore.", "examPoint": "OMC Puri Coastal Marathon 2026: first road-plus-sand marathon, nearly 16,000 runners, Rs 1 crore prize purse.", "source": "Sambad English", "sourceUrl": "https://sambadenglish.com/latest-news/indias-first-road-plus-sand-marathon-draws-nearly-16000-runners-as-the-omc-puri-coastal-marathon-2026-concludes-12904739/amp"},
-    {"category": "Sports", "icon": "🏑", "headline": "India win both men's and women's titles at inaugural FIH Youth Hockey5s World Cup", "summary": "India completed a historic double at the inaugural FIH Youth Hockey5s World Cup in Cairo, Egypt. The women's team beat Ukraine 3-2 in the final, while the men's team defeated South Africa 8-5 to lift the trophy. Both Indian teams finished the tournament unbeaten, becoming the first champions in the youth Hockey5s format.", "examPoint": "FIH Youth Hockey5s World Cup 2026, Cairo: India women beat Ukraine 3-2, men beat South Africa 8-5.", "source": "The Bridge", "sourceUrl": "https://thebridge.in/hockey/fih-youth-hockey5s-world-cup-indian-men-women-teams-champions-58675"},
-    {"category": "Sports", "icon": "🏸", "headline": "Antonsen and Wang Zhiyi win BWF World Tour Finals titles in Hangzhou", "summary": "Denmark's Anders Antonsen won the men's singles title at the BWF World Tour Finals 2026 in Hangzhou, beating Indonesia's Alwi Farhan 21-9, 21-9 in the final. China's Wang Zhiyi won the women's singles crown, defeating compatriot Chen Yufei 21-19, 21-7. India's Lakshya Sen had earlier lost his semi-final to Antonsen, so no Indian featured in the finals.", "examPoint": "BWF World Tour Finals 2026, Hangzhou: men's champion Anders Antonsen, women's champion Wang Zhiyi.", "source": "NRIGlobe", "sourceUrl": "https://nriglobe.com/sports/bwf-world-tour-finals-2026-lakshya-sen-sindhu-results/"},
-    {"category": "Awards", "icon": "🏆", "headline": "Anthropic CEO Dario Amodei named TIME Person of the Year 2026", "summary": "TIME magazine has named Dario Amodei, co-founder and chief executive of artificial intelligence company Anthropic, its Person of the Year for 2026. The magazine cited his role in advancing AI through the Claude models and in shaping the global debate on its promise and risks. TIME stresses the title recognises influence on the year's events, for better or worse, rather than being an award.", "examPoint": "TIME Person of the Year 2026: Dario Amodei, co-founder and CEO of Anthropic.", "source": "The Trent Online", "sourceUrl": "https://www.thetrentonline.com/dario-amodei-anthropic-ceo-time-person-of-the-year-2026/"},
-    {"category": "Science", "icon": "🔬", "headline": "Matsya-6000 completes uncrewed trial at 503 metres in Bay of Bengal", "summary": "India's indigenous submersible Matsya-6000 has completed an uncrewed open-ocean trial reaching 503 metres in the Bay of Bengal, announced by Earth Sciences Minister Dr Jitendra Singh. Developed by the National Institute of Ocean Technology, Chennai, under the Samudrayaan project of the Deep Ocean Mission, it is designed to carry three aquanauts to 6,000 metres. The trial tested the personnel sphere's watertight integrity and onboard systems before crewed dives.", "examPoint": "Matsya-6000: NIOT Chennai, Samudrayaan, 503 m uncrewed trial, target depth 6,000 m with three aquanauts.", "source": "Mirror Now", "sourceUrl": "https://www.mirrornow.in/chennai-news/india-matsya-6000-deep-sea-submersible-trial-bay-of-bengal-article-156660136"}
+        {
+          "category": "Odisha",
+          "icon": "🌊",
+          "headline": "Odisha Cabinet approves Rs 1,000 crore Sanjeevani river rejuvenation programme",
+          "summary": "The Odisha Cabinet chaired by Chief Minister Mohan Charan Majhi has approved the Rs 1,000 crore Sanjeevani River Rejuvenation Programme. Over five years it will dredge 374 km of critical stretches of nine rivers including the Rushikulya, Salandi, Kuakhai, Birupa and Kharasrota, along with seven major drainage channels. A separate Rs 500 crore River Mouth Dredging Programme will clear 20 river-mouth and estuary stretches to curb coastal flooding and saline ingress.",
+          "examPoint": "Sanjeevani programme: Rs 1,000 crore, 374 km, nine rivers; river-mouth dredging Rs 500 crore.",
+          "source": "Swabhimani Odia",
+          "sourceUrl": "https://swabhimaniodia.in/news/odisha-cabinet-approves-1500-crore-river-projects-10331-crore-power-infrastructure-investments"
+        },
+        {
+          "category": "Odisha",
+          "icon": "🏠",
+          "headline": "Antyodaya Gruha Jojana target raised to 5.16 lakh houses in Odisha",
+          "summary": "The Odisha Cabinet has expanded the Antyodaya Gruha Jojana housing target from 2.25 lakh to about 5.16 lakh houses. Around 2.91 lakh additional pucca houses will be built by using Rs 3,500 crore earlier earmarked for house repair, within the existing Rs 7,550 crore outlay. Housing assistance stays at Rs 1.20 lakh per household, with a higher Rs 35,000 incentive for completion within five months.",
+          "examPoint": "Antyodaya Gruha Jojana: target 5.16 lakh houses, Rs 1.20 lakh assistance, Rs 35,000 early-completion incentive.",
+          "source": "Sambad English",
+          "sourceUrl": "https://sambadenglish.com/latest-news/odisha-cabinet-expands-antyodaya-gruha-jojana-target-to-516-lakh-houses-raises-early-completion-incentives-12902202"
+        },
+        {
+          "category": "Odisha",
+          "icon": "🦐",
+          "headline": "Odisha Shrimp Mission targets Rs 15,000 crore exports by 2036",
+          "summary": "The Odisha Cabinet has approved the Odisha Shrimp Mission along with four new components under the Mukhyamantri Matsyajibi Kalyan Yojana, with a three-year outlay of Rs 459.5 crore. The mission aims to add 25,000 hectares under scientific shrimp farming and raise annual production to nine lakh metric tonnes. Its headline target is shrimp exports worth Rs 15,000 crore by 2036, supported by an Odisha Blue Economy Hub.",
+          "examPoint": "Odisha Shrimp Mission: Rs 15,000 crore export target by 2036, 25,000 hectares, nine lakh MT production.",
+          "source": "Indian Opinion",
+          "sourceUrl": "https://indianopinion.org/odisha-clears-rs-459-5-crore-shrimp-mission-targeting-2036-exports/"
+        },
+        {
+          "category": "Odisha",
+          "icon": "🎓",
+          "headline": "Odisha scholarship third phase open; fresh applications close 28 December",
+          "summary": "The Odisha Higher Education Department has opened the third phase of fresh applications under the Mukhyamantri Medhabi Chhatra Protsahan Yojana for 2026-27. Five schemes are covered, including e-Medhabruti UG, PG and Technical merit scholarships, Vyasakabi Fakir Mohan Bhasabruti and Gopabandhu Sikhya Sahayata Yojana. Eligible fresh students must apply on the Odisha State Scholarship Portal by 28 December 2026, and institutions will validate applications by 11 January 2027.",
+          "examPoint": "MMCPY third phase: five schemes, last date 28 December 2026, portal scholarship.odisha.gov.in.",
+          "source": "Careers360",
+          "sourceUrl": "https://news.careers360.com/odisha-scholarship-2026-27-fresh-applications-open-mukhyamantri-medhabi-chhatra-protsahan-yojana-e-medhabruti-ug-pg-merit"
+        },
+        {
+          "category": "Odisha",
+          "icon": "🚲",
+          "headline": "Class 9 bicycle assistance raised to Rs 4,000 under Gangadhar Meher scheme",
+          "summary": "The Odisha Cabinet has approved continuation of the Gangadhar Meher Shiksha Manak Brudhi Yojana, the free bicycle scheme for Class 9 students, with a total outlay of Rs 1,003.08 crore up to 2027-28. Financial assistance per student rises from Rs 3,500 to Rs 4,000 for 2026-27 and 2027-28. The scheme covers government, government-aided and SSD high schools and Odisha Adarsha Vidyalayas.",
+          "examPoint": "Gangadhar Meher Shiksha Manak Brudhi Yojana: Class 9, Rs 4,000 bicycle assistance, outlay Rs 1,003.08 crore.",
+          "source": "Sambad English",
+          "sourceUrl": "https://sambadenglish.com/latest-news/free-bicycle-scheme-odisha-cabinet-approves-enhanced-assistance-of-rs-4000-per-student-12902272"
+        },
+        {
+          "category": "National",
+          "icon": "🍲",
+          "headline": "First National Tribal Food Festival concludes in Ooty",
+          "summary": "The first-ever National Tribal Food Festival, organised by the Ministry of Tribal Affairs with the Tamil Nadu government and Nilgiris district administration, concluded at Ooty on 13 December. The two-day event featured a tribal food bazaar, state pavilions and a panel on tribal food and nutrition security. Recipes and food stories collected will feed a National Tribal Cuisine Repository Portal and a National Tribal Recipe Book.",
+          "examPoint": "First National Tribal Food Festival: Ooty, Nilgiris, Ministry of Tribal Affairs, plastic-free event.",
+          "source": "PIB",
+          "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349177&reg=3&lang=1"
+        },
+        {
+          "category": "Economy",
+          "icon": "🏭",
+          "headline": "National RAMP Conclave and sixth MSME Council meeting in New Delhi today",
+          "summary": "The Ministry of MSME is holding the National RAMP Conclave together with the sixth meeting of the National MSME Council at Dr Ambedkar International Centre, New Delhi, on 14 December. RAMP, Raising and Accelerating MSME Performance, is a World Bank-supported Central Sector Scheme running from 2022-23 to 2026-27. The conclave showcases state innovations, and a National Compendium of RAMP Innovations and Best Practices will be compiled.",
+          "examPoint": "RAMP: Raising and Accelerating MSME Performance, World Bank-supported, 2022-23 to 2026-27.",
+          "source": "PIB",
+          "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349013&reg=3&lang=1"
+        },
+        {
+          "category": "International",
+          "icon": "🌍",
+          "headline": "21st G20 Leaders Summit opens in Miami; PM Modi to address all three sessions",
+          "summary": "The 21st G20 Leaders Summit opens today, 14 December, at Trump National Doral in Miami, Florida, and continues till 15 December under the United States presidency. Prime Minister Narendra Modi will address all three sessions: growth and deregulation, energy abundance, and innovation. This is his 13th G20 summit, and the US will hand over the G20 chairmanship to the United Kingdom at the close.",
+          "examPoint": "21st G20 Summit: Miami, 14-15 December 2026, US presidency, next chair United Kingdom.",
+          "source": "New Kerala / IANS",
+          "sourceUrl": "https://www.newkerala.com/news/a/pm-modi-address-all-three-miami-g20-sessions-762.htm"
+        },
+        {
+          "category": "International",
+          "icon": "🤝",
+          "headline": "India clears one million litres of Scotch whisky after UK tariff truce",
+          "summary": "India has released around one million litres of Scotch whisky shipments in the last two days following a temporary solution to a trade dispute with the United Kingdom. British Prime Minister Andy Burnham said talks with Prime Minister Narendra Modi would focus on resolving the import-duty disagreement permanently. The development shows how tariff disputes can directly affect bilateral trade flows.",
+          "examPoint": "India-UK tariff truce: about one million litres of Scotch whisky shipments released.",
+          "source": "The Hindu BusinessLine",
+          "sourceUrl": "https://www.thehindubusinessline.com/news/india-clears-1-million-litres-of-scotch-whisky-shipments-after-tariff-truce-with-uk/article71812599.ece"
+        },
+        {
+          "category": "Economy",
+          "icon": "🚆",
+          "headline": "IRFC becomes India's 15th Maharatna and first under Railway Ministry",
+          "summary": "The Department of Public Enterprises has conferred Maharatna status on the Indian Railway Finance Corporation, IRFC, the dedicated market-borrowing arm of Indian Railways. IRFC is the 15th Maharatna central public sector enterprise in India and the first under the Ministry of Railways. It moved from Navratna in March 2025 to Maharatna in about 21 months, the fastest such progression since the category began in 2010.",
+          "examPoint": "IRFC: 15th Maharatna CPSE, first under Ministry of Railways, DPE order 10 December 2026.",
+          "source": "GKToday",
+          "sourceUrl": "https://www.gktoday.in/irfc-becomes-indias-15th-maharatna-cpse/"
+        },
+        {
+          "category": "Sports",
+          "icon": "🏃",
+          "headline": "Nearly 16,000 runners join India's first road-plus-sand marathon in Puri",
+          "summary": "The inaugural OMC Puri Coastal Marathon 2026, described as India's first road-plus-sand marathon, concluded in Puri on 13 December with nearly 16,000 participants. Organised by the Odisha Tourism Department, the route combined a 5 km golden-sand stretch with coastal roads along the Puri-Konark Marine Drive across 42K, 21K, 10K and 5K categories. Amos Kiplimo Miteh and Shyline Jepkorir Toroitich won the international elite titles, with a total prize purse of Rs 1 crore.",
+          "examPoint": "OMC Puri Coastal Marathon 2026: first road-plus-sand marathon, nearly 16,000 runners, Rs 1 crore prize purse.",
+          "source": "Sambad English",
+          "sourceUrl": "https://sambadenglish.com/latest-news/indias-first-road-plus-sand-marathon-draws-nearly-16000-runners-as-the-omc-puri-coastal-marathon-2026-concludes-12904739/amp"
+        },
+        {
+          "category": "Sports",
+          "icon": "🏑",
+          "headline": "India win both men's and women's titles at inaugural FIH Youth Hockey5s World Cup",
+          "summary": "India completed a historic double at the inaugural FIH Youth Hockey5s World Cup in Cairo, Egypt. The women's team beat Ukraine 3-2 in the final, while the men's team defeated South Africa 8-5 to lift the trophy. Both Indian teams finished the tournament unbeaten, becoming the first champions in the youth Hockey5s format.",
+          "examPoint": "FIH Youth Hockey5s World Cup 2026, Cairo: India women beat Ukraine 3-2, men beat South Africa 8-5.",
+          "source": "The Bridge",
+          "sourceUrl": "https://thebridge.in/hockey/fih-youth-hockey5s-world-cup-indian-men-women-teams-champions-58675"
+        },
+        {
+          "category": "Sports",
+          "icon": "🏸",
+          "headline": "Antonsen and Wang Zhiyi win BWF World Tour Finals titles in Hangzhou",
+          "summary": "Denmark's Anders Antonsen won the men's singles title at the BWF World Tour Finals 2026 in Hangzhou, beating Indonesia's Alwi Farhan 21-9, 21-9 in the final. China's Wang Zhiyi won the women's singles crown, defeating compatriot Chen Yufei 21-19, 21-7. India's Lakshya Sen had earlier lost his semi-final to Antonsen, so no Indian featured in the finals.",
+          "examPoint": "BWF World Tour Finals 2026, Hangzhou: men's champion Anders Antonsen, women's champion Wang Zhiyi.",
+          "source": "NRIGlobe",
+          "sourceUrl": "https://nriglobe.com/sports/bwf-world-tour-finals-2026-lakshya-sen-sindhu-results/"
+        },
+        {
+          "category": "Awards",
+          "icon": "🏆",
+          "headline": "Anthropic CEO Dario Amodei named TIME Person of the Year 2026",
+          "summary": "TIME magazine has named Dario Amodei, co-founder and chief executive of artificial intelligence company Anthropic, its Person of the Year for 2026. The magazine cited his role in advancing AI through the Claude models and in shaping the global debate on its promise and risks. TIME stresses the title recognises influence on the year's events, for better or worse, rather than being an award.",
+          "examPoint": "TIME Person of the Year 2026: Dario Amodei, co-founder and CEO of Anthropic.",
+          "source": "The Trent Online",
+          "sourceUrl": "https://www.thetrentonline.com/dario-amodei-anthropic-ceo-time-person-of-the-year-2026/"
+        },
+        {
+          "category": "Science",
+          "icon": "🔬",
+          "headline": "Matsya-6000 completes uncrewed trial at 503 metres in Bay of Bengal",
+          "summary": "India's indigenous submersible Matsya-6000 has completed an uncrewed open-ocean trial reaching 503 metres in the Bay of Bengal, announced by Earth Sciences Minister Dr Jitendra Singh. Developed by the National Institute of Ocean Technology, Chennai, under the Samudrayaan project of the Deep Ocean Mission, it is designed to carry three aquanauts to 6,000 metres. The trial tested the personnel sphere's watertight integrity and onboard systems before crewed dives.",
+          "examPoint": "Matsya-6000: NIOT Chennai, Samudrayaan, 503 m uncrewed trial, target depth 6,000 m with three aquanauts.",
+          "source": "Mirror Now",
+          "sourceUrl": "https://www.mirrornow.in/chennai-news/india-matsya-6000-deep-sea-submersible-trial-bay-of-bengal-article-156660136"
+        }
       ]
     },
     {
       "date": "2026-12-13",
       "label": "13 Dec 2026",
       "items": [
-    {"category": "Odisha", "icon": "🌿", "headline": "CCRAS opens AGNI 4.0 innovation call at Bhubaneswar Ayurveda Congress", "summary": "The Central Council for Research in Ayurvedic Sciences invited expressions of interest under AGNI 4.0 during the 11th World Ayurveda Congress in Bhubaneswar. The initiative looks for Ayurveda-based innovations that can move from idea to practical use. For Odisha aspirants, the Bhubaneswar venue makes this a directly relevant state current-affairs item.", "examPoint": "AGNI 4.0, CCRAS, 11th World Ayurveda Congress, Bhubaneswar.", "source": "PIB", "sourceUrl": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349048&reg=21&lang=1"},
-    {"category": "Odisha", "icon": "🚢", "headline": "India-Canada trade pact expected to bring gains for Odisha, says PIB Bhubaneswar", "summary": "PIB Bhubaneswar highlighted that the India-Canada trade agreement is expected to benefit Odisha. The state angle matters because trade pacts can open export and investment opportunities beyond the national headline. Aspirants should link this Odisha-specific impact with the wider CEPA story in the Economy section.", "examPoint": "Odisha impact of the India-Canada CEPA; PIB Bhubaneswar.", "source": "PIB Bhubaneswar", "sourceUrl": "https://www.pib.gov.in/indexd.aspx?reg=21&lang=1"},
-    {"category": "National", "icon": "🏛️", "headline": "President gives assent to the Constitution (107th Amendment) Act", "summary": "The President gave assent to the Constitution (107th Amendment) Act, reported by PIB as a step for women empowerment. Presidential assent is the final stage after a Bill is passed by Parliament. In polity questions, remember the amendment number, the assent date and its stated purpose.", "examPoint": "107th Constitutional Amendment; presidential assent; women empowerment.", "source": "PIB", "sourceUrl": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349050&reg=21&lang=1"},
-    {"category": "National", "icon": "🕯️", "headline": "Leaders pay tribute to martyrs of the 2001 Parliament attack", "summary": "The Vice President and the Lok Sabha Speaker paid tribute to the martyrs of the 2001 Parliament attack. The annual remembrance on 13 December honours the security personnel who lost their lives. Date-based questions often ask the year of the attack and the day it is commemorated.", "examPoint": "Parliament attack: 13 December 2001; annual tribute.", "source": "NewsOnAir", "sourceUrl": "https://newsonair.gov.in/"},
-    {"category": "Awards", "icon": "🏆", "headline": "National Energy Conservation Awards 2026 and 7th National Water Awards set for 14 December", "summary": "PIB announced events on 14 December for the National Energy Conservation Awards 2026 and a press conference on the winners of the 7th National Water Awards 2025. The water awards briefing is to be presided over by Union Minister C. R. Patil. Note the editions carefully: Energy Conservation Awards 2026, Water Awards 2025, seventh edition.", "examPoint": "National Energy Conservation Awards 2026; 7th National Water Awards 2025.", "source": "PIB", "sourceUrl": "https://www.pib.gov.in/indexd.aspx?reg=48&lang=1"},
-    {"category": "International", "icon": "🌍", "headline": "PM Modi reaches Miami for the 21st G20 Summit", "summary": "Prime Minister Narendra Modi reached Miami, in the United States, for the 21st G20 Summit. Miami is the third leg of his four-nation tour, after Canada and the United Kingdom. For exams, note the summit edition, the host city and the sequence of the tour.", "examPoint": "21st G20 Summit, Miami, USA; four-nation tour.", "source": "NewsOnAir", "sourceUrl": "https://newsonair.gov.in/"},
-    {"category": "International", "icon": "🤝", "headline": "India and Canada sign 21 agreements during PM Modi visit to Ottawa", "summary": "India and Canada signed 21 agreements during the Prime Minister visit to Ottawa. PM Modi also met Governor General Louise Arbour and addressed the Canada-India business conclave. The number of agreements and the Governor General name are the most likely factual questions.", "examPoint": "21 India-Canada agreements; Louise Arbour; Ottawa.", "source": "NewsOnAir", "sourceUrl": "https://newsonair.gov.in/"},
-    {"category": "Economy", "icon": "📈", "headline": "India-Canada CEPA concluded; Canada to give duty-free access on over 97 percent tariff lines", "summary": "India and Canada concluded negotiations on a Comprehensive Economic Partnership Agreement, or CEPA. Canada will provide duty-free market access on more than 97 percent of tariff lines. Remember what CEPA stands for and the 97 percent figure, both favourite exam facts.", "examPoint": "CEPA = Comprehensive Economic Partnership Agreement; over 97% duty-free tariff lines.", "source": "PIB", "sourceUrl": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348952&reg=21&lang=1"},
-    {"category": "Economy", "icon": "🍬", "headline": "Duty-free raw sugar imports allowed till 31 July 2027", "summary": "The government allowed duty-free imports of raw sugar till 31 July 2027. Removing import duty is a tool to manage domestic supply and prices of an essential commodity. The cut-off date, 31 July 2027, is the key detail to memorise.", "examPoint": "Duty-free raw sugar imports till 31 July 2027.", "source": "NewsOnAir", "sourceUrl": "https://newsonair.gov.in/"},
-    {"category": "Economy", "icon": "💹", "headline": "Foreign portfolio investors turn net buyers for a fourth straight session", "summary": "Foreign portfolio investors remained net buyers in Indian equities for a fourth consecutive session, purchasing shares worth over Rs 7,603 crore on Friday. FPI flows are closely watched as a sign of overseas confidence in Indian markets. Note the amount and the four-session buying streak.", "examPoint": "FPI net buying over Rs 7,603 crore; fourth straight session.", "source": "NewsOnAir", "sourceUrl": "https://newsonair.gov.in/category/business/"},
-    {"category": "Science", "icon": "🛸", "headline": "National Military Drone Technology Hub to come up at IIT Kanpur with Rs 500 crore", "summary": "A National Military Drone Technology Hub will be set up at IIT Kanpur with an investment of Rs 500 crore. The hub signals a push for indigenous defence technology and drone research. Remember the institution, IIT Kanpur, and the Rs 500 crore figure.", "examPoint": "National Military Drone Technology Hub; IIT Kanpur; Rs 500 crore.", "source": "PIB", "sourceUrl": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349045&reg=21&lang=1"},
-    {"category": "Science", "icon": "✈️", "headline": "Overhauled AN-32 aircraft handed over to the Indian Air Force at Kanpur", "summary": "An overhauled AN-32 aircraft was handed over to the Indian Air Force at Kanpur. The AN-32 is a transport aircraft used by the IAF for logistics and troop movement. Kanpur appearing twice in defence news today makes it a place worth remembering.", "examPoint": "AN-32 transport aircraft; overhauled; handed over at Kanpur.", "source": "PIB", "sourceUrl": "https://www.pib.gov.in/indexd.aspx?reg=48&lang=1"},
-    {"category": "Science", "icon": "🧪", "headline": "CCRAS releases SOPs for Panchakarma and other Ayurveda practices", "summary": "CCRAS released standard operating procedures for Panchakarma and other Ayurveda practices at the 11th World Ayurveda Congress. SOPs help standardise treatment practices across institutions. Link this with the AGNI 4.0 item from the same Bhubaneswar congress.", "examPoint": "CCRAS SOPs; Panchakarma; 11th World Ayurveda Congress.", "source": "PIB", "sourceUrl": "https://www.pib.gov.in/indexd.aspx?reg=21&lang=1"},
-    {"category": "Sports", "icon": "🏏", "headline": "India beat Pakistan by 99 runs in U19 Womens T20 Asia Cup in Dubai", "summary": "India defeated Pakistan by 99 runs in the Under-19 Womens T20 Asia Cup in Dubai. India set a target of 189, and Pakistan were bowled out for 89 in 19.2 overs, with Maitri Maniar taking three wickets. Remember the margin, the venue and the player of the match performance.", "examPoint": "U19 Womens T20 Asia Cup; Dubai; India beat Pakistan by 99 runs.", "source": "NewsOnAir", "sourceUrl": "https://newsonair.gov.in/category/sports/"},
-    {"category": "Sports", "icon": "♿", "headline": "Khelo Tripura Para Games conclude; West District emerge champions", "summary": "The Khelo Tripura Para Games concluded in Agartala, with West District emerging as champions. Para sports events promote inclusion and identify talent for higher-level competition. Note the host city Agartala and the champion, West District.", "examPoint": "Khelo Tripura Para Games; Agartala; West District champions.", "source": "NewsOnAir", "sourceUrl": "https://newsonair.gov.in/category/sports/"}
+        {
+          "category": "Odisha",
+          "icon": "🌿",
+          "headline": "CCRAS opens AGNI 4.0 innovation call at Bhubaneswar Ayurveda Congress",
+          "summary": "The Central Council for Research in Ayurvedic Sciences invited expressions of interest under AGNI 4.0 during the 11th World Ayurveda Congress in Bhubaneswar. The initiative looks for Ayurveda-based innovations that can move from idea to practical use. For Odisha aspirants, the Bhubaneswar venue makes this a directly relevant state current-affairs item.",
+          "examPoint": "AGNI 4.0, CCRAS, 11th World Ayurveda Congress, Bhubaneswar.",
+          "source": "PIB",
+          "sourceUrl": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349048&reg=21&lang=1"
+        },
+        {
+          "category": "Odisha",
+          "icon": "🚢",
+          "headline": "India-Canada trade pact expected to bring gains for Odisha, says PIB Bhubaneswar",
+          "summary": "PIB Bhubaneswar highlighted that the India-Canada trade agreement is expected to benefit Odisha. The state angle matters because trade pacts can open export and investment opportunities beyond the national headline. Aspirants should link this Odisha-specific impact with the wider CEPA story in the Economy section.",
+          "examPoint": "Odisha impact of the India-Canada CEPA; PIB Bhubaneswar.",
+          "source": "PIB Bhubaneswar",
+          "sourceUrl": "https://www.pib.gov.in/indexd.aspx?reg=21&lang=1"
+        },
+        {
+          "category": "National",
+          "icon": "🏛️",
+          "headline": "President gives assent to the Constitution (107th Amendment) Act",
+          "summary": "The President gave assent to the Constitution (107th Amendment) Act, reported by PIB as a step for women empowerment. Presidential assent is the final stage after a Bill is passed by Parliament. In polity questions, remember the amendment number, the assent date and its stated purpose.",
+          "examPoint": "107th Constitutional Amendment; presidential assent; women empowerment.",
+          "source": "PIB",
+          "sourceUrl": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349050&reg=21&lang=1"
+        },
+        {
+          "category": "National",
+          "icon": "🕯️",
+          "headline": "Leaders pay tribute to martyrs of the 2001 Parliament attack",
+          "summary": "The Vice President and the Lok Sabha Speaker paid tribute to the martyrs of the 2001 Parliament attack. The annual remembrance on 13 December honours the security personnel who lost their lives. Date-based questions often ask the year of the attack and the day it is commemorated.",
+          "examPoint": "Parliament attack: 13 December 2001; annual tribute.",
+          "source": "NewsOnAir",
+          "sourceUrl": "https://newsonair.gov.in/"
+        },
+        {
+          "category": "Awards",
+          "icon": "🏆",
+          "headline": "National Energy Conservation Awards 2026 and 7th National Water Awards set for 14 December",
+          "summary": "PIB announced events on 14 December for the National Energy Conservation Awards 2026 and a press conference on the winners of the 7th National Water Awards 2025. The water awards briefing is to be presided over by Union Minister C. R. Patil. Note the editions carefully: Energy Conservation Awards 2026, Water Awards 2025, seventh edition.",
+          "examPoint": "National Energy Conservation Awards 2026; 7th National Water Awards 2025.",
+          "source": "PIB",
+          "sourceUrl": "https://www.pib.gov.in/indexd.aspx?reg=48&lang=1"
+        },
+        {
+          "category": "International",
+          "icon": "🌍",
+          "headline": "PM Modi reaches Miami for the 21st G20 Summit",
+          "summary": "Prime Minister Narendra Modi reached Miami, in the United States, for the 21st G20 Summit. Miami is the third leg of his four-nation tour, after Canada and the United Kingdom. For exams, note the summit edition, the host city and the sequence of the tour.",
+          "examPoint": "21st G20 Summit, Miami, USA; four-nation tour.",
+          "source": "NewsOnAir",
+          "sourceUrl": "https://newsonair.gov.in/"
+        },
+        {
+          "category": "International",
+          "icon": "🤝",
+          "headline": "India and Canada sign 21 agreements during PM Modi visit to Ottawa",
+          "summary": "India and Canada signed 21 agreements during the Prime Minister visit to Ottawa. PM Modi also met Governor General Louise Arbour and addressed the Canada-India business conclave. The number of agreements and the Governor General name are the most likely factual questions.",
+          "examPoint": "21 India-Canada agreements; Louise Arbour; Ottawa.",
+          "source": "NewsOnAir",
+          "sourceUrl": "https://newsonair.gov.in/"
+        },
+        {
+          "category": "Economy",
+          "icon": "📈",
+          "headline": "India-Canada CEPA concluded; Canada to give duty-free access on over 97 percent tariff lines",
+          "summary": "India and Canada concluded negotiations on a Comprehensive Economic Partnership Agreement, or CEPA. Canada will provide duty-free market access on more than 97 percent of tariff lines. Remember what CEPA stands for and the 97 percent figure, both favourite exam facts.",
+          "examPoint": "CEPA = Comprehensive Economic Partnership Agreement; over 97% duty-free tariff lines.",
+          "source": "PIB",
+          "sourceUrl": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348952&reg=21&lang=1"
+        },
+        {
+          "category": "Economy",
+          "icon": "🍬",
+          "headline": "Duty-free raw sugar imports allowed till 31 July 2027",
+          "summary": "The government allowed duty-free imports of raw sugar till 31 July 2027. Removing import duty is a tool to manage domestic supply and prices of an essential commodity. The cut-off date, 31 July 2027, is the key detail to memorise.",
+          "examPoint": "Duty-free raw sugar imports till 31 July 2027.",
+          "source": "NewsOnAir",
+          "sourceUrl": "https://newsonair.gov.in/"
+        },
+        {
+          "category": "Economy",
+          "icon": "💹",
+          "headline": "Foreign portfolio investors turn net buyers for a fourth straight session",
+          "summary": "Foreign portfolio investors remained net buyers in Indian equities for a fourth consecutive session, purchasing shares worth over Rs 7,603 crore on Friday. FPI flows are closely watched as a sign of overseas confidence in Indian markets. Note the amount and the four-session buying streak.",
+          "examPoint": "FPI net buying over Rs 7,603 crore; fourth straight session.",
+          "source": "NewsOnAir",
+          "sourceUrl": "https://newsonair.gov.in/category/business/"
+        },
+        {
+          "category": "Science",
+          "icon": "🛸",
+          "headline": "National Military Drone Technology Hub to come up at IIT Kanpur with Rs 500 crore",
+          "summary": "A National Military Drone Technology Hub will be set up at IIT Kanpur with an investment of Rs 500 crore. The hub signals a push for indigenous defence technology and drone research. Remember the institution, IIT Kanpur, and the Rs 500 crore figure.",
+          "examPoint": "National Military Drone Technology Hub; IIT Kanpur; Rs 500 crore.",
+          "source": "PIB",
+          "sourceUrl": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349045&reg=21&lang=1"
+        },
+        {
+          "category": "Science",
+          "icon": "✈️",
+          "headline": "Overhauled AN-32 aircraft handed over to the Indian Air Force at Kanpur",
+          "summary": "An overhauled AN-32 aircraft was handed over to the Indian Air Force at Kanpur. The AN-32 is a transport aircraft used by the IAF for logistics and troop movement. Kanpur appearing twice in defence news today makes it a place worth remembering.",
+          "examPoint": "AN-32 transport aircraft; overhauled; handed over at Kanpur.",
+          "source": "PIB",
+          "sourceUrl": "https://www.pib.gov.in/indexd.aspx?reg=48&lang=1"
+        },
+        {
+          "category": "Science",
+          "icon": "🧪",
+          "headline": "CCRAS releases SOPs for Panchakarma and other Ayurveda practices",
+          "summary": "CCRAS released standard operating procedures for Panchakarma and other Ayurveda practices at the 11th World Ayurveda Congress. SOPs help standardise treatment practices across institutions. Link this with the AGNI 4.0 item from the same Bhubaneswar congress.",
+          "examPoint": "CCRAS SOPs; Panchakarma; 11th World Ayurveda Congress.",
+          "source": "PIB",
+          "sourceUrl": "https://www.pib.gov.in/indexd.aspx?reg=21&lang=1"
+        },
+        {
+          "category": "Sports",
+          "icon": "🏏",
+          "headline": "India beat Pakistan by 99 runs in U19 Womens T20 Asia Cup in Dubai",
+          "summary": "India defeated Pakistan by 99 runs in the Under-19 Womens T20 Asia Cup in Dubai. India set a target of 189, and Pakistan were bowled out for 89 in 19.2 overs, with Maitri Maniar taking three wickets. Remember the margin, the venue and the player of the match performance.",
+          "examPoint": "U19 Womens T20 Asia Cup; Dubai; India beat Pakistan by 99 runs.",
+          "source": "NewsOnAir",
+          "sourceUrl": "https://newsonair.gov.in/category/sports/"
+        },
+        {
+          "category": "Sports",
+          "icon": "♿",
+          "headline": "Khelo Tripura Para Games conclude; West District emerge champions",
+          "summary": "The Khelo Tripura Para Games concluded in Agartala, with West District emerging as champions. Para sports events promote inclusion and identify talent for higher-level competition. Note the host city Agartala and the champion, West District.",
+          "examPoint": "Khelo Tripura Para Games; Agartala; West District champions.",
+          "source": "NewsOnAir",
+          "sourceUrl": "https://newsonair.gov.in/category/sports/"
+        }
       ]
     }
   ]
