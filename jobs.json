@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-15T06:00:00+05:30",
+ "updated": "2026-12-16T06:00:00+05:30",
  "items": [
+  {
+   "id": "opsc-aso-2026-admitted-list",
+   "type": "notice",
+   "scope": "odisha",
+   "title": "OPSC ASO 2026 — 2,04,725 Candidates Provisionally Admitted, Exam 17 Jan 2027",
+   "org": "Odisha Public Service Commission (OPSC)",
+   "posts": 340,
+   "advt": "15 of 2026-27 · Notice No. 7104/PSC dated 15 Dec 2026",
+   "exam": "17 Jan 2027 (written)",
+   "summary": "OPSC received 2,04,989 applications for Assistant Section Officer (340 posts); 273 were rejected (self-cancellation) and 2,04,725 candidates are provisionally admitted to the written examination on 17 January 2027. Check the rejected application numbers in the official notice on opsc.gov.in. Admission Certificate will be available before the exam on the OPSC website.",
+   "official": "https://www.opsc.gov.in/",
+   "apply": "https://www.opsc.gov.in/",
+   "src": "opsc.gov.in",
+   "verified": "2026-12-16",
+   "added": "2026-12-16",
+   "removeAfter": "2027-01-18",
+   "tags": [
+    "OPSC",
+    "ASO",
+    "Notice"
+   ]
+  },
   {
    "id": "ossc-cglre-2025-result-2026",
    "type": "result",
