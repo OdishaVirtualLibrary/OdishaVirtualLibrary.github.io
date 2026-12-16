@@ -15,7 +15,7 @@ async function ovlCheck(deviceId,batchId,code){for(const jwk of (OVL_CONFIG.publ
  const key=await crypto.subtle.importKey("jwk",jwk,{name:"ECDSA",namedCurve:"P-256"},false,["verify"]);
  if(await crypto.subtle.verify({name:"ECDSA",hash:"SHA-256"},key,ovlB64uToBytes(code),new TextEncoder().encode(deviceId+"|"+batchId)))return true;
 }catch(e){}}return false}
-const OVL_PRICES={"aso-batch":99,"si-batch":79,"osssc-batch":159,"peo-batch":159,"grammar-bank":59,"odia-byakarana":29,"computer-4007":29,"skill-test":79,"monthly-ca":29,"top400-gk":29,"odisha-ca-2026":39,"combo-all":599,"combined-fresher":599,"all-in-one":99,"mega-pack":59,"gk-master":49,"oav-grammar-bank":49,"math-reasoning-english-set":119,"mre-computer-combo":399};
+const OVL_PRICES={"aso-batch":99,"si-batch":79,"osssc-batch":159,"peo-batch":159,"grammar-bank":59,"odia-byakarana":29,"computer-4007":29,"skill-test":79,"monthly-ca":29,"top400-gk":29,"odisha-ca-2026":39,"combo-all":599,"combined-fresher":399,"all-in-one":99,"mega-pack":59,"gk-master":49,"oav-grammar-bank":49,"math-reasoning-english-set":119,"mre-computer-combo":399};
 const OVL_PAY_WORKER="https://ovl-payments.bunnytapas.workers.dev";
 /* Unlock sync (2026-12-15): website payment must open in app and vice versa.
    Identity = Gmail login (Firebase token, verified in Worker) or first-open
