@@ -67,9 +67,16 @@
  {
   "active": true,
   "batchId": "combo-all",
-  "name": "All Batch Combo (SI + ASO + All)",
+  "name": "SI + CUSE + ASO + PEO Combo",
   "price": 599,
-  "unlocks": "ALL"
+  "unlocks": [
+   "si-batch",
+   "osssc-batch",
+   "aso-batch",
+   "peo-batch"
+  ],
+  "coupon": "OVL",
+  "couponPrice": 399
  },
  {
   "active": true,
@@ -131,5 +138,20 @@
    "math-reasoning-english-set",
    "computer-4007"
   ]
+ },
+ {
+  "active": true,
+  "batchId": "all-batch-combo",
+  "name": "All Batch Combo (All Quizzes + Batch)",
+  "price": 799,
+  "coupon": "OVL",
+  "couponPrice": 599,
+  "unlocks": "ALL"
+ },
+ {
+  "active": true,
+  "batchId": "english-vocabulary-ebook",
+  "name": "OVL English Vocabulary Complete eBook + MCQ",
+  "price": 49
  }
 ]
