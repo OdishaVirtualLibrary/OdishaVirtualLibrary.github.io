@@ -454,7 +454,7 @@ details.mmore>summary::-webkit-details-marker{display:none}details.mmore[open]>s
 <style id="ovl-steps3-9-css">
 /* Steps 3-6 (2026-12-17) */
 .qgrid{display:grid;grid-template-columns:1fr;gap:12px}
-@media(min-width:360px){.qgrid{grid-template-columns:1fr 1fr}}
+@media(min-width:560px){.qgrid{grid-template-columns:1fr 1fr}}
 @media(min-width:900px){.qgrid{grid-template-columns:repeat(3,1fr)}}
 @media(min-width:1200px){.qgrid{grid-template-columns:repeat(4,1fr)}}
 .qgrid .card{min-width:0}.qgrid .card h3{overflow-wrap:anywhere}
@@ -988,7 +988,7 @@ function card(p){let tag=p.price==="🔒 PAID"?`<span class="tag">🔒 PAID</spa
  return `<article class="card"><div class="top"><img src="logo.png" alt=""><div style="flex:1"><div class="row"><h3>${esc(p.n)}</h3>${tag}</div><div class="meta">${p.mcq?`<span>${p.mcq.toLocaleString("en-IN")} Questions</span>`:""}<span>English, Odia</span></div></div></div>
  <p class="od">${esc(p.o)}</p><div class="badges">${p.ex.map(e=>`<span class="badge">${esc(e)}</span>`).join("")}</div>
  <ul>${p.f.slice(0,3).map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
- <div class="act">${p.link?`<a class="btn" href="${esc(p.link)}"${p.id==="yt"?"":' data-gate-batch="'+({peo:"peo-batch",skill:"skill-test",oeg:"grammar-bank",odia:"odia-byakarana",comp:"computer-4007",aio:"all-in-one",gkm:"gk-master",oav:"oav-grammar-bank",engvocab:"english-vocabulary-ebook",odgk:"odisha-gk-ebook",mega50000:"mega-50000",mre:"math-reasoning-english-set",mre4:"mre-computer-combo",odca:"odisha-ca-2026",ca:"combo-all",allbatch:"all-batch-combo",batchcombo:"combo-all"}[p.id]||"combo-all")+'"'}>${(p.price==="🔒 PAID"||["oeg","odia","comp","skill","ca1","gkm","gk400","oav","mre","mre4","odca","odgk","mega50000","allbatch","batchcombo"].indexOf(p.id)>-1)?"Start Now":"Open"}</a>${p.demo?`<a class="btn o" style="background:#1e7b34;color:#fff;border-color:#1e7b34" href="${esc(p.demo)}">FREE Demo</a>`:""}${p.pw?`<a class="btn o" href="${TG}">Password</a>`:""}`:p.st==="Coming soon"?`<a class="btn o" href="${TG}">Notify me</a>`:`<a class="btn" href="#" data-gate-batch="${({mega:"mega-pack",ca1:"monthly-ca",si:"si-batch",gk400:"top400-gk",odca:"odisha-ca-2026",allbatch:"all-batch-combo",batchcombo:"combo-all"}[p.id]||"combo-all")}"${p.id==="si"?" data-open-batch=\"si\"":""}>Unlock Now</a>`}</div></article>`}
+ <div class="act">${p.link?`<a class="btn" href="${esc(p.link)}"${p.id==="yt"?"":' data-gate-batch="'+({peo:"peo-batch",skill:"skill-test",oeg:"grammar-bank",odia:"odia-byakarana",comp:"computer-4007",aio:"all-in-one",gkm:"gk-master",oav:"oav-grammar-bank",engvocab:"english-vocabulary-ebook",odgk:"odisha-gk-ebook",mega50000:"mega-50000",mre:"math-reasoning-english-set",mre4:"mre-computer-combo",odca:"odisha-ca-2026",ca:"combo-all",allbatch:"all-batch-combo",batchcombo:"combo-all"}[p.id]||"combo-all")+'"'}>${(p.price==="🔒 PAID"||["oeg","odia","comp","skill","ca1","gkm","gk400","oav","mre","mre4","odca","odgk","mega50000","allbatch","batchcombo"].indexOf(p.id)>-1)?"Start Now":"Open"}</a>${p.demo?`<a class="btn o" style="background:#1e7b34;color:#fff;border-color:#1e7b34" href="${esc(p.demo)}">FREE Demo</a>`:""}${p.pw?`<a class="btn o" href="${TG}">Password</a>`:""}`:p.st==="Coming soon"?`<a class="btn o" href="${TG}">Notify me</a>`:`<a class="btn" href="#" data-gate-batch="${({mega:"mega-pack",ca1:"monthly-ca",si:"si-batch",gk400:"top400-gk",odca:"odisha-ca-2026",allbatch:"all-batch-combo",batchcombo:"combo-all"}[p.id]||"combo-all")}"${p.id==="si"?" data-open-batch=\"si\"":""}>Unlock Now</a>${p.demo?`<a class="btn o" style="background:#1e7b34;color:#fff;border-color:#1e7b34" href="${esc(p.demo)}">FREE Demo</a>`:""}`}</div></article>`}
 document.addEventListener("click",e=>{const g=e.target.closest("[data-go]");if(g&&user)go(g.dataset.go)});
 if("caches" in window)caches.keys().then(ks=>ks.filter(k=>k!=="ovl-shell-v13").forEach(k=>caches.delete(k))).catch(()=>{});if("serviceWorker" in navigator&&location.protocol==="https:")navigator.serviceWorker.register("sw.js").catch(()=>{});
 }
@@ -1065,7 +1065,7 @@ var v=document.getElementById('view');if(!v)return;var f=v.querySelector('.ovl-a
  function closeForm(){modal.hidden=true;document.body.style.overflow='';}
  document.getElementById('ovl-profile-form').addEventListener('submit',function(e){e.preventDefault();var name=document.getElementById('ovlpName').value.trim(),phone=document.getElementById('ovlpPhone').value.replace(/\D/g,'').replace(/^91(?=\d{10}$)/,''),email=document.getElementById('ovlpEmail').value.trim().toLowerCase(),exam=document.getElementById('ovlpExam').value,err=document.getElementById('ovlpErr');if(name.length<2){err.textContent='Please enter your name.';return}if((phone||NEEDPAY)&&!/^[6-9]\d{9}$/.test(phone)){err.textContent='Please enter a valid 10-digit mobile number.';return}if((email||NEEDPAY)&&!/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(email)){err.textContent='Please enter a valid Email ID.';return}if(!exam){err.textContent='Please select what you are preparing for.';return}var old=get()||{};var prof={name:name,phone:phone,email:email,exam:exam,optin:document.getElementById('ovlpOptin').checked,savedAt:new Date().toISOString()};if(old.age)prof.age=old.age;try{localStorage.setItem(KEY,JSON.stringify(prof));localStorage.setItem(PENDING,'1');}catch(x){}err.textContent='';closeForm();applyName();if(phone||email)sendLead(prof);else{try{localStorage.removeItem(PENDING)}catch(x){}}var pe=PENDEL;PENDEL=null;if(pe&&NEEDPAY)setTimeout(function(){pe.click()},250);NEEDPAY=false;if(window.ovlSyncUnlocks)ovlSyncUnlocks().then(function(o){if(o.ok&&o.added>0)location.reload()});});
  // Edit profile button injected on Profile view
- function scanEdit(){var view=document.getElementById('view');if(!view)return;var isProfile=/Profile|Logout|Guest/.test(view.textContent||'')&&location.hash.indexOf('me')!==-1;if(!isProfile)return;if(document.getElementById('ovlEditProfile'))return;var p=get();var b=document.createElement('button');b.id='ovlEditProfile';b.type='button';b.textContent=p?('✏️ Edit Profile — '+p.name+' · '+p.exam):'✏️ Add Name / Phone / Email / Exam';b.onclick=function(){openForm(true)};view.appendChild(b);}
+ function scanEdit(){var view=document.getElementById('view');if(!view)return;var isProfile=/Profile|Logout|Guest/.test(view.textContent||'')&&location.hash.indexOf('me')!==-1;if(!isProfile)return;if(document.getElementById('ovlEditProfile'))return;var p=get();var b=document.createElement('button');b.id='ovlEditProfile';b.type='button';b.textContent=p?('✏️ Edit Profile — '+p.name+' · '+p.exam):'✏️ Add Name / Phone / Email / Exam';b.onclick=function(){openForm(true)};var pc=[].slice.call(view.children).find(function(e){return /tests attempted/.test(e.textContent||'')});if(pc&&pc.parentNode===view)view.insertBefore(b,pc.nextSibling);else view.appendChild(b);}
  function complete(p){return !!(p&&p.name&&p.exam)}function skipped(){try{var t=+localStorage.getItem('ovl_profile_skip')||0;return Date.now()-t<3*864e5}catch(e){return false}}document.getElementById('ovlpSkip').onclick=function(){if(!NEEDPAY){try{localStorage.setItem('ovl_profile_skip',String(Date.now()))}catch(e){}}PENDEL=null;NEEDPAY=false;closeForm()};window.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-gate-batch]');if(!a)return;var p=get()||{};if(p.phone&&p.email)return;if(window.ovlIsUnlocked&&window.ovlIsUnlocked(a.getAttribute('data-gate-batch')))return;e.preventDefault();e.stopImmediatePropagation();PENDEL=a;openForm(true,true)},true);
  function init(){addClock();applyName();scanEdit();var p=get();if(complete(p)){var pend=false;try{pend=localStorage.getItem(PENDING)==='1'}catch(e){}if(pend&&(p.phone||p.email))sendLead(p);}else if(!skipped()){setTimeout(function(){if(!complete(get())&&!skipped())openForm(false)},600);}}
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
@@ -1433,7 +1433,7 @@ function sticky(){
  if(document.getElementById('ovlP3Sticky'))return;
  try{if(sessionStorage.getItem('ovl_p3_sticky_off'))return}catch(e){}
  var b=document.createElement('div');b.id='ovlP3Sticky';
- b.innerHTML='<button type="button" class="ovl-p3-sq" data-go="quiz">▶ Daily Quiz FREE</button>'
+ b.innerHTML=(Date.now()<Date.parse('2026-12-20T18:00:00+05:30')?'<a class="ovl-p3-sq" data-ovl-free href="live/aso-mock01.html" style="text-decoration:none;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:800;color:#3d0a10">🏆 Live Test FREE</a>':'<button type="button" class="ovl-p3-sq" data-go="quiz">▶ Daily Quiz FREE</button>')
   +'<button type="button" class="ovl-p3-sc" id="ovlP3StickyCombo">4-Batch Combo ₹399</button>'
   +'<button type="button" class="ovl-p3-sx" id="ovlP3StickyX" aria-label="Close">×</button>';
  document.body.appendChild(b);
@@ -1699,10 +1699,10 @@ function sectionHtml(){
  if(ids.length){
    body='<div class="mb-grid">'+ids.map(function(id){return cardHtml(byId[id])}).join("")+'</div>';
  }else{
-   body='<div class="mb-empty">You have not unlocked any batch or test series yet.<br>Whatever you purchase will appear here — no confusion, direct Open.<br><button type="button" class="mb-browse" data-go="tests">Browse Test Series</button></div>';
+   body='<div class="mb-empty">You have not unlocked any batch or test series yet.<br>Anything you buy will appear here — just tap Open.<br><button type="button" class="mb-browse" data-go="tests">Browse Test Series</button></div>';
  }
  return '<div class="mb-head"><h2>🎒 MY BATCH</h2>'+(ids.length?'<span class="mb-count">'+ids.length+' Unlocked</span>':'')+'</div>'
-  +'<p class="mb-sub">Only your purchased batches &amp; test series — tap Open and start. Nothing else, no confusion.</p>'+body;
+  +'<p class="mb-sub">Your purchased batches &amp; test series — tap Open to start.</p>'+body;
 }
 var lastSig=null;
 function render(){
@@ -1894,6 +1894,14 @@ var sub=now<close?'Registration closes Sun 9:00 AM':(now<result?'Papers today 9:
 d.innerHTML='<div class="ovl-live-free">100% FREE</div><div style="font-size:24px;font-weight:900;margin-top:10px">\ud83c\udfc6 All Odisha Live Test \u00b7 OPSC ASO Mock 01</div><p style="font-size:16px;font-weight:700">Sunday 20 Dec \u00b7 '+sub+'<br>Paper I + II + III \u00b7 400 Marks \u00b7 All Odisha Rank</p><a class="ovl-live-btn" href="live/aso-mock01.html">'+label+' \u2192</a>';
 var ca=document.getElementById('ovl-daily-ca');if(ca&&ca.parentNode===v)v.insertBefore(d,ca.nextSibling);else v.insertBefore(d,v.firstChild);}
 new MutationObserver(make).observe(document.body,{childList:true,subtree:true});make();})();
+</script>
+<style id="ovl-audit-1217">
+body:not([data-ovlv="home"]):not([data-ovlv="tests"]) #ovl-live-test{display:none!important}
+#ovlEditProfile{display:block;width:100%;margin:10px 0 4px}
+</style>
+<script id="ovl-audit-1217-js">
+(function(){function v(){var h=(location.hash||'').replace('#','').split(/[/?]/)[0]||'home';document.body.setAttribute('data-ovlv',h)}
+window.addEventListener('hashchange',v);window.addEventListener('popstate',v);var vw=document.getElementById('view');if(vw)new MutationObserver(v).observe(vw,{childList:true});document.addEventListener('click',function(){setTimeout(v,50)},true);v();})();
 </script>
 </body>
 </html>
