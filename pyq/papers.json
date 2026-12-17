@@ -1,6 +1,102 @@
 {
- "updated": "2026-12-16T06:00:00+05:30",
+ "updated": "2026-12-17T06:00:00+05:30",
  "papers": [
+  {
+   "id": "sotet-2025-paper2-odia-math-science-final-key",
+   "exam": "SOTET",
+   "slug": "other-odisha-exams",
+   "body": "BSE",
+   "year": 2025,
+   "paper": "Paper II - M.I.L. Odia, Optional (Math & Science) - Final Scoring Key",
+   "pdf": "https://bseodisha.ac.in/images12/ODIA%20PAPER-II%20%20%20OPTIONAL%20(MATH%20&%20SCIENCE)%204%20SETS%20FINAL.pdf",
+   "src": "bseodisha.ac.in",
+   "official": true,
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "sotet-2025-paper2-hindi-math-science-key",
+   "exam": "SOTET",
+   "slug": "other-odisha-exams",
+   "body": "BSE",
+   "year": 2025,
+   "paper": "Paper II - M.I.L. Hindi, Optional (Math & Science) - Scoring Key",
+   "pdf": "https://bseodisha.ac.in/images12/Hindi%20PAPER-II%20%20%20OPTIONAL%20(MATH%20&%20SCIENCE)%204%20SETS%20FINAL.pdf",
+   "src": "bseodisha.ac.in",
+   "official": true,
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "sotet-2025-paper2-hindi-social-science-final-key",
+   "exam": "SOTET",
+   "slug": "other-odisha-exams",
+   "body": "BSE",
+   "year": 2025,
+   "paper": "Paper II - M.I.L. Hindi, Optional (Social Science) - Final Scoring Key",
+   "pdf": "https://bseodisha.ac.in/images12/Hindi%20PAPER-II%20%20%20OPTIONAL%20(SOCIAL%20SCIENCE)%204%20SETS%20FINAL.pdf",
+   "src": "bseodisha.ac.in",
+   "official": true,
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "sotet-2025-paper2-telugu-math-science-final-key",
+   "exam": "SOTET",
+   "slug": "other-odisha-exams",
+   "body": "BSE",
+   "year": 2025,
+   "paper": "Paper II - M.I.L. Telugu, Optional (Math & Science) - Final Scoring Key",
+   "pdf": "https://bseodisha.ac.in/images12/Telugu%20PAPER-II%20%20%20OPTIONAL%20(MATH%20&%20SCIENCE)%204%20SETS%20FINAL.pdf",
+   "src": "bseodisha.ac.in",
+   "official": true,
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "sotet-2025-paper2-telugu-social-science-final-key",
+   "exam": "SOTET",
+   "slug": "other-odisha-exams",
+   "body": "BSE",
+   "year": 2025,
+   "paper": "Paper II - M.I.L. Telugu, Optional (Social Science) - Final Scoring Key",
+   "pdf": "https://bseodisha.ac.in/images12/Telugu%20PAPER-II%20%20%20OPTIONAL%20(SOCIAL%20SCIENCE)%204%20SETS%20FINAL.pdf",
+   "src": "bseodisha.ac.in",
+   "official": true,
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "sotet-2025-paper2-bengali-math-science-final-key",
+   "exam": "SOTET",
+   "slug": "other-odisha-exams",
+   "body": "BSE",
+   "year": 2025,
+   "paper": "Paper II - M.I.L. Bengali, Optional (Math & Science) - Final Scoring Key",
+   "pdf": "https://bseodisha.ac.in/images12/BENGALI%20PAPER-II%20%20%20OPTIONAL%20(MATH%20&%20SCIENCE)%20FINAL.pdf",
+   "src": "bseodisha.ac.in",
+   "official": true,
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "sotet-2025-paper2-bengali-social-science-final-key",
+   "exam": "SOTET",
+   "slug": "other-odisha-exams",
+   "body": "BSE",
+   "year": 2025,
+   "paper": "Paper II - M.I.L. Bengali, Optional (Social Science) - Final Scoring Key",
+   "pdf": "https://bseodisha.ac.in/images12/Bengali%20PAPER-II%20%20%20OPTIONAL%20(SOCIAL%20SCIENCE)%204%20SETS%20FINAL.pdf",
+   "src": "bseodisha.ac.in",
+   "official": true,
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "sotet-2025-paper2-urdu-social-science-final-key",
+   "exam": "SOTET",
+   "slug": "other-odisha-exams",
+   "body": "BSE",
+   "year": 2025,
+   "paper": "Paper II - M.I.L. Urdu, Optional (Social Science) - Final Scoring Key",
+   "pdf": "https://bseodisha.ac.in/images12/Urdu%20PAPER-II%20%20%20OPTIONAL%20(SOCIAL%20SCIENCE)%204%20SETS%20FINAL.pdf",
+   "src": "bseodisha.ac.in",
+   "official": true,
+   "checked": "2026-12-17"
+  },
   {
    "id": "osstet-2023-paper-i-arts-final-scoring-key",
    "exam": "OSSTET",
