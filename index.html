@@ -1902,7 +1902,7 @@ body:not([data-ovlv="home"]):not([data-ovlv="tests"]) #ovl-live-test{display:non
 </style>
 <script id="ovl-audit-1217-js">
 (function(){function v(){var h=(location.hash||'').replace('#','').split(/[/?]/)[0]||'home';document.body.setAttribute('data-ovlv',h)}
-window.addEventListener('hashchange',v);window.addEventListener('popstate',v);var vw=document.getElementById('view');if(vw)new MutationObserver(v).observe(vw,{childList:true});document.addEventListener('click',function(){setTimeout(v,50)},true);v();})();
+window.addEventListener('hashchange',v);window.addEventListener('popstate',v);function pf(){try{var a=document.querySelectorAll('.ovl-pay-flash');if(window.ovlIsUnlocked&&ovlIsUnlocked('combo-all'))[].forEach.call(a,function(x){x.style.display='none'})}catch(e){}}var vw=document.getElementById('view');if(vw)new MutationObserver(function(){v();pf()}).observe(vw,{childList:true});setTimeout(pf,800);setTimeout(pf,3000);document.addEventListener('click',function(){setTimeout(v,50)},true);v();})();
 </script>
 <style id="ovl-theme-2026">
 /* OVL Student Theme 2026 — Claude. Light mode only (dark mode unchanged). Design layer: colours, font, spacing. No logic. */
