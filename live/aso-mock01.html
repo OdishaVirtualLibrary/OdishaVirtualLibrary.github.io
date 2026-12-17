@@ -178,8 +178,8 @@ label.chk{display:flex;gap:8px;align-items:center;font-weight:600}label.chk inpu
    <label>Full name*<input name="name" maxlength="60" required autocomplete="name"></label>
    <label>Email*<input name="email" type="email" required autocomplete="email"></label>
    <label>Mobile (WhatsApp)*<input name="phone" inputmode="numeric" maxlength="10" pattern="[6-9][0-9]{9}" title="10-digit mobile number" required autocomplete="tel-national"></label>
-   <label>District*<input name="district" maxlength="40" required list="dists"></label>
-   <label>Target exam<select name="examTarget"><option>OPSC ASO</option><option>Odisha Police SI</option><option>OSSSC CRE / CUSE</option><option>Other</option></select></label>
+   <label>District*<select name="district" required><option value="" selected disabled>Select your district</option><option>Angul</option><option>Balangir</option><option>Balasore</option><option>Bargarh</option><option>Bhadrak</option><option>Boudh</option><option>Cuttack</option><option>Deogarh</option><option>Dhenkanal</option><option>Gajapati</option><option>Ganjam</option><option>Jagatsinghpur</option><option>Jajpur</option><option>Jharsuguda</option><option>Kalahandi</option><option>Kandhamal</option><option>Kendrapara</option><option>Keonjhar</option><option>Khordha</option><option>Koraput</option><option>Malkangiri</option><option>Mayurbhanj</option><option>Nabarangpur</option><option>Nayagarh</option><option>Nuapada</option><option>Puri</option><option>Rayagada</option><option>Sambalpur</option><option>Subarnapur</option><option>Sundargarh</option></select></label>
+   <label>Target exam<select name="examTarget" required><option selected>OPSC ASO</option></select></label>
    <label class="chk"><input type="checkbox" name="showName"> Show my name on the leaderboard</label>
    <p class="mu sm">🏆 Score, All Odisha Rank &amp; answer key: on this website, Sunday 6:00 PM (Result page).</p>
    <button class="btn bp full" id="regBtn">Register FREE</button>
