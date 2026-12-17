@@ -1,0 +1,44 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ASO Mock 01 Result · All Odisha Rank · OVL</title><style>
+:root{--maroon:#6d0f1b;--cream:#fff8ec}body{margin:0;font-family:system-ui,'Noto Sans Oriya',sans-serif;background:var(--cream)}
+.wrap{max-width:980px;margin:auto;padding:16px}header{background:var(--maroon);color:#fff;padding:20px;text-align:center}
+.card{background:#fff;border:1px solid #ead9b8;border-radius:14px;padding:16px;margin:14px 0}table{width:100%;border-collapse:collapse}td,th{padding:8px;border-bottom:1px solid #eee}
+button{background:var(--maroon);color:#fff;border:0;border-radius:10px;padding:11px 16px;font-weight:700;cursor:pointer}
+@media print{button{display:none}body{background:#fff}}@media(prefers-color-scheme:dark){body{background:#171310;color:#f3e9d7}.card{background:#241d18}}
+</style></head><body><header><h1>🏆 ASO Mock 01 Result · All Odisha Rank</h1></header><div class="wrap">
+<div class="card" id="mine">Loading result… (opens 6:00 PM, Sun 20 Dec)</div>
+<div class="card"><h2>Leaderboard · Top 50</h2><div id="board">Loading…</div></div>
+<div class="card"><h2>Answer Key &amp; Solutions</h2><button onclick="window.print()">Download / Print Answer Key (PDF)</button>
+<button id="share">Share Rank Card</button><div id="sol"></div></div>
+<p><a href="aso-mock01.html">← Live Test page</a> · <a href="../index.html">OVL Home</a></p></div>
+<script>
+const API="https://ovl-live.bunnytapas.workers.dev"; // same Worker URL as aso-mock01.html
+const regId=new URLSearchParams(location.search).get("r")||(JSON.parse(localStorage.getItem("ovl_live_reg")||"{}").regId);
+let my=null;
+async function load(){
+ try{
+  const b=await (await fetch(API+"/live/aso-mock01/leaderboard")).json();
+  if(b.error)throw new Error(b.error);
+  document.getElementById("board").innerHTML="<table><tr><th>Rank</th><th>Name</th><th>District</th><th>Score</th></tr>"+
+   b.leaderboard.map(r=>`<tr><td>#${r.rank}</td><td>${r.name}</td><td>${r.district}</td><td>${r.total}/400</td></tr>`).join("")+"</table>";
+  if(regId){const d=await (await fetch(API+"/live/aso-mock01/result?regId="+encodeURIComponent(regId))).json();
+   if(d.result){my=d.result;const r=my;
+    document.getElementById("mine").innerHTML=`<h2>${r.displayName} · ${r.rollNo}</h2>
+    <p><b>Total ${r.total}/400 · Rank #${r.rank} of ${d.totalStudents} · Percentile ${r.percentile}</b></p>
+    <p>Topper ${d.topper}/400 · Average ${d.average}/400</p>`+
+    [1,2,3].map(p=>r.papers[p].absent?`<p>Paper ${p}: Absent</p>`:`<p>Paper ${p}: ${r.papers[p].score}/${r.papers[p].max} · Correct ${r.papers[p].correct} · Wrong ${r.papers[p].wrong} · Skipped ${r.papers[p].skipped}</p>`).join("");
+   } else document.getElementById("mine").textContent=d.error||"No result found";
+  } else document.getElementById("mine").textContent="Open this page from your result email link to see your scorecard.";
+  const s=await (await fetch(API+"/live/aso-mock01/solutions")).json();
+  document.getElementById("sol").innerHTML=s.solutions?("<pre style='white-space:pre-wrap'>"+JSON.stringify(s.solutions,null,1).replace(/</g,"&lt;")+"</pre>"):"Solutions not uploaded yet.";
+ }catch(e){document.getElementById("mine").textContent="⏳ "+e.message;document.getElementById("board").textContent="";}
+}
+document.getElementById("share").onclick=()=>{if(!my)return alert("Result first");
+ const c=document.createElement("canvas");c.width=900;c.height=500;const x=c.getContext("2d");
+ x.fillStyle="#6d0f1b";x.fillRect(0,0,900,500);x.fillStyle="#fff";x.font="bold 42px sans-serif";
+ x.fillText("ODISHA VIRTUAL LIBRARY",60,90);x.font="34px sans-serif";
+ x.fillText("ASO Live Mock 01",60,160);x.fillText("Score "+my.total+"/400",60,240);
+ x.fillText("All Odisha Rank #"+my.rank,60,320);x.fillText("Percentile "+my.percentile,60,400);
+ const a=document.createElement("a");a.download="ovl-rank-card.png";a.href=c.toDataURL();a.click();};
+load();
+</script></body></html>

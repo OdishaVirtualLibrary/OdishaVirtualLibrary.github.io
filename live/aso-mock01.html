@@ -1,0 +1,118 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>All Odisha Live Test · OPSC ASO Mock 01 · OVL</title><meta name="description" content="Free All Odisha Live Test OPSC ASO Full Mock 01, Sunday 20 Dec 2026. Register free, All Odisha Rank at 6 PM.">
+<link rel="canonical" href="https://odishavirtuallibrary.in/live/aso-mock01.html">
+<style>
+:root{--maroon:#6d0f1b;--cream:#fff8ec;--gold:#c9971c;--ink:#2b2118}*{box-sizing:border-box}body{margin:0;font-family:system-ui,'Noto Sans Oriya',sans-serif;background:var(--cream);color:var(--ink)}
+.wrap{max-width:980px;margin:auto;padding:16px}header{background:var(--maroon);color:#fff;padding:22px 16px;text-align:center}h1{margin:0;font-size:clamp(22px,5vw,38px)}
+.card{background:#fff;border:1px solid #ead9b8;border-radius:14px;padding:16px;margin:14px 0;box-shadow:0 2px 10px #0001}
+#count{font-size:clamp(20px,5vw,32px);font-weight:800;color:var(--maroon);text-align:center}
+table{width:100%;border-collapse:collapse}td,th{padding:8px;border-bottom:1px solid #eee;text-align:left}
+input,select{width:100%;padding:11px;margin:5px 0 12px;border:1px solid #cbb;border-radius:9px;font-size:16px}
+button{background:var(--maroon);color:#fff;border:0;border-radius:10px;padding:12px 18px;font-weight:700;cursor:pointer}button:disabled{opacity:.5}
+.btn2{background:#fff;color:var(--maroon);border:1.5px solid var(--maroon)}
+#palette{display:flex;flex-wrap:wrap;gap:6px}#palette button{width:42px;height:38px;padding:0;background:#eee;color:#222}
+#palette button.ans{background:#1e7d32;color:#fff}#palette button.mark{background:#7b1fa2;color:#fff}#palette button.cur{outline:3px solid var(--gold)}
+.opt{display:block;width:100%;text-align:left;background:#fff;color:var(--ink);border:1.5px solid #d8c49a;margin:8px 0}.opt.sel{background:#ffe9b8;border-color:var(--gold)}
+img{max-width:100%}@media(prefers-color-scheme:dark){body{background:#171310;color:#f3e9d7}.card{background:#241d18}.opt{background:#241d18;color:#f3e9d7}}
+</style></head><body>
+<header><h1>🏆 All Odisha Live Test · OPSC ASO Mock 01 · FREE</h1><p>Sunday 20 December 2026 · Odisha Virtual Library</p></header>
+<div class="wrap">
+<div class="card"><div id="count">Loading…</div><p id="regCount" style="text-align:center"></p></div>
+<div class="card"><h2>Schedule (IST)</h2><table>
+<tr><th>Registration closes</th><td>Sun 20 Dec, 9:00 AM</td></tr>
+<tr><th>Paper I · General Awareness</th><td>9:30–11:00 AM · 100 Q · 90 min</td></tr>
+<tr><th>Paper II · Reasoning + Maths</th><td>11:30 AM–1:00 PM · 100 Q · 90 min</td></tr>
+<tr><th>Paper III · English + Odia</th><td>2:00–4:00 PM · 200 Q · 120 min</td></tr>
+<tr><th>Result + All Odisha Rank</th><td>6:00 PM · website + email</td></tr></table>
+<p>Marking: +1 correct, −0.25 wrong, 0 skipped. Total 400 marks. Paper II opens only after Paper I submit, Paper III after Paper II.</p></div>
+<div class="card" id="regCard"><h2>Register FREE</h2>
+<form id="regForm">
+<label>Full name*<input name="name" required></label>
+<label>Email*<input name="email" type="email" required></label>
+<label>Mobile (WhatsApp)*<input name="phone" inputmode="numeric" maxlength="10" required></label>
+<label>District*<input name="district" required></label>
+<label>Target exam<select name="examTarget"><option>OPSC ASO</option><option>Odisha Police SI</option><option>CUSE</option><option>Other</option></select></label>
+<label><input type="checkbox" name="showName" style="width:auto"> Show my name on the leaderboard</label><br>
+<label><input type="checkbox" name="emailOk" style="width:auto"> Email me my result</label><br><br>
+<button>Register FREE</button><p id="regMsg"></p></form>
+<hr><h3>Already registered?</h3><input id="recEmail" type="email" placeholder="Your email"><button class="btn2" id="recBtn">Email me a code</button>
+<input id="recCode" placeholder="6-digit code"><button class="btn2" id="recVerify">Open my registration</button><p id="recMsg"></p></div>
+<div class="card" id="examCard" hidden><h2 id="paperTitle"></h2><p id="timer"></p>
+<div id="startBtns"></div><div id="exam" hidden>
+<div id="qBox"></div><div id="opts"></div>
+<button class="btn2" id="prev">Previous</button> <button class="btn2" id="mark">Mark &amp; Next</button>
+<button class="btn2" id="clear">Clear</button> <button id="next">Save &amp; Next</button>
+<h3>Question Palette</h3><div id="palette"></div><br><button id="submit">Submit Paper</button><p id="examMsg"></p></div></div>
+<p><a href="../index.html">← OVL Home</a> · <a href="aso-mock01-result.html">Result (6 PM)</a></p>
+</div>
+<script>
+const API="https://ovl-live.bunnytapas.workers.dev"; // Tapas: paste deployed ovl-live Worker URL
+const S={close:Date.parse("2026-12-20T09:00:00+05:30"),result:Date.parse("2026-12-20T18:00:00+05:30"),
+papers:{1:{s:Date.parse("2026-12-20T09:30:00+05:30"),e:Date.parse("2026-12-20T11:00:00+05:30"),n:"Paper I"},
+2:{s:Date.parse("2026-12-20T11:30:00+05:30"),e:Date.parse("2026-12-20T13:00:00+05:30"),n:"Paper II"},
+3:{s:Date.parse("2026-12-20T14:00:00+05:30"),e:Date.parse("2026-12-20T16:00:00+05:30"),n:"Paper III"}}};
+const $=id=>document.getElementById(id);
+function deviceId(){let d=localStorage.getItem("ovl_live_device");if(!d){d="dev-"+Math.random().toString(36).slice(2)+Date.now();localStorage.setItem("ovl_live_device",d)}return d}
+function fmt(ms){if(ms<0)ms=0;let s=Math.floor(ms/1000),d=Math.floor(s/86400);s%=86400;let h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;
+return (d?d+"d ":"")+String(h).padStart(2,"0")+":"+String(m).padStart(2,"0")+":"+String(x).padStart(2,"0")}
+function tick(){const now=Date.now();let t="";
+if(now<S.close)t="Registration closes in "+fmt(S.close-now);
+else if(now<S.papers[1].s)t="Paper I starts in "+fmt(S.papers[1].s-now);
+else{let live=[1,2,3].find(p=>now>=S.papers[p].s&&now<S.papers[p].e);
+let next=[1,2,3].find(p=>now<S.papers[p].s);
+if(live)t="🔴 "+S.papers[live].n+" LIVE — ends in "+fmt(S.papers[live].e-now);
+else if(next)t=S.papers[next].n+" starts in "+fmt(S.papers[next].s-now);
+else if(now<S.result)t="Result in "+fmt(S.result-now);
+else t="✅ Result published";}
+$("count").textContent=t;renderStart();}
+setInterval(tick,1000);
+fetch(API+"/live/aso-mock01/meta").then(r=>r.json()).then(m=>{if(m.registered!==undefined)$("regCount").textContent=m.registered+" registered"}).catch(()=>{});
+function reg(){try{return JSON.parse(localStorage.getItem("ovl_live_reg")||"null")}catch(e){return null}}
+function showReg(){const r=reg();if(r){$("regMsg").innerHTML="✅ Registered · Roll No. <b>"+r.rollNo+"</b>";$("examCard").hidden=false;renderStart();}}
+$("regForm").onsubmit=async e=>{e.preventDefault();const f=new FormData(e.target);
+const payload={name:f.get("name"),email:f.get("email"),phone:f.get("phone"),district:f.get("district"),examTarget:f.get("examTarget"),showName:!!f.get("showName"),emailOk:!!f.get("emailOk"),deviceId:deviceId()};
+try{const r=await fetch(API+"/live/aso-mock01/register",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(payload)});
+const d=await r.json();if(!r.ok)throw new Error(d.error||"Registration failed");
+localStorage.setItem("ovl_live_reg",JSON.stringify(d));showReg();
+$("regMsg").innerHTML+=" <br><a target='_blank' href='https://calendar.google.com/calendar/render?action=TEMPLATE&text=OVL+ASO+Live+Mock+01+Paper+I&dates=20261220T040000Z/20261220T053000Z'>Add Paper I to Google Calendar</a>";
+}catch(err){$("regMsg").textContent="⚠️ "+err.message}};
+$("recBtn").onclick=async()=>{await fetch(API+"/live/aso-mock01/recover",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email:$("recEmail").value})});$("recMsg").textContent="If registered, code emailed."};
+$("recVerify").onclick=async()=>{const r=await fetch(API+"/live/aso-mock01/recover-verify",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email:$("recEmail").value,code:$("recCode").value})});
+const d=await r.json();if(r.ok){localStorage.setItem("ovl_live_reg",JSON.stringify(d));showReg()}else $("recMsg").textContent=d.error};
+let cur=null,qs=[],ans=[],marked=[],idx=0,token=null,endsAt=0,startedAt=0;
+function renderStart(){const r=reg();if(!r)return;$("examCard").hidden=false;const now=Date.now();
+$("startBtns").innerHTML=[1,2,3].map(p=>{const done=localStorage.getItem("ovl_live_done_"+p);
+const open=now>=S.papers[p].s&&now<S.papers[p].e;
+return `<button ${open&&!done?"":"disabled"} onclick="startPaper(${p})">${done?"✔ Submitted":open?"Start "+S.papers[p].n:S.papers[p].n+" · "+new Date(S.papers[p].s).toLocaleTimeString("en-IN",{hour:"numeric",minute:"2-digit"})}</button> `}).join("");}
+window.startPaper=async p=>{const r=reg();
+try{const res=await fetch(API+"/live/aso-mock01/start",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({regId:r.regId,deviceId:deviceId(),paper:p})});
+const d=await res.json();if(!res.ok)throw new Error(d.error);
+token=d.token;endsAt=d.endsAt;startedAt=d.startedAt;cur=p;
+const paper=await (await fetch("../tests/live/aso-mock01-p"+p+".json")).json();qs=paper.questions;
+ans=JSON.parse(localStorage.getItem("ovl_live_ans_"+p)||"null")||d.saved||Array(qs.length).fill(null);
+if(ans.length<qs.length)ans=ans.concat(Array(qs.length-ans.length).fill(null));
+marked=Array(qs.length).fill(false);idx=0;$("exam").hidden=false;$("paperTitle").textContent=S.papers[p].n;draw();
+setInterval(save,30000);setInterval(timer,1000);timer();
+}catch(e){$("examMsg").textContent="⚠️ "+e.message;$("examCard").hidden=false}};
+function timer(){if(!endsAt)return;const left=endsAt-Date.now();$("timer").textContent="⏰ Time left "+fmt(left);if(left<=0)submitPaper(true)}
+function draw(){$("qBox").innerHTML="<b>Q"+(idx+1)+"/"+qs.length+"</b> "+qs[idx].q;
+$("opts").innerHTML=qs[idx].o.map((o,i)=>`<button class="opt ${ans[idx]===i?"sel":""}" onclick="pick(${i})">${"ABCD"[i]}. ${o}</button>`).join("");
+$("palette").innerHTML=qs.map((q,i)=>`<button class="${ans[i]!==null&&ans[i]!==undefined?"ans":""} ${marked[i]?"mark":""} ${i===idx?"cur":""}" onclick="go(${i})">${i+1}</button>`).join("");}
+window.pick=i=>{ans[idx]=i;localStorage.setItem("ovl_live_ans_"+cur,JSON.stringify(ans));draw()};
+window.go=i=>{idx=i;draw()};
+$("next").onclick=()=>{if(idx<qs.length-1)idx++;draw();save()};
+$("prev").onclick=()=>{if(idx>0)idx--;draw()};
+$("mark").onclick=()=>{marked[idx]=true;if(idx<qs.length-1)idx++;draw()};
+$("clear").onclick=()=>{ans[idx]=null;draw()};
+async function save(){if(!token)return;localStorage.setItem("ovl_live_ans_"+cur,JSON.stringify(ans));
+try{await fetch(API+"/live/aso-mock01/save",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({token,answers:ans})})}catch(e){}}
+async function submitPaper(auto){if(!token)return;const answered=ans.filter(a=>a!==null&&a!==undefined).length;
+if(!auto&&!confirm("Answered "+answered+" / "+qs.length+". Submit?"))return;
+try{const r=await fetch(API+"/live/aso-mock01/submit",{method:"POST",headers:{"Content-Type":"application/json"},
+body:JSON.stringify({token,answers:ans,timeSec:Math.round((Date.now()-startedAt)/1000)})});
+const d=await r.json();if(!r.ok)throw new Error(d.error);
+localStorage.setItem("ovl_live_done_"+cur,"1");$("exam").hidden=true;$("examMsg").textContent=d.message;token=null;renderStart();
+}catch(e){$("examMsg").textContent="Server busy, your answers are saved, tap Submit again. "+e.message}}
+$("submit").onclick=()=>submitPaper(false);
+showReg();tick();
+</script></body></html>
