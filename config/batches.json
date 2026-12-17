@@ -159,5 +159,11 @@
   "batchId": "odisha-gk-ebook",
   "name": "OVL Odisha GK Complete eBook + MCQ — 8,288 MCQ",
   "price": 79
+ },
+ {
+  "active": true,
+  "batchId": "mega-50000",
+  "name": "OVL 50,000 MCQ Mega Series",
+  "price": 149
  }
 ]
