@@ -182,7 +182,7 @@ label.chk{display:flex;gap:8px;align-items:center;font-weight:600}label.chk inpu
    <label>District*<input name="district" maxlength="40" required list="dists"></label>
    <label>Target exam<select name="examTarget"><option>OPSC ASO</option><option>Odisha Police SI</option><option>OSSSC CRE / CUSE</option><option>Other</option></select></label>
    <label class="chk"><input type="checkbox" name="showName"> Show my name on the leaderboard</label>
-   <label class="chk"><input type="checkbox" name="emailOk"> Email me my result at 6 PM</label>
+   <p class="mu sm">📧 Your score, All Odisha Rank &amp; answer key will be emailed to you on Sunday at 6 PM.</p>
    <button class="btn bp full" id="regBtn">Register FREE</button>
    <p id="regMsg" class="msg"></p>
   </form>
@@ -348,7 +348,7 @@ function renderDash(){const r=reg();$("dash").classList.toggle("hide",!r);$("reg
 $("regForm").onsubmit=async e=>{e.preventDefault();const btn=$("regBtn");if(btn.disabled)return;
  if(Date.now()>=S.close){$("regMsg").textContent="⚠️ Registration closed (Sun 9:00 AM).";return}
  const f=new FormData(e.target);btn.disabled=true;btn.textContent="Registering…";$("regMsg").textContent="";
- const payload={name:f.get("name").trim(),email:f.get("email").trim(),phone:f.get("phone").trim(),district:f.get("district").trim(),examTarget:f.get("examTarget"),showName:!!f.get("showName"),emailOk:!!f.get("emailOk"),deviceId:deviceId()};
+ const payload={name:f.get("name").trim(),email:f.get("email").trim(),phone:f.get("phone").trim(),district:f.get("district").trim(),examTarget:f.get("examTarget"),showName:!!f.get("showName"),emailOk:true,deviceId:deviceId()};
  try{const d=await api("/register",payload);if(!d.name)d.name=payload.name;LS.set("ovl_live_reg",d);toast("✅ Registered · Roll No. "+(d.rollNo||""));renderDash();window.scrollTo(0,0);}
  catch(err){$("regMsg").textContent="⚠️ "+err.message}finally{btn.disabled=false;btn.textContent="Register FREE"}};
 $("recBtn").onclick=async()=>{const em=$("recEmail").value.trim();if(!em)return $("recMsg").textContent="Enter your email";

@@ -1,47 +1,316 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ASO Mock 01 Result · All Odisha Rank · OVL</title><style>
-:root{--maroon:#6d0f1b;--cream:#fff8ec}body{margin:0;font-family:system-ui,'Noto Sans Oriya',sans-serif;background:var(--cream)}
-.wrap{max-width:980px;margin:auto;padding:16px}header{background:var(--maroon);color:#fff;padding:20px;text-align:center}
-.card{background:#fff;border:1px solid #ead9b8;border-radius:14px;padding:16px;margin:14px 0}table{width:100%;border-collapse:collapse}td,th{padding:8px;border-bottom:1px solid #eee}
-button{background:var(--maroon);color:#fff;border:0;border-radius:10px;padding:11px 16px;font-weight:700;cursor:pointer}
-@media print{button{display:none}body{background:#fff}}@media(prefers-color-scheme:dark){body{background:#171310;color:#f3e9d7}.card{background:#241d18}}
-#board{overflow-x:auto}#board table{min-width:300px;font-size:14px}#sol img{max-width:100%}</style></head><body><header><h1>🏆 ASO Mock 01 Result · All Odisha Rank</h1></header><div class="wrap">
-<div class="card" id="mine">Loading result… (opens 6:00 PM, Sun 20 Dec)</div>
-<div class="card"><h2>Leaderboard · Top 50</h2><div id="board">Loading…</div></div>
-<div class="card"><h2>Answer Key &amp; Solutions</h2><button onclick="window.print()">Download / Print Answer Key (PDF)</button>
-<button id="share">Share Rank Card</button><div id="sol"></div></div>
-<p><a href="aso-mock01.html">← Live Test page</a> · <a href="../index.html">OVL Home</a></p></div>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ASO Mock 01 Result · All Odisha Rank · OVL</title>
+<meta name="description" content="OVL All Odisha Live Test · OPSC ASO Mock 01 result: score, All Odisha Rank, leaderboard, answer key and solutions.">
+<link rel="canonical" href="https://odishavirtuallibrary.in/live/aso-mock01-result.html"><meta name="theme-color" content="#5e1111"><link rel="icon" href="../logo.png">
+<meta property="og:title" content="OVL ASO Live Mock 01 · Result & All Odisha Rank"><meta property="og:image" content="https://odishavirtuallibrary.in/logo.png">
+<style>
+:root{--m:#8a1c1c;--md:#5e1111;--rust:#a3401b;--cr:#fbf8f1;--soft:#f3ecdd;--gd:#f3d98b;--gk:#b8860b;--card:#fff;--ln:#e4ddcc;--tx:#1d2433;--mu:#5d6678;--ok:#1f7a4d;--okb:#eaf6ef;--no:#b3261e;--nob:#fbeaea;--pu:#6b3fa0;--shadow:0 2px 0 #e4ddcc}
+body.dark{--m:#c9503f;--md:#7a2018;--cr:#14110f;--soft:#221c18;--card:#1d1916;--ln:#3a312a;--tx:#efe8dc;--mu:#b4a998;--okb:#16301f;--nob:#3a1715;--shadow:0 2px 0 #2b241e}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;max-width:100%;overflow-x:hidden}
+body{background:var(--cr);color:var(--tx);font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Oriya","Noto Sans",sans-serif}
+button{font:inherit;cursor:pointer}
+a{color:inherit}
+.hdr{position:sticky;top:0;z-index:20;background:linear-gradient(90deg,var(--md),var(--m) 55%,var(--rust));color:#fff;border-bottom:2px solid var(--gd);display:flex;align-items:center;gap:8px;padding:8px 10px;padding-top:calc(8px + env(safe-area-inset-top))}
+.hdr img{width:36px;height:36px;border-radius:50%;background:#fff;border:2px solid var(--gd);flex:none}
+.hdr .bt{flex:1;min-width:0;line-height:1.15}
+.hdr .bt b{display:block;font:700 15px Georgia,serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hdr .bt small{display:block;font-size:11.5px;opacity:.85;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ib{flex:none;width:36px;height:36px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);color:#fff;display:flex;align-items:center;justify-content:center;font-size:16px}
+.timer{flex:none;background:rgba(0,0,0,.25);border:1px solid var(--gd);border-radius:999px;padding:5px 10px;font:700 14px ui-monospace,Menlo,monospace;letter-spacing:.5px}
+.timer.low{background:#b3261e;animation:blink 1s infinite}@keyframes blink{50%{opacity:.65}}
+.wrap{max-width:820px;margin:0 auto;padding:14px 12px 120px}
+.card{background:var(--card);border:1px solid var(--ln);border-radius:14px;box-shadow:var(--shadow);padding:16px;margin:12px 0}
+h1,h2,h3{font-family:Georgia,"Noto Serif Oriya",serif;margin:0}
+.hero{text-align:center;background:linear-gradient(135deg,var(--md),var(--m));color:#fff;border-radius:18px;padding:22px 16px;border:2px solid var(--gd);position:relative;overflow:hidden}
+.hero img{width:74px;height:74px;border-radius:50%;background:#fff;border:3px solid var(--gd)}
+.badge{display:inline-block;background:var(--gd);color:#3d2a00;font-weight:800;font-size:12px;border-radius:999px;padding:4px 12px;margin:10px 0 6px;letter-spacing:.3px}
+.hero h1{font-size:clamp(22px,6vw,30px);line-height:1.2}
+.hero p{margin:6px 0 0;opacity:.92;font-size:14px}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:14px}
+.meta div{background:rgba(255,255,255,.1);border:1px solid rgba(243,217,139,.5);border-radius:12px;padding:8px 4px}
+.meta b{display:block;font-size:18px;color:var(--gd)}.meta span{font-size:11.5px;opacity:.9}
+@media(max-width:380px){.meta{grid-template-columns:repeat(2,1fr)}}
+.secl{display:grid;gap:8px}
+.secl div{display:flex;justify-content:space-between;gap:8px;align-items:center;border:1px solid var(--ln);border-left:4px solid var(--m);border-radius:10px;padding:9px 12px;background:var(--card)}
+.secl b{font-family:Georgia,serif}.secl small{color:var(--mu);white-space:nowrap}
+.ins{margin:0;padding-left:20px}.ins li{margin:5px 0}
+.agree{display:flex;gap:10px;align-items:flex-start;margin-top:12px;font-weight:600}
+.agree input{width:20px;height:20px;flex:none;margin-top:2px;accent-color:var(--m)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:0;border-radius:12px;padding:12px 16px;font-weight:800;text-decoration:none;min-height:46px}
+.bp{background:var(--m);color:#fff}.bp:disabled{opacity:.45}
+.bg{background:var(--ok);color:#fff}.bo{background:var(--card);color:var(--m);border:1.5px solid var(--ln)}
+.bgo{background:var(--gd);color:#3d2a00}
+.full{width:100%}
+.links{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.links a{display:flex;align-items:center;gap:8px;border:1px solid var(--ln);border-radius:12px;padding:10px;text-decoration:none;background:var(--card);font-weight:700;font-size:13.5px;min-width:0}
+.links a span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.links i{font-style:normal;width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;flex:none}
+.foot{text-align:center;color:var(--mu);font-size:12px;margin-top:18px}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:2px 0 8px;scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:none;border:1px solid var(--ln);background:var(--card);color:var(--tx);border-radius:999px;padding:7px 13px;font-weight:700;font-size:13px}
+.tabs button.on{background:var(--m);border-color:var(--m);color:#fff}
+.qhead{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center;color:var(--mu);font-size:13px;margin-bottom:8px}
+.qhead b{color:var(--m);font-size:15px}
+.mk{font-size:12px;border:1px solid var(--ln);border-radius:999px;padding:2px 8px;white-space:nowrap}
+.qt{font:700 16.5px/1.55 Georgia,"Noto Serif Oriya","Noto Sans Oriya",serif;overflow-wrap:anywhere}
+.qt p,.ex p{margin:0 0 6px}
+.qt img,.ex img,.op img{max-width:100%;height:auto;vertical-align:middle;border-radius:6px;background:#fff}
+.tw{overflow-x:auto;max-width:100%}
+.qt table,.ex table{border-collapse:collapse;margin:6px 0;font-size:14px}
+.qt td,.qt th,.ex td,.ex th{border:1px solid var(--ln);padding:4px 7px}
+.ops{display:grid;gap:9px;margin-top:14px}
+.op{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;background:var(--card);color:var(--tx);border:1.5px solid var(--ln);border-radius:12px;padding:11px 12px;font-size:15px;overflow-wrap:anywhere;min-height:48px}
+.op .l{flex:none;width:28px;height:28px;border-radius:50%;background:var(--soft);color:var(--m);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px;border:1px solid var(--ln)}
+.op .t{flex:1;min-width:0;padding-top:2px}.op .t p{margin:0}
+.op.sel{border-color:var(--m);background:#fff4ea;box-shadow:0 0 0 1px var(--m)}
+body.dark .op.sel{background:#3a2016}
+.op.sel .l{background:var(--m);color:#fff;border-color:var(--m)}
+.op.cor{border-color:var(--ok);background:var(--okb)}.op.cor .l{background:var(--ok);color:#fff;border-color:var(--ok)}
+.op.wr{border-color:var(--no);background:var(--nob)}.op.wr .l{background:var(--no);color:#fff;border-color:var(--no)}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:15;background:var(--card);border-top:1px solid var(--ln);box-shadow:0 -6px 18px -12px rgba(0,0,0,.35);padding:8px 10px;padding-bottom:calc(8px + env(safe-area-inset-bottom))}
+.bar .in{max-width:820px;margin:0 auto;display:grid;grid-template-columns:auto 1fr 1fr 1.25fr;gap:7px}
+.bar .btn{padding:10px 8px;font-size:13.5px;min-height:46px}
+.bpu{background:#efe6f7;color:var(--pu);border:1.5px solid #d8c6ec}body.dark .bpu{background:#2a2136;border-color:#4a3a63;color:#cdb6ef}
+@media(max-width:360px){.bar .btn{font-size:12.5px;padding:9px 5px}}
+.sheet{position:fixed;inset:0;z-index:30;background:rgba(10,5,5,.55);display:none;align-items:flex-end;justify-content:center}
+.sheet.on{display:flex}
+.sh{background:var(--card);width:100%;max-width:820px;max-height:86vh;border-radius:18px 18px 0 0;display:flex;flex-direction:column;overflow:hidden}
+.shh{display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border-bottom:1px solid var(--ln);background:var(--soft)}
+.shh h3{font-size:17px;color:var(--m)}
+.shb{overflow-y:auto;padding:12px 14px 20px}
+.leg{display:grid;grid-template-columns:repeat(2,1fr);gap:6px 10px;font-size:12.5px;margin-bottom:10px}
+.leg span{display:flex;align-items:center;gap:6px}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(42px,1fr));gap:7px}
+.pb{height:42px;border-radius:10px;border:1.5px solid var(--ln);background:var(--card);color:var(--tx);font-weight:800;font-size:13px;position:relative}
+.pb.nv{background:var(--card)}.pb.na{background:#fdecea;border-color:#f2b8b5;color:#8c1d18}
+.pb.an{background:var(--ok);border-color:var(--ok);color:#fff}.pb.mr{background:var(--pu);border-color:var(--pu);color:#fff;border-radius:50%}
+.pb.am{background:var(--pu);border-color:var(--pu);color:#fff;border-radius:50%}.pb.am::after{content:"";position:absolute;right:2px;bottom:2px;width:10px;height:10px;border-radius:50%;background:#3ddc84;border:2px solid #fff}
+.pb.cur{outline:3px solid var(--gk);outline-offset:1px}
+.pb.cor{background:var(--ok);border-color:var(--ok);color:#fff}.pb.wr{background:var(--no);border-color:var(--no);color:#fff}
+body.dark .pb.na{background:#3a1715;border-color:#6b2c28;color:#f6c9c5}
+.sw{display:inline-block;width:16px;height:16px;border-radius:5px;border:1.5px solid var(--ln)}
+.sumt{width:100%;border-collapse:collapse;font-size:13.5px}
+.sumt th,.sumt td{border-bottom:1px solid var(--ln);padding:8px 6px;text-align:center}
+.sumt th:first-child,.sumt td:first-child{text-align:left}
+.score{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center}
+.ring{width:104px;height:104px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-direction:column}
+.ring div{width:80px;height:80px;border-radius:50%;background:var(--card);display:flex;align-items:center;justify-content:center;flex-direction:column}
+.ring b{font:800 22px Georgia,serif;color:var(--m)}.ring small{font-size:11px;color:var(--mu)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.stats div{border:1px solid var(--ln);border-radius:12px;padding:9px 6px;text-align:center;background:var(--soft)}
+.stats b{display:block;font-size:18px}.stats span{font-size:11.5px;color:var(--mu)}
+.cG b{color:var(--ok)}.cR b{color:var(--no)}
+.fil{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 2px}
+.fil button{border:1px solid var(--ln);background:var(--card);color:var(--tx);border-radius:999px;padding:6px 12px;font-weight:700;font-size:13px}
+.fil button.on{background:var(--m);color:#fff;border-color:var(--m)}
+.ex{margin-top:14px;background:var(--soft);border-left:4px solid var(--gk);border-radius:0 12px 12px 0;padding:12px;font-size:14.5px;overflow-wrap:anywhere}
+.ex .h{font-weight:800;color:var(--m);margin-bottom:4px}
+.res{font-weight:800;margin-top:10px}.res.g{color:var(--ok)}.res.r{color:var(--no)}.res.s{color:var(--mu)}
+.rep{display:inline-block;margin-top:8px;font-size:12.5px;color:var(--mu)}
+.modal{position:fixed;inset:0;z-index:40;background:rgba(10,5,5,.6);display:none;align-items:center;justify-content:center;padding:16px}
+.modal.on{display:flex}
+.mb{background:var(--card);border-radius:16px;max-width:460px;width:100%;padding:18px;border:2px solid var(--gd);max-height:90vh;overflow:auto}
+.mb h3{color:var(--m);margin-bottom:8px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
+.hide{display:none!important}
+.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:#222;color:#fff;padding:9px 14px;border-radius:10px;font-size:13.5px;z-index:50;opacity:0;transition:.25s;pointer-events:none;max-width:90vw;text-align:center}
+.toast.on{opacity:1}
+:root{--qfs:16.5px}.qt{font-size:var(--qfs)}.op{font-size:calc(var(--qfs) - 1.5px)}
+.hero .cd{margin:14px auto 4px;display:inline-block;background:rgba(0,0,0,.25);border:1px solid var(--gd);border-radius:12px;padding:8px 14px;font:800 clamp(16px,4.6vw,20px) ui-monospace,Menlo,monospace;color:var(--gd)}
+.mu{color:var(--mu)}.sm{font-size:13px}.msg{font-weight:700;color:var(--m)}
+input{width:100%;padding:12px;margin:6px 0;border:1.5px solid var(--ln);border-radius:10px;font:16px system-ui,sans-serif;background:var(--card);color:var(--tx)}#login .btn{margin:4px 0}
+.sc{text-align:left}.sc-top{display:flex;gap:16px;align-items:center;flex-wrap:wrap}.sc .ring{width:128px;height:128px;flex:none;margin:auto}.sc .ring div{width:100px;height:100px;background:var(--md)}.sc .ring b{color:#fff;font-size:28px}.sc .ring small{color:var(--gd)}
+.sc-id{flex:1 1 180px;min-width:0}.sc-id h1{font-size:clamp(20px,5.5vw,26px)}.sc-id p{margin:4px 0;opacity:.92}
+.rank{margin-top:6px}.rank b{font:900 40px Georgia,serif;color:var(--gd)}.rank span{font-size:14px}
+.stats{grid-template-columns:repeat(3,1fr)}
+.cmp{display:grid;grid-template-columns:64px 1fr 56px;gap:8px;align-items:center;margin:8px 0}.cmp span{font-weight:700;font-size:13.5px}.cmp b{text-align:right}
+.cb{height:14px;background:var(--soft);border-radius:999px;overflow:hidden}.cb i{display:block;height:100%;border-radius:999px}
+.sumt td.g{color:var(--ok);font-weight:800}.sumt td.r{color:var(--no);font-weight:800}
+.mini{height:6px;background:var(--soft);border-radius:9px;overflow:hidden;margin-bottom:3px}.mini i{display:block;height:100%;background:var(--ok)}
+.lb tr.me td{background:#fff4d6;font-weight:800}body.dark .lb tr.me td{background:#3a2c10}
+.sq{box-shadow:none}.sq .res{margin:0}.ph{margin:18px 0 6px;color:var(--m)}
+.row2{margin:12px 0}
+@media print{.hdr,#login,.tabs,.fil,#more,.row2,.links,.foot,#boardCard,#pre{display:none!important}body{background:#fff}.card{box-shadow:none;break-inside:avoid}}
+#pw,#sw{font-size:13px}#pw td,#pw th,#sw td,#sw th{padding:7px 4px}
+</style></head>
+<body>
+<header class="hdr">
+ <img src="../logo.png" alt="OVL">
+ <div class="bt"><b>ASO Mock 01 · Result &amp; All Odisha Rank</b><small>Odisha Virtual Library · All Odisha Live Test</small></div>
+ <button class="ib" id="fontBtn" aria-label="Text size">A±</button>
+ <button class="ib" id="darkBtn" aria-label="Dark mode">🌙</button>
+</header>
+<main class="wrap">
+ <section class="hero" id="pre">
+  <img src="../logo.png" alt="">
+  <div><span class="badge">🏆 ALL ODISHA LIVE TEST</span></div>
+  <h1>OPSC ASO Full Mock 01 · Result</h1>
+  <p>Score, All Odisha Rank, answer key &amp; solutions</p>
+  <div class="cd" id="preCount">Loading…</div>
+  <p class="sm" id="preNote">Result opens Sunday 20 Dec, 6:00 PM. Ei page khola rakhile 6 baje nije update heba.</p>
+ </section>
+
+ <section class="card hide" id="login">
+  <h2>🔐 See your scorecard</h2>
+  <p class="mu sm">Open the link from your result email, or enter your registered email to get a 6-digit code.</p>
+  <input id="recEmail" type="email" placeholder="Registered email">
+  <button class="btn bo full" id="recBtn">Email me a code</button>
+  <input id="recCode" inputmode="numeric" maxlength="6" placeholder="6-digit code">
+  <button class="btn bp full" id="recVerify">Show my result</button>
+  <p id="recMsg" class="msg"></p>
+ </section>
+
+ <div id="mine" class="hide">
+  <section class="hero sc">
+   <div class="sc-top"><div class="ring" id="ring"><div><b id="scTot"></b><small>out of 400</small></div></div>
+    <div class="sc-id"><h1 id="scName"></h1><p id="scRoll"></p><div class="rank"><b id="scRank"></b><span id="scOf"></span></div><p id="scPct"></p></div></div>
+  </section>
+  <section class="card"><h2>📊 Overall</h2><div class="stats" id="ovr"></div></section>
+  <section class="card"><h2>🥇 You vs Topper vs Average</h2><div id="cmp"></div></section>
+  <section class="card"><h2>📄 Paper-wise</h2><div class="tw"><table class="sumt" id="pw"></table></div></section>
+  <section class="card hide" id="swCard"><h2>🧩 Section-wise analysis</h2><div class="tw"><table class="sumt" id="sw"></table></div><p class="mu sm" id="swNote"></p></section>
+  <div class="row2"><button class="btn bgo" id="shareBtn">📤 Share rank card</button><button class="btn bo" id="printBtn">🖨️ Answer key PDF</button></div>
+ </div>
+
+ <section class="card hide" id="boardCard"><h2>🏆 All Odisha Leaderboard</h2><p class="mu sm" id="boardNote"></p><div class="tw" id="board"></div></section>
+
+ <section class="card hide" id="solCard">
+  <h2>📝 Answer Key &amp; Solutions</h2>
+  <div class="tabs" id="pTabs"></div>
+  <div class="fil" id="fil"></div>
+  <div id="sol"></div>
+  <button class="btn bo full hide" id="more">Show more ▾</button>
+ </section>
+
+ <section class="card">
+  <h2>📢 Next: join for more FREE live tests</h2>
+  <div class="links">
+   <a href="https://shorturl.at/Ulwjw" target="_blank" rel="noopener"><i style="background:#c4302b">▶</i><span>YouTube</span></a>
+   <a href="https://t.me/Target_ASO" target="_blank" rel="noopener"><i style="background:#229ed9">✈</i><span>Telegram</span></a>
+   <a href="https://whatsapp.com/channel/0029Vah188RFXUuUkPxiMa1u" target="_blank" rel="noopener"><i style="background:#1f8f4e">✆</i><span>WhatsApp</span></a>
+   <a href="../index.html"><i style="background:var(--m)">⌂</i><span>OVL Home</span></a>
+  </div>
+  <p class="foot"><a href="aso-mock01.html">← Live Test page</a> · Report a mistake: <a href="https://t.me/bunnytapas" target="_blank" rel="noopener">@bunnytapas</a></p>
+ </section>
+</main>
+<div class="toast" id="toast"></div>
 <script>
-const API="https://ovl-live.bunnytapas.workers.dev"; // same Worker URL as aso-mock01.html
+const API="https://ovl-live.bunnytapas.workers.dev",TID="aso-mock01",RESULT_AT=Date.parse("2026-12-20T18:00:00+05:30");
+const PN={1:"Paper I · General Awareness",2:"Paper II · Reasoning + Maths",3:"Paper III · English + Odia"};
+const $=id=>document.getElementById(id);
 const esc=v=>String(v==null?"":v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const PN={p1:"Paper I · General Awareness",p2:"Paper II · Reasoning + Maths",p3:"Paper III · English + Odia"};
-async function renderSol(sol){const papers=sol.papers||sol;let h="";for(const p of ["p1","p2","p3"]){const key=papers[p];if(!key)continue;let qs=[];try{qs=(await (await fetch("../tests/live/aso-mock01-"+p+".json")).json()).questions||[]}catch(e){}const byId={};(Array.isArray(key)?key:[]).forEach(k=>byId[k.id]=k);h+="<h3>"+PN[p]+"</h3>";qs.forEach((q,i)=>{const k=byId[q.id]||{};h+="<div style='border:1px solid #ead9b8;border-radius:12px;padding:12px;margin:10px 0'><b>Q"+(i+1)+".</b> "+q.q+(q.o||[]).map((o,j)=>"<div style='padding:6px 10px;margin:6px 0;border-radius:8px;border:1.5px solid "+(j===k.a?"#1e7d32;background:#e8f5e9;color:#1b4d20":"#e5d6b8")+"'>"+"ABCD"[j]+". "+o+(j===k.a?" ✔":"")+"</div>").join("")+(k.e?"<div style='background:#fff8ec;border-left:4px solid #c9971c;padding:8px 10px;margin-top:6px'><b>Explanation:</b> "+k.e+"</div>":"")+"</div>";});}return h||"Solutions not uploaded yet.";}
-const regId=new URLSearchParams(location.search).get("r")||(JSON.parse(localStorage.getItem("ovl_live_reg")||"{}").regId);
-let my=null;
+const num=(v,d)=>{v=Number(v);return isFinite(v)?v:(d===undefined?0:d)};
+const f2=v=>{v=Math.round(num(v)*100)/100;return String(v)};
+const LS={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+let tt;function toast(m){const t=$("toast");t.textContent=m;t.classList.add("on");clearTimeout(tt);tt=setTimeout(()=>t.classList.remove("on"),2600)}
+function fmt(ms){if(ms<0)ms=0;let s=Math.floor(ms/1000),d=Math.floor(s/86400);s%=86400;const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60,z=n=>String(n).padStart(2,"0");return (d?d+"d ":"")+z(h)+":"+z(m)+":"+z(x)}
+async function api(path,body){const r=await fetch(API+"/live/"+TID+path,body?{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)}:undefined);let d={};try{d=await r.json()}catch(e){}if(!r.ok){const er=new Error(d.error||("Server error "+r.status));er.status=r.status;throw er}return d}
+/* comfort */
+const FS=[15,16.5,18,20];let fsi=LS.get("ovl_live_font",1);const applyFont=()=>document.documentElement.style.setProperty("--qfs",FS[fsi]+"px");applyFont();
+$("fontBtn").onclick=()=>{fsi=(fsi+1)%FS.length;LS.set("ovl_live_font",fsi);applyFont()};
+$("darkBtn").onclick=()=>{document.body.classList.toggle("dark");LS.set("ovl_live_dark",document.body.classList.contains("dark"))};
+if(LS.get("ovl_live_dark",window.matchMedia&&matchMedia("(prefers-color-scheme:dark)").matches))document.body.classList.add("dark");
+
+const params=new URLSearchParams(location.search);
+let regId=params.get("r")||(LS.get("ovl_live_reg",{})||{}).regId||null;
+let RES=null,KEY=null,STATS=null,QS={},MYANS={},cur={p:1,f:"all",n:20};
+
+/* ---------- before 6 PM ---------- */
+function preTick(){const left=RESULT_AT-Date.now();
+ if(left>0){$("preCount").textContent="⏳ Result in "+fmt(left);return}
+ $("preCount").textContent="✅ Result published";
+ if(!window.__loaded){window.__loaded=1;load()}}
+setInterval(preTick,1000);
+
+/* ---------- login (recover) ---------- */
+$("recBtn").onclick=async()=>{const em=$("recEmail").value.trim();if(!em)return $("recMsg").textContent="Enter your email";$("recBtn").disabled=true;
+ try{await api("/recover",{email:em});$("recMsg").textContent="If this email is registered, a code has been sent (check Spam too)."}catch(e){$("recMsg").textContent="⚠️ "+e.message}finally{setTimeout(()=>$("recBtn").disabled=false,20000)}};
+$("recVerify").onclick=async()=>{try{const d=await api("/recover-verify",{email:$("recEmail").value.trim(),code:$("recCode").value.trim()});LS.set("ovl_live_reg",d);regId=d.regId;$("login").classList.add("hide");loadMine()}catch(e){$("recMsg").textContent="⚠️ "+e.message}};
+
+/* ---------- load ---------- */
 async function load(){
- try{
-  const b=await (await fetch(API+"/live/aso-mock01/leaderboard")).json();
-  if(b.error)throw new Error(b.error);
-  document.getElementById("board").innerHTML="<table><tr><th>Rank</th><th>Name</th><th>District</th><th>Score</th></tr>"+
-   b.leaderboard.map(r=>`<tr><td>#${esc(r.rank)}</td><td>${esc(r.name)}</td><td>${esc(r.district)}</td><td>${esc(r.total)}/400</td></tr>`).join("")+"</table>";
-  if(regId){const d=await (await fetch(API+"/live/aso-mock01/result?regId="+encodeURIComponent(regId))).json();
-   if(d.result){my=d.result;const r=my;
-    document.getElementById("mine").innerHTML=`<h2>${esc(r.displayName)} · ${esc(r.rollNo)}</h2>
-    <p><b>Total ${r.total}/400 · Rank #${r.rank} of ${d.totalStudents} · Percentile ${r.percentile}</b></p>
-    <p>Topper ${d.topper}/400 · Average ${d.average}/400</p>`+
-    [1,2,3].map(p=>r.papers[p].absent?`<p>Paper ${p}: Absent</p>`:`<p>Paper ${p}: ${r.papers[p].score}/${r.papers[p].max} · Correct ${r.papers[p].correct} · Wrong ${r.papers[p].wrong} · Skipped ${r.papers[p].skipped}</p>`).join("");
-   } else document.getElementById("mine").textContent=d.error||"No result found";
-  } else document.getElementById("mine").textContent="Open this page from your result email link to see your scorecard.";
-  const s=await (await fetch(API+"/live/aso-mock01/solutions")).json();
-  document.getElementById("sol").innerHTML=s.solutions?await renderSol(s.solutions):"Solutions not uploaded yet.";
- }catch(e){document.getElementById("mine").textContent="⏳ "+e.message;document.getElementById("board").textContent="";}
-}
-document.getElementById("share").onclick=()=>{if(!my)return alert("Result first");
- const c=document.createElement("canvas");c.width=900;c.height=500;const x=c.getContext("2d");
- x.fillStyle="#6d0f1b";x.fillRect(0,0,900,500);x.fillStyle="#fff";x.font="bold 42px sans-serif";
- x.fillText("ODISHA VIRTUAL LIBRARY",60,90);x.font="34px sans-serif";
- x.fillText("ASO Live Mock 01",60,160);x.fillText("Score "+my.total+"/400",60,240);
- x.fillText("All Odisha Rank #"+my.rank,60,320);x.fillText("Percentile "+my.percentile,60,400);
- const a=document.createElement("a");a.download="ovl-rank-card.png";a.href=c.toDataURL();a.click();};
-load();
-</script></body></html>
+ for(const p of [1,2,3]){try{QS[p]=(await (await fetch("../tests/live/aso-mock01-p"+p+".json")).json())}catch(e){QS[p]={questions:[],sections:[]}}}
+ try{const s=await api("/solutions");const raw=s.solutions||s;KEY={};const papers=raw.papers||raw;[1,2,3].forEach(p=>{const arr=papers["p"+p]||papers[p]||[];KEY[p]={};(Array.isArray(arr)?arr:[]).forEach(k=>KEY[p][k.id]=k)})}catch(e){if(e.status===403){window.__loaded=0;return}KEY=null}
+ try{STATS=await api("/stats")}catch(e){STATS=null}
+ $("pre").classList.add("hide");
+ loadBoard();renderSolTabs();
+ if(regId)loadMine();else $("login").classList.remove("hide");}
+function pctCorrect(p,i){if(!STATS)return null;const pp=(STATS.perPaper||{})[p]||(STATS.perPaper||{})["p"+p];const arr=pp&&pp.percentCorrect;if(!Array.isArray(arr)||arr[i]==null||!pp.attempted)return null;return Math.round(num(arr[i]))}
+
+async function loadMine(){let d;try{d=await api("/result?regId="+encodeURIComponent(regId))}catch(e){$("login").classList.remove("hide");$("recMsg").textContent=e.status===404?"No result found for this registration.":"⚠️ "+e.message;return}
+ RES=d.result||d;const r=RES;
+ [1,2,3].forEach(p=>{const pp=(r.papers||{})[p]||(r.papers||{})["p"+p]||{};let a=(r.answers&&(r.answers[p]||r.answers["p"+p]))||pp.answers||null;if(!a){const loc=LS.get("ovl_live_ans_"+p,null);if(loc&&localStorage.getItem("ovl_live_done_"+p))a=loc}MYANS[p]=Array.isArray(a)?a:null});
+ $("mine").classList.remove("hide");
+ $("scName").textContent=r.displayName||r.name||"Student";$("scRoll").textContent="Roll No. "+(r.rollNo||"—")+(r.district?" · "+r.district:"");
+ $("scTot").textContent=f2(r.total);$("scRank").textContent="#"+(r.rank||"—");$("scOf").textContent=" All Odisha Rank of "+num(d.totalStudents||r.totalStudents,"—");
+ $("scPct").textContent=r.percentile!=null?"Percentile "+f2(r.percentile):"";
+ const frac=Math.max(0,Math.min(1,num(r.total)/400));$("ring").style.background=`conic-gradient(var(--gd) ${frac*360}deg,rgba(255,255,255,.18) 0)`;
+ // overall
+ let C=0,W=0,S=0,T=0;const rows=[1,2,3].map(p=>{const pp=(r.papers||{})[p]||(r.papers||{})["p"+p]||{};const max=num(pp.max,p===3?200:100);
+  if(pp.absent)return `<tr><td>Paper ${["I","II","III"][p-1]}</td><td colspan="5" class="mu">Absent</td></tr>`;
+  const c=num(pp.correct),w=num(pp.wrong),s=num(pp.skipped,max-c-w),acc=c+w?c/(c+w)*100:0;C+=c;W+=w;S+=s;T+=num(pp.timeSec);
+  return `<tr><td>Paper ${["I","II","III"][p-1]}<br><small class="mu">${PN[p].split(" · ")[1]}</small></td><td><b>${f2(pp.score)}</b>/${max}</td><td class="g">${c}</td><td class="r">${w}</td><td>${s}</td><td>${acc.toFixed(1)}%</td></tr>`});
+ $("pw").innerHTML="<tr><th>Paper</th><th>Score</th><th>✔</th><th>✘</th><th>Skip</th><th>Acc.</th></tr>"+rows.join("");
+ const acc=C+W?C/(C+W)*100:0;
+ $("ovr").innerHTML=`<div><b>${f2(r.total)}</b><span>Score /400</span></div><div class="cG"><b>${C}</b><span>Correct</span></div><div class="cR"><b>${W}</b><span>Wrong</span></div><div><b>${S}</b><span>Skipped</span></div><div><b>${acc.toFixed(1)}%</b><span>Accuracy</span></div><div><b>−${f2(W*0.25)}</b><span>Negative</span></div>`+(T?`<div><b>${Math.round(T/60)} min</b><span>Time</span></div>`:"")+(r.percentile!=null?`<div><b>${f2(r.percentile)}</b><span>Percentile</span></div>`:"")+`<div><b>#${r.rank||"—"}</b><span>Rank</span></div>`;
+ const top=num(d.topper,null),avg=num(d.average,null);
+ const bar=(l,v,c)=>v==null?"":`<div class="cmp"><span>${l}</span><div class="cb"><i style="width:${Math.max(2,Math.min(100,v/400*100))}%;background:${c}"></i></div><b>${f2(v)}</b></div>`;
+ $("cmp").innerHTML=bar("You",num(r.total),"var(--m)")+bar("Topper",top,"var(--ok)")+bar("Average",avg,"var(--gk)")+(top!=null?`<p class="mu sm">${num(r.total)>=top?"🎉 You are the topper!":"Topper thaaru "+f2(top-num(r.total))+" marks pachhare."}</p>`:"");
+ renderSections();renderSolTabs();if(BOARD)loadBoard();
+ window.scrollTo(0,0)}
+
+function renderSections(){if(!KEY)return;let rows="",any=false;
+ [1,2,3].forEach(p=>{const ans=MYANS[p],qs=(QS[p]||{}).questions||[];if(!ans||!qs.length)return;any=true;let k=0;
+  ((QS[p].sections)||[]).forEach(s=>{let c=0,w=0;for(let i=k;i<k+s.c;i++){const q=qs[i];if(!q)continue;const a=ans[i],key=(KEY[p][q.id]||{}).a;if(a==null)continue;if(a===key)c++;else w++}
+   const sk=s.c-c-w,sc=c-w*0.25,acc=c+w?c/(c+w)*100:0;
+   rows+=`<tr><td>${esc(s.n)}<br><small class="mu">Paper ${["I","II","III"][p-1]}</small></td><td><b>${f2(sc)}</b>/${s.c}</td><td class="g">${c}</td><td class="r">${w}</td><td>${sk}</td><td><div class="mini"><i style="width:${acc}%"></i></div>${acc.toFixed(0)}%</td></tr>`;k+=s.c})});
+ if(!any)return;$("swCard").classList.remove("hide");
+ $("sw").innerHTML="<tr><th>Section</th><th>Score</th><th>✔</th><th>✘</th><th>Skip</th><th>Acc.</th></tr>"+rows;
+ $("swNote").textContent="Weak section (accuracy kam) ku agaku besi practice karantu."}
+
+let BOARD=null;async function loadBoard(){try{const b=BOARD||await api("/leaderboard");BOARD=b;const L=b.leaderboard||[];$("boardCard").classList.remove("hide");
+ $("boardNote").textContent=((b.total||b.totalStudents)?(b.total||b.totalStudents)+" students ranked · ":"")+(b.topper!=null?"Topper "+f2(b.topper)+" · Average "+f2(b.average)+" · ":"")+"Rank = total score, tie → less time. Name shown only if the student allowed it.";
+ $("board").innerHTML=`<table class="sumt lb"><tr><th>Rank</th><th>Name</th><th>District</th><th>Score</th></tr>`+L.map(x=>{const me=RES&&x.rank===RES.rank&&num(x.total)===num(RES.total);
+  const md=x.rank==1?"🥇":x.rank==2?"🥈":x.rank==3?"🥉":"#"+esc(x.rank);return `<tr class="${me?"me":""}"><td>${md}</td><td>${esc(x.name||"OVL Student")}</td><td>${esc(x.district||"")}</td><td><b>${f2(x.total)}</b></td></tr>`}).join("")+"</table>";
+ if(RES)loadBoardMark()}catch(e){}}
+function loadBoardMark(){}
+
+/* ---------- solutions ---------- */
+function renderSolTabs(){if(!KEY){$("solCard").classList.remove("hide");$("sol").innerHTML="<p class='mu'>Answer key will appear here soon.</p>";return}
+ $("solCard").classList.remove("hide");
+ $("pTabs").innerHTML=[1,2,3].map(p=>`<button class="${p===cur.p?"on":""}" onclick="setP(${p})">${PN[p].split(" · ")[0]}</button>`).join("");
+ const hasMine=!!MYANS[cur.p];
+ $("fil").innerHTML=[["all","All"]].concat(hasMine?[["wrong","✘ Wrong"],["skipped","Skipped"],["correct","✔ Correct"]]:[]).map(([f,l])=>`<button class="${cur.f===f?"on":""}" onclick="setF('${f}')">${l}</button>`).join("");
+ renderSol()}
+window.setP=p=>{cur.p=p;cur.f="all";cur.n=20;renderSolTabs()};
+window.setF=f=>{cur.f=f;cur.n=20;renderSolTabs()};
+function renderSol(){if(!KEY)return;const p=cur.p,qs=(QS[p]||{}).questions||[],ans=MYANS[p];let secs=[],k=0;((QS[p]||{}).sections||[]).forEach(s=>{secs.push({n:s.n,a:k,b:k+s.c});k+=s.c});
+ const list=[];qs.forEach((q,i)=>{const key=(KEY[p][q.id]||{});const a=ans?ans[i]:undefined;const st=ans?(a==null?"skipped":a===key.a?"correct":"wrong"):"all";if(cur.f==="all"||cur.f===st)list.push([q,i,key,a,st])});
+ $("sol").innerHTML=(list.length?"":"<p class='mu'>No questions in this filter.</p>")+list.slice(0,cur.n).map(([q,i,key,a,st])=>{const sec=secs.find(s=>i>=s.a&&i<s.b);const pc=pctCorrect(p,i);
+  return `<div class="card sq"><div class="qhead"><b>Q ${i+1}</b><span>${esc(sec?sec.n:"")}</span>${ans?`<span class="res ${st==="correct"?"g":st==="wrong"?"r":"s"}">${st==="correct"?"✔ +1":st==="wrong"?"✘ −0.25":"Skipped · 0"}</span>`:""}</div>
+  <div class="qt">${q.q}</div><div class="ops">${q.o.map((o,j)=>`<div class="op ${j===key.a?"cor":(ans&&j===a?"wr":"")}"><span class="l">${"ABCD"[j]}</span><span class="t">${o}${j===key.a?" ✔":""}${ans&&j===a&&j!==key.a?" <small>(your answer)</small>":""}</span></div>`).join("")}</div>
+  ${pc!=null?`<p class="mu sm">📈 ${pc}% students answered correctly</p>`:""}
+  ${key.e?`<div class="ex"><div class="h">Explanation</div>${key.e}</div>`:""}</div>`}).join("");
+ $("more").classList.toggle("hide",list.length<=cur.n);$("more").textContent="Show more ("+(list.length-cur.n)+" left) ▾"}
+$("more").onclick=()=>{cur.n+=30;renderSol()};
+
+/* ---------- print + share ---------- */
+$("printBtn").onclick=()=>{cur.f="all";cur.n=9999;document.body.classList.add("printing");const keep=cur.p;
+ $("sol").innerHTML="";[1,2,3].forEach(p=>{cur.p=p;renderSol();const h=$("sol").innerHTML;document.getElementById("printAll")?.remove();});
+ let all="";[1,2,3].forEach(p=>{cur.p=p;renderSol();all+=`<h2 class="ph">${PN[p]}</h2>`+$("sol").innerHTML});$("sol").innerHTML=all;
+ setTimeout(()=>{window.print();cur.p=keep;cur.n=20;document.body.classList.remove("printing");renderSolTabs()},300)};
+$("shareBtn").onclick=async()=>{if(!RES)return;const r=RES,c=document.createElement("canvas");c.width=1080;c.height=1080;const x=c.getContext("2d");
+ const g=x.createLinearGradient(0,0,1080,1080);g.addColorStop(0,"#5e1111");g.addColorStop(1,"#a3401b");x.fillStyle=g;x.fillRect(0,0,1080,1080);
+ x.strokeStyle="#f3d98b";x.lineWidth=14;x.strokeRect(30,30,1020,1020);x.textAlign="center";x.fillStyle="#f3d98b";x.font="bold 46px Georgia,serif";x.fillText("ODISHA VIRTUAL LIBRARY",540,140);
+ x.fillStyle="#fff";x.font="36px sans-serif";x.fillText("All Odisha Live Test · OPSC ASO Mock 01",540,205);
+ x.font="bold 64px Georgia,serif";x.fillText(String(r.displayName||r.name||"OVL Student").slice(0,24),540,330);
+ x.fillStyle="#f3d98b";x.font="bold 170px Georgia,serif";x.fillText("#"+(r.rank||"—"),540,540);x.fillStyle="#fff";x.font="40px sans-serif";x.fillText("All Odisha Rank",540,600);
+ x.font="bold 80px sans-serif";x.fillText(f2(r.total)+" / 400",540,740);if(r.percentile!=null){x.font="40px sans-serif";x.fillText("Percentile "+f2(r.percentile),540,810)}
+ x.fillStyle="#f3d98b";x.font="34px sans-serif";x.fillText("odishavirtuallibrary.in · FREE weekly live tests",540,960);
+ c.toBlob(async b=>{const file=new File([b],"OVL-ASO-Mock01-Rank.png",{type:"image/png"});
+  if(navigator.canShare&&navigator.canShare({files:[file]})){try{await navigator.share({files:[file],text:"My All Odisha Rank #"+r.rank+" in OVL ASO Live Mock 01 🏆 https://odishavirtuallibrary.in/live/aso-mock01-result.html"});return}catch(e){}}
+  const a=document.createElement("a");a.download=file.name;a.href=URL.createObjectURL(b);a.click();toast("Rank card downloaded")},"image/png")};
+preTick();
+</script>
+</body></html>
