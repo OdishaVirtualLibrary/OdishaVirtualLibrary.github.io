@@ -141,7 +141,7 @@ label.chk{display:flex;gap:8px;align-items:center;font-weight:600}label.chk inpu
 @media(max-width:380px){.hdr .bt small{display:none}.ib{width:32px;height:32px}}
 @media(max-width:480px){body.inexam .hdr>img,body.inexam #darkBtn{display:none}body.inexam .hdr .bt b{font-size:13.5px}}
 .pcard{flex-wrap:wrap}.pcard>div{flex:1 1 180px}.pcard .btn{flex:1 1 100%}
-</style></head>
+</style><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+Oriya:wght@400;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="../assets/ovl-theme.css?v=1"></head>
 <body>
 <header class="hdr">
  <img src="../logo.png" alt="OVL">
@@ -156,7 +156,7 @@ label.chk{display:flex;gap:8px;align-items:center;font-weight:600}label.chk inpu
 <!-- ============ LOBBY ============ -->
 <main class="wrap" id="lobby">
  <section class="hero">
-  <img src="../logo.png" alt="">
+  <img src="../logo.png" alt="" loading="lazy" decoding="async">
   <div><span class="badge">🔴 LIVE TEST · 100% FREE</span></div>
   <h1>🏆 All Odisha Live Test<br>OPSC ASO Full Mock 01</h1>
   <p>Sunday, 20 December 2026 · All Odisha Rank at 6:00 PM</p>
@@ -277,7 +277,7 @@ label.chk{display:flex;gap:8px;align-items:center;font-weight:600}label.chk inpu
 <!-- modal -->
 <div class="modal" id="modal"><div class="mb" id="mBox"></div></div>
 <!-- image zoom -->
-<div class="zoom hide" id="zoom"><img alt=""></div>
+<div class="zoom hide" id="zoom"><img alt="" loading="lazy" decoding="async"></div>
 <div class="toast" id="toast"></div>
 <script>
 const API="https://ovl-live.bunnytapas.workers.dev";
@@ -457,4 +457,4 @@ $("zoom").onclick=()=>$("zoom").classList.add("hide");
  if(act&&reg()&&!isDone(act.p)&&Date.now()<act.endsAt&&Date.now()<S.papers[act.p].e){openInst(act.p).then(()=>{$("iMsg").textContent="Paper chaluchhi — ⟲ Resume dabantu."})}
  else if(act&&Date.now()>=act.endsAt&&!isDone(act.p)){toast("Time over — submitting your saved answers…");loadPaper(act.p).then(paper=>{startExam(act.p,paper,act);submitPaper(true)}).catch(()=>{})}})();
 </script>
-</body></html>
+<script src="../assets/ovl-social.js?v=1" defer></script></body></html>
