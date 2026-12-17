@@ -27,10 +27,10 @@ img{max-width:100%}@media(prefers-color-scheme:dark){body{background:#171310;col
 <p>Marking: +1 correct, −0.25 wrong, 0 skipped. Total 400 marks. Paper II opens only after Paper I submit, Paper III after Paper II.</p></div>
 <div class="card" id="regCard"><h2>Register FREE</h2>
 <form id="regForm">
-<label>Full name*<input name="name" required></label>
+<label>Full name*<input name="name" maxlength="60" required></label>
 <label>Email*<input name="email" type="email" required></label>
-<label>Mobile (WhatsApp)*<input name="phone" inputmode="numeric" maxlength="10" required></label>
-<label>District*<input name="district" required></label>
+<label>Mobile (WhatsApp)*<input name="phone" inputmode="numeric" maxlength="10" pattern="[6-9][0-9]{9}" title="10-digit mobile number" required></label>
+<label>District*<input name="district" maxlength="40" required></label>
 <label>Target exam<select name="examTarget"><option>OPSC ASO</option><option>Odisha Police SI</option><option>CUSE</option><option>Other</option></select></label>
 <label><input type="checkbox" name="showName" style="width:auto"> Show my name on the leaderboard</label><br>
 <label><input type="checkbox" name="emailOk" style="width:auto"> Email me my result</label><br><br>
@@ -68,8 +68,8 @@ $("count").textContent=t;renderStart();}
 setInterval(tick,1000);
 fetch(API+"/live/aso-mock01/meta").then(r=>r.json()).then(m=>{if(m.registered!==undefined)$("regCount").textContent=m.registered+" registered"}).catch(()=>{});
 function reg(){try{return JSON.parse(localStorage.getItem("ovl_live_reg")||"null")}catch(e){return null}}
-function showReg(){const r=reg();if(r){$("regMsg").innerHTML="✅ Registered · Roll No. <b>"+r.rollNo+"</b>";$("examCard").hidden=false;renderStart();}}
-$("regForm").onsubmit=async e=>{e.preventDefault();const f=new FormData(e.target);
+function showReg(){if(Date.now()>=S.close&&!reg()){const f=$("regForm");if(f)f.querySelector("button").disabled=true;$("regMsg").textContent="Registration closed. Registered students: use \"Already registered?\" below.";}const r=reg();if(r){$("regMsg").innerHTML="✅ Registered · Roll No. <b>"+r.rollNo+"</b>";$("examCard").hidden=false;renderStart();}}
+$("regForm").onsubmit=async e=>{e.preventDefault();const btn=e.target.querySelector("button");if(btn.disabled)return;if(Date.now()>=S.close){$("regMsg").textContent="⚠️ Registration closed (Sun 9:00 AM).";return;}btn.disabled=true;setTimeout(()=>btn.disabled=false,8000);const f=new FormData(e.target);
 const payload={name:f.get("name"),email:f.get("email"),phone:f.get("phone"),district:f.get("district"),examTarget:f.get("examTarget"),showName:!!f.get("showName"),emailOk:!!f.get("emailOk"),deviceId:deviceId()};
 try{const r=await fetch(API+"/live/aso-mock01/register",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(payload)});
 const d=await r.json();if(!r.ok)throw new Error(d.error||"Registration failed");
@@ -92,9 +92,9 @@ const paper=await (await fetch("../tests/live/aso-mock01-p"+p+".json")).json();q
 ans=JSON.parse(localStorage.getItem("ovl_live_ans_"+p)||"null")||d.saved||Array(qs.length).fill(null);
 if(ans.length<qs.length)ans=ans.concat(Array(qs.length-ans.length).fill(null));
 marked=Array(qs.length).fill(false);idx=0;$("exam").hidden=false;$("paperTitle").textContent=S.papers[p].n;draw();
-setInterval(save,30000);setInterval(timer,1000);timer();
+clearInterval(window.__ovlSv);clearInterval(window.__ovlTm);window.__ovlSv=setInterval(save,30000);window.__ovlTm=setInterval(timer,1000);timer();
 }catch(e){$("examMsg").textContent="⚠️ "+e.message;$("examCard").hidden=false}};
-function timer(){if(!endsAt)return;const left=endsAt-Date.now();$("timer").textContent="⏰ Time left "+fmt(left);if(left<=0)submitPaper(true)}
+function timer(){if(!endsAt)return;const left=endsAt-Date.now();$("timer").textContent="⏰ Time left "+fmt(left);if(left<=0&&!window.__ovlAuto){window.__ovlAuto=1;submitPaper(true).finally(()=>{window.__ovlAuto=0})}}
 function draw(){$("qBox").innerHTML="<b>Q"+(idx+1)+"/"+qs.length+"</b> "+qs[idx].q;
 $("opts").innerHTML=qs[idx].o.map((o,i)=>`<button class="opt ${ans[idx]===i?"sel":""}" onclick="pick(${i})">${"ABCD"[i]}. ${o}</button>`).join("");
 $("palette").innerHTML=qs.map((q,i)=>`<button class="${ans[i]!==null&&ans[i]!==undefined?"ans":""} ${marked[i]?"mark":""} ${i===idx?"cur":""}" onclick="go(${i})">${i+1}</button>`).join("");}
