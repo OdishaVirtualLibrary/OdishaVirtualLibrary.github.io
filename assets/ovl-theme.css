@@ -1,0 +1,32 @@
+/* OVL Student Theme — inner pages */
+:root{--t-pri:#2454d6;--t-deep:#0e2a78;--t-or:#ff7a1a;--t-bg:#f3f6fc;--t-ink:#141b2d;--t-soft:#5b6478;--t-line:#e2e8f3;--t-chip:#eef3ff;--t-ok:#16a34a;--t-no:#dc2626;--t-rv:#7c3aed;--t-r:14px;--t-sh:0 6px 18px -14px rgba(20,40,100,.45)}
+body:not(.dark){background:var(--t-bg)!important;color:var(--t-ink)}
+body,button,input,select,textarea{font-family:"Inter","Noto Sans Oriya",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif!important}
+h1,h2,h3,h4,.brand b{font-family:"Inter","Noto Sans Oriya",system-ui,sans-serif!important;letter-spacing:-.2px}
+body:not(.dark) #wm,body:not(.dark) .wm{opacity:.03!important}
+body:not(.dark) header.top,body:not(.dark) .top-bar,body:not(.dark) .hdr,body:not(.dark) .top{background:linear-gradient(90deg,var(--t-deep),var(--t-pri))!important}
+body:not(.dark) .hero{background:#fff!important;border:1px solid var(--t-line)!important;border-top:4px solid var(--t-pri)!important;box-shadow:0 8px 22px -16px rgba(20,40,100,.4)!important}
+body:not(.dark) .hero h1,body:not(.dark) .sec h2,body:not(.dark) .panel h2{color:var(--t-deep)!important}
+body:not(.dark) .chip{background:var(--t-chip)!important;color:var(--t-pri)!important;border-color:#d5e0fb!important}
+body:not(.dark) .mcard{background:#fff!important;border:1px solid var(--t-line)!important;border-top:4px solid var(--t-pri)!important;border-radius:14px!important;box-shadow:0 6px 18px -14px rgba(20,40,100,.45)!important}
+body:not(.dark) .mcard .mn{color:var(--t-ink)!important}
+body:not(.dark) .startq,body:not(.dark) .seg button.on,body:not(.dark) .btn.p{background:linear-gradient(135deg,#1d44bf,#3b6cf0)!important;color:#fff!important;border-color:var(--t-pri)!important}
+body:not(.dark) .btn.b{background:var(--t-deep)!important;color:#fff!important}
+@media(max-width:420px){.grid{grid-template-columns:1fr!important}}
+/* components + quiz screen (CSS only) */
+img{max-width:100%;height:auto}*{box-sizing:border-box}
+body:not(.dark) .panel,body:not(.dark) .qcard,body:not(.dark) .card{background:#fff!important;border:1px solid var(--t-line)!important;border-radius:var(--t-r)!important;box-shadow:var(--t-sh)!important}
+body:not(.dark) .btn{border-radius:10px!important}
+body:not(.dark) .btn.g,body:not(.dark) a.btn.green{background:var(--t-ok)!important;color:#fff!important}
+body:not(.dark) .opt,body:not(.dark) .option{border:1.5px solid var(--t-line)!important;border-radius:10px!important;background:#fff!important;color:var(--t-ink)!important;text-align:left}
+body:not(.dark) .opt.sel,body:not(.dark) .opt.selected,body:not(.dark) .option.sel,body:not(.dark) .option.selected{border-color:var(--t-pri)!important;background:#eef3ff!important}
+body:not(.dark) .opt.ok,body:not(.dark) .option.ok,body:not(.dark) .opt.correct{background:#dcfce7!important;border-color:var(--t-ok)!important;color:#14532d!important}
+body:not(.dark) .opt.no,body:not(.dark) .option.no,body:not(.dark) .opt.wrong{background:#fee2e2!important;border-color:var(--t-no)!important;color:#7f1d1d!important}
+body:not(.dark) .palette button{border:1px solid var(--t-line)!important;background:#fff!important;color:var(--t-ink)!important;border-radius:8px!important}
+body:not(.dark) .palette .a,body:not(.dark) .palette .ok{background:var(--t-ok)!important;border-color:var(--t-ok)!important;color:#fff!important}
+body:not(.dark) .palette .no{background:var(--t-no)!important;border-color:var(--t-no)!important;color:#fff!important}
+body:not(.dark) .palette .rv,body:not(.dark) .palette .marked{background:var(--t-rv)!important;border-color:var(--t-rv)!important;color:#fff!important}
+body:not(.dark) .palette .cur{outline:2px solid var(--t-pri)!important}
+body:not(.dark) .timer,body:not(.dark) .qno{color:var(--t-deep)!important}
+body:not(.dark) a[href*="?pay="],body:not(.dark) .buy,body:not(.dark) .pay-btn{background:var(--t-or)!important;color:#fff!important;border-color:var(--t-or)!important}
+@media(max-width:420px){body{overflow-x:hidden}.hero,.panel,.qcard{max-width:100%!important}}
