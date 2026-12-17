@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
-<title>OVL Current Affairs 2026 | Odisha Virtual Library</title>
+<title>Odia &amp; English Grammar MCQ Bank · OAVS Special | Odisha Virtual Library</title><meta name="description" content="Odia & English Grammar MCQ Bank (OAVS Special) — 9,732 MCQ with answers for OAV, Police, ASO and SSB exams.">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
@@ -163,7 +163,7 @@ footer{text-align:center;font:12px Arial;color:var(--muted);margin:30px 0 10px}
 .pkey{display:grid;grid-template-columns:repeat(10,1fr);gap:2px;font:9pt Arial}
 .pkey div{border:.5pt solid #ddd;padding:2px 4px}
 </style>
-<style>.opt.ok,.opt.right{border-color:var(--line,#ddd)!important;background:var(--card,#fff)!important;box-shadow:none!important;animation:none!important}.opt.ok .l,.opt.right .l{background:var(--soft,#eef2fb)!important;color:inherit!important;border-color:var(--line,#ddd)!important}.opt.ok:after{content:""!important}.pok{font-weight:400!important;color:inherit!important}</style></head>
+<style>.opt.ok,.opt.right{border-color:var(--line,#ddd)!important;background:var(--card,#fff)!important;box-shadow:none!important;animation:none!important}.opt.ok .l,.opt.right .l{background:var(--soft,#eef2fb)!important;color:inherit!important;border-color:var(--line,#ddd)!important}.opt.ok:after{content:""!important}.pok{font-weight:400!important;color:inherit!important}</style><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+Oriya:wght@400;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/ovl-theme.css?v=1"></head>
 <body oncontextmenu="return false">
 <div class="wm" id="wm"></div>
 <header class="top"><div class="tb">
@@ -217,7 +217,7 @@ function makeWM(){
   function set(){var u=c.toDataURL();$("wm").style.backgroundImage="url("+u+")";}
 }
 function setLogo(){["logoTop"].forEach(function(i){$(i).src=logo});makeWM()}
-$("logoFile").onchange=function(e){var f=e.target.files[0];if(!f)return;var r=new FileReader();r.onload=function(){var im=new Image();im.onload=function(){var c=document.createElement("canvas"),s=Math.min(1,256/Math.max(im.width,im.height));c.width=im.width*s;c.height=im.height*s;c.getContext("2d").drawImage(im,0,0,c.width,c.height);logo=c.toDataURL("image/png");LS.set("logo",logo);setLogo();$("subt").textContent=CFG.sub;document.title=CFG.title+" | Odisha Virtual Library";render();toast("Logo updated")};im.src=r.result};r.readAsDataURL(f)};
+$("logoFile").onchange=function(e){var f=e.target.files[0];if(!f)return;var r=new FileReader();r.onload=function(){var im=new Image();im.onload=function(){var c=document.createElement("canvas"),s=Math.min(1,256/Math.max(im.width,im.height));c.width=im.width*s;c.height=im.height*s;c.getContext("2d").drawImage(im,0,0,c.width,c.height);logo=c.toDataURL("image/png");LS.set("logo",logo);setLogo();$("subt").textContent=CFG.sub;document.title=CFG.title.replace(/&amp;/g,"&")+" | Odisha Virtual Library";render();toast("Logo updated")};im.src=r.result};r.readAsDataURL(f)};
 
 /* ---------- protection ---------- */
 ["copy","cut","paste","dragstart","selectstart"].forEach(function(ev){document.addEventListener(ev,function(e){if(!(e.target.tagName==="INPUT"))e.preventDefault()})});
@@ -295,7 +295,7 @@ function progress(mk){var p=LS.get("p_"+mk,{});var n=0,ok=0;for(var k in p){n++;
 function unlockHTML(){if(!CFG.demo)return'';var d=CFG.demo;return'<div class="unlock"><h3>🔒 Full Version · '+d.label+'</h3><div>This is a free demo with '+QALL.length.toLocaleString()+' sample questions. The full version has <b>'+d.total.toLocaleString()+'+ questions</b>'+(d.extra?', '+d.extra:'')+'.</div><div class="pr">₹'+d.price+' only</div><a href="'+d.contact+'" target="_blank" rel="noopener">📩 Buy on Telegram · '+d.handle+'</a><div style="font:12px Arial;color:#666;margin-top:8px">Pay ₹'+d.price+' → send screenshot to '+d.handle+' → get the full file instantly</div></div>'}
 function home(){
   var tot=ALL.length;
-  var h='<div class="hero"><img class="logo" src="'+logo+'"><div><h1>'+CFG.title+'</h1><p>'+CFG.desc+'</p><div class="stats"><span class="chip">'+QALL.length.toLocaleString()+' Questions</span><span class="chip">'+(DB.months.length+DB.adda.length)+' '+(CFG.unit||'Months')+'</span><span class="chip">4 Options + Answer</span><span class="chip">Mock Test with Timer</span></div></div></div>';
+  var h='<div class="hero"><img class="logo" src="'+logo+'" loading="lazy" decoding="async"><div><h1>'+CFG.title+'</h1><p>'+CFG.desc+'</p><div class="stats"><span class="chip">'+QALL.length.toLocaleString()+' Questions</span><span class="chip">'+(DB.months.length+DB.adda.length)+' '+(CFG.unit||'Months')+'</span><span class="chip">4 Options + Answer</span><span class="chip">Mock Test with Timer</span></div></div></div>';
   if(HASM){h+='<div class="sec"><h2>Month-wise Quiz</h2></div><div class="grid">';
   MONTHS.forEach(function(mn,i){var m=DB.months.filter(function(x){return x.name===mn})[0];
     if(!m){h+='<div class="mcard off"><span class="tag">Soon</span><div class="mn">'+mn+'</div><div class="mc">Coming soon</div></div>';return}
@@ -325,7 +325,7 @@ function qHTML(q,num,state,mode){
   q.o.forEach(function(o,i){var cls="";
     if(shown){if(i===q.a)cls="ok";else if(state===i)cls="no"}else if(state===i)cls="sel";
     h+='<button class="opt '+cls+'" data-i="'+i+'"><span class="l">'+L[i]+'</span><span>'+esc(o)+'</span></button>'});
-  h+='</div>'+(q.im>=0?'<div class="qimg"><img src="'+imgSrc(q.im)+'" alt=""></div>':iconTile(q))+'</div>';
+  h+='</div>'+(q.im>=0?'<div class="qimg"><img src="'+imgSrc(q.im)+'" alt="" loading="lazy" decoding="async"></div>':iconTile(q))+'</div>';
   if(shown){
     if(state!=null&&state!==-1&&state!==q.a){var rs=(q.e||[]).filter(function(x){return x.toLowerCase().indexOf(String(q.o[q.a]).toLowerCase().split(" ")[0])>=0})[0]||(q.e||[])[0]||"";
       h+='<div class="why"><h4>⚠ WRONG ANSWER — WHY?</h4><p>You chose <b>'+L[state]+'. '+esc(q.o[state])+'</b> ✘</p><p>Correct answer is <b style="color:var(--ok)">'+L[q.a]+'. '+esc(q.o[q.a])+'</b> ✔</p>'+(rs&&!/^(Answer : |ଠିକ ଉତ୍ତର|Correct answer)/.test(rs)?'<p>📌 Reason: '+esc(rs)+'</p>':(rs&&rs.length>("Answer : "+q.o[q.a]).length+3?'<p>📌 '+esc(rs.replace(/^Answer : /,''))+'</p>':''))+'</div>';}
@@ -462,12 +462,12 @@ function buildPDF(){
   var c=S.pc,L="ABCD",SL=SRCL(c.src),ms=c.months.map(function(i){return SL[i]});
   var title=CFG.full?(ms.length===SL.length?"Complete Book":ms.map(function(m){return m.name}).join(", ").slice(0,140)):(c.src==="adda"?"One-Liner Set · ":"")+(ms.length===SL.length&&ms.length>1?ms[0].name+(/20\d\d/.test(ms[0].name)?"":" 2026")+" – "+ms[ms.length-1].name+" 2026":ms.map(function(m){return m.name+(/20\d\d/.test(m.name)?"":" 2026")}).join(", "));
   var cnt=ms.reduce(function(a,m){return a+m.q.length},0);
-  var h='<div class="pcover"><img src="'+logo+'"><h1>'+(CFG.pdfTitle||"CURRENT AFFAIRS")+'</h1><h2>'+esc(title)+'</h2><div class="band">'+(c.mode==="paper"?"PRACTICE PAPER":c.mode==="notes"?"REVISION NOTES":"EXAM-ORIENTED MCQ BOOK")+'</div><h2>'+cnt+' MCQs with Explanations &amp; Extra Facts</h2><p>OPSC ASO · OSSC CGL · OSSSC · Odisha Police SI · Other Exams</p><div class="lnk">'+CH.map(function(x){return esc(x.n)+': '+esc(x.u)}).join("<br>")+'</div><div class="band" style="background:#b8860b">ODISHA VIRTUAL LIBRARY</div></div>';
+  var h='<div class="pcover"><img src="'+logo+'" loading="lazy" decoding="async"><h1>'+(CFG.pdfTitle||"CURRENT AFFAIRS")+'</h1><h2>'+esc(title)+'</h2><div class="band">'+(c.mode==="paper"?"PRACTICE PAPER":c.mode==="notes"?"REVISION NOTES":"EXAM-ORIENTED MCQ BOOK")+'</div><h2>'+cnt+' MCQs with Explanations &amp; Extra Facts</h2><p>OPSC ASO · OSSC CGL · OSSSC · Odisha Police SI · Other Exams</p><div class="lnk">'+CH.map(function(x){return esc(x.n)+': '+esc(x.u)}).join("<br>")+'</div><div class="band" style="background:#b8860b">ODISHA VIRTUAL LIBRARY</div></div>';
   ms.forEach(function(m){
     h+='<div class="pchap"><h2>'+esc(m.name)+(CFG.full||/20\d\d/.test(m.name)?'':' 2026')+'</h2><span>'+m.q.length+' questions</span></div>';
     if(c.mode!=="notes"){
       m.q.forEach(function(q,i){
-        h+='<div class="pq">'+(c.img&&q.im>=0&&c.mode==="study"?'<img class="pi" src="'+imgSrc(q.im)+'">':(c.mode==="study"?'<span style="float:right;font-size:20pt;margin-left:8px">'+(ICON[q.c]||{0:CFG.full?(/[\u0b00-\u0b7f]/.test(q.q)?"✍️":"📘"):"📰"})[0]+'</span>':''))+'<div class="pc">'+esc(q.c)+'</div><div class="qq"><em>Q'+(i+1)+'.</em> '+esc(q.q)+'</div><div class="po">'+q.o.map(function(o,k){return'<div>('+L[k]+') '+esc(o)+'</div>'}).join("")+'</div>';
+        h+='<div class="pq">'+(c.img&&q.im>=0&&c.mode==="study"?'<img class="pi" src="'+imgSrc(q.im)+'" loading="lazy" decoding="async">':(c.mode==="study"?'<span style="float:right;font-size:20pt;margin-left:8px">'+(ICON[q.c]||{0:CFG.full?(/[\u0b00-\u0b7f]/.test(q.q)?"✍️":"📘"):"📰"})[0]+'</span>':''))+'<div class="pc">'+esc(q.c)+'</div><div class="qq"><em>Q'+(i+1)+'.</em> '+esc(q.q)+'</div><div class="po">'+q.o.map(function(o,k){return'<div>('+L[k]+') '+esc(o)+'</div>'}).join("")+'</div>';
         if(c.mode==="study")h+='<div class="pa"><b>Ans: ('+L[q.a]+') '+esc(q.o[q.a])+'</b>'+(q.e&&q.e.length?' — '+q.e.map(esc).join(" ▪ "):'')+'</div>';
         h+='</div>'});
       if(c.mode==="paper"){h+='<h3>Answer Key — '+m.name+'</h3><div class="pkey">'+m.q.map(function(q,i){return'<div>'+(i+1)+'-'+L[q.a]+'</div>'}).join("")+'</div>'}
@@ -482,8 +482,8 @@ function buildPDF(){
 }
 window.addEventListener("afterprint",function(){document.body.classList.remove("printing");$("printArea").innerHTML=""});
 
-setLogo();$("subt").textContent=CFG.sub;document.title=CFG.title+" | Odisha Virtual Library";render();
+setLogo();$("subt").textContent=CFG.sub;document.title=CFG.title.replace(/&amp;/g,"&")+" | Odisha Virtual Library";render();
 })();
 </script>
-</body>
+<script src="assets/ovl-social.js?v=1" defer></script></body>
 </html>
