@@ -2,8 +2,12 @@
    New visitors only: anyone with a saved profile, a paid unlock, or a
    session is never blocked. Paid unlock/payment code is untouched.
    The protected Welcome modal (#ovlProfileModal) is not edited: while the
-   OTP gate is open we set the same 3-day skip flag its Skip button sets,
-   and on success we write the same ovl_profile it would have written. */
+   OTP gate is open we set the same skip flag its Skip button sets so it
+   stays hidden, and on success we write the same ovl_profile it would
+   have written. There is NO Skip/close option in this gate (Tapas order
+   2026-12-17): first entry must complete Gmail OTP, then name/phone/exam.
+   If the gate element is removed externally before completion, it is
+   re-mounted at the current step (name/phone/exam step stays after OTP). */
 (function () {
   if (window.__ovlOtpGate) return; window.__ovlOtpGate = 1;
   var API = window.OVL_OTP_API || "https://ovl-live.bunnytapas.workers.dev";
@@ -18,12 +22,9 @@
     if (ls("ovl_otp_session") || ls("ovl_user")) return true;
     return false;
   }
-  function recentlySkipped() {
-    var t = +ls("ovl_otp_skip") || 0;
-    return Date.now() - t < 3 * 864e5;
-  }
   // Only first entry on Home: never block payment deep-links or inner pages.
-  if (isExisting() || recentlySkipped()) return;
+  try { localStorage.removeItem("ovl_otp_skip"); } catch (e) {}
+  if (isExisting()) return;
   if (/[?&]pay=/.test(location.search)) return;
   if (location.hash && location.hash !== "#" && location.hash.indexOf("home") === -1) return;
 
@@ -76,14 +77,12 @@
     '<input type="checkbox" id="ovloOptin" style="width:20px;height:20px;flex:none;margin:1px 0 0"> Send me exam updates &amp; offers on WhatsApp / Email</label>' +
     '<div class="ovlo-err" id="ovloErr3"></div>' +
     '<button class="ovlo-btn" id="ovloRegister" type="button">Register &amp; Enter →</button></div>' +
-    '<button class="ovlo-link" id="ovloSkip" type="button">Skip for now</button>' +
-    '<p style="margin:10px 0 0;font-size:12px;text-align:center;opacity:.8">Your Gmail, name, phone and exam are used for your account, payment receipt and restoring purchases. ' +
-    '<a href="privacy.html" style="color:#7a1220">Privacy Policy</a></p>' +
     '</div>';
 
-  var email = "", regToken = "", resendTimer = null;
+  var email = "", regToken = "", resendTimer = null, currentStep = 1, completed = false;
   function $(id) { return document.getElementById(id); }
   function show(step) {
+    currentStep = step;
     [1, 2, 3].forEach(function (n) { $("ovloStep" + n).hidden = n !== step; });
   }
   function close() {
@@ -91,6 +90,7 @@
     document.body.style.overflow = "";
   }
   function finish(profile, session) {
+    completed = true;
     if (session) lsSet("ovl_otp_session", session);
     if (profile) {
       var old = json("ovl_profile") || {};
@@ -140,9 +140,26 @@
   }
 
   function mount() {
-    if (isExisting() || recentlySkipped()) return;
+    if (isExisting()) return;
     document.body.appendChild(gate);
     document.body.style.overflow = "hidden";
+    show(currentStep);
+    // No Skip, no close button, backdrop/Esc do not dismiss. If the gate
+    // is removed externally before registration completes, re-mount it at
+    // the current step so name/phone/exam (step 3, after OTP) is shown.
+    gate.addEventListener("click", function (e) { if (e.target === gate) e.stopPropagation(); });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && !completed && document.body.contains(gate)) e.preventDefault();
+    }, true);
+    if (window.MutationObserver) {
+      new MutationObserver(function () {
+        if (!completed && !isExisting() && !document.body.contains(gate)) {
+          document.body.appendChild(gate);
+          document.body.style.overflow = "hidden";
+          show(currentStep);
+        }
+      }).observe(document.body, { childList: true });
+    }
     // Keep the protected Welcome modal from opening over the OTP gate:
     // same skip flag its own Skip button sets (3 days). On OTP success we
     // write a complete ovl_profile, so Welcome stays closed for good.
@@ -150,10 +167,6 @@
     var wm = document.getElementById("ovlProfileModal");
     if (wm) wm.hidden = true;
 
-    $("ovloSkip").onclick = function () {
-      lsSet("ovl_otp_skip", String(Date.now()));
-      close();
-    };
     $("ovloSend").onclick = function () {
       email = $("ovloEmail").value.trim().toLowerCase();
       if (!/^[a-z0-9._%+-]+@(gmail|googlemail)\.com$/.test(email)) {
