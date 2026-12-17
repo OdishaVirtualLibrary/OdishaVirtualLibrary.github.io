@@ -161,7 +161,6 @@ label.chk{display:flex;gap:8px;align-items:center;font-weight:600}label.chk inpu
   <h1>🏆 All Odisha Live Test<br>OPSC ASO Full Mock 01</h1>
   <p>Sunday, 20 December 2026 · All Odisha Rank at 6:00 PM</p>
   <div class="cd" id="count">Loading…</div>
-  <p id="regCount" class="rc"></p>
  </section>
 
  <section class="card hide" id="dash">
@@ -323,7 +322,6 @@ function lobbyTick(){const now=Date.now();let t;
  if(!$("lobby").classList.contains("hide"))renderDash();
  if(!$("done").classList.contains("hide"))doneTick();}
 setInterval(lobbyTick,1000);
-api("/meta").then(m=>{if(m.registered>=10)$("regCount").textContent=m.registered.toLocaleString("en-IN")+" students registered"}).catch(()=>{});
 
 let dashSig="";
 function renderDash(){const r=reg();$("dash").classList.toggle("hide",!r);$("regCard").classList.toggle("hide",!!r&&true);
