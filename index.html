@@ -855,6 +855,9 @@ const VIEWS={
   $("view").innerHTML=`<div class="pcard"><span class="av">${esc((user.name||"S").trim()[0].toUpperCase())}</span><div style="flex:1;position:relative;z-index:1"><b>${esc(user.name)}</b><p>${esc(profExam||user.id||"OVL Student")}</p><p>⭐ OVL Student · ${att} tests attempted</p></div></div>
   <div class="sec"><h2>My Purchases</h2></div>
   <div class="prof">${myCat.length?myCat.map(c=>`<div class="row" style="justify-content:space-between;gap:10px;padding:8px 0"><span><b>${esc(c.n)}</b><br><small>${esc(c.s)}</small></span>${c.batch?`<button class="btn" data-bsel="${c.batch}">Open</button>`:c.href?`<a class="btn" href="${esc(c.href)}">Open</a>`:`<button class="btn" data-go="tests">Open</button>`}</div>`).join(""):`<p class="od">You have not unlocked anything yet.</p>`}</div>
+  <div class="sec"><h2>My Learning</h2></div>
+  <div class="prof"><div class="row" style="justify-content:space-between;gap:10px;padding:8px 0"><span><b>Revise my mistakes</b><br><small>${(()=>{try{return JSON.parse(localStorage.getItem("ovl_mistakes")||"[]").length}catch(e){return 0}})()} questions saved on this device</small></span><button class="btn" data-revise="1">Revise</button></div>
+  <div class="row" style="justify-content:space-between;gap:10px;padding:8px 0"><span><b>★ Bookmarks</b><br><small>${(()=>{try{return JSON.parse(localStorage.getItem("ovl_bookmarks")||"[]").length}catch(e){return 0}})()} questions saved on this device</small></span><button class="btn" data-bookmarks="1">Open</button></div></div>
   <div class="sec"><h2>Appearance</h2></div>
   <div class="prof"><div class="seg" id="seg">${[["auto","Auto"],["light","☀️ Light"],["dark","🌙 Dark"]].map(x=>`<button data-th="${x[0]}" aria-pressed="${th===x[0]}">${x[1]}</button>`).join("")}</div></div>
   <div class="sec"><h2>Premium Unlock</h2></div>
@@ -864,7 +867,10 @@ const VIEWS={
   return `<div class="chl chl2">${all.slice(0,8).join("")}</div>${all.length>8?`<details class="chmore"><summary>Show all channels ▾</summary><div class="chl chl2">${all.slice(8).join("")}</div></details>`:""}`})()}
   <div class="act" style="margin-top:16px"><button class="btn o" id="shr">Share App</button><button class="btn o" id="lo" style="color:var(--bad);border-color:color-mix(in srgb,var(--bad) 50%,transparent)">Logout</button></div>
   <!-- AdSense slot: home-before-footer (collapsed until an ad fills; add data-ad-slot after creating the ad unit in AdSense) --><div class="ovl-ad-slot" data-ovl-ad="home-before-footer" aria-hidden="true"></div><div class="foot"><img src="logo.png" alt=""><b>Odisha Virtual Library</b>Explore · Learn · Grow<br><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms</a> · <a href="refund.html">Refund Policy</a> · <a href="delete-account.html">Delete Account</a></div>`;
-  $("view").onclick=e=>{const bs=e.target.closest("[data-bsel]");if(bs){BSEL=bs.dataset.bsel;return go("batch")}const g=e.target.closest("[data-go]");if(g)return go(g.dataset.go)};
+  $("view").onclick=e=>{const bs=e.target.closest("[data-bsel]");if(bs){BSEL=bs.dataset.bsel;return go("batch")}const g=e.target.closest("[data-go]");if(g)return go(g.dataset.go);
+   const load=k=>{try{const v=JSON.parse(localStorage.getItem(k)||"[]");return Array.isArray(v)?v:[]}catch(err){return[]}};
+   if(e.target.closest("[data-revise]")){const L=load("ovl_mistakes");if(!L.length){alert("No mistakes saved yet. Finish a Daily Quiz first.");return}return play({id:"ovl-mistakes",n:"Revise my mistakes",qs:L,onExit:()=>go("me")})}
+   if(e.target.closest("[data-bookmarks]")){const L=load("ovl_bookmarks");if(!L.length){alert("No bookmarks yet. Tap ☆ on any question.");return}return play({id:"ovl-bookmarks",n:"★ Bookmarks",qs:L,onExit:()=>go("me")})}};
   $("lo").onclick=logout;
   $("shr").onclick=()=>{const d={title:"OVL Student App",text:"FREE Daily Quiz, PYQ & Mock Test for all Odisha exams — OVL App",url:location.origin+"/"};if(navigator.share)navigator.share(d).catch(()=>{});else{try{navigator.clipboard.writeText(d.url);$("shr").textContent="Link copied ✓"}catch(e){}}};
   $("seg").onclick=e=>{const b=e.target.closest("[data-th]");if(!b)return;setTheme(b.dataset.th);$("seg").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b))};
@@ -914,6 +920,11 @@ function play(st){
   const stOf=k=>mode!=="test"?(ans[k]==null?"":ans[k]===Q[k].a?"a":"u"):rev[k]?"r":ans[k]!=null?"a":vis[k]?"u":"";
   const list=()=>Q.map((q,k)=>k).filter(k=>filt==="all"||(filt==="c"&&ans[k]===Q[k].a)||(filt==="w"&&ans[k]!=null&&ans[k]!==Q[k].a)||(filt==="s"&&ans[k]==null));
   const exit=()=>{clearInterval(tm);document.body.classList.remove("exam-on");st.onExit?st.onExit():VIEWS.quiz();scrollTo(0,0)};
+
+  const qKey=q=>String(q.q||"").trim().toLowerCase().slice(0,180);
+  const getList=k=>{try{const v=JSON.parse(localStorage.getItem(k)||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}};
+  const setList=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v.slice(0,500)))}catch(e){}};
+  const isBookmarked=q=>getList("ovl_bookmarks").some(x=>qKey(x)===qKey(q));
   const fmt=t=>`${String(Math.floor(t/60)).padStart(2,"0")}:${String(t%60).padStart(2,"0")}`;
   const drawer=()=>`<div class="drawer" data-close="1"><div class="dpanel"><div class="row"><h2 style="margin:0">Questions</h2><button class="btn o" data-close="1" style="min-height:34px;padding:2px 12px">✕</button></div>
    ${mode==="test"?`<div class="legend"><span><i style="background:var(--ok)"></i>Answered</span><span><i style="background:var(--bad)"></i>Not answered</span><span><i style="background:var(--rev)"></i>Marked for review</span><span><i style="background:var(--chip);border:1px solid var(--line)"></i>Not visited</span></div>`:`<div class="legend"><span><i style="background:var(--ok)"></i>Correct</span><span><i style="background:var(--bad)"></i>Incorrect</span><span><i style="background:var(--chip);border:1px solid var(--line)"></i>Skipped</span></div>`}
@@ -923,19 +934,19 @@ function play(st){
    <div class="rgrid"><div><b style="color:var(--ok)">${c.a}</b><span>Answered</span></div><div><b style="color:var(--bad)">${N-c.a}</b><span>Not answered</span></div><div><b style="color:var(--rev)">${c.r}</b><span>Marked</span></div></div>
    <div class="act"><button class="btn o" data-close="1">Resume</button><button class="btn g" data-s="1">Submit</button></div></div></div>`};
   const exitBox=()=>`<div class="drawer" style="align-items:center;justify-content:center"><div class="dpanel" style="height:auto;border-radius:14px;width:min(360px,92vw)"><h2>Leave this test?</h2><p class="od">Your answers will not be saved.</p><div class="act"><button class="btn o" data-close="1">Continue test</button><button class="btn" data-exit="1" style="background:var(--bad)">Exit</button></div></div></div>`;
-  const result=()=>{const s=score(),c=cnt(),w=ans.filter((v,k)=>v!=null&&v!==Q[k].a).length,acc=c.a?Math.round(s/c.a*100):0,pct=Math.round(s/N*100),C=2*Math.PI*38,mm=Math.floor(used/60),ss=used%60;
+  const result=()=>{const s=score(),c=cnt(),w=ans.filter((v,k)=>v!=null&&v!==Q[k].a).length,acc=c.a?Math.round(s/c.a*100):0,pct=Math.round(s/N*100),C=2*Math.PI*38,mm=Math.floor(used/60),ss=used%60;const subj={};Q.forEach((q,k)=>{const t=q.t||"General";subj[t]=subj[t]||{r:0,w:0,s:0};if(ans[k]==null)subj[t].s++;else if(ans[k]===q.a)subj[t].r++;else subj[t].w++});const subjHtml=Object.keys(subj).length>1?`<div class="prof" style="margin:12px 0"><b>Subject-wise</b>${Object.entries(subj).map(([t,v])=>`<div class="row" style="justify-content:space-between;padding:6px 0"><span>${esc(t)}</span><span>✔ ${v.r} · ✘ ${v.w}${v.s?` · Skipped ${v.s}`:""}</span></div>`).join("")}</div>`:"";
    return `<div class="xtop"><button data-exit="1">✕</button><b>${esc(st.n)} · Result</b></div><div class="xwrap">
    <div class="res"><svg class="ring" viewBox="0 0 100 100"><circle cx="50" cy="50" r="38" fill="none" stroke="rgba(255,255,255,.2)" stroke-width="10"/><circle cx="50" cy="50" r="38" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-dasharray="${C*pct/100} ${C}" transform="rotate(-90 50 50)"/><text x="50" y="56" text-anchor="middle" font-size="20" font-weight="800" fill="#fff">${pct}%</text></svg>
    <div><div class="big">${s}<span style="font-size:18px;opacity:.8">/${N}</span></div><p>Score · ${pct>=80?"Excellent! 🎉":pct>=50?"Good — practise a little more":"Read the explanations and try again"}</p></div></div>
    <div class="rgrid"><div><b style="color:var(--ok)">${s}</b><span>Correct</span></div><div><b style="color:var(--bad)">${w}</b><span>Incorrect</span></div><div><b>${N-c.a}</b><span>Skipped</span></div><div><b>${acc}%</b><span>Accuracy</span></div><div><b>${mm}m ${ss}s</b><span>Time taken</span></div><div><b>${s}</b><span>Marks</span></div></div>
-   <div class="act" style="flex-wrap:wrap"><button class="btn" data-sol="1">View Solutions</button><button class="btn o" data-r="1">Reattempt</button></div>
+   ${subjHtml}<div class="act" style="flex-wrap:wrap"><button class="btn" data-sol="1">View Solutions</button>${w?`<button class="btn" data-wrong="1">Review wrong answers (${w})</button>`:""}<button class="btn o" data-r="1">Reattempt</button></div>
    <div class="act"><button class="btn w" data-exit="1">${st.onExit?"Back":"Back to Quizzes"}</button></div></div>`};
   const draw=()=>{
    if(mode==="result"){V.innerHTML=result()+(ov||"");return}
    const x=Q[i],sol=mode==="sol",L=sol?list():null,pos=sol?L.indexOf(i):i;
    V.innerHTML=`<div class="xtop"><button data-${sol?"res":"ask-exit"}="1">${sol?"←":"✕"}</button><b>${esc(st.n)}</b>${sol?"":`<span class="timer" id="tmr">${fmt(left)}</span>`}<button data-pal="1">☰</button></div>
    <div class="xwrap">${sol?`<div class="chips" style="margin-top:4px">${[["all","All"],["c","Correct"],["w","Incorrect"],["s","Skipped"]].map(f=>`<button class="chip" data-f="${f[0]}" aria-pressed="${filt===f[0]}">${f[1]}</button>`).join("")}</div>`:""}
-   <div class="qno"><span><b>Question ${i+1}</b> of ${N}${x.t?` · ${esc(x.t)}`:""}</span><span class="mk"><span class="p">+1</span> / <span class="n">0</span></span></div>
+   <div class="qno"><span><b>Question ${i+1}</b> of ${N}${x.t?` · ${esc(x.t)}`:""}</span><span class="mk"><span class="p">+1</span> / <span class="n">0</span></span></div><div style="text-align:right;margin:2px 0 6px"><button type="button" data-bookmark="1" aria-label="Bookmark this question" style="background:none;border:0;font-size:18px;cursor:pointer;color:var(--gold,#b8860b);padding:2px 8px">${isBookmarked(x)?"★":"☆"}</button><a target="_blank" rel="noopener" style="font-size:13px;color:var(--soft)" href="https://t.me/bunnytapas?text=${encodeURIComponent("⚑ Report a mistake\nPage: "+st.n+"\nQuestion: "+(i+1)+"\n"+String(x.q).slice(0,60))}">⚑ Report</a></div>
    <p class="qtext">${esc(x.q)}</p>
    ${x.o.map((o,k)=>`<button class="opt ${sol?(k===x.a?"ok":ans[i]===k?"no":""):(ans[i]===k?"sel":"")}" data-o="${k}"><i>${"ABCD"[k]}</i><span>${esc(o)}</span></button>`).join("")}
    ${sol?`<div class="exp"><b>✔ Correct answer: ${"ABCD"[x.a]}) ${esc(x.o[x.a])}</b>${ans[i]==null?`<br><span class="od">You skipped this question</span>`:""}<br>${esc(x.e)}</div>`:""}</div>
@@ -943,7 +954,12 @@ function play(st){
    `<button class="btn rv" data-mr="1">${rev[i]?"Unmark":"Mark & Next"}</button><button class="btn o" data-clr="1">Clear</button><button class="btn" data-sn="1">${i===N-1?"Save & Submit":"Save & Next"}</button>`}</div>${ov||""}`;
   };
   const move=d=>{if(mode==="sol"){const L=list(),p=L.indexOf(i);const n=L[p+d];if(n!=null)i=n}else{i=Math.max(0,Math.min(N-1,i+d));vis[i]=true}};
-  const submit=()=>{clearInterval(tm);used=Math.round((Date.now()-T0)/1000);mode="result";ov=null;const sc=store.get("ovl_scores",{}),s=score();if(sc[st.id]==null||s>sc[st.id]){sc[st.id]=s;store.set("ovl_scores",sc)}if(st.id==="daily"){const b=best();if(b==null||s>b)store.set("ovl_best",s)}draw();scrollTo(0,0)};
+  const submit=()=>{clearInterval(tm);used=Math.round((Date.now()-T0)/1000);mode="result";ov=null;
+   try{
+    if(st.id==="ovl-mistakes"){let L=getList("ovl_mistakes");Q.forEach((q,k)=>{const m=L.find(x=>qKey(x)===qKey(q));if(!m)return;if(ans[k]===q.a){m.streak=(m.streak||0)+1}else{m.streak=0}});L=L.filter(x=>(x.streak||0)<2);setList("ovl_mistakes",L)}
+    else if(/^(daily|sunday-mega)/.test(st.id||"")){let L=getList("ovl_mistakes");Q.forEach((q,k)=>{if(ans[k]!=null&&ans[k]!==q.a&&!L.some(x=>qKey(x)===qKey(q)))L.unshift({t:q.t,q:q.q,o:q.o,a:q.a,e:q.e,streak:0})});setList("ovl_mistakes",L)}
+   }catch(e){}
+   const sc=store.get("ovl_scores",{}),s=score();if(sc[st.id]==null||s>sc[st.id]){sc[st.id]=s;store.set("ovl_scores",sc)}if(st.id==="daily"){const b=best();if(b==null||s>b)store.set("ovl_best",s)}draw();scrollTo(0,0)};
   tm=setInterval(()=>{if(mode!=="test"){return}left--;const el=$("tmr");if(el)el.textContent=fmt(left);if(left<=0)submit()},1000);
   V.onclick=e=>{const t=e.target.closest("button,[data-close]");if(!t)return;const d=t.dataset;
    if(d.close!==undefined&&(e.target===t||t.tagName==="BUTTON")){ov=null;return draw()}
@@ -954,9 +970,11 @@ function play(st){
    if(d.s){return submit()}
    if(d.r){clearInterval(tm);return play(st)}
    if(d.sol){mode="sol";filt="all";i=0;ov=null;draw();return scrollTo(0,0)}
+   if(d.wrong){mode="sol";filt="w";const L=list();i=L.length?L[0]:0;ov=null;draw();return scrollTo(0,0)}
    if(d.res){mode="result";ov=null;return draw()}
    if(d.f){filt=d.f;const L=list();if(L.length)i=L[0];return draw()}
    if(d.k!=null){i=+d.k;vis[i]=true;ov=null;draw();return scrollTo(0,0)}
+   if(d.bookmark){let L=getList("ovl_bookmarks");L=isBookmarked(Q[i])?L.filter(x=>qKey(x)!==qKey(Q[i])):[{t:Q[i].t,q:Q[i].q,o:Q[i].o,a:Q[i].a,e:Q[i].e},...L];setList("ovl_bookmarks",L);return draw()}
    if(d.o!=null&&mode==="test"){ans[i]=+d.o;return draw()}
    if(d.clr){ans[i]=null;return draw()}
    if(d.mr){rev[i]=!rev[i];if(rev[i]&&i<N-1)move(1);draw();return scrollTo(0,0)}
