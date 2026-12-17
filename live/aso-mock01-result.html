@@ -133,7 +133,7 @@ input{width:100%;padding:12px;margin:6px 0;border:1.5px solid var(--ln);border-r
 .row2{margin:12px 0}
 @media print{.hdr,#login,.tabs,.fil,#more,.row2,.links,.foot,#boardCard,#pre{display:none!important}body{background:#fff}.card{box-shadow:none;break-inside:avoid}}
 #pw,#sw{font-size:13px}#pw td,#pw th,#sw td,#sw th{padding:7px 4px}
-</style></head>
+</style><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+Oriya:wght@400;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="../assets/ovl-theme.css?v=1"></head>
 <body>
 <header class="hdr">
  <img src="../logo.png" alt="OVL">
@@ -143,7 +143,7 @@ input{width:100%;padding:12px;margin:6px 0;border:1.5px solid var(--ln);border-r
 </header>
 <main class="wrap">
  <section class="hero" id="pre">
-  <img src="../logo.png" alt="">
+  <img src="../logo.png" alt="" loading="lazy" decoding="async">
   <div><span class="badge">🏆 ALL ODISHA LIVE TEST</span></div>
   <h1>OPSC ASO Full Mock 01 · Result</h1>
   <p>Score, All Odisha Rank, answer key &amp; solutions</p>
@@ -313,4 +313,4 @@ $("shareBtn").onclick=async()=>{if(!RES)return;const r=RES,c=document.createElem
   const a=document.createElement("a");a.download=file.name;a.href=URL.createObjectURL(b);a.click();toast("Rank card downloaded")},"image/png")};
 preTick();
 </script>
-</body></html>
+<script src="../assets/ovl-social.js?v=1" defer></script></body></html>
