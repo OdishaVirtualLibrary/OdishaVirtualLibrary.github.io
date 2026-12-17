@@ -1848,7 +1848,7 @@ function organize(){
  try{
   [].forEach.call(v.querySelectorAll(':scope>.hero,:scope>#ovlCarousel,:scope>#ovlP3Spot,:scope>#ovlP3Trust'),function(e){e.classList.add('ovl-hide')});
   q(v,'.promo',/Join Premium Batch/).forEach(function(e){e.classList.add('ovl-hide')});
-  var want=[].concat(q(v,'#ovlAnimHero'),q(v,'nav.qa'),q(v,'#ovl-daily-ca'),sec(v,/^Today Batch Test/),q(v,'#ovl-traffic'),sec(v,/^Daily Quiz/),q(v,'#ovl-my-batch'),sec(v,/^Test Series/),q(v,'.ovl-pay-flash'),q(v,'.promo',/Full Mock|All in One/),sec(v,/^Previous Year Questions/),q(v,'.ovl-cgl-cutoff-card'),sec(v,/^Your Exam/),q(v,'#ovlYt'),q(v,'#ovlP3Share'));
+  var want=[].concat(q(v,'#ovlAnimHero'),q(v,'nav.qa'),q(v,'#ovl-daily-ca'),q(v,'#ovl-live-test'),sec(v,/^Today Batch Test/),q(v,'#ovl-traffic'),sec(v,/^Daily Quiz/),q(v,'#ovl-my-batch'),sec(v,/^Test Series/),q(v,'.ovl-pay-flash'),q(v,'.promo',/Full Mock|All in One/),sec(v,/^Previous Year Questions/),q(v,'.ovl-cgl-cutoff-card'),sec(v,/^Your Exam/),q(v,'#ovlYt'),q(v,'#ovlP3Share'));
   var cur=[].filter.call(v.children,function(e){return want.indexOf(e)>-1});
   var same=cur.length===want.length&&cur.every(function(e,i){return e===want[i]});
   var mb=Date.now()-(window.__ovlMbAt||0)<2500;
@@ -1871,5 +1871,17 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 .ovl-home-v2 #view>nav.qa{margin-top:16px}
 #ovl-my-batch,#ovl-daily-ca,#ovl-traffic{scroll-margin-top:130px}
 </style>
+
+<script id="ovl-live-test-card">
+(function(){function make(){var v=document.getElementById('view');if(!v||document.getElementById('ovl-live-test'))return;
+var d=document.createElement('div');d.id='ovl-live-test';
+d.style.cssText='background:linear-gradient(135deg,#6d0f1b,#8a1c1c);color:#fff;border-radius:16px;padding:18px;margin:14px 0;text-align:center';
+var close=Date.parse('2026-12-20T09:00:00+05:30'),result=Date.parse('2026-12-20T18:00:00+05:30'),now=Date.now();
+var label=now<close?'Register FREE':(now<result?'Start Paper':'See Result');
+var sub=now<close?'Registration closes Sun 9:00 AM':(now<result?'Papers today 9:30 AM · 11:30 AM · 2:00 PM':'Result published');
+d.innerHTML='<div style="font-size:22px;font-weight:800">🏆 All Odisha Live Test · OPSC ASO Mock 01 · FREE</div><p>Sunday 20 Dec · '+sub+'</p><a href="live/aso-mock01.html" style="display:inline-block;background:#c9971c;color:#fff;padding:11px 22px;border-radius:10px;font-weight:800;text-decoration:none">'+label+'</a>';
+var ca=document.getElementById('ovl-daily-ca');if(ca&&ca.parentNode===v)v.insertBefore(d,ca.nextSibling);else v.insertBefore(d,v.firstChild);}
+new MutationObserver(make).observe(document.body,{childList:true,subtree:true});make();})();
+</script>
 </body>
 </html>
