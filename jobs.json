@@ -1,6 +1,52 @@
 {
- "updated": "2026-12-16T06:00:00+05:30",
+ "updated": "2026-12-17T06:00:00+05:30",
  "items": [
+  {
+   "id": "rrb-alp-cen-01-2025-cbat-result-2026",
+   "type": "result",
+   "scope": "central",
+   "title": "RRB ALP CEN 01/2025 CBAT Result & DV Shortlist Out",
+   "org": "Railway Recruitment Boards (RRBs)",
+   "posts": 10970,
+   "advt": "CEN 01/2025",
+   "exam": "CBAT held 30 Oct & 12 Nov 2026; result 16 Dec 2026 (zone-wise)",
+   "summary": "RRBs have declared the Computer Based Aptitude Test (CBAT) result for Assistant Loco Pilot under CEN 01/2025, with roll numbers of candidates provisionally shortlisted for Document Verification and Medical Examination. Results are published zone-wise on regional RRB websites, so check your own board page (including RRB Bhubaneswar). The CBAT scorecard login is available for 15 days from 16 Dec 2026; DV date/venue will come through the e-call letter by email/SMS and the RRB website.",
+   "official": "https://rrb.indianrailways.gov.in/",
+   "apply": "https://www.rrbapply.gov.in/",
+   "src": "rrb.indianrailways.gov.in",
+   "verified": "2026-12-17",
+   "added": "2026-12-17",
+   "removeAfter": "2026-12-31",
+   "tags": [
+    "Railway",
+    "RRB",
+    "ALP",
+    "Result",
+    "CBAT"
+   ]
+  },
+  {
+   "id": "sbi-sco-contract-interview-schedule-advt-24-2026",
+   "type": "notice",
+   "scope": "central",
+   "title": "SBI Specialist Cadre Officer (Contract) Interview Schedule — Advt. CRPD/SCO/2026-27/24",
+   "org": "State Bank of India (SBI)",
+   "advt": "CRPD/SCO/2026-27/24",
+   "exam": "Interviews 7, 12 & 13 Jan 2027, SBI Corporate Centre, Mumbai",
+   "summary": "SBI has announced the interview schedule for Specialist Cadre Officers on contract basis under Advertisement No. CRPD/SCO/2026-27/24 (Digital Marketing posts), on its official Current Openings page. Shortlisted candidates should check their registration number against the interview dates (7, 12 and 13 January 2027) in the official schedule. Applications are already closed; this is a schedule notice for shortlisted candidates only.",
+   "official": "https://sbi.bank.in/web/careers/current-openings",
+   "apply": "https://sbi.bank.in/web/careers/current-openings",
+   "src": "sbi.bank.in",
+   "verified": "2026-12-17",
+   "added": "2026-12-17",
+   "removeAfter": "2027-01-14",
+   "tags": [
+    "SBI",
+    "Bank",
+    "Specialist Cadre Officer",
+    "Interview Schedule"
+   ]
+  },
   {
    "id": "opsc-aso-2026-admitted-list",
    "type": "notice",
