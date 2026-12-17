@@ -1,144 +1,285 @@
 {
-  "date": "2026-12-16",
-  "label": "16 Dec 2026",
+  "date": "2026-12-17",
+  "label": "17 Dec 2026",
   "items": [
     {
       "category": "Odisha",
-      "icon": "🏆",
-      "headline": "Odisha wins first prize at National Energy Conservation Awards 2026",
-      "summary": "Odisha has won First Prize in the State Performance Award (Institutions) category at the National Energy Conservation Awards 2026, organised by the Bureau of Energy Efficiency under the Union Ministry of Power. The awards were presented at Vigyan Bhawan in New Delhi on 14 December, observed every year as National Energy Conservation Day. The honour recognises the state's Designated Agency for energy efficiency, with Odisha also meeting its target of three lakh rooftop solar installations ahead of schedule.",
-      "examPoint": "NECA 2026: Odisha first prize, State Performance (Institutions); BEE, Ministry of Power; 14 December, Vigyan Bhawan.",
-      "source": "Industry Odisha",
-      "sourceUrl": "https://www.industryodisha.com/odisha-1/odisha-wins-top-national-award-for-energy-efficiency-among-big-states"
+      "icon": "👶",
+      "headline": "Odisha inaugurates 1,002 Anganwadi buildings, targets 30,000 Saksham centres",
+      "summary": "Odisha Deputy Chief Minister and Women and Child Development Minister Pravati Parida on 16 December virtually inaugurated 1,002 newly built Anganwadi centre buildings across the state's 30 districts. At a CSR summit in Bhubaneswar she sought support from companies and development partners to transform 30,000 Anganwadi centres into Saksham Anganwadis, with a target of upgrading 30,000 by 2027 and fully equipping all 64,000 by 2030. She also launched a communication strategy for the Mamata-Pradhan Mantri Matru Vandana Yojana.",
+      "examPoint": "1,002 Anganwadi buildings inaugurated, 16 Dec 2026; 30,000 Saksham target by 2027, all 64,000 by 2030; Minister Pravati Parida.",
+      "source": "Nation Press / IANS reports",
+      "sourceUrl": "https://www.nationpress.com/all/odisha-seeks-csr-help-for-30000-anganwadis"
     },
     {
       "category": "Odisha",
-      "icon": "🩺",
-      "headline": "Odisha government assures ASHA workers, appeals to resume duty",
-      "summary": "Odisha Health Minister Mukesh Mahaling on 15 December assured protesting ASHA workers that the state government will accept key demands and appealed to them to resume duty from Wednesday, 16 December. After talks with the Odisha State ASHA Karmi Sangh, he said Chief Minister Mohan Charan Majhi will announce the decisions soon. Thousands of ASHA workers had been demonstrating in Bhubaneswar with a nine-point charter including minimum wages, maternity benefits and higher retirement benefits.",
-      "examPoint": "ASHA = Accredited Social Health Activist; nine-point charter; assurance by Health Minister Mukesh Mahaling, 15 December 2026.",
-      "source": "New Kerala / IANS",
-      "sourceUrl": "https://www.newkerala.com/news/a/odisha-govt-assures-action-asha-demands-health-minister-316.htm"
+      "icon": "⛏️",
+      "headline": "Odisha mining revenue rises 15.36% to Rs 31,172 crore till November",
+      "summary": "Odisha collected Rs 31,172 crore from mining during the first eight months of financial year 2026-27, up to November 2026. The collection is 15.36 per cent higher than in the same period of the previous year, underlining mining's central place in the state's revenue. Odisha is among India's leading mineral-producing states, with iron ore, coal, bauxite and chromite among its major minerals.",
+      "examPoint": "Odisha mining revenue Apr-Nov 2026: Rs 31,172 crore, up 15.36% year on year.",
+      "source": "Discover Odisha",
+      "sourceUrl": "https://www.discoverodisha.in/news/2026-12-16-odisha-mining-revenue-shows-significant/"
     },
     {
       "category": "Odisha",
-      "icon": "🛣️",
-      "headline": "Work begins on Rs 1,521 crore Sambalpur bypass greenfield highway",
-      "summary": "The National Highways Authority of India has begun construction of the 35.384-km Sambalpur Bypass Greenfield Highway in Odisha at an estimated cost of Rs 1,521.19 crore, the Union Road Transport Ministry said on 14 December. The four-lane road will run from Kalamati on NH-53 to Debeipali on SH-10, the Biju Expressway, and is targeted for completion by April 2029. It will divert heavy vehicles away from Sambalpur city and forms part of the Sambalpur-Angul-Cuttack-Paradip Economic Corridor.",
-      "examPoint": "Sambalpur bypass: 35.384 km, Rs 1,521.19 crore, Kalamati (NH-53) to Debeipali (SH-10), target April 2029.",
-      "source": "Citizen Square Odisha / MoRTH",
-      "sourceUrl": "https://odisha.citizensquare.in/en/story/work-begins-on-1-521-crore-sambalpur-bypass-highway-due-by-april-2029-685629"
-    },
-    {
-      "category": "Odisha",
-      "icon": "🌺",
-      "headline": "Odisha and Bali plan Kalinga Chair and Cuttack cultural centre",
-      "summary": "Odisha and Indonesia's Bali are exploring closer ties in education, tourism, handicrafts, trade and culture, following Chief Minister Mohan Charan Majhi's meeting with a Bali delegation led by Padma Shri awardee Agus Indra Udayana at Lok Seva Bhawan on 15 December. Proposals include a Kalinga Chair at a university in Bali for research on shared maritime heritage and a dedicated Indonesian cultural centre along the Mahanadi riverfront in Cuttack. The two sides also discussed raising exports of Odisha handloom and processed food to Indonesia.",
-      "examPoint": "Kalinga Chair proposed at a Bali university; Indonesian cultural centre on Mahanadi riverfront, Cuttack; delegation led by Agus Indra Udayana.",
-      "source": "Sambad English",
-      "sourceUrl": "https://sambadenglish.com/latest-news/odisha-indonesias-bali-explore-cooperation-in-education-tourism-trade-and-culture-12912693"
+      "icon": "🏛️",
+      "headline": "Odisha names new heads for boards, corporations and development authorities",
+      "summary": "The Odisha government on 16 December announced fresh appointments to several state boards, corporations, development authorities and regional improvement trusts. Former state BJP president Basanta Kumar Panda was named for the Agricultural Promotion and Investment Corporation of Odisha (APICOL), Samir Mohanty for the Odisha State Seeds Corporation, and former Union Minister Bisheswar Tudu for the State Planning Board. Actress Pinky Pradhan was selected for the Odisha Film Development Corporation and actor Sritam Das for Kalinga Studios Limited.",
+      "examPoint": "APICOL: Basanta Kumar Panda; Odisha State Seeds Corporation: Samir Mohanty; State Planning Board: Bisheswar Tudu; OFDC: Pinky Pradhan.",
+      "source": "Utkal Daily",
+      "sourceUrl": "https://utkaldaily.com/news/odisha-government-names-new-heads-for-state-boards-corporations-and-development-authorities"
     },
     {
       "category": "National",
-      "icon": "⚓",
-      "headline": "Union Cabinet approves Sagarmala 2.0 with Rs 8,872.85 crore outlay",
-      "summary": "The Union Cabinet chaired by Prime Minister Narendra Modi has approved the Sagarmala 2.0 scheme with a budgetary outlay of Rs 8,872.85 crore for ten years, from 2026-27 to 2035-36, the Ports Ministry announced on 15 December. The scheme will support port-led development, island development, coastal community development and coastal shipping, port modernisation and port connectivity. It targets about 160 MTPA of additional port capacity, with financial assistance up to 50 per cent of project cost and up to 100 per cent for island projects.",
-      "examPoint": "Sagarmala 2.0: Rs 8,872.85 crore, FY2026-27 to FY2035-36, five pillars, 160 MTPA capacity target.",
-      "source": "PIB / IANS",
-      "sourceUrl": "https://hiindia.com/sagarmala-2-0-project-to-boost-maritime-sector-across-five-pillars-spur-coastal-development/"
-    },
-    {
-      "category": "National",
-      "icon": "🇮🇳",
-      "headline": "President Murmu begins nine-day visit to Tamil Nadu, Puducherry and Telangana",
-      "summary": "President Droupadi Murmu will visit Tamil Nadu, Puducherry and Telangana from 16 to 24 December 2026, the President's Secretariat announced on 15 December. She will offer prayers at Rameshwaram and the Meenakshi Amman Temple in Madurai on 16 December and attend the Kalakshetra Foundation's 73rd Annual Art Festival in Chennai on 17 December. On 18 December she will inaugurate the 53rd Rashtriya Bal Vaigyanik Pradarshani in Puducherry, then stay at Rashtrapati Nilayam, Secunderabad, until 24 December.",
-      "examPoint": "President's southern tour: 16-24 December 2026; 53rd Rashtriya Bal Vaigyanik Pradarshani, Puducherry; winter stay at Rashtrapati Nilayam, Secunderabad.",
+      "icon": "♻️",
+      "headline": "GOBARdhan: 59 compressed biogas projects get Rs 993.25 crore in-principle support",
+      "summary": "The Ministry of Petroleum and Natural Gas has given in-principle approval for capital assistance of Rs 993.25 crore to 59 compressed biogas (CBG) projects under Component III of the Central Sector Scheme GOBARdhan, within two months of its launch on 1 October 2026. The projects, spread across 13 states including Odisha, have a combined capacity of 805.6 tonnes per day and estimated investment above Rs 5,000 crore. The ministry estimates about 32,000 jobs and a cut of around 80 lakh tonnes of carbon dioxide emissions a year when they run fully.",
+      "examPoint": "GOBARdhan = Galvanizing Organic Bio-Agro Resources Dhan; 59 CBG projects, Rs 993.25 crore, 805.6 TPD, 13 states; launched 1 Oct 2026.",
       "source": "PIB",
-      "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349982&reg=3&lang=1"
+      "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350270&reg=48&lang=2"
+    },
+    {
+      "category": "National",
+      "icon": "👩‍⚖️",
+      "headline": "PIB explains delimitation package: Lok Sabha ceiling 850, one-third seats for women",
+      "summary": "A Press Information Bureau backgrounder has explained the three-Act package that gives immediate effect to one-third reservation for women in the Lok Sabha and State Assemblies by increasing seats by 50 per cent. The Constitution (107th Amendment) Act, 2026, the Delimitation (Second) Act, 2026 and the Union Territories Laws (Amendment) Second Act, 2026 received Presidential assent on 12 December. The Lok Sabha ceiling rises to 850, with up to 815 members from States and 35 from Union Territories, and a Delimitation Commission chaired by a serving or retired Supreme Court judge will redraw constituencies, with the new allocation unchanged until 2051.",
+      "examPoint": "107th Amendment 2026: seats +50%, Lok Sabha max 850 (815+35), one-third women, reservation 15 years, freeze till 2051; Odisha 21 to 32 seats.",
+      "source": "PIB Backgrounder",
+      "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2348833&lang=2&reg=48"
     },
     {
       "category": "International",
-      "icon": "🌍",
-      "headline": "G20 Miami summit closes with Doral Declaration, Brazil dissents",
-      "summary": "The 21st G20 Leaders' Summit in Miami closed on 15 December with the Doral Declaration, endorsed by the other participating members including India, the United States, China, Russia, the European Union and the African Union. Brazil refused to endorse the text, saying it does not recognise it as a G20 leaders' declaration and objecting to the omission of climate change; South Africa had not been invited. The declaration stresses economic growth, deregulation, energy abundance and innovation, and G20 declarations are not legally binding.",
-      "examPoint": "21st G20 Summit, Miami (Doral), 14-15 December 2026; Brazil lone non-endorser; next presidency United Kingdom (2027).",
-      "source": "White House / Itamaraty reports",
-      "sourceUrl": "https://www.567politics.com/news/brazil-refuses-g20-doral-declaration-itamaraty-climate-forced-labor-section-301-tariff-south-africa-lula-december-2026"
+      "icon": "🇪🇺",
+      "headline": "India and EU sign landmark free trade agreement in Brussels",
+      "summary": "India and the European Union signed their free trade agreement in Brussels on 16 December, in the presence of Prime Minister Narendra Modi, European Council President Antonio Costa and European Commission President Ursula von der Leyen. Commerce Minister Piyush Goyal signed for India and Trade Commissioner Maros Sefcovic for the EU, nearly two decades after talks began in 2007. Over 99 per cent of Indian exports by value will get preferential access to the EU, while tariffs on 96.6 per cent of EU goods exports to India will be removed or reduced; the pact still needs European Parliament consent and Indian ratification before it takes effect.",
+      "examPoint": "India-EU FTA signed Brussels, 16 Dec 2026; Goyal-Sefcovic; 99%+ Indian exports preferential, 96.6% EU exports liberalised; EP consent pending.",
+      "source": "New Kerala / MEA",
+      "sourceUrl": "https://www.newkerala.com/news/a/india-eu-announce-six-key-outcomes-including-landmark-fta-787.htm"
     },
     {
       "category": "International",
-      "icon": "🤝",
-      "headline": "India hosts first ACITI Leaders' Summit with Australia and Canada",
-      "summary": "India hosted the first Leaders' Summit of the Australia-Canada-India Technology and Innovation Partnership, ACITI, in Miami on 15 December on the margins of the G20 Summit. Prime Ministers Narendra Modi, Anthony Albanese and Mark Carney agreed to advance cooperation in trusted artificial intelligence, semiconductor supply chains and innovation and talent development. ACITI was launched in Johannesburg in November 2025, and India offered to host the inaugural ACITI Innovates platform in the first half of 2027.",
-      "examPoint": "ACITI = Australia-Canada-India Technology and Innovation Partnership; launched Johannesburg, November 2025; first leaders' summit Miami, 15 December 2026.",
-      "source": "PIB / MEA",
-      "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350125&reg=3&lang=1"
+      "icon": "🇧🇪",
+      "headline": "India and Belgium upgrade ties to Strategic Partnership",
+      "summary": "India and Belgium on 16 December decided to upgrade bilateral ties to a Strategic Partnership during Prime Minister Narendra Modi's official visit to Belgium on 16-17 December, at the invitation of Belgian Prime Minister Bart De Wever. The joint statement widens cooperation beyond ports, connectivity and technology to renewable energy, food security, counter-terrorism, life sciences and research. Outcomes also include a Migration and Mobility MoU, a counter-terrorism joint working group, and Belgium joining India's Indo-Pacific Oceans Initiative and the Coalition for Disaster Resilient Infrastructure.",
+      "examPoint": "India-Belgium Strategic Partnership, 16 Dec 2026, Brussels; PMs Modi and Bart De Wever; 80th year of diplomatic relations in 2027.",
+      "source": "PM India / Joint Statement",
+      "sourceUrl": "https://www.pmindia.gov.in/en/news_updates/india-belgium-joint-statement-on-the-visit-of-the-prime-minister-of-india-to-belgium/"
     },
     {
       "category": "Economy",
-      "icon": "📊",
-      "headline": "Unemployment rate eases to 4.7 per cent in November: PLFS",
-      "summary": "India's overall unemployment rate for persons aged 15 years and above declined to 4.7 per cent in November 2026 from 4.9 per cent in October, the Periodic Labour Force Survey monthly bulletin released on 15 December showed. Urban unemployment fell to 6.3 per cent, its lowest since November 2025, while the labour force participation rate rose to 56.3 per cent and female participation reached 36.1 per cent. The PLFS is conducted by the National Statistics Office under the Ministry of Statistics and Programme Implementation.",
-      "examPoint": "PLFS November 2026: unemployment 4.7%, urban 6.3%, LFPR 56.3%, female LFPR 36.1%; NSO under MoSPI, Current Weekly Status.",
-      "source": "PIB / MoSPI",
-      "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349810&reg=3&lang=1"
+      "icon": "📈",
+      "headline": "SEBI proposes 24-month dormancy rule for demat accounts",
+      "summary": "The Securities and Exchange Board of India has proposed that a demat account be classified as dormant only after 24 months without a transaction, instead of the present 12 months, bringing it in line with trading accounts. Its consultation paper also proposes freezing debit transactions after five years of inactivity and closing zero-balance accounts with no activity for seven years, to curb fraud and misuse. Public comments are invited until 4 January 2027, and the proposals are not yet final rules.",
+      "examPoint": "SEBI proposal: demat dormancy 12 to 24 months; debit freeze at 5 years; zero-balance closure at 7 years; comments till 4 Jan 2027.",
+      "source": "SEBI consultation paper reports",
+      "sourceUrl": "https://www.thehindubusinessline.com/markets/sebi-proposes-freezing-debit-transactions-in-demat-accounts-inactive-for-five-years/article71816529.ece"
     },
     {
       "category": "Economy",
       "icon": "🏦",
-      "headline": "India and ADB sign USD 516.83 million loans for Karnataka and Tripura",
-      "summary": "The Government of India and the Asian Development Bank signed two loan agreements totalling USD 516.83 million on 15 December 2026. The USD 341.33 million Karnataka Rural Roads Improvement Project will upgrade over 5,000 km of rural roads across all 31 districts of Karnataka. The USD 175.5 million Transforming Renewable Energy Acceleration in Tripura Programme will provide affordable clean electricity to low-income households while modernising the grid and supporting green livelihoods.",
-      "examPoint": "ADB loans: USD 516.83 million total; Karnataka roads USD 341.33 million (5,000 km, 31 districts); Tripura clean energy USD 175.5 million; ADB HQ Manila.",
-      "source": "PIB / Ministry of Finance",
-      "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349931&reg=3&lang=1"
-    },
-    {
-      "category": "Sports",
-      "icon": "🏑",
-      "headline": "India win both titles at inaugural FIH Youth Hockey5s World Cup",
-      "summary": "India achieved a double triumph at the inaugural FIH Youth Hockey5s World Cup 2026 in Cairo, Egypt, winning both the men's and women's under-18 titles. The Indian men's team defeated South Africa 8-5 in the final, while the women's team beat Ukraine 3-2 to claim the championship. Hockey5s is the shorter five-a-side format of hockey promoted by the International Hockey Federation.",
-      "examPoint": "Inaugural FIH Youth Hockey5s World Cup, Cairo: India men beat South Africa 8-5, women beat Ukraine 3-2 (U-18).",
-      "source": "CivilGyan / FIH reports",
-      "sourceUrl": "https://www.civilgyantests.com/current-affairs/india-wins-double-titles-at-inaugural-fih-youth-hockey5s-wor-6b20ed020016c2ed96e28857"
+      "headline": "RBI infuses Rs 1.84 lakh crore as banking liquidity slips into deficit",
+      "summary": "The Reserve Bank of India on 16 December accepted bids of Rs 1,83,708 crore at a 14-day variable rate repo auction of Rs 2 lakh crore, at a cut-off rate of 6.01 per cent. Banking system liquidity had swung from a surplus of Rs 44,397 crore on 13 December to a deficit of Rs 42,088 crore on 15 December because of advance tax and GST outflows. A variable rate repo lets banks borrow short-term funds from the RBI against securities to meet temporary cash needs.",
+      "examPoint": "RBI 14-day VRR, 16 Dec 2026: Rs 1,83,708 crore accepted, cut-off 6.01%; liquidity deficit Rs 42,088 crore on 15 Dec.",
+      "source": "Findose market reports",
+      "sourceUrl": "https://findose.in/en/"
     },
     {
       "category": "Sports",
       "icon": "🏏",
-      "headline": "India beat Thailand by 104 runs to top Women's U19 Asia Cup group",
-      "summary": "India defeated Thailand by 104 runs in Dubai on 15 December to finish the group stage of the ACC Women's Under-19 Asia Cup unbeaten with three wins from three matches. Batting first, India made 182 for 4 with half-centuries from Kumari Palak and Nidhi Mahto, and Uma Kashvi took three wickets for nine runs. The defending champions had already reached the semi-finals of the T20 tournament.",
-      "examPoint": "ACC Women's U19 Asia Cup, Dubai: India 182/4 beat Thailand by 104 runs; India defending champions, into semi-finals.",
-      "source": "Citizen Square",
-      "sourceUrl": "https://citizensquare.in/en/story/india-beat-thailand-by-104-runs-to-finish-unbeaten-in-women-s-u19-asia-142f6d"
+      "headline": "Rohit Sharma's 179 powers India to 96-run win over Sri Lanka, series level 1-1",
+      "summary": "Rohit Sharma scored 179 off 122 balls, with 16 fours and 11 sixes, as India beat Sri Lanka by 96 runs in the second ODI in Bengaluru on 16 December to level the three-match series 1-1. India posted 397 for 8, and Sri Lanka were bowled out for 301 in 39.4 overs despite Dunith Wellalage's 94. The deciding third match will be played in Ahmedabad on Saturday, 19 December.",
+      "examPoint": "2nd ODI, Bengaluru, 16 Dec 2026: India 397/8 beat Sri Lanka 301 by 96 runs; Rohit 179 off 122; decider Ahmedabad, 19 Dec.",
+      "source": "ANI reports",
+      "sourceUrl": "https://realfeed.in/hourly-brief-wed-16-dec-10-45-pm-ist/"
+    },
+    {
+      "category": "Sports",
+      "icon": "🏅",
+      "headline": "Five sports added to Ahmedabad 2030 Commonwealth Games, total now 13",
+      "summary": "Commonwealth Sport on 16 December confirmed that archery, badminton, shooting, squash and wrestling will be part of the 2030 Centenary Commonwealth Games in Ahmedabad, taking the confirmed programme to 13 sports. Archery returns for the first time since Delhi 2010, and shooting returns for the first time since Gold Coast 2018. The 2030 edition marks 100 years since the first Commonwealth Games in Hamilton, Canada, in 1930, and the full programme and dates will be confirmed in 2027.",
+      "examPoint": "Amdavad 2030 CWG: 13 sports confirmed; archery back after Delhi 2010, shooting after Gold Coast 2018; centenary of Hamilton 1930.",
+      "source": "Commonwealth Sport",
+      "sourceUrl": "https://www.glasgow2026.com/news/4624289/13-sports-confirmed-for-centenary-commonwealth-games-in-india"
+    },
+    {
+      "category": "Sports",
+      "icon": "💰",
+      "headline": "Pathirana becomes costliest IPL player at Rs 28 crore to Mumbai Indians",
+      "summary": "Sri Lanka fast bowler Matheesha Pathirana became the most expensive player in IPL auction history when Mumbai Indians bought him for Rs 28 crore at the IPL 2027 mini-auction in Goa on 16 December. The bid, from a base price of Rs 2 crore, broke the Rs 27 crore record paid for Rishabh Pant in the 2025 mega auction. Under the overseas maximum-fee rule for mini-auctions, Pathirana will receive Rs 18 crore, with the surplus going to the BCCI player welfare fund.",
+      "examPoint": "IPL 2027 mini-auction, Goa: Pathirana Rs 28 crore to MI, record; base Rs 2 crore; player gets Rs 18 crore under overseas cap.",
+      "source": "Sambad English",
+      "sourceUrl": "https://sambadenglish.com/sports/ipl-2027-auction-mumbai-indians-buy-matheesha-pathirana-for-record-rs-28-crore-12914520"
     },
     {
       "category": "Awards",
-      "icon": "🎼",
-      "headline": "Jayanthi Kumaresh receives M.S. Subbulakshmi Award at Music Academy centenary",
-      "summary": "Veena exponent Jayanthi Kumaresh received the M.S. Subbulakshmi Award, instituted by The Hindu, at the inauguration of the Music Academy's 100th Annual Conference and Concerts in Chennai on 15 December. She is the Sangita Kalanidhi designate for 2026 and will preside over the conference's morning academic sessions. The Academy said the Saraswati veena was being honoured with its highest award after a gap of 34 years, the last veena artiste so honoured being Thanjavur K.P. Sivanandam in 1992.",
-      "examPoint": "Sangita Kalanidhi 2026: Jayanthi Kumaresh (Saraswati veena); Music Academy, Chennai, 100th conference; first veena honour in 34 years.",
-      "source": "The Hindu reports",
-      "sourceUrl": "https://mapmytimes.com/articles/chennai-music-academy-100th-annual-festival-jayanthi-kumaresh-2026"
+      "icon": "🏆",
+      "headline": "India wins UN SIDS Partnerships Award for Fiji disaster insurance project",
+      "summary": "India has received the 2026 United Nations Small Island Developing States Partnerships Award for a climate and disaster insurance project in Fiji, supported through the India-UN Development Partnership Fund. UN General Assembly President Kalilur Rahman presented the award to India's Permanent Representative to the UN, Ambassador P. Harish, in New York. The project, on scaling climate and disaster risk financing and parametric insurance in Fiji, was chosen as the best entry in the Social Category, and India has committed USD 1.5 million for it.",
+      "examPoint": "2026 UN SIDS Partnerships Award: India, Social Category, Fiji parametric insurance; USD 1.5 million; received by Ambassador P. Harish.",
+      "source": "Odisha Post / ANI",
+      "sourceUrl": "https://www.odishapost.news/news/india-receives-un-award-for-fiji-insurance-project-sponsored-through-india-un-fund20261216142217/"
     },
     {
       "category": "Science",
-      "icon": "🧲",
-      "headline": "India's first commercial rare earth magnet plant opens near Hyderabad",
-      "summary": "Union Heavy Industries Minister H. D. Kumaraswamy inaugurated India's first commercial-scale sintered neodymium-iron-boron rare earth permanent magnet plant at IDA Bollaram near Hyderabad on 14 December. The Rs 250 crore Midwest Energy facility has begun trial runs at 500 tonnes per annum, with commercial sales expected from January 2027. Such magnets are used in electric vehicle motors, wind turbines and defence systems, and the plant supports the Centre's Rs 7,280 crore scheme targeting 6,000 tonnes per annum of domestic capacity.",
-      "examPoint": "First commercial NdFeB magnet plant: IDA Bollaram, Hyderabad; Midwest Energy, Rs 250 crore, 500 TPA; REPM scheme Rs 7,280 crore, 6,000 MTPA target.",
-      "source": "PIB",
-      "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2349783&reg=48&lang=2"
+      "icon": "🚀",
+      "headline": "Gaganyaan parachute system tested with IL-76 airdrop",
+      "summary": "The Indian Air Force on 16 December carried out a high-precision airdrop of the Gaganyaan Crew Module Recovery Parachute System from an IL-76 aircraft, in coordination with ISRO and DRDO scientists. A day earlier, ISRO validated a new main parachute design with two-stage reefing at Sheopur in Madhya Pradesh, the first such test in India, dropping a 5.25-tonne platform from 2.5 km. The design spreads the opening load to improve safety margins for the crew module's descent before splashdown.",
+      "examPoint": "Gaganyaan: two-stage reefing main parachute, first in India; Sheopur test 15 Dec, IL-76 airdrop 16 Dec; ISRO-DRDO-IAF-Army.",
+      "source": "Odisha Post / ANI",
+      "sourceUrl": "https://www.odishapost.news/news/iaf-isro-successfully-conduct-precision-airdrop-for-gaganyaan-crew-module-recovery-parachute-system20261216145852/"
     },
     {
       "category": "Science",
-      "icon": "🌡️",
-      "headline": "IMD: current El Nino is strongest since 1950, may last till May",
-      "summary": "The India Meteorological Department said at a media workshop in New Delhi on 15 December that the ongoing El Nino is the strongest since 1950, as described by the World Meteorological Organization, with sea surface temperature anomalies of +2.4 degrees Celsius in the Nino 3.4 region. El Nino conditions are near-certain to continue through March 2027 and may persist till May, easing by June. The IMD said the 2027 monsoon could then be normal to above normal, though this is not yet a formal forecast.",
-      "examPoint": "El Nino 2026: strongest since 1950 (WMO); Nino 3.4 anomaly +2.4°C; likely till May 2027; IMD under Ministry of Earth Sciences.",
-      "source": "PIB / IMD",
-      "sourceUrl": "https://citizensquare.in/en/story/el-nino-likely-to-last-till-may-but-2027-monsoon-should-not-be-weak-4634e6"
+      "icon": "📱",
+      "headline": "NIT Rourkela patents gamified app to ease students' communication anxiety",
+      "summary": "Researchers at the National Institute of Technology, Rourkela have patented an app-based, gamified system to help students overcome communication apprehension in classrooms, group discussions and public speaking. The invention, Patent No. 612875, was developed by Dr Ramakrishna Biswal with research scholars Ipsita Minj, Biren Kumar Oram and Anand Tirkey, and Chris Cherian. It begins with a Personal Report of Communication Apprehension test and lets one facilitator guide 100 or more students at a time on mobile and web platforms.",
+      "examPoint": "NIT Rourkela Patent No. 612875; gamified communication-anxiety app; team led by Dr Ramakrishna Biswal; PRCA pre-test.",
+      "source": "The News Trust",
+      "sourceUrl": "https://www.thenewstrust.in/nit-rourkela-researchers-develop-patented-app-to-help-students-overcome-communication-anxiety/"
     }
   ],
   "archive": [
+    {
+      "date": "2026-12-16",
+      "label": "16 Dec 2026",
+      "items": [
+        {
+          "category": "Odisha",
+          "icon": "🏆",
+          "headline": "Odisha wins first prize at National Energy Conservation Awards 2026",
+          "summary": "Odisha has won First Prize in the State Performance Award (Institutions) category at the National Energy Conservation Awards 2026, organised by the Bureau of Energy Efficiency under the Union Ministry of Power. The awards were presented at Vigyan Bhawan in New Delhi on 14 December, observed every year as National Energy Conservation Day. The honour recognises the state's Designated Agency for energy efficiency, with Odisha also meeting its target of three lakh rooftop solar installations ahead of schedule.",
+          "examPoint": "NECA 2026: Odisha first prize, State Performance (Institutions); BEE, Ministry of Power; 14 December, Vigyan Bhawan.",
+          "source": "Industry Odisha",
+          "sourceUrl": "https://www.industryodisha.com/odisha-1/odisha-wins-top-national-award-for-energy-efficiency-among-big-states"
+        },
+        {
+          "category": "Odisha",
+          "icon": "🩺",
+          "headline": "Odisha government assures ASHA workers, appeals to resume duty",
+          "summary": "Odisha Health Minister Mukesh Mahaling on 15 December assured protesting ASHA workers that the state government will accept key demands and appealed to them to resume duty from Wednesday, 16 December. After talks with the Odisha State ASHA Karmi Sangh, he said Chief Minister Mohan Charan Majhi will announce the decisions soon. Thousands of ASHA workers had been demonstrating in Bhubaneswar with a nine-point charter including minimum wages, maternity benefits and higher retirement benefits.",
+          "examPoint": "ASHA = Accredited Social Health Activist; nine-point charter; assurance by Health Minister Mukesh Mahaling, 15 December 2026.",
+          "source": "New Kerala / IANS",
+          "sourceUrl": "https://www.newkerala.com/news/a/odisha-govt-assures-action-asha-demands-health-minister-316.htm"
+        },
+        {
+          "category": "Odisha",
+          "icon": "🛣️",
+          "headline": "Work begins on Rs 1,521 crore Sambalpur bypass greenfield highway",
+          "summary": "The National Highways Authority of India has begun construction of the 35.384-km Sambalpur Bypass Greenfield Highway in Odisha at an estimated cost of Rs 1,521.19 crore, the Union Road Transport Ministry said on 14 December. The four-lane road will run from Kalamati on NH-53 to Debeipali on SH-10, the Biju Expressway, and is targeted for completion by April 2029. It will divert heavy vehicles away from Sambalpur city and forms part of the Sambalpur-Angul-Cuttack-Paradip Economic Corridor.",
+          "examPoint": "Sambalpur bypass: 35.384 km, Rs 1,521.19 crore, Kalamati (NH-53) to Debeipali (SH-10), target April 2029.",
+          "source": "Citizen Square Odisha / MoRTH",
+          "sourceUrl": "https://odisha.citizensquare.in/en/story/work-begins-on-1-521-crore-sambalpur-bypass-highway-due-by-april-2029-685629"
+        },
+        {
+          "category": "Odisha",
+          "icon": "🌺",
+          "headline": "Odisha and Bali plan Kalinga Chair and Cuttack cultural centre",
+          "summary": "Odisha and Indonesia's Bali are exploring closer ties in education, tourism, handicrafts, trade and culture, following Chief Minister Mohan Charan Majhi's meeting with a Bali delegation led by Padma Shri awardee Agus Indra Udayana at Lok Seva Bhawan on 15 December. Proposals include a Kalinga Chair at a university in Bali for research on shared maritime heritage and a dedicated Indonesian cultural centre along the Mahanadi riverfront in Cuttack. The two sides also discussed raising exports of Odisha handloom and processed food to Indonesia.",
+          "examPoint": "Kalinga Chair proposed at a Bali university; Indonesian cultural centre on Mahanadi riverfront, Cuttack; delegation led by Agus Indra Udayana.",
+          "source": "Sambad English",
+          "sourceUrl": "https://sambadenglish.com/latest-news/odisha-indonesias-bali-explore-cooperation-in-education-tourism-trade-and-culture-12912693"
+        },
+        {
+          "category": "National",
+          "icon": "⚓",
+          "headline": "Union Cabinet approves Sagarmala 2.0 with Rs 8,872.85 crore outlay",
+          "summary": "The Union Cabinet chaired by Prime Minister Narendra Modi has approved the Sagarmala 2.0 scheme with a budgetary outlay of Rs 8,872.85 crore for ten years, from 2026-27 to 2035-36, the Ports Ministry announced on 15 December. The scheme will support port-led development, island development, coastal community development and coastal shipping, port modernisation and port connectivity. It targets about 160 MTPA of additional port capacity, with financial assistance up to 50 per cent of project cost and up to 100 per cent for island projects.",
+          "examPoint": "Sagarmala 2.0: Rs 8,872.85 crore, FY2026-27 to FY2035-36, five pillars, 160 MTPA capacity target.",
+          "source": "PIB / IANS",
+          "sourceUrl": "https://hiindia.com/sagarmala-2-0-project-to-boost-maritime-sector-across-five-pillars-spur-coastal-development/"
+        },
+        {
+          "category": "National",
+          "icon": "🇮🇳",
+          "headline": "President Murmu begins nine-day visit to Tamil Nadu, Puducherry and Telangana",
+          "summary": "President Droupadi Murmu will visit Tamil Nadu, Puducherry and Telangana from 16 to 24 December 2026, the President's Secretariat announced on 15 December. She will offer prayers at Rameshwaram and the Meenakshi Amman Temple in Madurai on 16 December and attend the Kalakshetra Foundation's 73rd Annual Art Festival in Chennai on 17 December. On 18 December she will inaugurate the 53rd Rashtriya Bal Vaigyanik Pradarshani in Puducherry, then stay at Rashtrapati Nilayam, Secunderabad, until 24 December.",
+          "examPoint": "President's southern tour: 16-24 December 2026; 53rd Rashtriya Bal Vaigyanik Pradarshani, Puducherry; winter stay at Rashtrapati Nilayam, Secunderabad.",
+          "source": "PIB",
+          "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349982&reg=3&lang=1"
+        },
+        {
+          "category": "International",
+          "icon": "🌍",
+          "headline": "G20 Miami summit closes with Doral Declaration, Brazil dissents",
+          "summary": "The 21st G20 Leaders' Summit in Miami closed on 15 December with the Doral Declaration, endorsed by the other participating members including India, the United States, China, Russia, the European Union and the African Union. Brazil refused to endorse the text, saying it does not recognise it as a G20 leaders' declaration and objecting to the omission of climate change; South Africa had not been invited. The declaration stresses economic growth, deregulation, energy abundance and innovation, and G20 declarations are not legally binding.",
+          "examPoint": "21st G20 Summit, Miami (Doral), 14-15 December 2026; Brazil lone non-endorser; next presidency United Kingdom (2027).",
+          "source": "White House / Itamaraty reports",
+          "sourceUrl": "https://www.567politics.com/news/brazil-refuses-g20-doral-declaration-itamaraty-climate-forced-labor-section-301-tariff-south-africa-lula-december-2026"
+        },
+        {
+          "category": "International",
+          "icon": "🤝",
+          "headline": "India hosts first ACITI Leaders' Summit with Australia and Canada",
+          "summary": "India hosted the first Leaders' Summit of the Australia-Canada-India Technology and Innovation Partnership, ACITI, in Miami on 15 December on the margins of the G20 Summit. Prime Ministers Narendra Modi, Anthony Albanese and Mark Carney agreed to advance cooperation in trusted artificial intelligence, semiconductor supply chains and innovation and talent development. ACITI was launched in Johannesburg in November 2025, and India offered to host the inaugural ACITI Innovates platform in the first half of 2027.",
+          "examPoint": "ACITI = Australia-Canada-India Technology and Innovation Partnership; launched Johannesburg, November 2025; first leaders' summit Miami, 15 December 2026.",
+          "source": "PIB / MEA",
+          "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350125&reg=3&lang=1"
+        },
+        {
+          "category": "Economy",
+          "icon": "📊",
+          "headline": "Unemployment rate eases to 4.7 per cent in November: PLFS",
+          "summary": "India's overall unemployment rate for persons aged 15 years and above declined to 4.7 per cent in November 2026 from 4.9 per cent in October, the Periodic Labour Force Survey monthly bulletin released on 15 December showed. Urban unemployment fell to 6.3 per cent, its lowest since November 2025, while the labour force participation rate rose to 56.3 per cent and female participation reached 36.1 per cent. The PLFS is conducted by the National Statistics Office under the Ministry of Statistics and Programme Implementation.",
+          "examPoint": "PLFS November 2026: unemployment 4.7%, urban 6.3%, LFPR 56.3%, female LFPR 36.1%; NSO under MoSPI, Current Weekly Status.",
+          "source": "PIB / MoSPI",
+          "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349810&reg=3&lang=1"
+        },
+        {
+          "category": "Economy",
+          "icon": "🏦",
+          "headline": "India and ADB sign USD 516.83 million loans for Karnataka and Tripura",
+          "summary": "The Government of India and the Asian Development Bank signed two loan agreements totalling USD 516.83 million on 15 December 2026. The USD 341.33 million Karnataka Rural Roads Improvement Project will upgrade over 5,000 km of rural roads across all 31 districts of Karnataka. The USD 175.5 million Transforming Renewable Energy Acceleration in Tripura Programme will provide affordable clean electricity to low-income households while modernising the grid and supporting green livelihoods.",
+          "examPoint": "ADB loans: USD 516.83 million total; Karnataka roads USD 341.33 million (5,000 km, 31 districts); Tripura clean energy USD 175.5 million; ADB HQ Manila.",
+          "source": "PIB / Ministry of Finance",
+          "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349931&reg=3&lang=1"
+        },
+        {
+          "category": "Sports",
+          "icon": "🏑",
+          "headline": "India win both titles at inaugural FIH Youth Hockey5s World Cup",
+          "summary": "India achieved a double triumph at the inaugural FIH Youth Hockey5s World Cup 2026 in Cairo, Egypt, winning both the men's and women's under-18 titles. The Indian men's team defeated South Africa 8-5 in the final, while the women's team beat Ukraine 3-2 to claim the championship. Hockey5s is the shorter five-a-side format of hockey promoted by the International Hockey Federation.",
+          "examPoint": "Inaugural FIH Youth Hockey5s World Cup, Cairo: India men beat South Africa 8-5, women beat Ukraine 3-2 (U-18).",
+          "source": "CivilGyan / FIH reports",
+          "sourceUrl": "https://www.civilgyantests.com/current-affairs/india-wins-double-titles-at-inaugural-fih-youth-hockey5s-wor-6b20ed020016c2ed96e28857"
+        },
+        {
+          "category": "Sports",
+          "icon": "🏏",
+          "headline": "India beat Thailand by 104 runs to top Women's U19 Asia Cup group",
+          "summary": "India defeated Thailand by 104 runs in Dubai on 15 December to finish the group stage of the ACC Women's Under-19 Asia Cup unbeaten with three wins from three matches. Batting first, India made 182 for 4 with half-centuries from Kumari Palak and Nidhi Mahto, and Uma Kashvi took three wickets for nine runs. The defending champions had already reached the semi-finals of the T20 tournament.",
+          "examPoint": "ACC Women's U19 Asia Cup, Dubai: India 182/4 beat Thailand by 104 runs; India defending champions, into semi-finals.",
+          "source": "Citizen Square",
+          "sourceUrl": "https://citizensquare.in/en/story/india-beat-thailand-by-104-runs-to-finish-unbeaten-in-women-s-u19-asia-142f6d"
+        },
+        {
+          "category": "Awards",
+          "icon": "🎼",
+          "headline": "Jayanthi Kumaresh receives M.S. Subbulakshmi Award at Music Academy centenary",
+          "summary": "Veena exponent Jayanthi Kumaresh received the M.S. Subbulakshmi Award, instituted by The Hindu, at the inauguration of the Music Academy's 100th Annual Conference and Concerts in Chennai on 15 December. She is the Sangita Kalanidhi designate for 2026 and will preside over the conference's morning academic sessions. The Academy said the Saraswati veena was being honoured with its highest award after a gap of 34 years, the last veena artiste so honoured being Thanjavur K.P. Sivanandam in 1992.",
+          "examPoint": "Sangita Kalanidhi 2026: Jayanthi Kumaresh (Saraswati veena); Music Academy, Chennai, 100th conference; first veena honour in 34 years.",
+          "source": "The Hindu reports",
+          "sourceUrl": "https://mapmytimes.com/articles/chennai-music-academy-100th-annual-festival-jayanthi-kumaresh-2026"
+        },
+        {
+          "category": "Science",
+          "icon": "🧲",
+          "headline": "India's first commercial rare earth magnet plant opens near Hyderabad",
+          "summary": "Union Heavy Industries Minister H. D. Kumaraswamy inaugurated India's first commercial-scale sintered neodymium-iron-boron rare earth permanent magnet plant at IDA Bollaram near Hyderabad on 14 December. The Rs 250 crore Midwest Energy facility has begun trial runs at 500 tonnes per annum, with commercial sales expected from January 2027. Such magnets are used in electric vehicle motors, wind turbines and defence systems, and the plant supports the Centre's Rs 7,280 crore scheme targeting 6,000 tonnes per annum of domestic capacity.",
+          "examPoint": "First commercial NdFeB magnet plant: IDA Bollaram, Hyderabad; Midwest Energy, Rs 250 crore, 500 TPA; REPM scheme Rs 7,280 crore, 6,000 MTPA target.",
+          "source": "PIB",
+          "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2349783&reg=48&lang=2"
+        },
+        {
+          "category": "Science",
+          "icon": "🌡️",
+          "headline": "IMD: current El Nino is strongest since 1950, may last till May",
+          "summary": "The India Meteorological Department said at a media workshop in New Delhi on 15 December that the ongoing El Nino is the strongest since 1950, as described by the World Meteorological Organization, with sea surface temperature anomalies of +2.4 degrees Celsius in the Nino 3.4 region. El Nino conditions are near-certain to continue through March 2027 and may persist till May, easing by June. The IMD said the 2027 monsoon could then be normal to above normal, though this is not yet a formal forecast.",
+          "examPoint": "El Nino 2026: strongest since 1950 (WMO); Nino 3.4 anomaly +2.4°C; likely till May 2027; IMD under Ministry of Earth Sciences.",
+          "source": "PIB / IMD",
+          "sourceUrl": "https://citizensquare.in/en/story/el-nino-likely-to-last-till-may-but-2027-monsoon-should-not-be-weak-4634e6"
+        }
+      ]
+    },
     {
       "date": "2026-12-15",
       "label": "15 Dec 2026",
