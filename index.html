@@ -1874,14 +1874,24 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 #ovl-my-batch,#ovl-daily-ca,#ovl-traffic{scroll-margin-top:130px}
 </style>
 
+<style id="ovl-live-glow-css">
+#ovl-live-test{position:relative;overflow:hidden;border:3px solid #ffd54d;animation:ovlLiveGlow 1.6s ease-in-out infinite alternate}
+#ovl-live-test::before{content:"";position:absolute;inset:-40%;background:linear-gradient(115deg,transparent 42%,rgba(255,255,255,.35) 50%,transparent 58%);animation:ovlLiveShine 2.8s linear infinite;pointer-events:none}
+#ovl-live-test .ovl-live-free{display:inline-block;background:#00c853;color:#fff;font-weight:900;padding:4px 14px;border-radius:999px;letter-spacing:.12em;animation:ovlLivePulse 1.2s ease-in-out infinite;box-shadow:0 0 18px rgba(0,230,118,.9)}
+#ovl-live-test .ovl-live-btn{position:relative;display:inline-block;background:linear-gradient(135deg,#ffd54d,#ff8f00);color:#4a0d0d!important;padding:14px 34px;border-radius:999px;font-weight:900;font-size:19px;text-decoration:none;animation:ovlLivePulse 1.2s ease-in-out infinite;box-shadow:0 0 24px rgba(255,193,7,.95)}
+@keyframes ovlLiveGlow{from{box-shadow:0 0 12px rgba(255,193,7,.55),0 10px 28px rgba(0,0,0,.35)}to{box-shadow:0 0 34px rgba(255,213,79,1),0 0 60px rgba(255,143,0,.65),0 10px 28px rgba(0,0,0,.35)}}
+@keyframes ovlLivePulse{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+@keyframes ovlLiveShine{from{transform:translateX(-60%)}to{transform:translateX(60%)}}
+@media (prefers-reduced-motion:reduce){#ovl-live-test,#ovl-live-test::before,#ovl-live-test .ovl-live-free,#ovl-live-test .ovl-live-btn{animation:none!important}}
+</style>
 <script id="ovl-live-test-card">
 (function(){function make(){var v=document.getElementById('view');if(!v||document.getElementById('ovl-live-test'))return;
 var d=document.createElement('div');d.id='ovl-live-test';
-d.style.cssText='background:linear-gradient(135deg,#6d0f1b,#8a1c1c);color:#fff;border-radius:16px;padding:18px;margin:14px 0;text-align:center';
+d.style.cssText='background:linear-gradient(135deg,#6d0f1b,#b71c1c 55%,#6d0f1b);color:#fff;border-radius:18px;padding:22px 18px;margin:14px 0;text-align:center';
 var close=Date.parse('2026-12-20T09:00:00+05:30'),result=Date.parse('2026-12-20T18:00:00+05:30'),now=Date.now();
 var label=now<close?'Register FREE':(now<result?'Start Paper':'See Result');
-var sub=now<close?'Registration closes Sun 9:00 AM':(now<result?'Papers today 9:30 AM · 11:30 AM · 2:00 PM':'Result published');
-d.innerHTML='<div style="font-size:22px;font-weight:800">🏆 All Odisha Live Test · OPSC ASO Mock 01 · FREE</div><p>Sunday 20 Dec · '+sub+'</p><a href="live/aso-mock01.html" style="display:inline-block;background:#c9971c;color:#fff;padding:11px 22px;border-radius:10px;font-weight:800;text-decoration:none">'+label+'</a>';
+var sub=now<close?'Registration closes Sun 9:00 AM':(now<result?'Papers today 9:30 AM \u00b7 11:30 AM \u00b7 2:00 PM':'Result published');
+d.innerHTML='<div class="ovl-live-free">100% FREE</div><div style="font-size:24px;font-weight:900;margin-top:10px">\ud83c\udfc6 All Odisha Live Test \u00b7 OPSC ASO Mock 01</div><p style="font-size:16px;font-weight:700">Sunday 20 Dec \u00b7 '+sub+'<br>Paper I + II + III \u00b7 400 Marks \u00b7 All Odisha Rank</p><a class="ovl-live-btn" href="live/aso-mock01.html">'+label+' \u2192</a>';
 var ca=document.getElementById('ovl-daily-ca');if(ca&&ca.parentNode===v)v.insertBefore(d,ca.nextSibling);else v.insertBefore(d,v.firstChild);}
 new MutationObserver(make).observe(document.body,{childList:true,subtree:true});make();})();
 </script>
