@@ -2292,5 +2292,22 @@ function boot(){applyPrefs();var v=document.getElementById("view");if(v&&window.
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",boot);else boot();
 })();
 </script>
+<style id="ovl-remaining-fixes-1218">
+/* Task2 desktop quiz bottom bar under question column; Task4 home bottom padding */
+@media(min-width:1024px){
+ body.exam-on .xwrap{max-width:1200px;margin:0 auto;padding-left:24px;padding-right:348px;box-sizing:border-box}
+ body.exam-on .xbot{left:max(24px,calc((100vw - 1200px)/2 + 24px))!important;right:auto!important;width:min(calc(100vw - 372px),828px)!important;max-width:828px;margin:0!important;box-sizing:border-box}
+ body.exam-on .xbot .btn{flex:1 1 0;min-width:0;white-space:normal}
+ body.exam-on .xbot .ovl-prev{flex:0 0 48px}
+ body.exam-on .xtop{margin:0}
+ .ovl-pal-panel{top:56px!important}
+}
+@media(max-width:1023px){
+ #view{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+ body:not(.exam-on) #view{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+ #ovlP3StickyCombo{bottom:calc(76px + env(safe-area-inset-bottom))!important}
+ .ovl-combo-pill{bottom:calc(140px + env(safe-area-inset-bottom))!important}
+}
+</style>
 </body>
 </html>
