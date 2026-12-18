@@ -444,10 +444,10 @@ function lockCardCGL(){if(UNLOCKED)return '<div class="card" style="border:2px s
  if(TWA)return '<div class="card"><h3>🔒 Free Demo</h3><p style="margin:0">First 2 topics of every section + 20Q mini mock free. Full series is not available in the app yet.</p></div>';
  return '<div class="card" id="demo" style="border:2px solid #2454d6"><h3>🔒 Free Demo · Full Series ₹159</h3>'
  +'<p style="margin:0 0 8px">Free: first 2 topics of every section (15Q each) + 20Q mini mock. Unlock: <b>9000+ MCQ · 58 topics · Full Mock 100Q/60min</b>, one-time, this device.</p>'
- +'<a class="btn or full" style="display:block;text-align:center;text-decoration:none" href="https://odishavirtuallibrary.in/?pay=ssc-cgl">💳 Pay Online ₹159 — Automatic Unlock</a>'
+ +'<button class="btn g full" onclick="startCGL()">▶ Start FREE Demo — 20Q Mini Mock</button>'+'<a class="btn or full" style="display:block;text-align:center;text-decoration:none" href="https://odishavirtuallibrary.in/?pay=ssc-cgl">💳 Pay Online ₹159 — Automatic Unlock</a>'
  +'<p style="font-size:13px;color:var(--mu)">QR pay / code thile: Device ID <b id="cgldev" onclick="cglCopyDev()" style="cursor:pointer">'+dash4(DEV)+'</b> (tap copy) @bunnytapas ku pathai code nia.</p>'
  +'<div style="display:flex;gap:8px"><input id="cglcode" placeholder="Unlock code" style="flex:1;padding:12px;border:1.5px solid var(--ln);border-radius:12px;background:var(--card);color:var(--tx)"><button class="btn p" onclick="cglUnlock()">Unlock</button></div>'
  +'<p id="cglmsg" style="font-size:13px;color:var(--no)"></p></div>'}
-Promise.resolve().then(bootCGL).catch(function(){}).then(function(){syncSQ();home()});
+Promise.resolve().then(bootCGL).catch(function(){}).then(function(){syncSQ();home();if(!UNLOCKED&&/[?&]demo=1/.test(location.search))startCGL()});
 </script>
 </body></html>
