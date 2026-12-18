@@ -1,10 +1,19 @@
 {
- "updated": "2026-12-18T09:30:00+05:30",
+ "updated": "2026-12-18T19:00:00+05:30",
  "items": [
   {
+   "id": "rrb-level1-group-d-2026",
+   "type": "job",
+   "title": "Railway Level-1 (Group D) Recruitment 2026 — 35,600 Approved Vacancies, Notification Awaited",
+   "org": "Ministry of Railways, Railway Board",
+   "last": null,
+   "added": "2026-12-18",
+   "important": true
+  },
+  {
    "id": "oavs-admit-2026",
-    "official": "https://cdn.digialm.com/EForms/configuredHtml/1258/101464/Vkovb8ovwTThA367lS/login.html",
-    "apply": "https://cdn.digialm.com/EForms/configuredHtml/1258/101464/Vkovb8ovwTThA367lS/login.html",
+   "official": "https://cdn.digialm.com/EForms/configuredHtml/1258/101464/Vkovb8ovwTThA367lS/login.html",
+   "apply": "https://cdn.digialm.com/EForms/configuredHtml/1258/101464/Vkovb8ovwTThA367lS/login.html",
    "type": "admit",
    "title": "OAVS Admit Card 2026 Out — Principal, PGT, TGT, Art Teacher, PET, Computer Teacher CBT",
    "org": "Odisha Adarsha Vidyalaya Sangathan (OAVS)",

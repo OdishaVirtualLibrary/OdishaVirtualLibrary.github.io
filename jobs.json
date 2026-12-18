@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-18T09:30:00+05:30",
+ "updated": "2026-12-18T19:00:00+05:30",
  "items": [
+  {
+   "id": "rrb-level1-group-d-2026",
+   "type": "job",
+   "scope": "railway",
+   "title": "Railway Level-1 (Group D) Recruitment 2026 — 35,600 Approved Vacancies, Notification Awaited",
+   "org": "Ministry of Railways, Railway Board",
+   "advt": "E(MPP)/2026/20/8",
+   "exam": null,
+   "summary": "Railway Board letter dated 18.12.2026 approved 35,600 Level-1 (Group D) vacancies in 15 categories for notification in 2026 — Track Maintainers 14,000, Pointsman 12,000, Assistant S&T 3,000. This is vacancy approval only; the official CEN notification with apply dates, fee and eligibility is awaited. Application has not started yet.",
+   "official": "https://indianrailways.gov.in/",
+   "apply": null,
+   "src": "Railway Board letter 18.12.2026",
+   "verified": "2026-12-18",
+   "added": "2026-12-18",
+   "updatedAt": "2026-12-18",
+   "removeAfter": null,
+   "posts": 35600,
+   "qual": "Notification awaited",
+   "age": null,
+   "fee": null,
+   "salary": "Level-1",
+   "start": null,
+   "last": null,
+   "tags": [
+    "Railway",
+    "Group D",
+    "Level-1",
+    "RRB"
+   ],
+   "district": null,
+   "ovlTest": null,
+   "important": true
+  },
   {
    "id": "oavs-admit-2026",
    "type": "admit",
