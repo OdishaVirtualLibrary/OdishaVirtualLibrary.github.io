@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>SSC CGL Test Series 2026 — Tier-1 Mock Tests | Odisha Virtual Library</title>
-<meta name="description" content="OVL SSC CGL Test Series: 8,877 unique MCQs in the 4 SSC CGL Tier-1 sections — Reasoning, General Awareness, Quantitative Aptitude, English. Topic-wise mocks, instant quiz and full Tier-1 mock (100 Q · 60 min · +2/−0.5).">
+<meta name="description" content="OVL SSC CGL Test Series: 9000+ unique MCQs in the 4 SSC CGL Tier-1 sections — Reasoning, General Awareness, Quantitative Aptitude, English. Topic-wise mocks, instant quiz and full Tier-1 mock (100 Q · 60 min · +2/−0.5).">
 <meta name="theme-color" content="#0e2a78">
 <style>
 :root{--m:#2454d6;--md:#0e2a78;--ml:#3b6cf0;--gd:#ffb547;--gk:#ff7a1a;--bg:#f4f7fd;--card:#fff;--tx:#14213d;--mu:#5b6782;--ln:#e1e7f3;--soft:#eef3fc;
@@ -145,7 +145,7 @@ body.dark .resume{background:linear-gradient(135deg,#3a2c10,#4a3812);border-colo
 .sectab{width:100%;border-collapse:collapse;font-size:14px;margin-top:8px}.sectab th,.sectab td{padding:8px 6px;border-bottom:1px solid var(--ln);text-align:center}.sectab th:first-child,.sectab td:first-child{text-align:left}
 </style><link rel="canonical" href="https://odishavirtuallibrary.in/ssc-cgl-test-series.html">
 <meta property="og:title" content="SSC CGL Test Series 2026 — Tier-1 Mock Tests | OVL">
-<meta property="og:description" content="8,877 MCQ · 4 Tier-1 sections · 58 topics · Full Mock 100Q/60min +2/-0.5 · Free Demo">
+<meta property="og:description" content="9000+ MCQ · 4 Tier-1 sections · 58 topics · Full Mock 100Q/60min +2/-0.5 · Free Demo">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://odishavirtuallibrary.in/ssc-cgl-test-series.html">
 <meta property="og:image" content="https://odishavirtuallibrary.in/icons/icon-512.png">
@@ -205,7 +205,7 @@ let totalQ=8877,totalTopics=58;
 function home(){syncSQ();closeExam();$("sub").textContent="SSC CGL Test Series · Tier-1 pattern";
  const act=LS.get("ovl_cgl_active",null);
  let h=`<section class="hero"><span class="chip">OVL · SSC CGL TEST SERIES</span><h1>SSC CGL Test Series<br>Tier-1 Mock &amp; Quiz</h1><p>4 sections · topic-wise practice · Testbook-style exam screen · full solutions</p>
- <div class="hstats"><div><b>${totalQ.toLocaleString("en-IN")}</b><span>Questions</span></div><div><b>${S.length}</b><span>Sections</span></div><div><b>${totalTopics}</b><span>Topics</span></div><div><b>${SEEN.size.toLocaleString("en-IN")}</b><span>You practised</span></div></div></section>`;
+ <div class="hstats"><div><b>9000+</b><span>Questions</span></div><div><b>${S.length}</b><span>Sections</span></div><div><b>${totalTopics}</b><span>Topics</span></div><div><b>${SEEN.size.toLocaleString("en-IN")}</b><span>You practised</span></div></div></section>`;
  if(act&&act.idx)h+=`<div class="resume"><div><b>⏸ Unfinished test</b><br><small>${esc(act.name)} · Q ${act.cur+1}/${act.idx.length}</small></div><button class="btn p sm" onclick="resumeTest()">Resume</button><button class="btn sm" onclick="dropTest()">✕</button></div>`;
  h+=lockCardCGL();h+=`<input class="search" id="q" type="search" placeholder="🔍 Search topic — e.g. Percentage, Syllogism, Polity, Cloze…" oninput="search(this.value)"><div id="sres"></div>`;
  h+=`<div class="card cglcard" style="margin-top:14px"><h3>🏆 SSC CGL Tier-1 Full Mock</h3><p style="margin:0">Real exam pattern — new questions every time.</p><div class="pat"><div><b>100</b>Questions</div><div><b>200</b>Marks</div><div><b>60</b>Minutes</div><div><b>−0.5</b>Negative</div></div><p style="margin:0 0 10px;font-size:12.5px">${S.map(s=>s.i+" "+esc(s.n)+" · 25 Q").join("<br>")}</p>${UNLOCKED?'<button class="btn or full" onclick="startCGL()">▶ Start Full Mock</button>':'<button class="btn or full" onclick="startCGL()">▶ Free Mini Mock · 20Q · 12 min</button>'}</div>`;
@@ -440,10 +440,10 @@ window.cglUnlock=async function(){var v=document.getElementById('cglcode').value
  if(await tryCode(v)){home();window.scrollTo(0,0)}else{m.textContent='❌ Code ei device sahita mileuni. Device ID '+dash4(DEV)+' @bunnytapas ku pathaantu.'}};
 window.cglCopyDev=function(){try{navigator.clipboard.writeText(dash4(DEV))}catch(e){}var b=document.getElementById('cgldev');if(b)b.textContent=dash4(DEV)+' ✓ copied'};
 var TWA=false;try{TWA=new URLSearchParams(location.search).get('src')==='twa'||localStorage.getItem('ovl_src')==='twa'}catch(e){}
-function lockCardCGL(){if(UNLOCKED)return '<div class="card" style="border:2px solid #1f9d55"><h3>✅ Full access unlocked</h3><p style="margin:0">8,877 MCQ · 58 topics · unlimited Full Mock on this device.</p></div>';
+function lockCardCGL(){if(UNLOCKED)return '<div class="card" style="border:2px solid #1f9d55"><h3>✅ Full access unlocked</h3><p style="margin:0">9000+ MCQ · 58 topics · unlimited Full Mock on this device.</p></div>';
  if(TWA)return '<div class="card"><h3>🔒 Free Demo</h3><p style="margin:0">First 2 topics of every section + 20Q mini mock free. Full series is not available in the app yet.</p></div>';
  return '<div class="card" id="demo" style="border:2px solid #2454d6"><h3>🔒 Free Demo · Full Series ₹159</h3>'
- +'<p style="margin:0 0 8px">Free: first 2 topics of every section (15Q each) + 20Q mini mock. Unlock: <b>8,877 MCQ · 58 topics · Full Mock 100Q/60min</b>, one-time, this device.</p>'
+ +'<p style="margin:0 0 8px">Free: first 2 topics of every section (15Q each) + 20Q mini mock. Unlock: <b>9000+ MCQ · 58 topics · Full Mock 100Q/60min</b>, one-time, this device.</p>'
  +'<a class="btn or full" style="display:block;text-align:center;text-decoration:none" href="https://odishavirtuallibrary.in/?pay=ssc-cgl">💳 Pay Online ₹159 — Automatic Unlock</a>'
  +'<p style="font-size:13px;color:var(--mu)">QR pay / code thile: Device ID <b id="cgldev" onclick="cglCopyDev()" style="cursor:pointer">'+dash4(DEV)+'</b> (tap copy) @bunnytapas ku pathai code nia.</p>'
  +'<div style="display:flex;gap:8px"><input id="cglcode" placeholder="Unlock code" style="flex:1;padding:12px;border:1.5px solid var(--ln);border-radius:12px;background:var(--card);color:var(--tx)"><button class="btn p" onclick="cglUnlock()">Unlock</button></div>'
