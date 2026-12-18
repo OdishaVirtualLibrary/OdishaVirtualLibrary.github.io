@@ -2082,5 +2082,215 @@ fetch("jobs-lite.json").then(function(r){if(!r.ok)throw 0;return r.json()}).then
 }).catch(function(){/* jobs-lite unavailable: widget stays hidden, Job Alert tile still works */});
 })();
 </script>
+<!-- OVL Free Quiz Testbook player 2026-12-18: CSS + layout JS only; scoring/timer/answers untouched -->
+<style id="ovl-quiz-testbook">
+/* ---- Quiz list ---- */
+.qgrid{grid-template-columns:1fr!important}
+@media(min-width:560px){.qgrid{grid-template-columns:1fr 1fr!important}}
+@media(min-width:1024px){.qgrid{grid-template-columns:repeat(3,1fr)!important}}
+.qgrid .card{border-top:4px solid #2454d6;border-radius:14px;overflow:hidden}
+.qgrid .card h3{font-size:16px;font-weight:700;overflow-wrap:break-word;word-break:normal}
+.qgrid .card .ico{background:#eef3ff;color:#2454d6;border-radius:12px}
+.qgrid .card .act .btn{min-height:44px}
+.ovl-qf{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}
+.ovl-qf button{min-height:40px;padding:6px 14px;border-radius:999px;border:1.5px solid #e2e8f3;background:#fff;color:#141b2d;font-weight:700;font-size:13px;cursor:pointer}
+.ovl-qf button[aria-pressed="true"]{background:#2454d6;border-color:#2454d6;color:#fff}
+.ovl-qshare{min-height:44px;padding:6px 14px;border-radius:12px;border:1.5px solid #2454d6;background:transparent;color:#2454d6;font-weight:700;cursor:pointer}
+/* ---- Exam mode: full screen, hide site chrome ---- */
+body.exam-on .bar,body.exam-on .tabbar,body.exam-on #tabbar,body.exam-on .ovl-tick,body.exam-on #ovlP3StickyCombo,body.exam-on .ovl-combo-pill,body.exam-on #ovlPayFlash{display:none!important}
+body.exam-on{overflow:hidden}
+body.exam-on #view{position:fixed;inset:0;z-index:9000;overflow-y:auto;overflow-x:hidden;background:#f3f6fc;color:#141b2d;
+ --bg:#f3f6fc;--surf:#fff;--surf2:#f7f9fe;--ink:#141b2d;--soft:#5b6478;--line:#e2e8f3;--chip:#eef3ff;--pri:#2454d6;--ok:#16a34a;--bad:#dc2626;--rev:#7c3aed;
+ font-family:"Inter","Noto Sans Oriya",system-ui,sans-serif}
+body.exam-on[data-ovl-quiz-theme="dark"] #view{background:#0f1630;color:#eef1fa;
+ --bg:#0f1630;--surf:#17204a;--surf2:#141d42;--ink:#eef1fa;--soft:#b9c2e0;--line:#2c3866;--chip:#1d2a5c;--pri:#6d8cff}
+/* ---- Top bar slate ---- */
+body.exam-on .xtop{position:sticky;top:0;z-index:20;background:#1c1f2a!important;color:#fff;min-height:56px;padding:calc(6px + env(safe-area-inset-top)) 12px 6px;display:flex;align-items:center;gap:8px;box-shadow:0 2px 10px rgba(0,0,0,.25)}
+body.exam-on .xtop b{flex:1;font-size:15px;font-weight:700;color:#fff;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+body.exam-on .xtop button{background:rgba(255,255,255,.12);color:#fff;border:0;border-radius:10px;min-width:40px;min-height:40px;padding:4px 8px;font-weight:700;cursor:pointer}
+body.exam-on .timer{background:transparent!important;color:#fff!important;font-size:18px;font-weight:800;font-variant-numeric:tabular-nums;padding:0}
+.ovl-tleft{font-size:10px;letter-spacing:.08em;color:#c7cede;text-align:right;line-height:1.1}
+.ovl-tleft b{display:block;font-size:18px;color:#fff}
+body.exam-on .timer.ovl-low{color:#ff6b6b!important;animation:ovlBlink 1s steps(2) infinite}
+@keyframes ovlBlink{50%{opacity:.35}}
+@media(prefers-reduced-motion:reduce){body.exam-on .timer.ovl-low{animation:none}}
+/* ---- Sub bar / question ---- */
+body.exam-on .xwrap{max-width:820px;margin:0 auto;padding:0 16px 120px}
+body.exam-on .qno{position:sticky;top:56px;z-index:15;background:var(--surf);margin:0 -16px 10px;padding:10px 16px;border-bottom:1px solid var(--line);font-size:13px;color:var(--soft);display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+body.exam-on .qno b{color:var(--ink);font-size:14px}
+body.exam-on .mk .p{color:#16a34a;font-weight:800}body.exam-on .mk .n{color:#dc2626;font-weight:800}
+body.exam-on .qtext{font-size:var(--ovl-qfs,17px);font-weight:600;line-height:1.65;color:var(--ink);white-space:pre-line;margin:6px 0 16px}
+body.exam-on .opt{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;margin-bottom:12px;padding:13px 14px;min-height:52px;border-radius:14px;border:1.5px solid var(--line);background:var(--surf);color:var(--ink);font-size:calc(var(--ovl-qfs,17px) - 2px);line-height:1.55;cursor:pointer}
+body.exam-on .opt i{font-style:normal;flex:none;width:28px;height:28px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;font-size:12px;font-weight:800;color:var(--soft)}
+body.exam-on .opt.sel{border-color:#2454d6;background:#eef3ff}
+body.exam-on[data-ovl-quiz-theme="dark"] .opt.sel{background:#1d2f6e;border-color:#6d8cff}
+body.exam-on .opt.sel i{background:#2454d6;border-color:#2454d6;color:#fff}
+body.exam-on .opt.ok{border-color:#16a34a;background:#e6f7ef;color:#14532d}
+body.exam-on .opt.ok i{background:#16a34a;border-color:#16a34a;color:#fff}
+body.exam-on .opt.no{border-color:#dc2626;background:#fdecea;color:#7f1d1d}
+body.exam-on .opt.no i{background:#dc2626;border-color:#dc2626;color:#fff}
+body.exam-on[data-ovl-quiz-theme="dark"] .opt.ok{background:#0d3524;color:#d1fae5}
+body.exam-on[data-ovl-quiz-theme="dark"] .opt.no{background:#3d1420;color:#fee2e2}
+body.exam-on .exp{background:#f7f9fe;border-left:4px solid #f59e0b;border-radius:12px;padding:14px 16px;font-size:15px;line-height:1.75;color:#141b2d;margin:14px 0}
+body.exam-on[data-ovl-quiz-theme="dark"] .exp{background:#17204a;color:#eef1fa}
+body.exam-on .chips{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+body.exam-on .chip{min-height:40px;border-radius:999px}
+/* ---- Bottom bar ---- */
+body.exam-on .xbot{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--surf);border-top:1px solid var(--line);padding:10px 12px calc(10px + env(safe-area-inset-bottom));display:flex;gap:8px}
+body.exam-on .xbot .btn{flex:1;min-height:48px;font-size:13px;padding:6px 6px;border-radius:12px;white-space:normal}
+body.exam-on .xbot .btn.rv{background:#f1ebff!important;border:1.5px solid #d9ccff;color:#5b36b8!important;box-shadow:none}
+body.exam-on[data-ovl-quiz-theme="dark"] .xbot .btn.rv{background:#2a1d5c!important;color:#d9ccff!important}
+body.exam-on .xbot .btn.o{background:transparent;border:1.5px solid var(--line);color:var(--ink);box-shadow:none}
+body.exam-on .xbot .btn:not(.rv):not(.o){background:#2454d6;color:#fff}
+body.exam-on .xbot .ovl-prev{flex:0 0 48px}
+/* ---- Palette drawer / panel ---- */
+body.exam-on .drawer{position:fixed;inset:0;z-index:30;background:rgba(6,11,26,.55);display:flex;justify-content:flex-end}
+body.exam-on .dpanel{width:min(340px,90vw);height:100%;background:var(--surf);color:var(--ink);padding:16px;overflow:auto;display:flex;flex-direction:column;gap:12px}
+body.exam-on .legend{display:grid;grid-template-columns:1fr 1fr;gap:6px;font-size:12px;color:var(--soft)}
+body.exam-on .legend i{width:16px;height:16px;border-radius:4px;display:inline-block;vertical-align:-3px;margin-right:5px}
+body.exam-on .pal{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+body.exam-on .pal button{aspect-ratio:1;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--chip);color:var(--ink);font-weight:700;cursor:pointer;position:relative}
+body.exam-on .pal .a{background:#16a34a;color:#fff;border-color:#16a34a}
+body.exam-on .pal .u{background:#dc2626;color:#fff;border-color:#dc2626}
+body.exam-on .pal .r{background:#7c3aed;color:#fff;border-color:#7c3aed;border-radius:50%}
+body.exam-on .pal .c{outline:3px solid #2454d6;outline-offset:1px}
+.ovl-pal-panel{display:none}
+@media(min-width:900px){
+ body.exam-on .xwrap{max-width:1200px;padding-right:348px;padding-left:24px}
+ body.exam-on .xbot{right:332px;max-width:868px;margin:0 auto;left:0}
+ body.exam-on .xtop button[data-pal]{display:none}
+ .ovl-pal-panel{display:flex;flex-direction:column;gap:12px;position:fixed;top:56px;right:0;bottom:0;width:300px;z-index:18;background:var(--surf);border-left:1px solid var(--line);padding:18px;overflow:auto;color:var(--ink)}
+ .ovl-pal-panel .who{display:flex;align-items:center;gap:10px;font-weight:800}
+ .ovl-pal-panel .who i{width:40px;height:40px;border-radius:50%;background:#2454d6;color:#fff;display:grid;place-items:center;font-style:normal}
+ .ovl-pal-panel .pal{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+ .ovl-pal-panel .pal button{aspect-ratio:1;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--chip);color:var(--ink);font-weight:700;cursor:pointer}
+ .ovl-pal-panel .pal .a{background:#16a34a;color:#fff}.ovl-pal-panel .pal .u{background:#dc2626;color:#fff}
+ .ovl-pal-panel .pal .r{background:#7c3aed;color:#fff;border-radius:50%}
+ .ovl-pal-panel .pal .c{outline:3px solid #2454d6;outline-offset:1px}
+ .ovl-pal-submit{margin-top:auto;min-height:50px;border:0;border-radius:12px;background:#2454d6;color:#fff;font-weight:800;font-size:15px;cursor:pointer}
+}
+/* ---- Result ---- */
+body.exam-on .res{background:#1c1f2a!important;color:#fff;border-radius:18px;padding:20px;margin-top:16px;display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center}
+body.exam-on .ring circle:nth-child(2){stroke:#f59e0b}
+body.exam-on .rgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}
+body.exam-on .rgrid>div{background:var(--surf);border:1px solid var(--line);border-radius:14px;padding:14px 8px;text-align:center}
+body.exam-on .rgrid b{display:block;font-size:20px;color:var(--ink)}
+body.exam-on .rgrid span{font-size:12px;color:var(--soft)}
+body.exam-on .act{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+body.exam-on .act .btn{min-height:48px;flex:1}
+@media(max-width:380px){body.exam-on .xbot .btn{font-size:12px;padding:6px 3px}body.exam-on .xtop{gap:5px}body.exam-on .xtop button{min-width:34px;padding:4px 5px}}
+</style>
+<script id="ovl-quiz-testbook-js">
+(function(){
+"use strict";
+var SIZES=[15,17,19,21];
+function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
+var theme=ls("ovl_quiz_theme")==="dark"?"dark":"light";
+var fs=parseInt(ls("ovl_quiz_fs")||"17",10);if(SIZES.indexOf(fs)<0)fs=17;
+var state={key:"",ans:{},mark:{},vis:{}};
+function applyPrefs(){document.body.setAttribute("data-ovl-quiz-theme",theme);document.body.style.setProperty("--ovl-qfs",fs+"px")}
+function qno(){var el=document.querySelector("#view .qno");if(!el)return null;var m=(el.textContent||"").match(/Question\s+(\d+)\s+of\s+(\d+)/);return m?{i:+m[1]-1,n:+m[2]}:null}
+function title(){var b=document.querySelector("#view .xtop b");return b?b.textContent.trim():""}
+function jump(k){var pal=document.querySelector("#view [data-pal]");if(!pal)return;pal.click();setTimeout(function(){var t=document.querySelector('#view .pal button[data-k="'+k+'"]');if(t)t.click()},30)}
+function submitAsk(){var pal=document.querySelector("#view [data-pal]");if(!pal)return;pal.click();setTimeout(function(){var t=document.querySelector("#view [data-ask]");if(t)t.click()},30)}
+function studentName(){try{var p=JSON.parse(localStorage.getItem("ovl_profile")||"{}");if(p&&p.name)return p.name}catch(e){}var w=document.getElementById("who");return (w&&w.textContent.trim())||"OVL Student"}
+function enhancePlayer(){
+ var view=document.getElementById("view");if(!view)return;
+ var top=view.querySelector(".xtop");if(!top)return;
+ applyPrefs();
+ var q=qno();
+ if(q){var key=title()+"|"+q.n;
+   if(state.key!==key){state={key:key,ans:{},mark:{},vis:{}}}
+   state.vis[q.i]=1;
+   if(view.querySelector(".opt.sel"))state.ans[q.i]=1;
+ }
+ /* top controls once per render */
+ if(!top.querySelector(".ovl-qctl")){
+   var pal=top.querySelector("[data-pal]");
+   var tmr=top.querySelector(".timer");
+   if(tmr&&!top.querySelector(".ovl-tleft")){var lab=document.createElement("span");lab.className="ovl-tleft";lab.textContent="TIME LEFT";tmr.parentNode.insertBefore(lab,tmr)}
+   [["A−",function(){var x=SIZES.indexOf(fs);if(x>0){fs=SIZES[x-1];ls("ovl_quiz_fs",String(fs));applyPrefs()}}],
+    ["A+",function(){var x=SIZES.indexOf(fs);if(x<SIZES.length-1){fs=SIZES[x+1];ls("ovl_quiz_fs",String(fs));applyPrefs()}}],
+    [theme==="dark"?"☀":"🌙",function(){theme=theme==="dark"?"light":"dark";ls("ovl_quiz_theme",theme);applyPrefs();this.textContent=theme==="dark"?"☀":"🌙"}]
+   ].forEach(function(c){var b=document.createElement("button");b.type="button";b.className="ovl-qctl";b.textContent=c[0];b.setAttribute("aria-label",c[0]==="A−"?"Smaller text":c[0]==="A+"?"Larger text":"Toggle quiz theme");b.onclick=c[1];if(pal)top.insertBefore(b,pal);else top.appendChild(b)});
+   if(pal)pal.textContent="▦";
+ }
+ var tmr2=view.querySelector(".timer");
+ if(tmr2){var p=(tmr2.textContent||"").split(":");var sec=(+p[0]||0)*60+(+p[1]||0);tmr2.classList.toggle("ovl-low",sec<=60&&sec>0)}
+ /* bottom bar: prev + long labels on desktop */
+ var bot=view.querySelector(".xbot");
+ if(bot&&q&&!view.querySelector(".exp")){
+   if(!bot.querySelector(".ovl-prev")&&q.i>0){var pv=document.createElement("button");pv.type="button";pv.className="btn o ovl-prev";pv.textContent="◀";pv.setAttribute("aria-label","Previous question");pv.onclick=function(){jump(q.i-1)};bot.insertBefore(pv,bot.children[2]||null)}
+   if(window.innerWidth>=900){var mr=bot.querySelector("[data-mr]"),cl=bot.querySelector("[data-clr]");
+     if(mr&&/Mark & Next/.test(mr.textContent))mr.textContent="Mark for Review & Next";
+     if(cl&&cl.textContent.trim()==="Clear")cl.textContent="Clear Response";}
+ }
+ /* desktop palette panel */
+ var sig=q?(state.key+"|"+q.i+"|"+JSON.stringify(state.ans)+"|"+JSON.stringify(state.mark)+"|"+JSON.stringify(state.vis)):"";
+ var old=view.querySelector(".ovl-pal-panel");
+ if(q&&bot&&!view.querySelector(".res")&&!(old&&old.getAttribute("data-sig")===sig)){
+   if(old)old.remove();
+   var panel=document.createElement("aside");panel.className="ovl-pal-panel";panel.setAttribute("data-sig",sig);
+   var nm=studentName();var counts={a:0,u:0,r:0,nv:0};var tiles="";
+   for(var k=0;k<q.n;k++){var cls=k===q.i?"c ":"";
+     if(state.mark[k]){cls+="r";counts.r++}else if(state.ans[k]){cls+="a";counts.a++}else if(state.vis[k]){cls+="u";counts.u++}else counts.nv++;
+     tiles+='<button type="button" class="'+cls+'" data-ovl-k="'+k+'">'+(k+1)+"</button>"}
+   panel.innerHTML='<div class="who"><i>'+nm.trim().charAt(0).toUpperCase()+'</i><span></span></div>'+
+     '<div class="legend"><span><i style="background:#16a34a"></i>Answered '+counts.a+'</span><span><i style="background:#dc2626"></i>Not answered '+counts.u+'</span><span><i style="background:#7c3aed"></i>Marked '+counts.r+'</span><span><i style="background:#e2e8f3"></i>Not visited '+counts.nv+'</span></div>'+
+     '<div class="pal">'+tiles+'</div><button type="button" class="ovl-pal-submit">Submit Quiz</button>';
+   panel.querySelector(".who span").textContent=nm;
+   panel.querySelectorAll("[data-ovl-k]").forEach(function(b){b.onclick=function(){jump(+b.getAttribute("data-ovl-k"))}});
+   panel.querySelector(".ovl-pal-submit").onclick=submitAsk;
+   view.appendChild(panel);
+ }
+ /* result share */
+ var res=view.querySelector(".res");
+ if(res&&!view.querySelector(".ovl-share-score")){
+   var big=res.querySelector(".big");var score=big?big.textContent.trim():"";
+   var a=document.createElement("a");a.className="btn ovl-share-score";a.target="_blank";a.rel="noopener";
+   a.style.cssText="background:#25D366;color:#fff;min-height:48px;display:inline-flex;align-items:center;justify-content:center;border-radius:12px;padding:6px 14px;font-weight:800;text-decoration:none;flex:1";
+   a.textContent="Share score";
+   a.href="https://wa.me/?text="+encodeURIComponent("I scored "+score+" in OVL "+title().replace(/ · Result$/,"")+" — try free: https://odishavirtuallibrary.in/#quiz");
+   var act=view.querySelector(".xwrap .act");if(act)act.appendChild(a);
+ }
+}
+function enhanceList(){
+ var view=document.getElementById("view");if(!view)return;
+ var grid=view.querySelector(".qgrid");if(!grid||view.querySelector(".ovl-qf"))return;
+ if(!document.getElementById("qshare"))return;
+ var cats=["All","Odia","GK","English","Maths","Reasoning","CA"];
+ var bar=document.createElement("div");bar.className="ovl-qf";
+ cats.forEach(function(c){var b=document.createElement("button");b.type="button";b.textContent=c;b.setAttribute("aria-pressed",c==="All"?"true":"false");
+   b.onclick=function(){bar.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed","false")});b.setAttribute("aria-pressed","true");
+     grid.querySelectorAll(".card").forEach(function(card){var t=(card.querySelector("h3")||{}).textContent||"";
+       var show=c==="All"||(c==="GK"?/GK|General Knowledge/i.test(t):c==="CA"?/Current Affairs|\bCA\b/i.test(t):c==="Maths"?/Math/i.test(t):new RegExp(c,"i").test(t));
+       card.style.display=show?"":"none"})};
+   bar.appendChild(b)});
+ grid.parentNode.insertBefore(bar,grid);
+ grid.querySelectorAll(".card .act").forEach(function(act){
+   if(act.querySelector(".ovl-qshare"))return;
+   var card=act.closest(".card");var t=card&&card.querySelector("h3")?card.querySelector("h3").textContent.trim():"OVL Quiz";
+   var s=document.createElement("button");s.type="button";s.className="ovl-qshare";s.textContent="Share";
+   s.onclick=function(){var d={title:t,text:t+" — FREE on Odisha Virtual Library",url:"https://odishavirtuallibrary.in/#quiz"};
+     if(navigator.share)navigator.share(d).catch(function(){});else if(navigator.clipboard)navigator.clipboard.writeText(d.text+" "+d.url).then(function(){s.textContent="✓ Copied"})};
+   act.appendChild(s)});
+}
+var busy=false;
+function run(){if(busy)return;busy=true;requestAnimationFrame(function(){busy=false;
+  if(document.body.classList.contains("exam-on")){document.body.classList.add("ovl-exam");enhancePlayer()}
+  else{document.body.classList.remove("ovl-exam");enhanceList()}})}
+document.addEventListener("click",function(e){
+ var q=qno();if(!q)return;
+ if(e.target.closest&&e.target.closest(".opt"))state.ans[q.i]=1;
+ if(e.target.closest&&e.target.closest("[data-clr]"))delete state.ans[q.i];
+ if(e.target.closest&&e.target.closest("[data-mr]")){if(state.mark[q.i])delete state.mark[q.i];else state.mark[q.i]=1}
+ setTimeout(run,60);
+},true);
+function boot(){applyPrefs();var v=document.getElementById("view");if(v&&window.MutationObserver)new MutationObserver(run).observe(v,{childList:true,subtree:false});
+ new MutationObserver(run).observe(document.body,{attributes:true,attributeFilter:["class"]});run();
+ setInterval(function(){if(document.body.classList.contains("exam-on"))enhancePlayer()},1000)}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",boot);else boot();
+})();
+</script>
 </body>
 </html>
