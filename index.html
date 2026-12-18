@@ -2312,11 +2312,16 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
 <style id="ovl-play-mode-css">body.ovl-play-mode [class*="pay"],body.ovl-play-mode [id*="pay"],body.ovl-play-mode .combo-pill,body.ovl-play-mode #ovl-combo-pill{display:none!important}</style>
 <script id="ovl-play-mode">
 (function(){try{var q=new URLSearchParams(location.search);if(q.get('src')==='twa')localStorage.setItem('ovl_src','twa');if(localStorage.getItem('ovl_src')!=='twa')return;document.body.classList.add('ovl-play-mode');
-var rx=/(pay online|unlock\s*₹|₹\s*\d|razorpay|pay & unlock|buy now|combo.*₹|scan.*pay|upi)/i;
-function clean(){document.querySelectorAll('button,a,[role=button],.card,div,span,p').forEach(function(el){if(el.children.length>3)return;var t=(el.textContent||'').trim();if(t&&t.length<120&&rx.test(t)){var c=el.closest('button,a')||el;if(c.dataset.ovlPlayHidden)return;c.dataset.ovlPlayHidden='1';c.style.display='none';}});
-document.querySelectorAll('img').forEach(function(im){if(/qr|phonepe|pay/i.test((im.alt||'')+(im.src||'')))im.style.display='none';});}
-clean();new MutationObserver(clean).observe(document.body,{childList:true,subtree:true});
-var n=document.createElement('div');n.textContent='This section is not available in the app yet.';n.style.cssText='display:none';document.body.appendChild(n);}catch(e){}})();
+var rx=/(pay online|unlock\s*₹|₹\s*\d|razorpay|pay & unlock|buy now|combo.*₹|scan.*pay|upi|coupon|🔒\s*PAID|\bPAID\b|premium unlock|my purchases|one-time|no payment|payment)/i;
+function hide(el){if(!el||el.dataset&&el.dataset.ovlPlayHidden)return;if(el.dataset)el.dataset.ovlPlayHidden='1';el.style.display='none';}
+function clean(){
+ document.querySelectorAll('h1,h2,h3,h4,.sec').forEach(function(el){var tx=(el.textContent||'').trim();if(/^(my purchases|premium unlock)$/i.test(tx)){var sec=el.closest('.sec')||el;hide(sec);var nx=sec.nextElementSibling;if(nx&&(nx.classList.contains('prof')||nx.querySelector&&nx.querySelector('.steps')))hide(nx);}});
+ document.querySelectorAll('button,a,[role=button],span,p,li,div').forEach(function(el){if(el.children.length>2)return;var tx=(el.textContent||'').trim();if(tx&&tx.length<160&&rx.test(tx)){hide(el.closest('button,a')||el);}});
+ var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);var nodes=[];while(w.nextNode())nodes.push(w.currentNode);
+ nodes.forEach(function(n){var v=n.nodeValue;if(!v||!rx.test(v))return;var nv=v.replace(/🔒\s*PAID/gi,'').replace(/\bPAID\b/g,'').replace(/₹\s*[\d,]+(\s*→\s*only\s*₹\s*[\d,]+)?/g,'').replace(/apply coupon[^.!]*/gi,'').replace(/coupon\s+\w+\s*=\s*/gi,'').replace(/pay online[^·|]*/gi,'').replace(/premium unlock/gi,'').replace(/my purchases/gi,'').replace(/\s{2,}/g,' ').replace(/\s+·\s*$/,'');if(nv!==v)n.nodeValue=nv;});
+ document.querySelectorAll('img').forEach(function(im){if(/qr|phonepe|pay/i.test((im.alt||'')+(im.src||'')))im.style.display='none';});}
+clean();var mo=new MutationObserver(function(){mo.disconnect();clean();mo.observe(document.body,{childList:true,subtree:true,characterData:true});});mo.observe(document.body,{childList:true,subtree:true,characterData:true});
+}catch(e){}})();
 </script>
 
 <script id="ovl-ssc-cgl-ticker">/* SSC CGL ticker + search keywords (search via P entry ex/f) */
