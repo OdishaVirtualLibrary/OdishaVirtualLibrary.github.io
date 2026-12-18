@@ -1,6 +1,52 @@
 {
- "updated": "2026-12-17T06:00:00+05:30",
+ "updated": "2026-12-18T06:00:00+05:30",
  "items": [
+  {
+   "id": "ibps-csa-xvi-prelims-result-2026",
+   "type": "result",
+   "scope": "central",
+   "title": "IBPS Customer Service Associate CRP CSA-XVI Prelims Result Status Out",
+   "org": "Institute of Banking Personnel Selection (IBPS)",
+   "advt": "CRP CSA-XVI",
+   "exam": "Online Preliminary Examination result status released 17 Dec 2026",
+   "summary": "IBPS has released the result status of the Online Preliminary Examination for Customer Service Associates under CRP CSA-XVI on its official website. Candidates can check whether they have qualified for the next stage by logging in through the CRP CSA-XVI result link on ibps.in. Keep checking the same official page for the Main Examination call letter and further updates.",
+   "official": "https://www.ibps.in/index.php/clerical-cadre-xvi/",
+   "apply": "https://www.ibps.in/index.php/clerical-cadre-xvi/",
+   "src": "ibps.in",
+   "verified": "2026-12-18",
+   "added": "2026-12-18",
+   "removeAfter": "2027-01-01",
+   "tags": [
+    "Bank",
+    "IBPS",
+    "Clerk",
+    "CSA",
+    "Result"
+   ]
+  },
+  {
+   "id": "upsc-ese-2026-final-result",
+   "type": "result",
+   "scope": "central",
+   "title": "UPSC Engineering Services Examination 2026 Final Result — 469 Candidates Recommended",
+   "org": "Union Public Service Commission (UPSC)",
+   "posts": 540,
+   "advt": "Engineering Services Examination, 2026",
+   "exam": "Written June 2026; Personality Test Sep–Oct 2026; final result 17 Dec 2026",
+   "summary": "UPSC has declared the final result of the Engineering Services Examination, 2026. A total of 469 candidates have been recommended for appointment to various Services/Posts in the Ministries/Departments concerned, against 540 reported vacancies — Civil 216, Mechanical 84, Electrical 64 and Electronics & Telecommunication 105. The candidature of 117 recommended candidates is provisional, and a consolidated reserve list of 128 candidates is being maintained. Marks are likely to be made available on upsc.gov.in within fifteen days from the date of publication of the result.",
+   "official": "https://www.upsc.gov.in/active-examinations/engineering-services-main-examination-2026/",
+   "apply": "https://www.upsc.gov.in/active-examinations/engineering-services-main-examination-2026/",
+   "src": "upsc.gov.in",
+   "verified": "2026-12-18",
+   "added": "2026-12-18",
+   "removeAfter": "2027-01-15",
+   "tags": [
+    "UPSC",
+    "ESE",
+    "Engineering Services",
+    "Result"
+   ]
+  },
   {
    "id": "rrb-alp-cen-01-2025-cbat-result-2026",
    "type": "result",
@@ -139,12 +185,12 @@
    "salary": "Level-7, ₹25,500–81,100",
    "advt": "IIE-99/2026-3440/OSSSC",
    "start": "2026-11-17",
-   "last": "2026-12-17",
-   "summary": "District-cadre Group-C posts in 13 districts. Registration closed on 10 Dec; already-registered candidates must submit the application by 17 Dec.",
+   "last": "2026-12-27",
+   "summary": "District-cadre Group-C posts in 13 districts. Dates extended by OSSSC notice dated 14 Dec 2026: registration/re-registration by 22 Dec and online application submission by 27 Dec 2026.",
    "official": "https://www.osssc.gov.in/",
    "apply": "https://www.osssc.gov.in/",
    "src": "osssc.gov.in",
-   "verified": "2026-12-12",
+   "verified": "2026-12-18",
    "added": "2026-12-12",
    "tags": [
     "Health",
