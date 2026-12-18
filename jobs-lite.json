@@ -1,77 +1,14 @@
 {
- "updated": "2026-12-18T06:00:00+05:30",
+ "updated": "2026-12-18T09:30:00+05:30",
  "items": [
   {
-   "id": "ibps-csa-xvi-prelims-result-2026",
-   "type": "result",
-   "title": "IBPS Customer Service Associate CRP CSA-XVI Prelims Result Status Out",
-   "org": "Institute of Banking Personnel Selection (IBPS)",
-   "last": null,
-   "added": "2026-12-18",
-   "important": false
-  },
-  {
-   "id": "upsc-ese-2026-final-result",
-   "type": "result",
-   "title": "UPSC Engineering Services Examination 2026 Final Result — 469 Candidates Recommended",
-   "org": "Union Public Service Commission (UPSC)",
-   "last": null,
-   "added": "2026-12-18",
-   "important": false
-  },
-  {
-   "id": "rrb-alp-cen-01-2025-cbat-result-2026",
-   "type": "result",
-   "title": "RRB ALP CEN 01/2025 CBAT Result & DV Shortlist Out",
-   "org": "Railway Recruitment Boards (RRBs)",
-   "last": null,
-   "added": "2026-12-17",
-   "important": false
-  },
-  {
-   "id": "sbi-sco-contract-interview-schedule-advt-24-2026",
-   "type": "notice",
-   "title": "SBI Specialist Cadre Officer (Contract) Interview Schedule — Advt. CRPD/SCO/2026-27/24",
-   "org": "State Bank of India (SBI)",
-   "last": null,
-   "added": "2026-12-17",
-   "important": false
-  },
-  {
-   "id": "opsc-aso-2026-admitted-list",
-   "type": "notice",
-   "title": "OPSC ASO 2026 — 2,04,725 Candidates Provisionally Admitted, Exam 17 Jan 2027",
-   "org": "Odisha Public Service Commission (OPSC)",
-   "last": null,
-   "added": "2026-12-16",
-   "important": true
-  },
-  {
-   "id": "ossc-cglre-2025-result-2026",
-   "type": "result",
-   "title": "OSSC CGLRE-2025 Final Result — 1,578 Candidates Provisionally Recommended",
-   "org": "Odisha Staff Selection Commission (OSSC)",
-   "last": null,
-   "added": "2026-12-15",
-   "important": true
-  },
-  {
-   "id": "osssc-cre-2025-skill-test-2026",
-   "type": "notice",
-   "title": "OSSSC CRE-2025 Practical Skill Test 28 Dec 2026",
-   "org": "Odisha Sub-ordinate Staff Selection Commission (OSSSC)",
-   "last": null,
-   "added": "2026-12-14",
-   "important": true
-  },
-  {
-   "id": "ibps-so-spl-xvi-interview-call-letter-2026",
+   "id": "oavs-admit-2026",
    "type": "admit",
-   "title": "IBPS Specialist Officer CRP SPL-XVI Interview Call Letter",
-   "org": "Institute of Banking Personnel Selection (IBPS)",
+   "title": "OAVS Admit Card 2026 Out — Principal, PGT, TGT, Art Teacher, PET, Computer Teacher CBT",
+   "org": "Odisha Adarsha Vidyalaya Sangathan (OAVS)",
    "last": null,
-   "added": "2026-12-13",
-   "important": false
+   "added": "2026-12-18",
+   "important": true
   },
   {
    "id": "osssc-mlt-2026",
@@ -92,15 +29,6 @@
    "important": true
   },
   {
-   "id": "sbi-rajbhasha-adhikari-2026",
-   "type": "job",
-   "title": "SBI Rajbhasha Adhikari Recruitment 2026",
-   "org": "State Bank of India (SBI) · CRPD",
-   "last": "2026-12-20",
-   "added": "2026-12-12",
-   "important": false
-  },
-  {
    "id": "ossc-chsl-specialist-2026",
    "type": "job",
    "title": "OSSC Combined Higher Secondary (10+2) Specialist Posts 2026",
@@ -117,6 +45,42 @@
    "last": "2026-12-26",
    "added": "2026-12-12",
    "important": true
+  },
+  {
+   "id": "osssc-cre-2025-skill-test-2026",
+   "type": "notice",
+   "title": "OSSSC CRE-2025 Practical Skill Test 28 Dec 2026",
+   "org": "Odisha Sub-ordinate Staff Selection Commission (OSSSC)",
+   "last": null,
+   "added": "2026-12-14",
+   "important": true
+  },
+  {
+   "id": "ossc-cglre-2025-result-2026",
+   "type": "result",
+   "title": "OSSC CGLRE-2025 Final Result — 1,578 Candidates Provisionally Recommended",
+   "org": "Odisha Staff Selection Commission (OSSC)",
+   "last": null,
+   "added": "2026-12-15",
+   "important": true
+  },
+  {
+   "id": "opsc-aso-2026-admitted-list",
+   "type": "notice",
+   "title": "OPSC ASO 2026 — 2,04,725 Candidates Provisionally Admitted, Exam 17 Jan 2027",
+   "org": "Odisha Public Service Commission (OPSC)",
+   "last": null,
+   "added": "2026-12-16",
+   "important": true
+  },
+  {
+   "id": "sbi-rajbhasha-adhikari-2026",
+   "type": "job",
+   "title": "SBI Rajbhasha Adhikari Recruitment 2026",
+   "org": "State Bank of India (SBI) · CRPD",
+   "last": "2026-12-20",
+   "added": "2026-12-12",
+   "important": false
   },
   {
    "id": "rbi-grade-a-csg-2026",
@@ -161,6 +125,51 @@
    "org": "Staff Selection Commission (SSC)",
    "last": null,
    "added": "2026-12-12",
+   "important": false
+  },
+  {
+   "id": "ibps-so-spl-xvi-interview-call-letter-2026",
+   "type": "admit",
+   "title": "IBPS Specialist Officer CRP SPL-XVI Interview Call Letter",
+   "org": "Institute of Banking Personnel Selection (IBPS)",
+   "last": null,
+   "added": "2026-12-13",
+   "important": false
+  },
+  {
+   "id": "rrb-alp-cen-01-2025-cbat-result-2026",
+   "type": "result",
+   "title": "RRB ALP CEN 01/2025 CBAT Result & DV Shortlist Out",
+   "org": "Railway Recruitment Boards (RRBs)",
+   "last": null,
+   "added": "2026-12-17",
+   "important": false
+  },
+  {
+   "id": "sbi-sco-contract-interview-schedule-advt-24-2026",
+   "type": "notice",
+   "title": "SBI Specialist Cadre Officer (Contract) Interview Schedule — Advt. CRPD/SCO/2026-27/24",
+   "org": "State Bank of India (SBI)",
+   "last": null,
+   "added": "2026-12-17",
+   "important": false
+  },
+  {
+   "id": "ibps-csa-xvi-prelims-result-2026",
+   "type": "result",
+   "title": "IBPS Customer Service Associate CRP CSA-XVI Prelims Result Status Out",
+   "org": "Institute of Banking Personnel Selection (IBPS)",
+   "last": null,
+   "added": "2026-12-18",
+   "important": false
+  },
+  {
+   "id": "upsc-ese-2026-final-result",
+   "type": "result",
+   "title": "UPSC Engineering Services Examination 2026 Final Result — 469 Candidates Recommended",
+   "org": "Union Public Service Commission (UPSC)",
+   "last": null,
+   "added": "2026-12-18",
    "important": false
   }
  ]

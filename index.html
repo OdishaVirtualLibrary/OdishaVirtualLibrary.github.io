@@ -2322,5 +2322,21 @@ var n=document.createElement('div');n.textContent='This section is not available
 <script id="ovl-ssc-cgl-ticker">/* SSC CGL ticker + search keywords (search via P entry ex/f) */
 (function(){try{var t=document.querySelector('.ticker,.tick,.marquee');if(t&&!t.textContent.includes('SSC CGL Test Series')){var s=document.createElement('span');s.textContent=' 🆕 SSC CGL Test Series — Free Demo + Full Series ₹159 · ';t.appendChild(s)}}catch(e){}})();
 </script>
-<style id="ovl-share-dup-fix">.ovl-result-share{display:none!important}</style></body>
+<style id="ovl-share-dup-fix">.ovl-result-share{display:none!important}</style><style id="ovl-oavs-admit-css">
+#ovl-oavs-admit{position:fixed;left:12px;right:12px;bottom:calc(76px + env(safe-area-inset-bottom));z-index:9998;background:linear-gradient(135deg,#b91c1c,#dc2626);color:#fff;border-radius:16px;padding:14px 16px;box-shadow:0 10px 30px rgba(0,0,0,.35);font-family:Inter,"Noto Sans Oriya",sans-serif;animation:ovlOavsPulse 1.2s ease-in-out infinite alternate}
+@keyframes ovlOavsPulse{from{box-shadow:0 10px 30px rgba(185,28,28,.45)}to{box-shadow:0 10px 38px rgba(220,38,38,.95)}}
+#ovl-oavs-admit h3{margin:0 28px 4px 0;font-size:17px;line-height:1.3}
+#ovl-oavs-admit p{margin:0 0 10px;font-size:13px;line-height:1.5;opacity:.96}
+#ovl-oavs-admit a.btn{display:inline-block;background:#fff;color:#b91c1c;font-weight:800;text-decoration:none;padding:11px 18px;border-radius:999px;font-size:15px}
+#ovl-oavs-admit .x{position:absolute;top:8px;right:10px;background:transparent;border:0;color:#fff;font-size:20px;cursor:pointer;padding:4px 8px}
+@media(min-width:900px){#ovl-oavs-admit{left:auto;right:20px;width:380px;bottom:20px}}
+</style>
+<div id="ovl-oavs-admit" role="alert">
+<button class="x" aria-label="Close" onclick="sessionStorage.setItem('ovl_oavs_closed','1');document.getElementById('ovl-oavs-admit').remove()">✕</button>
+<h3>🚨 OAVS ADMIT CARD 2026 OUT! 🎫</h3>
+<p>Principal / PGT / TGT / Art Teacher / PET / Computer Teacher CBT Exam: <b>21–24 &amp; 29–30 Dec 2026</b>.<br>Download: official site → Recruitment → “Download E-Admit Card for CBT 2026” → User ID / Registration No. + Password login kari print kara.</p>
+<a class="btn" href="https://www.oav.edu.in/" target="_blank" rel="noopener">📥 Download Admit Card</a>
+</div>
+<script id="ovl-oavs-admit-js">try{if(sessionStorage.getItem('ovl_oavs_closed')){var e=document.getElementById('ovl-oavs-admit');if(e)e.remove();}}catch(_){}</script>
+</body>
 </html>
