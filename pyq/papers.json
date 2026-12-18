@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-17T06:00:00+05:30",
+ "updated": "2026-12-18T06:00:00+05:30",
  "papers": [
+  {
+   "id": "upsc-cse-2024-prelims-gs-paper-1",
+   "exam": "UPSC Civil Services",
+   "slug": "upsc-cse",
+   "body": "Other",
+   "year": 2024,
+   "paper": "Prelims - General Studies Paper I",
+   "pdf": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-i-4-1.pdf",
+   "src": "upsc.gov.in",
+   "official": true,
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "upsc-cse-2024-prelims-gs-paper-2-csat",
+   "exam": "UPSC Civil Services",
+   "slug": "upsc-cse",
+   "body": "Other",
+   "year": 2024,
+   "paper": "Prelims - General Studies Paper II (CSAT)",
+   "pdf": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-ii-4-1.pdf",
+   "src": "upsc.gov.in",
+   "official": true,
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "upsc-nda-2026-ii-mathematics",
+   "exam": "UPSC NDA & NA",
+   "slug": "upsc-nda",
+   "body": "Other",
+   "year": 2026,
+   "paper": "NDA (II) - Mathematics",
+   "pdf": "https://www.upsc.gov.in/uploads/2026/09/QP-NDANA-II-26-MATHEMATICS-140926.pdf",
+   "src": "upsc.gov.in",
+   "official": true,
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "upsc-nda-2026-ii-gat",
+   "exam": "UPSC NDA & NA",
+   "slug": "upsc-nda",
+   "body": "Other",
+   "year": 2026,
+   "paper": "NDA (II) - General Ability Test",
+   "pdf": "https://www.upsc.gov.in/uploads/2026/09/QP-NDANA-II-26-GENERAL-ABILITY-TEST-140926.pdf",
+   "src": "upsc.gov.in",
+   "official": true,
+   "checked": "2026-12-18"
+  },
   {
    "id": "sotet-2025-paper2-odia-math-science-final-key",
    "exam": "SOTET",
