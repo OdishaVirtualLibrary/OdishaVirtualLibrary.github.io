@@ -369,7 +369,7 @@ window.addEventListener("beforeunload",()=>{if(T)save()});
 document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="hidden"&&T)save()});
 function drawSolCards(){document.querySelectorAll("canvas.solcard").forEach(cv=>{const q=Q[+cv.dataset.qi];if(!q)return;const W=900,ctx=cv.getContext("2d");ctx.font="26px Georgia,serif";const lines=[];(q[3]||"").split("\n").forEach(p=>{let cur="";p.split(/\s+/).forEach(w=>{if(ctx.measureText(cur+" "+w).width>W-70&&cur){lines.push(cur);cur=w}else cur=cur?cur+" "+w:w});lines.push(cur)});const H=110+lines.length*36+30;cv.width=W;cv.height=H;cv.style.cssText="width:100%;height:auto;border:3px solid #b8860b;border-radius:12px;margin-top:10px;background:#fffdf5";ctx.fillStyle="#fffdf5";ctx.fillRect(0,0,W,H);ctx.fillStyle="#8a1c1c";ctx.fillRect(0,0,W,74);ctx.fillStyle="#fff";ctx.font="bold 30px Georgia,serif";ctx.fillText("ODISHA VIRTUAL LIBRARY — Answer Sheet",28,48);ctx.save();ctx.translate(W/2,H/2);ctx.rotate(-0.42);ctx.fillStyle="rgba(138,28,28,0.10)";ctx.font="bold 54px Georgia,serif";ctx.textAlign="center";ctx.fillText("ODISHA VIRTUAL LIBRARY",0,0);ctx.restore();ctx.textAlign="left";ctx.fillStyle="#222";ctx.font="26px Georgia,serif";lines.forEach((l,i)=>{const hd=/^(Detailed Solution|💡|Alternate Method|📘|Given:|Formula Used|Rule Used|Calculations:|Steps:|Hence)/.test(l);ctx.font=hd?"bold 26px Georgia,serif":"26px Georgia,serif";ctx.fillStyle=hd?"#8a1c1c":"#222";ctx.fillText(l,32,122+i*36)});ctx.fillStyle="#8a1c1c";ctx.font="bold 24px Georgia,serif";ctx.fillText("Correct answer: ("+L[q[2]]+") "+q[1][q[2]],32,H-24)})}
 
-bootCGL().then(()=>{syncSQ();home()});
+/* boot moved to end of unlock script: bootCGL is defined there */
 
 </script>
 
@@ -448,5 +448,6 @@ function lockCardCGL(){if(UNLOCKED)return '<div class="card" style="border:2px s
  +'<p style="font-size:13px;color:var(--mu)">QR pay / code thile: Device ID <b id="cgldev" onclick="cglCopyDev()" style="cursor:pointer">'+dash4(DEV)+'</b> (tap copy) @bunnytapas ku pathai code nia.</p>'
  +'<div style="display:flex;gap:8px"><input id="cglcode" placeholder="Unlock code" style="flex:1;padding:12px;border:1.5px solid var(--ln);border-radius:12px;background:var(--card);color:var(--tx)"><button class="btn p" onclick="cglUnlock()">Unlock</button></div>'
  +'<p id="cglmsg" style="font-size:13px;color:var(--no)"></p></div>'}
+Promise.resolve().then(bootCGL).catch(function(){}).then(function(){syncSQ();home()});
 </script>
 </body></html>
