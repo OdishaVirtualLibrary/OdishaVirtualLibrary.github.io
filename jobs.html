@@ -87,7 +87,7 @@ function card(it){
  return '<article class="card '+esc(it.type)+'" id="'+esc(it.id)+'"><span class="badge">'+esc(it.type)+"</span>"+
   (isNew(it)?'<span class="badge new">NEW</span>':"")+(d!==null&&d>=0&&d<=3?'<span class="badge hot">🔥 Closing soon</span>':"")+
   "<h2>"+esc(it.title)+'</h2><div class="meta">'+esc(it.org||"")+(it.posts?" · "+esc(it.posts)+" Posts":"")+(it.qual?" · "+esc(it.qual):"")+"</div>"+
-  countHtml(it)+'<div class="btns"><button class="btn" data-det="'+esc(it.id)+'">Details</button>'+
+  countHtml(it)+'<div class="btns"><a class="btn" href="job.html?id='+encodeURIComponent(it.id)+'">Details ▸</a>'+
   (it.official?'<a class="btn pri" href="'+esc(it.official)+'" target="_blank" rel="noopener">Official Notice ↗</a>':"")+
   (it.type==="job"&&it.apply?'<a class="btn" href="'+esc(it.apply)+'" target="_blank" rel="noopener">Apply ↗</a>':"")+
   '<a class="btn" href="'+shareUrl(it)+'" target="_blank" rel="noopener">📤 Share</a>'+
