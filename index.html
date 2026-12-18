@@ -754,6 +754,7 @@ const VIEWS={
    ${tile("c3","pyq","PYQ",'data-go="pyq"')}
    ${tile("c4","quiz","Daily Quiz",'data-go="quiz"')}
    ${tile("c5","ca","Current Affairs",'href="daily-current-affairs.html"')}
+   ${tile("c6","mock","💼 Job Alert",'href="jobs.html"')}
    ${tile("c6","gk","GK Mock",'href="gk-master-mock.html"')}
    ${tile("c7","comp","Computer",'href="computer-knowledge.html"')}
    ${tile("c8","odia","Odia Grammar",'href="odia-grammar.html"')}
@@ -1851,7 +1852,7 @@ function organize(){
   [].forEach.call(v.querySelectorAll(':scope>.hero,:scope>#ovlCarousel,:scope>#ovlP3Spot,:scope>#ovlP3Trust'),function(e){e.classList.add('ovl-hide')});
   q(v,'.promo',/Join Premium Batch/).forEach(function(e){e.classList.add('ovl-hide')});
   q(v,'.promo',/Full Mock|All in One/).forEach(function(e){e.classList.add('ovl-hide')});
-  var want=[].concat(q(v,'#ovlAnimHero'),sec(v,/^Your Exam/),q(v,'nav.qa'),q(v,'#ovl-live-test'),q(v,'#ovl-my-batch'),sec(v,/^Today Batch Test/),sec(v,/^Daily Quiz/),q(v,'#ovl-daily-ca'),sec(v,/^Test Series/),q(v,'.ovl-pay-flash'),sec(v,/^Previous Year Questions/),q(v,'.ovl-cgl-cutoff-card'),q(v,'#ovl-traffic'),q(v,'#ovlYt'),q(v,'#ovlP3Share'));
+  var want=[].concat(q(v,'#ovlAnimHero'),sec(v,/^Your Exam/),q(v,'nav.qa'),q(v,'#ovl-live-test'),q(v,'#ovl-my-batch'),sec(v,/^Today Batch Test/),sec(v,/^Daily Quiz/),q(v,'#ovl-daily-ca'),q(v,'#ovl-latest-jobs'),sec(v,/^Test Series/),q(v,'.ovl-pay-flash'),sec(v,/^Previous Year Questions/),q(v,'.ovl-cgl-cutoff-card'),q(v,'#ovl-traffic'),q(v,'#ovlYt'),q(v,'#ovlP3Share'));
   var cur=[].filter.call(v.children,function(e){return want.indexOf(e)>-1});
   var same=cur.length===want.length&&cur.every(function(e,i){return e===want[i]});
   var mb=Date.now()-(window.__ovlMbAt||0)<2500;
@@ -2031,5 +2032,55 @@ body[data-ovlv="home"] #ovl-free-sample{display:none!important}
 .sec h2,.sec b{letter-spacing:-.2px}
 </style>
 
-<script src="assets/ovl-social.js?v=1" defer></script></body>
+<script src="assets/ovl-social.js?v=1" defer></script><!-- OVL Job Alert Pro 2026-12-18: Latest Jobs widget + Job Alert red dot (insert-only) -->
+<style id="ovl-jobs-widget-css">
+#ovl-latest-jobs{background:var(--card,#fff);border:1px solid var(--line,#dbe4f0);border-radius:14px;padding:14px;margin:12px;scroll-margin-top:130px}
+#ovl-latest-jobs h3{margin:0 0 8px;font-size:16px}
+#ovl-latest-jobs a.row{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid var(--line,#eef2f8);color:inherit;text-decoration:none;font-size:14px}
+#ovl-latest-jobs .meta{display:block;font-size:12px;opacity:.75;margin-top:2px}
+#ovl-latest-jobs .bdg{background:#1f7a4d;color:#fff;border-radius:6px;padding:1px 6px;font-size:11px;font-weight:800;white-space:nowrap}
+#ovl-latest-jobs .bdg.hot{background:#c62828}
+.ovl-jobs-dot{display:inline-block;background:#c62828;color:#fff;border-radius:999px;font-size:10px;font-weight:800;padding:0 6px;margin-left:4px;vertical-align:top}
+</style>
+<script id="ovl-jobs-widget-js">
+(function(){
+if(window.__ovlJobsWidget)return;window.__ovlJobsWidget=1;
+var items=null,fresh=0;
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function dparse(s){if(!s)return null;var p=String(s).slice(0,10).split("-");return p.length<3?null:new Date(+p[0],+p[1]-1,+p[2])}
+function markSeen(){try{localStorage.setItem("ovl_jobs_seen",new Date().toISOString().slice(0,10))}catch(e){}}
+function ensure(){
+ if(!items)return;
+ var v=document.getElementById("view");if(!v)return;
+ /* red dot on Job Alert quick tile / any jobs.html link */
+ [].forEach.call(v.querySelectorAll('a[href="jobs.html"]'),function(a){
+   if(fresh&&!a.querySelector(".ovl-jobs-dot")){var sp=document.createElement("span");sp.className="ovl-jobs-dot";sp.textContent=fresh>9?"9+":fresh;a.appendChild(sp)}
+   if(!a.__ovlJobsSeen){a.__ovlJobsSeen=1;a.addEventListener("click",markSeen)}});
+ /* widget after Daily CA */
+ if(document.getElementById("ovl-latest-jobs"))return;
+ var h=location.hash;if(h&&h!=="#home"&&h!=="#/home")return;
+ var host=document.getElementById("ovl-daily-ca");if(!host||host.parentNode!==v)return;
+ var today=new Date();today=new Date(today.getFullYear(),today.getMonth(),today.getDate());
+ var w=document.createElement("section");w.id="ovl-latest-jobs";w.setAttribute("aria-label","Latest Jobs");
+ w.innerHTML="<h3>💼 Latest Jobs</h3>"+items.slice(0,3).map(function(i){
+   var dl=dparse(i.last),days=dl?Math.round((dl-today)/86400000):null;
+   var ad=dparse(i.added),isNew=ad&&(today-ad)/86400000<2;
+   return '<a class="row" href="jobs.html#'+esc(i.id)+'"><span>'+esc(i.title)+
+     '<span class="meta">'+esc(i.org||"")+(i.last?" · Last date "+esc(String(i.last).slice(0,10)):"")+"</span></span><span>"+
+     (isNew?'<span class="bdg">NEW</span>':"")+(days!==null&&days>=0&&days<=3?' <span class="bdg hot">Closing</span>':"")+"</span></a>"}).join("")+
+   '<p style="margin:10px 0 0"><a href="jobs.html"><b>All Jobs →</b></a></p>';
+ host.insertAdjacentElement("afterend",w);
+}
+fetch("jobs-lite.json").then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
+ items=(d&&d.items)||[];
+ var seen="";try{seen=localStorage.getItem("ovl_jobs_seen")||""}catch(e){}
+ fresh=items.filter(function(i){return String(i.added||"")>seen}).length;
+ ensure();
+ var v=document.getElementById("view");
+ if(v&&window.MutationObserver)new MutationObserver(function(){ensure()}).observe(v,{childList:true});
+ window.addEventListener("hashchange",function(){setTimeout(ensure,300)});
+}).catch(function(){/* jobs-lite unavailable: widget stays hidden, Job Alert tile still works */});
+})();
+</script>
+</body>
 </html>
