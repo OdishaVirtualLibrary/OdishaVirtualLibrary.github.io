@@ -4,12 +4,12 @@
   {
    "id": "ibps-csa-xvi-prelims-result-2026",
    "type": "result",
-   "scope": "central",
+   "scope": "bank",
    "title": "IBPS Customer Service Associate CRP CSA-XVI Prelims Result Status Out",
    "org": "Institute of Banking Personnel Selection (IBPS)",
    "advt": "CRP CSA-XVI",
    "exam": "Online Preliminary Examination result status released 17 Dec 2026",
-   "summary": "IBPS has released the result status of the Online Preliminary Examination for Customer Service Associates under CRP CSA-XVI on its official website. Candidates can check whether they have qualified for the next stage by logging in through the CRP CSA-XVI result link on ibps.in. Keep checking the same official page for the Main Examination call letter and further updates.",
+   "summary": "IBPS has released the result status of the Online Preliminary Examination for Customer Service Associates under CRP CSA-XVI on its official website. Candidates can check whether they have qualified for the next stage by logging in through the CRP CSA-XVI result link on ibps.in. Keep checking the same official page for the Main Examination call letter and further updates. ଅଧିକାରିକ ୱେବସାଇଟରେ ଯାଞ୍ଚ କରି ଆବେଦନ / ଫଳାଫଳ ଦେଖନ୍ତୁ।",
    "official": "https://www.ibps.in/index.php/clerical-cadre-xvi/",
    "apply": "https://www.ibps.in/index.php/clerical-cadre-xvi/",
    "src": "ibps.in",
@@ -22,7 +22,11 @@
     "Clerk",
     "CSA",
     "Result"
-   ]
+   ],
+   "ovlTest": null,
+   "important": false,
+   "updatedAt": "2026-12-18",
+   "district": null
   },
   {
    "id": "upsc-ese-2026-final-result",
@@ -33,7 +37,7 @@
    "posts": 540,
    "advt": "Engineering Services Examination, 2026",
    "exam": "Written June 2026; Personality Test Sep–Oct 2026; final result 17 Dec 2026",
-   "summary": "UPSC has declared the final result of the Engineering Services Examination, 2026. A total of 469 candidates have been recommended for appointment to various Services/Posts in the Ministries/Departments concerned, against 540 reported vacancies — Civil 216, Mechanical 84, Electrical 64 and Electronics & Telecommunication 105. The candidature of 117 recommended candidates is provisional, and a consolidated reserve list of 128 candidates is being maintained. Marks are likely to be made available on upsc.gov.in within fifteen days from the date of publication of the result.",
+   "summary": "UPSC has declared the final result of the Engineering Services Examination, 2026. A total of 469 candidates have been recommended for appointment to various Services/Posts in the Ministries/Departments concerned, against 540 reported vacancies — Civil 216, Mechanical 84, Electrical 64 and Electronics & Telecommunication 105. The candidature of 117 recommended candidates is provisional, and a consolidated reserve list of 128 candidates is being maintained. Marks are likely to be made available on upsc.gov.in within fifteen days from the date of publication of the result. ଅଧିକାରିକ ୱେବସାଇଟରେ ଯାଞ୍ଚ କରି ଆବେଦନ / ଫଳାଫଳ ଦେଖନ୍ତୁ।",
    "official": "https://www.upsc.gov.in/active-examinations/engineering-services-main-examination-2026/",
    "apply": "https://www.upsc.gov.in/active-examinations/engineering-services-main-examination-2026/",
    "src": "upsc.gov.in",
@@ -45,18 +49,22 @@
     "ESE",
     "Engineering Services",
     "Result"
-   ]
+   ],
+   "ovlTest": null,
+   "important": false,
+   "updatedAt": "2026-12-18",
+   "district": null
   },
   {
    "id": "rrb-alp-cen-01-2025-cbat-result-2026",
    "type": "result",
-   "scope": "central",
+   "scope": "railway",
    "title": "RRB ALP CEN 01/2025 CBAT Result & DV Shortlist Out",
    "org": "Railway Recruitment Boards (RRBs)",
    "posts": 10970,
    "advt": "CEN 01/2025",
    "exam": "CBAT held 30 Oct & 12 Nov 2026; result 16 Dec 2026 (zone-wise)",
-   "summary": "RRBs have declared the Computer Based Aptitude Test (CBAT) result for Assistant Loco Pilot under CEN 01/2025, with roll numbers of candidates provisionally shortlisted for Document Verification and Medical Examination. Results are published zone-wise on regional RRB websites, so check your own board page (including RRB Bhubaneswar). The CBAT scorecard login is available for 15 days from 16 Dec 2026; DV date/venue will come through the e-call letter by email/SMS and the RRB website.",
+   "summary": "RRBs have declared the Computer Based Aptitude Test (CBAT) result for Assistant Loco Pilot under CEN 01/2025, with roll numbers of candidates provisionally shortlisted for Document Verification and Medical Examination. Results are published zone-wise on regional RRB websites, so check your own board page (including RRB Bhubaneswar). The CBAT scorecard login is available for 15 days from 16 Dec 2026; DV date/venue will come through the e-call letter by email/SMS and the RRB website. ଅଧିକାରିକ ୱେବସାଇଟରେ ଯାଞ୍ଚ କରି ଆବେଦନ / ଫଳାଫଳ ଦେଖନ୍ତୁ।",
    "official": "https://rrb.indianrailways.gov.in/",
    "apply": "https://www.rrbapply.gov.in/",
    "src": "rrb.indianrailways.gov.in",
@@ -69,17 +77,21 @@
     "ALP",
     "Result",
     "CBAT"
-   ]
+   ],
+   "ovlTest": null,
+   "important": false,
+   "updatedAt": "2026-12-17",
+   "district": null
   },
   {
    "id": "sbi-sco-contract-interview-schedule-advt-24-2026",
    "type": "notice",
-   "scope": "central",
+   "scope": "bank",
    "title": "SBI Specialist Cadre Officer (Contract) Interview Schedule — Advt. CRPD/SCO/2026-27/24",
    "org": "State Bank of India (SBI)",
    "advt": "CRPD/SCO/2026-27/24",
    "exam": "Interviews 7, 12 & 13 Jan 2027, SBI Corporate Centre, Mumbai",
-   "summary": "SBI has announced the interview schedule for Specialist Cadre Officers on contract basis under Advertisement No. CRPD/SCO/2026-27/24 (Digital Marketing posts), on its official Current Openings page. Shortlisted candidates should check their registration number against the interview dates (7, 12 and 13 January 2027) in the official schedule. Applications are already closed; this is a schedule notice for shortlisted candidates only.",
+   "summary": "SBI has announced the interview schedule for Specialist Cadre Officers on contract basis under Advertisement No. CRPD/SCO/2026-27/24 (Digital Marketing posts), on its official Current Openings page. Shortlisted candidates should check their registration number against the interview dates (7, 12 and 13 January 2027) in the official schedule. Applications are already closed; this is a schedule notice for shortlisted candidates only. ଅଧିକାରିକ ୱେବସାଇଟରେ ଯାଞ୍ଚ କରି ଆବେଦନ / ଫଳାଫଳ ଦେଖନ୍ତୁ।",
    "official": "https://sbi.bank.in/web/careers/current-openings",
    "apply": "https://sbi.bank.in/web/careers/current-openings",
    "src": "sbi.bank.in",
@@ -91,7 +103,11 @@
     "Bank",
     "Specialist Cadre Officer",
     "Interview Schedule"
-   ]
+   ],
+   "ovlTest": null,
+   "important": false,
+   "updatedAt": "2026-12-17",
+   "district": null
   },
   {
    "id": "opsc-aso-2026-admitted-list",
@@ -102,7 +118,7 @@
    "posts": 340,
    "advt": "15 of 2026-27 · Notice No. 7104/PSC dated 15 Dec 2026",
    "exam": "17 Jan 2027 (written)",
-   "summary": "OPSC received 2,04,989 applications for Assistant Section Officer (340 posts); 273 were rejected (self-cancellation) and 2,04,725 candidates are provisionally admitted to the written examination on 17 January 2027. Check the rejected application numbers in the official notice on opsc.gov.in. Admission Certificate will be available before the exam on the OPSC website.",
+   "summary": "OPSC received 2,04,989 applications for Assistant Section Officer (340 posts); 273 were rejected (self-cancellation) and 2,04,725 candidates are provisionally admitted to the written examination on 17 January 2027. Check the rejected application numbers in the official notice on opsc.gov.in. Admission Certificate will be available before the exam on the OPSC website. ଅଧିକାରିକ ୱେବସାଇଟରେ ଯାଞ୍ଚ କରି ଆବେଦନ / ଫଳାଫଳ ଦେଖନ୍ତୁ।",
    "official": "https://www.opsc.gov.in/",
    "apply": "https://www.opsc.gov.in/",
    "src": "opsc.gov.in",
@@ -113,7 +129,11 @@
     "OPSC",
     "ASO",
     "Notice"
-   ]
+   ],
+   "ovlTest": "aso-mock-test.html",
+   "important": true,
+   "updatedAt": "2026-12-16",
+   "district": null
   },
   {
    "id": "ossc-cglre-2025-result-2026",
@@ -122,7 +142,7 @@
    "title": "OSSC CGLRE-2025 Final Result — 1,578 Candidates Provisionally Recommended",
    "org": "Odisha Staff Selection Commission (OSSC)",
    "advt": "5751/OSSC dated 12 Dec 2025 · Notice IIE-(Conf.)-13/2026-130(c)/OSSC dated 14 Dec 2026",
-   "summary": "OSSC has provisionally recommended 1,578 candidates for Group-B and Group-C posts under CGLRE-2025, based on the Main Written Examination, Mathematics/Computer Skill Tests where applicable, and Certificate Verification. Check the provisional recommendation list on ossc.gov.in; appointment orders will be issued by the concerned departments after certificate verification.",
+   "summary": "OSSC has provisionally recommended 1,578 candidates for Group-B and Group-C posts under CGLRE-2025, based on the Main Written Examination, Mathematics/Computer Skill Tests where applicable, and Certificate Verification. Check the provisional recommendation list on ossc.gov.in; appointment orders will be issued by the concerned departments after certificate verification. ଅଧିକାରିକ ୱେବସାଇଟରେ ଯାଞ୍ଚ କରି ଆବେଦନ / ଫଳାଫଳ ଦେଖନ୍ତୁ।",
    "official": "https://www.ossc.gov.in/",
    "apply": "https://www.ossc.gov.in/",
    "src": "ossc.gov.in",
@@ -133,7 +153,11 @@
     "OSSC",
     "Result",
     "CGLRE-2025"
-   ]
+   ],
+   "ovlTest": null,
+   "important": true,
+   "updatedAt": "2026-12-15",
+   "district": null
   },
   {
    "id": "osssc-cre-2025-skill-test-2026",
@@ -142,7 +166,7 @@
    "title": "OSSSC CRE-2025 Practical Skill Test 28 Dec 2026",
    "org": "Odisha Sub-ordinate Staff Selection Commission (OSSSC)",
    "advt": "IIE-125/2026-3806/OSSSC dated 11 Dec 2026",
-   "summary": "Practical Skill Test in Basic Computer Skills (50 marks: MCQ + typing) for RI, ICDS Supervisor, VAW, Junior Assistant, ARI, Amin and SFS posts under CRE-2025 will be held on 28 December 2026. Admission letters can be downloaded from 21 December 2026 by logging in at osssc.gov.in.",
+   "summary": "Practical Skill Test in Basic Computer Skills (50 marks: MCQ + typing) for RI, ICDS Supervisor, VAW, Junior Assistant, ARI, Amin and SFS posts under CRE-2025 will be held on 28 December 2026. Admission letters can be downloaded from 21 December 2026 by logging in at osssc.gov.in. ଅଧିକାରିକ ୱେବସାଇଟରେ ଯାଞ୍ଚ କରି ଆବେଦନ / ଫଳାଫଳ ଦେଖନ୍ତୁ।",
    "official": "https://www.osssc.gov.in/",
    "apply": "https://www.osssc.gov.in/",
    "src": "osssc.gov.in",
@@ -153,16 +177,20 @@
     "OSSSC",
     "Skill Test",
     "CRE-2025"
-   ]
+   ],
+   "ovlTest": "osssc-mock-test.html",
+   "important": true,
+   "updatedAt": "2026-12-14",
+   "district": null
   },
   {
    "id": "ibps-so-spl-xvi-interview-call-letter-2026",
    "type": "admit",
-   "scope": "central",
+   "scope": "bank",
    "title": "IBPS Specialist Officer CRP SPL-XVI Interview Call Letter",
    "org": "Institute of Banking Personnel Selection (IBPS)",
    "advt": "CRP SPL-XVI",
-   "summary": "Interview call letters for Specialist Officer CRP SPL-XVI are out on the IBPS website. Download yours online with your registration details.",
+   "summary": "Interview call letters for Specialist Officer CRP SPL-XVI are out on the IBPS website. Download yours online with your registration details. ଅଧିକାରିକ ୱେବସାଇଟରେ ଯାଞ୍ଚ କରି ଆବେଦନ / ଫଳାଫଳ ଦେଖନ୍ତୁ।",
    "official": "https://www.ibps.in/index.php/home-10/",
    "apply": "https://www.ibps.in/index.php/home-10/",
    "src": "ibps.in",
@@ -172,7 +200,11 @@
    "tags": [
     "Bank",
     "Admit Card"
-   ]
+   ],
+   "ovlTest": null,
+   "important": false,
+   "updatedAt": "2026-12-13",
+   "district": null
   },
   {
    "id": "osssc-mlt-2026",
@@ -186,7 +218,7 @@
    "advt": "IIE-99/2026-3440/OSSSC",
    "start": "2026-11-17",
    "last": "2026-12-27",
-   "summary": "District-cadre Group-C posts in 13 districts. Dates extended by OSSSC notice dated 14 Dec 2026: registration/re-registration by 22 Dec and online application submission by 27 Dec 2026.",
+   "summary": "District-cadre Group-C posts in 13 districts. Dates extended by OSSSC notice dated 14 Dec 2026: registration/re-registration by 22 Dec and online application submission by 27 Dec 2026. ଅଧିକାରିକ ୱେବସାଇଟରେ ଯାଞ୍ଚ କରି ଆବେଦନ / ଫଳାଫଳ ଦେଖନ୍ତୁ।",
    "official": "https://www.osssc.gov.in/",
    "apply": "https://www.osssc.gov.in/",
    "src": "osssc.gov.in",
@@ -195,7 +227,11 @@
    "tags": [
     "Health",
     "Diploma"
-   ]
+   ],
+   "ovlTest": "osssc-mock-test.html",
+   "important": true,
+   "updatedAt": "2026-12-18",
+   "district": null
   },
   {
    "id": "opsc-imo-2026",
@@ -211,7 +247,7 @@
    "start": "2026-12-09",
    "last": "2026-12-24",
    "exam": "21 Feb 2027 (tentative)",
-   "summary": "Group-A (Junior Branch) posts under the ESI Scheme, Odisha. Apply online by 24 Dec, 5:00 PM.",
+   "summary": "Group-A (Junior Branch) posts under the ESI Scheme, Odisha. Apply online by 24 Dec, 5:00 PM. ଅଧିକାରିକ ୱେବସାଇଟରେ ଯାଞ୍ଚ କରି ଆବେଦନ / ଫଳାଫଳ ଦେଖନ୍ତୁ।",
    "official": "https://www.opsc.gov.in/",
    "apply": "https://www.opsc.gov.in/",
    "src": "opsc.gov.in",
@@ -220,12 +256,16 @@
    "tags": [
     "Medical",
     "Group-A"
-   ]
+   ],
+   "ovlTest": null,
+   "important": true,
+   "updatedAt": "2026-12-12",
+   "district": null
   },
   {
    "id": "sbi-rajbhasha-adhikari-2026",
    "type": "job",
-   "scope": "central",
+   "scope": "bank",
    "title": "SBI Rajbhasha Adhikari Recruitment 2026",
    "org": "State Bank of India (SBI) · CRPD",
    "posts": 21,
@@ -236,7 +276,7 @@
    "start": "2026-11-30",
    "last": "2026-12-20",
    "exam": "Online test, Jan 2027 (tentative)",
-   "summary": "Regular JMGS-I officer posts anywhere in India.",
+   "summary": "Regular JMGS-I officer posts anywhere in India. ଅଧିକାରିକ ୱେବସାଇଟରେ ଯାଞ୍ଚ କରି ଆବେଦନ / ଫଳାଫଳ ଦେଖନ୍ତୁ।",
    "official": "https://sbi.bank.in/web/careers/current-openings",
    "apply": "https://sbi.bank.in/web/careers/current-openings",
    "src": "sbi.bank.in",
@@ -245,7 +285,11 @@
    "tags": [
     "Bank",
     "PG"
-   ]
+   ],
+   "ovlTest": null,
+   "important": false,
+   "updatedAt": "2026-12-12",
+   "district": null
   },
   {
    "id": "ossc-chsl-specialist-2026",
@@ -260,7 +304,7 @@
    "advt": "IIE-21/2026-4273/OSSC",
    "start": "2026-11-25",
    "last": "2026-12-28",
-   "summary": "132 specialist posts in Odisha departments. Registration closes 24 Dec; final submission by 28 Dec 2026.",
+   "summary": "132 specialist posts in Odisha departments. Registration closes 24 Dec; final submission by 28 Dec 2026. ଅଧିକାରିକ ୱେବସାଇଟରେ ଯାଞ୍ଚ କରି ଆବେଦନ / ଫଳାଫଳ ଦେଖନ୍ତୁ।",
    "official": "https://www.ossc.gov.in/Applicant/MAIL_MSG_DETAILS.aspx",
    "apply": "https://www.ossc.gov.in/Applicant/MAIL_MSG_DETAILS.aspx",
    "src": "ossc.gov.in",
@@ -269,7 +313,11 @@
    "tags": [
     "+2",
     "Specialist"
-   ]
+   ],
+   "ovlTest": null,
+   "important": true,
+   "updatedAt": "2026-12-12",
+   "district": null
   },
   {
    "id": "ousssc-cpse-2024-exam-2026",
@@ -282,7 +330,7 @@
    "advt": "02-CPSE-2024/OPRB",
    "last": "2026-12-26",
    "exam": "26 Dec 2026 (Paper-I & II), 27 Dec Paper-III Fire Service only",
-   "summary": "Written exam in OMR mode. Download admit card from OUSSSC website; it will not come by post.",
+   "summary": "Written exam in OMR mode. Download admit card from OUSSSC website; it will not come by post. ଅଧିକାରିକ ୱେବସାଇଟରେ ଯାଞ୍ଚ କରି ଆବେଦନ / ଫଳାଫଳ ଦେଖନ୍ତୁ।",
    "official": "https://ousssc.odisha.gov.in/Public/OUSSSC/Default.aspx",
    "apply": "https://ousssc.odisha.gov.in/Public/OUSSSC/Default.aspx",
    "src": "ousssc.odisha.gov.in",
@@ -292,12 +340,16 @@
    "tags": [
     "Police",
     "SI"
-   ]
+   ],
+   "ovlTest": "si-mock-test.html",
+   "important": true,
+   "updatedAt": "2026-12-12",
+   "district": null
   },
   {
    "id": "rbi-grade-a-csg-2026",
    "type": "job",
-   "scope": "central",
+   "scope": "bank",
    "title": "RBI Officers in Grade A (General) 2026",
    "org": "Reserve Bank of India Services Board (RBISB)",
    "posts": 40,
@@ -308,7 +360,7 @@
    "start": "2026-12-04",
    "last": "2026-12-24",
    "exam": "18 Jan 2027",
-   "summary": "40 Grade A General officers. Apply online by 24 Dec 2026, 6 PM.",
+   "summary": "40 Grade A General officers. Apply online by 24 Dec 2026, 6 PM. ଅଧିକାରିକ ୱେବସାଇଟରେ ଯାଞ୍ଚ କରି ଆବେଦନ / ଫଳାଫଳ ଦେଖନ୍ତୁ।",
    "official": "https://rbi.org.in/scripts/Bs_viewcontent.aspx?Id=5241",
    "apply": "https://rbi.org.in/scripts/Bs_viewcontent.aspx?Id=5241",
    "src": "rbi.org.in",
@@ -317,12 +369,16 @@
    "tags": [
     "Bank",
     "Graduate"
-   ]
+   ],
+   "ovlTest": null,
+   "important": false,
+   "updatedAt": "2026-12-12",
+   "district": null
   },
   {
    "id": "upsc-nda-na-i-2027",
    "type": "job",
-   "scope": "central",
+   "scope": "defence",
    "title": "UPSC NDA & Naval Academy Examination (I) 2027",
    "org": "Union Public Service Commission (UPSC)",
    "posts": 394,
@@ -332,7 +388,7 @@
    "start": "2026-12-02",
    "last": "2026-12-22",
    "exam": "11 Apr 2027",
-   "summary": "394 vacancies in Army, Navy and Air Force wings. Apply by 22 Dec 2026.",
+   "summary": "394 vacancies in Army, Navy and Air Force wings. Apply by 22 Dec 2026. ଅଧିକାରିକ ୱେବସାଇଟରେ ଯାଞ୍ଚ କରି ଆବେଦନ / ଫଳାଫଳ ଦେଖନ୍ତୁ।",
    "official": "https://www.upsc.gov.in/uploads/2026/09/Notif-NDANA-I-27-Engl-02122027.pdf",
    "apply": "https://upsconline.nic.in",
    "src": "upsc.gov.in",
@@ -341,12 +397,16 @@
    "tags": [
     "Defence",
     "+2"
-   ]
+   ],
+   "ovlTest": null,
+   "important": false,
+   "updatedAt": "2026-12-12",
+   "district": null
   },
   {
    "id": "upsc-cds-i-2027",
    "type": "job",
-   "scope": "central",
+   "scope": "defence",
    "title": "UPSC Combined Defence Services (CDS) Examination (I) 2027",
    "org": "Union Public Service Commission (UPSC)",
    "posts": 451,
@@ -356,7 +416,7 @@
    "start": "2026-12-02",
    "last": "2026-12-22",
    "exam": "11 Apr 2027",
-   "summary": "451 vacancies for IMA, INA, AFA and OTA. Apply by 22 Dec 2026.",
+   "summary": "451 vacancies for IMA, INA, AFA and OTA. Apply by 22 Dec 2026. ଅଧିକାରିକ ୱେବସାଇଟରେ ଯାଞ୍ଚ କରି ଆବେଦନ / ଫଳାଫଳ ଦେଖନ୍ତୁ।",
    "official": "https://www.upsc.gov.in/uploads/2026/09/Notif-CDSE-I-27-Engl-02122027.pdf",
    "apply": "https://upsconline.nic.in",
    "src": "upsc.gov.in",
@@ -365,16 +425,20 @@
    "tags": [
     "Defence",
     "Graduate"
-   ]
+   ],
+   "ovlTest": null,
+   "important": false,
+   "updatedAt": "2026-12-12",
+   "district": null
   },
   {
    "id": "ibps-rrb-xv-scale1-prelim-result-2026",
    "type": "result",
-   "scope": "central",
+   "scope": "bank",
    "title": "IBPS RRB XV Officer Scale-I Prelims Result Status",
    "org": "Institute of Banking Personnel Selection (IBPS)",
    "advt": "CRP RRBs XV",
-   "summary": "Prelims result status is out on IBPS website. Check your status online.",
+   "summary": "Prelims result status is out on IBPS website. Check your status online. ଅଧିକାରିକ ୱେବସାଇଟରେ ଯାଞ୍ଚ କରି ଆବେଦନ / ଫଳାଫଳ ଦେଖନ୍ତୁ।",
    "official": "https://www.ibps.in/index.php/home-10/",
    "apply": "https://www.ibps.in/index.php/home-10/",
    "src": "ibps.in",
@@ -384,7 +448,11 @@
    "tags": [
     "Bank",
     "Result"
-   ]
+   ],
+   "ovlTest": null,
+   "important": false,
+   "updatedAt": "2026-12-12",
+   "district": null
   },
   {
    "id": "ssc-je-2026-answer-key",
@@ -392,7 +460,7 @@
    "scope": "central",
    "title": "SSC Junior Engineer 2026 Paper-I Tentative Answer Key",
    "org": "Staff Selection Commission (SSC)",
-   "summary": "Tentative answer key and response sheet are on SSC website. Check and challenge as per notice.",
+   "summary": "Tentative answer key and response sheet are on SSC website. Check and challenge as per notice. ଅଧିକାରିକ ୱେବସାଇଟରେ ଯାଞ୍ଚ କରି ଆବେଦନ / ଫଳାଫଳ ଦେଖନ୍ତୁ।",
    "official": "https://ssc.gov.in/",
    "apply": "https://ssc.gov.in/",
    "src": "ssc.gov.in",
@@ -402,7 +470,11 @@
    "tags": [
     "SSC",
     "Answer Key"
-   ]
+   ],
+   "ovlTest": null,
+   "important": false,
+   "updatedAt": "2026-12-12",
+   "district": null
   }
  ]
 }
