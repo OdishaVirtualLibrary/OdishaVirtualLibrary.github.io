@@ -1,44 +1,37 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
 <title>SI History Set 90 | Odisha Virtual Library</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#fdf6e9;color:#2b2118;font-size:16px;line-height:1.55}
-header{background:#6d1020;color:#fff8ec;padding:18px 16px;text-align:center}header h1{margin:0;font-size:26px;letter-spacing:.5px}header p{margin:4px 0 0;font-style:italic;color:#f3d9a4}
-.wrap{max-width:760px;margin:0 auto;padding:16px;position:relative}
-.wrap:before{content:"Odisha Virtual Library";position:fixed;inset:45% 0 auto;text-align:center;font-size:42px;color:rgba(109,16,32,.06);transform:rotate(-18deg);pointer-events:none;font-weight:bold}
-.card{background:#fffdf7;border:1px solid #e6d3ae;border-radius:14px;padding:18px;margin:14px 0;box-shadow:0 2px 10px rgba(0,0,0,.06);position:relative}
-button{background:#6d1020;color:#fff;border:0;border-radius:10px;padding:12px 20px;font-family:inherit;font-size:16px;cursor:pointer;margin:6px 6px 6px 0}
-button.alt{background:#fff;color:#6d1020;border:2px solid #6d1020}
-.opt{display:block;width:100%;text-align:left;background:#fff8ec;color:#2b2118;border:1.5px solid #d9bd8a;margin:8px 0;padding:12px}
-.opt.sel{background:#6d1020;color:#fff}.opt.correct{background:#1e6b34;color:#fff}.opt.wrong{background:#a11;color:#fff}
-#timer{font-weight:bold;color:#6d1020}.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-.palette{display:flex;flex-wrap:wrap;gap:6px}.palette button{padding:6px 10px;font-size:13px;background:#efe0c3;color:#6d1020}.palette button.done{background:#6d1020;color:#fff}
-.exp{background:#fdf1d7;border-left:4px solid #6d1020;padding:10px 12px;margin-top:10px;white-space:pre-wrap;word-wrap:break-word}
-footer{text-align:center;padding:20px 12px;color:#6d1020;font-size:14px}footer a{color:#6d1020}
-@media(max-width:412px){body{font-size:15px}header h1{font-size:22px}.wrap{padding:10px}}
-</style></head><body>
-<header><h1>Odisha Virtual Library</h1><p>Explore. Learn. Grow.</p></header>
-<div class="wrap">
-<div class="card" id="start"><h2>SI History Set 90</h2><p>Indian History — Ancient to Modern</p><p>25 Questions &bull; 25 Minutes &bull; +1 for correct, &minus;0.25 for wrong</p><button onclick="startQuiz()">Start Test</button></div>
-<div class="card" id="quiz" style="display:none">
-<div class="meta"><span id="qno"></span><span id="timer">25:00</span></div>
-<div class="palette" id="pal"></div>
-<h3 id="qtext"></h3><div id="opts"></div>
-<button class="alt" onclick="move(-1)">Previous</button><button class="alt" onclick="move(1)">Next</button>
-<button onclick="submitQuiz()">Submit</button></div>
-<div class="card" id="result" style="display:none"></div>
-</div>
-<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> &bull; <a href="https://t.me/GovernmentJob_Odisha">t.me/GovernmentJob_Odisha</a> &bull; <a href="https://t.me/CURRENT_AFFAIRS_REGULARLY">t.me/CURRENT_AFFAIRS_REGULARLY</a><br>Contact: @bunnytapas</footer>
+body{font-family:system-ui,Arial,sans-serif;margin:0;background:#fff8ec;color:#3a2a1a}
+header{background:#7b1e1e;color:#fff8ec;padding:16px;text-align:center}
+header h1{margin:0;font-size:20px}header p{margin:4px 0 0;font-size:13px;color:#f2cf6b}
+main{max-width:820px;margin:0 auto;padding:14px}
+.ovlb-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:10px 0}
+.ovlb-submit{background:#7b1e1e;color:#fff;border:0;border-radius:10px;padding:10px 18px;font-weight:700;cursor:pointer}
+.ovlb-result{background:#14532d;color:#fff;border-radius:12px;padding:14px;margin:10px 0;font-weight:700}
+.ovlb-q{background:#fff;border:1px solid #e8d9b8;border-radius:14px;padding:14px;margin:12px 0}
+.ovlb-qt{font-weight:700;white-space:pre-wrap;margin-bottom:10px}
+.ovlb-img{max-width:100%;border-radius:8px;margin:6px 0}
+.ovlb-opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border:1px solid #c9a86a;border-radius:10px;background:#fffdf6;cursor:pointer;font-size:15px}
+.ovlb-opt.ok{background:#dcfce7;border-color:#16a34a}
+.ovlb-opt.no{background:#fee2e2;border-color:#dc2626}
+.ovlb-exp{background:#fff8ec;border-left:4px solid #b8860b;border-radius:8px;padding:10px 12px;margin-top:10px;white-space:pre-wrap}
+.ovlb-demohead{background:linear-gradient(90deg,#b8860b,#e0a526);color:#fff;font-weight:700;text-align:center;padding:10px;border-radius:12px;margin:10px 0}
+.ovlb-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.ovlb-tab{border:1px solid #b8860b;background:#fff;border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:600}
+.ovlb-tab.on{background:#7b1e1e;color:#fff}
+footer{text-align:center;padding:18px;font-size:13px}
+</style>
+<script src="../assets/ovl-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-enc-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-batch-player.js?v=20261219"></script>
+</head><body>
+<header><h1 id="ovlbTitle">SI History Set 90</h1><p>Odisha Virtual Library · 🔒 Paid Batch</p></header>
+<main><div id="ovlbApp"><p>Loading…</p></div></main>
+<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> · Contact: @bunnytapas</footer>
 <script>
-const QS=[{"q": "At a museum gallery in Patna, a guide said the Mauryan empire's capital Pataliputra was founded near the confluence of the Ganga and which river?", "o": ["Son", "Yamuna", "Gandak", "Kosi"], "a": 0, "e": "Pataliputra stood near the Ganga–Son confluence, a strategic location described by Megasthenes."}, {"q": "During a heritage lecture, students learned that the Indus Valley site Lothal in Gujarat is famous for its:", "o": ["Granary of Harappa", "Dockyard", "Assembly hall", "Great Bath"], "a": 1, "e": "Lothal had a brick dockyard, evidence of maritime trade; the Great Bath is at Mohenjo-daro."}, {"q": "A teacher narrating the Gupta age said the iron pillar at Mehrauli is associated with which ruler?", "o": ["Skandagupta", "Samudragupta", "Chandragupta II", "Kumaragupta I"], "a": 2, "e": "The rust-resistant Mehrauli iron pillar is generally attributed to Chandragupta II (Vikramaditya)."}, {"q": "In a medieval-history class, pupils recalled that the First Battle of Panipat in 1526 was fought between Babur and:", "o": ["Rana Sanga", "Sher Shah Suri", "Hemu", "Ibrahim Lodi"], "a": 3, "e": "Babur defeated Ibrahim Lodi at Panipat in 1526, founding Mughal rule in India."}, {"q": "At an archaeology camp, trainees identified the site where Ashoka's famous Kalinga edict is found in Odisha.", "o": ["Dhauli", "Lumbini", "Junagadh", "Sanchi"], "a": 0, "e": "Ashoka's separate rock edicts are at Dhauli near Bhubaneswar, overlooking the Daya river battlefield."}, {"q": "During a freedom-struggle exhibition, a panel said the Indian National Congress was founded in 1885 at:", "o": ["Poona", "Bombay", "Calcutta", "Madras"], "a": 1, "e": "The INC's first session was held in Bombay in December 1885 under W. C. Bonnerjee's presidentship."}, {"q": "A professor discussing the Revolt of 1857 said Mangal Pandey was associated with which cantonment?", "o": ["Meerut", "Kanpur", "Barrackpore", "Lucknow"], "a": 2, "e": "Mangal Pandey of the 34th Bengal Native Infantry revolted at Barrackpore in March 1857."}, {"q": "In a South Indian history seminar, scholars noted the Chola king who built the Brihadisvara Temple at Thanjavur was:", "o": ["Kulottunga I", "Vijayalaya", "Rajendra I", "Rajaraja I"], "a": 3, "e": "Rajaraja Chola I built the Brihadisvara (Rajarajesvara) Temple at Thanjavur, completed around 1010 CE."}, {"q": "At a fort-visit briefing, the guide said Chhatrapati Shivaji was crowned at which fort in 1674?", "o": ["Pratapgad", "Raigad", "Rajgad", "Sinhagad"], "a": 1, "e": "Shivaji Maharaj's coronation took place at Raigad Fort on 6 June 1674."}, {"q": "During a modern-history quiz, the host asked who founded the Arya Samaj in 1875.", "o": ["Raja Ram Mohan Roy", "Swami Vivekananda", "Dayananda Saraswati", "Jyotirao Phule"], "a": 2, "e": "Dayananda Saraswati founded the Arya Samaj at Bombay in 1875, advocating Vedic reforms."}, {"q": "A librarian displaying Mughal chronicles said the 'Akbarnama' was written by:", "o": ["Faizi", "Nizamuddin Ahmad", "Badauni", "Abul Fazl"], "a": 3, "e": "Abul Fazl authored the Akbarnama, whose third volume, Ain-i-Akbari, details Akbar's administration."}, {"q": "In a tribal-history session, students learned that the Santhal Rebellion of 1855 was led by:", "o": ["Sidhu and Kanhu Murmu", "Alluri Sitarama Raju", "Birsa Munda", "Tilka Manjhi"], "a": 0, "e": "Sidhu and Kanhu Murmu led the Santhal Hul of 1855 against zamindars and the British."}, {"q": "At a Partition-studies seminar, speakers noted the Radcliffe Line demarcated boundaries between India and:", "o": ["Bangladesh only", "Pakistan", "Nepal", "Burma"], "a": 1, "e": "The Radcliffe Line, drawn by Cyril Radcliffe in 1947, separated India from Pakistan in Punjab and Bengal."}, {"q": "During a lecture on ancient universities, the professor said Nalanda University flourished under which dynasty's patronage initially?", "o": ["Chola dynasty", "Pala dynasty only", "Gupta dynasty", "Maurya dynasty"], "a": 2, "e": "Nalanda rose under Gupta patronage in the 5th century CE and later received Pala support."}, {"q": "A civil-services mentor asked which movement Gandhi launched after the Jallianwala Bagh massacre of 1919.", "o": ["Khilafat only as separate", "Civil Disobedience Movement", "Quit India Movement", "Non-Cooperation Movement"], "a": 3, "e": "Gandhi launched the Non-Cooperation Movement in 1920, merging with the Khilafat issue after Jallianwala Bagh."}, {"q": "In a maritime-history talk, cadets learned Vasco da Gama reached Calicut in which year?", "o": ["1498", "1492", "1500", "1510"], "a": 0, "e": "Vasco da Gama arrived at Calicut on 20 May 1498, opening the sea route from Europe to India."}, {"q": "At a coin-collection exhibition, numismatists said the first gold coins in India were issued by which rulers?", "o": ["Guptas", "Kushanas", "Satavahanas", "Mauryas"], "a": 1, "e": "The Kushanas, notably Vima Kadphises, issued India's first regular gold coins."}, {"q": "During a Bengal-history class, pupils recalled the Battle of Plassey in 1757 was won by the British under:", "o": ["Hector Munro", "Warren Hastings", "Lord Cornwallis", "Robert Clive"], "a": 3, "e": "Robert Clive defeated Siraj-ud-Daulah at Plassey in 1757, aided by Mir Jafar's betrayal."}, {"q": "A researcher on the Vijayanagara empire said its capital Hampi lies on the banks of which river?", "o": ["Tungabhadra", "Krishna", "Kaveri", "Godavari"], "a": 0, "e": "Hampi, the Vijayanagara capital, stands on the southern bank of the Tungabhadra river."}, {"q": "In a session on social reform, students identified the founder of the Brahmo Samaj in 1828.", "o": ["Keshab Chandra Sen", "Raja Ram Mohan Roy", "Ishwar Chandra Vidyasagar", "Debendranath Tagore"], "a": 1, "e": "Raja Ram Mohan Roy founded the Brahmo Sabha in 1828, which became the Brahmo Samaj."}, {"q": "At a war-memorial visit, the guide said the Quit India Movement was launched in August of which year?", "o": ["1930", "1940", "1942", "1945"], "a": 2, "e": "The Quit India Movement began on 8 August 1942 with Gandhi's 'Do or Die' call at Bombay."}, {"q": "During an ancient-India workshop, epigraphists explained that the Hathigumpha inscription is associated with which king?", "o": ["Ashoka", "Samudragupta", "Rudradaman", "Kharavela of Kalinga"], "a": 3, "e": "The Hathigumpha inscription at Udayagiri records the achievements of Kharavela, king of Kalinga."}, {"q": "A teacher of medieval India asked who introduced the token currency of copper coins in the Delhi Sultanate.", "o": ["Muhammad bin Tughlaq", "Iltutmish", "Balban", "Alauddin Khalji"], "a": 0, "e": "Muhammad bin Tughlaq introduced token copper currency in 1330, which failed due to widespread forgery."}, {"q": "In a documentary screening, viewers learned that the Dandi March of 1930 covered about how many kilometres?", "o": ["500 km", "390 km", "240 km", "150 km"], "a": 1, "e": "Gandhi's Dandi March covered roughly 390 km (240 miles) from Sabarmati Ashram to Dandi in 24 days."}, {"q": "At a regional-history meet in Assam, scholars said the Ahom kingdom was founded by which prince in 1228?", "o": ["Rudra Singha", "Lachit Borphukan", "Sukaphaa", "Supimphaa"], "a": 2, "e": "Sukaphaa, a Tai prince, founded the Ahom kingdom in the Brahmaputra valley in 1228."}];
-let cur=0,ans=Array(QS.length).fill(-1),left=25*60,tick=null;
-function startQuiz(){document.getElementById('start').style.display='none';document.getElementById('quiz').style.display='block';render();tick=setInterval(()=>{left--;let m=String(Math.floor(left/60)).padStart(2,'0'),s=String(left%60).padStart(2,'0');document.getElementById('timer').textContent=m+':'+s;if(left<=0)submitQuiz()},1000)}
-function render(){let q=QS[cur];document.getElementById('qno').textContent='Question '+(cur+1)+' / '+QS.length;document.getElementById('qtext').textContent=q.q;
-let o=document.getElementById('opts');o.innerHTML='';q.o.forEach((t,i)=>{let b=document.createElement('button');b.className='opt'+(ans[cur]===i?' sel':'');b.textContent='ABCD'[i]+'. '+t;b.onclick=()=>{ans[cur]=i;render()};o.appendChild(b)});
-let p=document.getElementById('pal');p.innerHTML='';QS.forEach((_,i)=>{let b=document.createElement('button');b.textContent=i+1;if(ans[i]>=0)b.className='done';b.onclick=()=>{cur=i;render()};p.appendChild(b)})}
-function move(d){cur=Math.min(QS.length-1,Math.max(0,cur+d));render()}
-function submitQuiz(){clearInterval(tick);let score=0,ok=0,bad=0,skip=0,h='';
-QS.forEach((q,i)=>{if(ans[i]===-1)skip++;else if(ans[i]===q.a){score+=1;ok++}else{score-=0.25;bad++}
-h+='<div class="card"><b>Q'+(i+1)+'.</b> '+q.q+'<br>';q.o.forEach((t,j)=>{let c=j===q.a?'correct':(j===ans[i]?'wrong':'');h+='<button class="opt '+c+'" disabled>'+'ABCD'[j]+'. '+t+'</button>'});h+='<div class="exp"><b>Explanation:</b> '+q.e+'</div></div>'});
-document.getElementById('quiz').style.display='none';let r=document.getElementById('result');r.style.display='block';
-r.innerHTML='<h2>Result</h2><p><b>Score: '+score.toFixed(2)+' / 25</b></p><p>Correct: '+ok+' &bull; Wrong: '+bad+' &bull; Skipped: '+skip+'</p><button onclick="location.reload()">Restart</button>'+h;window.scrollTo(0,0)}
-</script></body></html>
+OVL_BATCH_PLAYER({"batchId": "si-batch", "combos": ["combo-all"], "bind": "OVL-SI-BATCH-DEVICE-BIND-v1", "asset": "../assets/set100-si-history-enc.js?v=20261219", "global": "OVL_ENC_SET100_SI_HISTORY", "demoAsset": "../assets/si-batch-demo.js?v=20261219", "demoGlobal": "OVL_DEMO_SI_BATCH", "file": "OVL_SI_History_Set90.html", "title": "SI History Set 90", "label": "Odisha Police SI Set100"});
+</script>
+</body></html>

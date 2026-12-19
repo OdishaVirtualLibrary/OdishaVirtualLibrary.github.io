@@ -1,44 +1,37 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ASO Maths & Reasoning Set 78 | Odisha Virtual Library</title>
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>ASO Maths &amp; Reasoning Set 78 | Odisha Virtual Library</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#fdf6e9;color:#2b2118;font-size:16px;line-height:1.55}
-header{background:#6d1020;color:#fff8ec;padding:18px 16px;text-align:center}header h1{margin:0;font-size:26px;letter-spacing:.5px}header p{margin:4px 0 0;font-style:italic;color:#f3d9a4}
-.wrap{max-width:760px;margin:0 auto;padding:16px;position:relative}
-.wrap:before{content:"Odisha Virtual Library";position:fixed;inset:45% 0 auto;text-align:center;font-size:42px;color:rgba(109,16,32,.06);transform:rotate(-18deg);pointer-events:none;font-weight:bold}
-.card{background:#fffdf7;border:1px solid #e6d3ae;border-radius:14px;padding:18px;margin:14px 0;box-shadow:0 2px 10px rgba(0,0,0,.06);position:relative}
-button{background:#6d1020;color:#fff;border:0;border-radius:10px;padding:12px 20px;font-family:inherit;font-size:16px;cursor:pointer;margin:6px 6px 6px 0}
-button.alt{background:#fff;color:#6d1020;border:2px solid #6d1020}
-.opt{display:block;width:100%;text-align:left;background:#fff8ec;color:#2b2118;border:1.5px solid #d9bd8a;margin:8px 0;padding:12px}
-.opt.sel{background:#6d1020;color:#fff}.opt.correct{background:#1e6b34;color:#fff}.opt.wrong{background:#a11;color:#fff}
-#timer{font-weight:bold;color:#6d1020}.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-.palette{display:flex;flex-wrap:wrap;gap:6px}.palette button{padding:6px 10px;font-size:13px;background:#efe0c3;color:#6d1020}.palette button.done{background:#6d1020;color:#fff}
-.exp{background:#fdf1d7;border-left:4px solid #6d1020;padding:10px 12px;margin-top:10px;white-space:pre-wrap;word-wrap:break-word}
-footer{text-align:center;padding:20px 12px;color:#6d1020;font-size:14px}footer a{color:#6d1020}
-@media(max-width:412px){body{font-size:15px}header h1{font-size:22px}.wrap{padding:10px}}
-</style></head><body>
-<header><h1>Odisha Virtual Library</h1><p>Explore. Learn. Grow.</p></header>
-<div class="wrap">
-<div class="card" id="start"><h2>ASO Maths & Reasoning Set 78</h2><p>Maths & Reasoning — Arithmetic, Algebra and Logic</p><p>25 Questions &bull; 25 Minutes &bull; +1 for correct, &minus;0.25 for wrong</p><button onclick="startQuiz()">Start Test</button></div>
-<div class="card" id="quiz" style="display:none">
-<div class="meta"><span id="qno"></span><span id="timer">25:00</span></div>
-<div class="palette" id="pal"></div>
-<h3 id="qtext"></h3><div id="opts"></div>
-<button class="alt" onclick="move(-1)">Previous</button><button class="alt" onclick="move(1)">Next</button>
-<button onclick="submitQuiz()">Submit</button></div>
-<div class="card" id="result" style="display:none"></div>
-</div>
-<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> &bull; <a href="https://t.me/GovernmentJob_Odisha">t.me/GovernmentJob_Odisha</a> &bull; <a href="https://t.me/CURRENT_AFFAIRS_REGULARLY">t.me/CURRENT_AFFAIRS_REGULARLY</a><br>Contact: @bunnytapas</footer>
+body{font-family:system-ui,Arial,sans-serif;margin:0;background:#fff8ec;color:#3a2a1a}
+header{background:#7b1e1e;color:#fff8ec;padding:16px;text-align:center}
+header h1{margin:0;font-size:20px}header p{margin:4px 0 0;font-size:13px;color:#f2cf6b}
+main{max-width:820px;margin:0 auto;padding:14px}
+.ovlb-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:10px 0}
+.ovlb-submit{background:#7b1e1e;color:#fff;border:0;border-radius:10px;padding:10px 18px;font-weight:700;cursor:pointer}
+.ovlb-result{background:#14532d;color:#fff;border-radius:12px;padding:14px;margin:10px 0;font-weight:700}
+.ovlb-q{background:#fff;border:1px solid #e8d9b8;border-radius:14px;padding:14px;margin:12px 0}
+.ovlb-qt{font-weight:700;white-space:pre-wrap;margin-bottom:10px}
+.ovlb-img{max-width:100%;border-radius:8px;margin:6px 0}
+.ovlb-opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border:1px solid #c9a86a;border-radius:10px;background:#fffdf6;cursor:pointer;font-size:15px}
+.ovlb-opt.ok{background:#dcfce7;border-color:#16a34a}
+.ovlb-opt.no{background:#fee2e2;border-color:#dc2626}
+.ovlb-exp{background:#fff8ec;border-left:4px solid #b8860b;border-radius:8px;padding:10px 12px;margin-top:10px;white-space:pre-wrap}
+.ovlb-demohead{background:linear-gradient(90deg,#b8860b,#e0a526);color:#fff;font-weight:700;text-align:center;padding:10px;border-radius:12px;margin:10px 0}
+.ovlb-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.ovlb-tab{border:1px solid #b8860b;background:#fff;border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:600}
+.ovlb-tab.on{background:#7b1e1e;color:#fff}
+footer{text-align:center;padding:18px;font-size:13px}
+</style>
+<script src="../assets/ovl-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-enc-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-batch-player.js?v=20261219"></script>
+</head><body>
+<header><h1 id="ovlbTitle">ASO Maths &amp; Reasoning Set 78</h1><p>Odisha Virtual Library · 🔒 Paid Batch</p></header>
+<main><div id="ovlbApp"><p>Loading…</p></div></main>
+<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> · Contact: @bunnytapas</footer>
 <script>
-const QS=[{"q": "A train 240 m long crosses a pole in 12 seconds and a platform in 32 seconds. What is the platform length?", "o": ["360 m", "480 m", "320 m", "400 m"], "a": 3, "e": "Speed = 240/12 = 20 m/s. Distance for platform = 20×32 = 640 m = train + platform, so platform = 640−240 = 400 m. Shortcut: platform = train×(32−12)/12 = 400 m. Answer: 400 m"}, {"q": "Two numbers are in ratio 5:7 and their LCM is 140. What is their sum?", "o": ["48", "56", "42", "60"], "a": 0, "e": "Let numbers be 5x and 7x; LCM = 35x = 140, so x = 4. Numbers are 20 and 28, sum = 48. Shortcut: sum = (5+7)×140/35 = 48. Answer: 48"}, {"q": "A deposit earns simple interest and becomes twice the principal in 6 years. After how many years from deposit will it amount to five times the principal?", "o": ["18 years", "24 years", "30 years", "20 years"], "a": 1, "e": "Interest equals principal in 6 years. Five times means interest = 4P, needing 4×6 = 24 years. Shortcut: each extra principal adds the doubling period. Answer: 24 years"}, {"q": "A shopkeeper marks goods 40% above cost and allows 20% discount. His profit percentage is:", "o": ["20%", "8%", "12%", "16%"], "a": 2, "e": "Let CP = 100, marked price = 140, selling price = 140×0.80 = 112. Profit = 12 on 100 = 12%. Shortcut: 1.40×0.80 = 1.12. Answer: 12%"}, {"q": "Meena and Ravi together paint a hall in 10 days, while Meena alone needs 15 days. Working alone, Ravi would finish the same hall in:", "o": ["25 days", "20 days", "35 days", "30 days"], "a": 3, "e": "Ravi's rate = 1/10 − 1/15 = 1/30 per day, so he needs 30 days. Shortcut: (10×15)/(15−10) = 30. Answer: 30 days"}, {"q": "A pipe fills a tank in 6 hours and another empties it in 9 hours. With both open, the tank fills in:", "o": ["18 hours", "15 hours", "12 hours", "27 hours"], "a": 0, "e": "Net rate = 1/6−1/9 = 1/18 tank per hour, so time = 18 hours. Shortcut: (6×9)/(9−6) = 18. Answer: 18 hours"}, {"q": "The average of 11 results is 50; the first six average 49 and the last six average 52. The sixth result is:", "o": ["54", "56", "52", "58"], "a": 1, "e": "Total = 550. First six sum = 294, last six sum = 312; sixth counted twice, so sixth = 294+312−550 = 56. Shortcut: overlap = sum of groups − total. Answer: 56"}, {"q": "A motorboat covers 36 km with the current in 3 hours and returns against the current in 6 hours. The current's speed is:", "o": ["2 km/h", "4 km/h", "3 km/h", "1.5 km/h"], "a": 2, "e": "Downstream speed = 12 km/h, upstream = 6 km/h; stream = (12−6)/2 = 3 km/h. Shortcut: half the difference of the two speeds. Answer: 3 km/h"}, {"q": "For a non-zero number t satisfying t + 1/t = 7, evaluate t² + 1/t².", "o": ["49", "51", "45", "47"], "a": 3, "e": "Squaring gives t² + 2 + 1/t² = 49, so t² + 1/t² = 47. Shortcut: subtract 2 from the square of the given sum. Answer: 47"}, {"q": "The smallest number which when divided by 12, 18 and 24 leaves remainder 5 in each case is:", "o": ["77", "72", "85", "67"], "a": 0, "e": "LCM of 12, 18, 24 = 72. Required number = 72 + 5 = 77, which leaves remainder 5 on division by each. Shortcut: LCM plus common remainder. Answer: 77"}, {"q": "A 60-litre container holds milk and water in the ratio 4:1. To change the ratio to 4:3 by adding water only, how much water is needed?", "o": ["20 litres", "24 litres", "16 litres", "28 litres"], "a": 1, "e": "Milk = 48 L, water = 12 L. For 4:3, water must be 36 L, so add 24 L. Shortcut: milk fixed at 48, target water = 48×3/4. Answer: 24 litres"}, {"q": "A man sells two articles at ₹990 each, gaining 10% on one and losing 10% on the other. His overall result is:", "o": ["1% gain", "No profit no loss", "1% loss", "2% loss"], "a": 2, "e": "CPs are 990/1.1 = 900 and 990/0.9 = 1100; total CP = 2000, SP = 1980, loss = 20 = 1%. Shortcut: equal SP with ±x% gives x²/100 % loss. Answer: 1% loss"}, {"q": "In a class, 60% are girls and there are 36 boys. Total students are:", "o": ["80", "96", "84", "90"], "a": 3, "e": "Boys are 40% of total, so total = 36/0.40 = 90. Girls = 54. Shortcut: divide by the boys' percentage share. Answer: 90"}, {"q": "₹10,000 grows to ₹13,310 in 3 years with interest compounded yearly. Find the annual rate.", "o": ["10%", "9%", "11%", "12%"], "a": 0, "e": "13310/10000 = 1.331 = 1.1³, so the yearly multiplier is 1.10 and rate is 10%. Shortcut: recognise 1331 = 11³ against 1000 = 10³. Answer: 10%"}, {"q": "A rectangle's length is increased by 20% and breadth decreased by 10%. Area changes by:", "o": ["10% increase", "8% increase", "2% increase", "12% increase"], "a": 1, "e": "New area factor = 1.20×0.90 = 1.08, an 8% increase. Shortcut: multiply the two factors, do not add percentages. Answer: 8% increase"}, {"q": "A sequence begins 5, 11, 19, 29, 41 with steadily widening gaps. Its next term is:", "o": ["53", "57", "55", "51"], "a": 2, "e": "Differences are 6, 8, 10, 12, so the next difference is 14 and the term is 41+14 = 55. Shortcut: second difference stays 2. Answer: 55"}, {"q": "In a cipher each letter of TIGER becomes UJHFS by moving one step forward. Applying the same rule, HORSE becomes:", "o": ["IPRTE", "GPSRD", "IPSTE", "IPSTF"], "a": 3, "e": "Shift each letter forward: H→I, O→P, R→S, S→T, E→F, giving IPSTF. Shortcut: apply the identical +1 shift throughout. Answer: IPSTF"}, {"q": "Pointing to a woman, Arun said, 'She is the daughter of my grandfather's only son.' The woman is Arun's:", "o": ["Sister", "Cousin", "Aunt", "Mother"], "a": 0, "e": "Grandfather's only son is Arun's father; father's daughter is Arun's sister. Shortcut: collapse only son to father first. Answer: Sister"}, {"q": "A clock shows 3:40. The angle between the hands is:", "o": ["120 degrees", "130 degrees", "140 degrees", "125 degrees"], "a": 1, "e": "Minute hand at 240° from 12; hour hand at 3×30 + 40×0.5 = 110°. Difference = 130°. Shortcut: |30H − 5.5M| = |90−220| = 130. Answer: 130 degrees"}, {"q": "If South-East becomes North, what will West become?", "o": ["North-East", "South-West", "South-East", "North-West"], "a": 2, "e": "South-East to North is a 135° anticlockwise turn; applying it to West (270°) gives 135°, which is South-East. Shortcut: rotate every direction by the same angle. Answer: South-East"}, {"q": "Five friends sit in a row; P is left of Q but right of R, S is right of Q, T is left of R. Order from left is:", "o": ["R T P Q S", "T P R Q S", "R P T Q S", "T R P Q S"], "a": 3, "e": "T left of R, R left of P, P left of Q, Q left of S gives T-R-P-Q-S. Shortcut: chain the inequalities T<R<P<Q<S. Answer: T R P Q S"}, {"q": "Two fair dice are rolled once. What is the chance that the faces total exactly eight?", "o": ["5/36", "1/6", "7/36", "1/9"], "a": 0, "e": "Pairs summing to 8: (2,6),(3,5),(4,4),(5,3),(6,2) = 5 of 36 outcomes. Shortcut: count ordered pairs for the required total. Answer: 5/36"}, {"q": "A cylinder and cone have same base radius and height. Ratio of their volumes is:", "o": ["1:3", "3:1", "2:1", "3:2"], "a": 1, "e": "Cylinder volume = πr²h; cone = (1/3)πr²h; ratio = 3:1. Shortcut: cone is one-third of the cylinder on same base and height. Answer: 3:1"}, {"q": "Eighteen workers can pave a courtyard in 15 days at equal pace. To finish the same paving in 10 days, how many workers are required?", "o": ["24", "30", "27", "21"], "a": 2, "e": "Worker-days = 18×15 = 270; for 10 days, workers = 270/10 = 27. Shortcut: inverse proportion keeps the product constant. Answer: 27"}, {"q": "A number increased by 25% gives 150. The number decreased by 20% would be:", "o": ["100", "90", "108", "96"], "a": 3, "e": "Original = 150/1.25 = 120; decreased by 20% gives 120×0.80 = 96. Shortcut: reverse the increase before applying decrease. Answer: 96"}];
-let cur=0,ans=Array(QS.length).fill(-1),left=25*60,tick=null;
-function startQuiz(){document.getElementById('start').style.display='none';document.getElementById('quiz').style.display='block';render();tick=setInterval(()=>{left--;let m=String(Math.floor(left/60)).padStart(2,'0'),s=String(left%60).padStart(2,'0');document.getElementById('timer').textContent=m+':'+s;if(left<=0)submitQuiz()},1000)}
-function render(){let q=QS[cur];document.getElementById('qno').textContent='Question '+(cur+1)+' / '+QS.length;document.getElementById('qtext').textContent=q.q;
-let o=document.getElementById('opts');o.innerHTML='';q.o.forEach((t,i)=>{let b=document.createElement('button');b.className='opt'+(ans[cur]===i?' sel':'');b.textContent='ABCD'[i]+'. '+t;b.onclick=()=>{ans[cur]=i;render()};o.appendChild(b)});
-let p=document.getElementById('pal');p.innerHTML='';QS.forEach((_,i)=>{let b=document.createElement('button');b.textContent=i+1;if(ans[i]>=0)b.className='done';b.onclick=()=>{cur=i;render()};p.appendChild(b)})}
-function move(d){cur=Math.min(QS.length-1,Math.max(0,cur+d));render()}
-function submitQuiz(){clearInterval(tick);let score=0,ok=0,bad=0,skip=0,h='';
-QS.forEach((q,i)=>{if(ans[i]===-1)skip++;else if(ans[i]===q.a){score+=1;ok++}else{score-=0.25;bad++}
-h+='<div class="card"><b>Q'+(i+1)+'.</b> '+q.q+'<br>';q.o.forEach((t,j)=>{let c=j===q.a?'correct':(j===ans[i]?'wrong':'');h+='<button class="opt '+c+'" disabled>'+'ABCD'[j]+'. '+t+'</button>'});h+='<div class="exp"><b>Explanation:</b> '+q.e+'</div></div>'});
-document.getElementById('quiz').style.display='none';let r=document.getElementById('result');r.style.display='block';
-r.innerHTML='<h2>Result</h2><p><b>Score: '+score.toFixed(2)+' / 25</b></p><p>Correct: '+ok+' &bull; Wrong: '+bad+' &bull; Skipped: '+skip+'</p><button onclick="location.reload()">Restart</button>'+h;window.scrollTo(0,0)}
-</script></body></html>
+OVL_BATCH_PLAYER({"batchId": "aso-batch", "combos": ["combo-all"], "bind": "OVL-ASO-BATCH-DEVICE-BIND-v1", "asset": "../assets/set100-aso-mathsreasoning-enc.js?v=20261219", "global": "OVL_ENC_SET100_ASO_MATHSREASONING", "demoAsset": "../assets/aso-batch-demo.js?v=20261219", "demoGlobal": "OVL_DEMO_ASO_BATCH", "file": "OVL_ASO_MathsReasoning_Set78.html", "title": "ASO Maths & Reasoning Set 78", "label": "OPSC ASO Set100"});
+</script>
+</body></html>

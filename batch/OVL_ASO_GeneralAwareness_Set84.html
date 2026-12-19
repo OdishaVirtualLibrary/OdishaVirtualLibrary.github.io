@@ -1,44 +1,37 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
 <title>ASO General Awareness Set 84 | Odisha Virtual Library</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#fdf6e9;color:#2b2118;font-size:16px;line-height:1.55}
-header{background:#6d1020;color:#fff8ec;padding:18px 16px;text-align:center}header h1{margin:0;font-size:26px;letter-spacing:.5px}header p{margin:4px 0 0;font-style:italic;color:#f3d9a4}
-.wrap{max-width:760px;margin:0 auto;padding:16px;position:relative}
-.wrap:before{content:"Odisha Virtual Library";position:fixed;inset:45% 0 auto;text-align:center;font-size:42px;color:rgba(109,16,32,.06);transform:rotate(-18deg);pointer-events:none;font-weight:bold}
-.card{background:#fffdf7;border:1px solid #e6d3ae;border-radius:14px;padding:18px;margin:14px 0;box-shadow:0 2px 10px rgba(0,0,0,.06);position:relative}
-button{background:#6d1020;color:#fff;border:0;border-radius:10px;padding:12px 20px;font-family:inherit;font-size:16px;cursor:pointer;margin:6px 6px 6px 0}
-button.alt{background:#fff;color:#6d1020;border:2px solid #6d1020}
-.opt{display:block;width:100%;text-align:left;background:#fff8ec;color:#2b2118;border:1.5px solid #d9bd8a;margin:8px 0;padding:12px}
-.opt.sel{background:#6d1020;color:#fff}.opt.correct{background:#1e6b34;color:#fff}.opt.wrong{background:#a11;color:#fff}
-#timer{font-weight:bold;color:#6d1020}.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-.palette{display:flex;flex-wrap:wrap;gap:6px}.palette button{padding:6px 10px;font-size:13px;background:#efe0c3;color:#6d1020}.palette button.done{background:#6d1020;color:#fff}
-.exp{background:#fdf1d7;border-left:4px solid #6d1020;padding:10px 12px;margin-top:10px;white-space:pre-wrap;word-wrap:break-word}
-footer{text-align:center;padding:20px 12px;color:#6d1020;font-size:14px}footer a{color:#6d1020}
-@media(max-width:412px){body{font-size:15px}header h1{font-size:22px}.wrap{padding:10px}}
-</style></head><body>
-<header><h1>Odisha Virtual Library</h1><p>Explore. Learn. Grow.</p></header>
-<div class="wrap">
-<div class="card" id="start"><h2>ASO General Awareness Set 84</h2><p>General Awareness — Science, World and India</p><p>25 Questions &bull; 25 Minutes &bull; +1 for correct, &minus;0.25 for wrong</p><button onclick="startQuiz()">Start Test</button></div>
-<div class="card" id="quiz" style="display:none">
-<div class="meta"><span id="qno"></span><span id="timer">25:00</span></div>
-<div class="palette" id="pal"></div>
-<h3 id="qtext"></h3><div id="opts"></div>
-<button class="alt" onclick="move(-1)">Previous</button><button class="alt" onclick="move(1)">Next</button>
-<button onclick="submitQuiz()">Submit</button></div>
-<div class="card" id="result" style="display:none"></div>
-</div>
-<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> &bull; <a href="https://t.me/GovernmentJob_Odisha">t.me/GovernmentJob_Odisha</a> &bull; <a href="https://t.me/CURRENT_AFFAIRS_REGULARLY">t.me/CURRENT_AFFAIRS_REGULARLY</a><br>Contact: @bunnytapas</footer>
+body{font-family:system-ui,Arial,sans-serif;margin:0;background:#fff8ec;color:#3a2a1a}
+header{background:#7b1e1e;color:#fff8ec;padding:16px;text-align:center}
+header h1{margin:0;font-size:20px}header p{margin:4px 0 0;font-size:13px;color:#f2cf6b}
+main{max-width:820px;margin:0 auto;padding:14px}
+.ovlb-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:10px 0}
+.ovlb-submit{background:#7b1e1e;color:#fff;border:0;border-radius:10px;padding:10px 18px;font-weight:700;cursor:pointer}
+.ovlb-result{background:#14532d;color:#fff;border-radius:12px;padding:14px;margin:10px 0;font-weight:700}
+.ovlb-q{background:#fff;border:1px solid #e8d9b8;border-radius:14px;padding:14px;margin:12px 0}
+.ovlb-qt{font-weight:700;white-space:pre-wrap;margin-bottom:10px}
+.ovlb-img{max-width:100%;border-radius:8px;margin:6px 0}
+.ovlb-opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border:1px solid #c9a86a;border-radius:10px;background:#fffdf6;cursor:pointer;font-size:15px}
+.ovlb-opt.ok{background:#dcfce7;border-color:#16a34a}
+.ovlb-opt.no{background:#fee2e2;border-color:#dc2626}
+.ovlb-exp{background:#fff8ec;border-left:4px solid #b8860b;border-radius:8px;padding:10px 12px;margin-top:10px;white-space:pre-wrap}
+.ovlb-demohead{background:linear-gradient(90deg,#b8860b,#e0a526);color:#fff;font-weight:700;text-align:center;padding:10px;border-radius:12px;margin:10px 0}
+.ovlb-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.ovlb-tab{border:1px solid #b8860b;background:#fff;border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:600}
+.ovlb-tab.on{background:#7b1e1e;color:#fff}
+footer{text-align:center;padding:18px;font-size:13px}
+</style>
+<script src="../assets/ovl-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-enc-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-batch-player.js?v=20261219"></script>
+</head><body>
+<header><h1 id="ovlbTitle">ASO General Awareness Set 84</h1><p>Odisha Virtual Library · 🔒 Paid Batch</p></header>
+<main><div id="ovlbApp"><p>Loading…</p></div></main>
+<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> · Contact: @bunnytapas</footer>
 <script>
-const QS=[{"q": "A science corner display notes that the chemical symbol for gold, derived from its Latin name aurum, is:", "o": ["Au", "Ag", "Gd", "Go"], "a": 0, "e": "Au comes from aurum, the Latin word for gold; Ag is silver, from argentum."}, {"q": "In a geography quiz at school, the longest river in the world is generally identified as the:", "o": ["Amazon", "Nile", "Yangtze", "Mississippi"], "a": 1, "e": "The Nile, about 6,650 km long, is generally regarded as the world's longest river, slightly ahead of the Amazon."}, {"q": "A health-awareness poster says the vitamin synthesised in human skin in sunlight is:", "o": ["Vitamin A", "Vitamin B12", "Vitamin D", "Vitamin C"], "a": 2, "e": "Skin produces vitamin D on exposure to sunlight, which is why it is called the sunshine vitamin."}, {"q": "During a space-science talk, the first artificial satellite launched in 1957 was named:", "o": ["Explorer 1", "Aryabhata", "Vostok 1", "Sputnik 1"], "a": 3, "e": "The Soviet Union launched Sputnik 1 on 4 October 1957, the first artificial satellite to orbit Earth."}, {"q": "A civics chart lists the national emblem of India as adapted from the Lion Capital at:", "o": ["Sarnath", "Pataliputra", "Sanchi", "Lumbini"], "a": 0, "e": "The national emblem is adapted from the Lion Capital of Ashoka at Sarnath, adopted on 26 January 1950."}, {"q": "In a sports bulletin, the Olympic Games are held normally at an interval of how many years?", "o": ["Two years", "Four years", "Three years", "Five years"], "a": 1, "e": "The Summer and Winter Olympics each repeat every four years, offset by two years from each other."}, {"q": "A computer-literacy class defines CPU as the abbreviation standing for:", "o": ["Computer Personal Unit", "Central Program Utility", "Central Processing Unit", "Control Processing Utility"], "a": 2, "e": "CPU stands for Central Processing Unit, the main processor that executes instructions in a computer."}, {"q": "While discussing human anatomy, a teacher says the largest organ of the human body is the:", "o": ["Liver", "Heart", "Lung", "Skin"], "a": 3, "e": "Skin is the largest organ by surface area and weight, protecting the body and regulating temperature."}, {"q": "A GK flashcard states that the headquarters of the United Nations is located in the city of:", "o": ["New York", "Geneva", "Paris", "Vienna"], "a": 0, "e": "UN headquarters is in New York City; Geneva, Vienna and Nairobi host other major UN offices."}, {"q": "In a railway-awareness note, the longest railway platform in India is at the station named:", "o": ["Gorakhpur", "Hubballi", "Kharagpur", "Kollam"], "a": 1, "e": "Hubballi station in Karnataka has India's longest platform, about 1,507 metres, surpassing Gorakhpur."}, {"q": "A music-class handout credits the invention of the sitar, by popular tradition, to the musician:", "o": ["Tansen", "Baiju Bawra", "Amir Khusrau", "Tyagaraja"], "a": 2, "e": "Tradition credits Amir Khusrau with developing the sitar from Persian instruments in the Delhi Sultanate period."}, {"q": "During an environment week quiz, the gas mainly responsible for the greenhouse effect among these is:", "o": ["Oxygen", "Nitrogen", "Argon", "Carbon dioxide"], "a": 3, "e": "Carbon dioxide from fossil fuels is the principal long-lived greenhouse gas driving human-caused warming."}, {"q": "A banking-awareness leaflet says the Reserve Bank of India was established in the year:", "o": ["1935", "1947", "1950", "1921"], "a": 0, "e": "The RBI was established on 1 April 1935 under the RBI Act, 1934, and nationalised in 1949."}, {"q": "In a literature corner, the epic 'Meghaduta' describing a cloud-messenger was composed by:", "o": ["Bhavabhuti", "Kalidasa", "Banabhatta", "Vishakhadatta"], "a": 1, "e": "Kalidasa's Meghaduta is a lyrical poem where a yaksha sends a message to his wife through a cloud."}, {"q": "A defence-studies note says the highest gallantry award of India in wartime is the:", "o": ["Maha Vir Chakra", "Ashoka Chakra", "Param Vir Chakra", "Kirti Chakra"], "a": 2, "e": "Param Vir Chakra is India's highest wartime gallantry award; Ashoka Chakra is the highest in peacetime."}, {"q": "While reading a map of India, a student notes the Tropic of Cancer passes through how many Indian states?", "o": ["Seven", "Nine", "Six", "Eight"], "a": 3, "e": "The Tropic of Cancer passes through eight states: Gujarat, Rajasthan, MP, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram."}, {"q": "A science-museum label gives the SI unit of electric current as the:", "o": ["Ampere", "Volt", "Ohm", "Watt"], "a": 0, "e": "The ampere is the SI unit of electric current; volt measures potential, ohm resistance and watt power."}, {"q": "In a current-affairs briefing, the G20 summit is described as a forum of major economies numbering:", "o": ["20 countries only", "19 countries and the EU", "18 countries and the AU", "21 countries only"], "a": 1, "e": "The G20 comprises 19 countries plus the European Union, with the African Union admitted as a member in 2023."}, {"q": "A history-of-science slide credits the discovery of penicillin in 1928 to the scientist:", "o": ["Louis Pasteur", "Robert Koch", "Alexander Fleming", "Edward Jenner"], "a": 2, "e": "Alexander Fleming noticed penicillin's antibacterial action in 1928; it was later developed as a drug by Florey and Chain."}, {"q": "During a road-safety drive, a poster says a red traffic light at a crossing instructs drivers to:", "o": ["Proceed slowly", "Turn left only", "Sound the horn", "Stop"], "a": 3, "e": "Red means stop and wait behind the stop line until the signal turns green."}, {"q": "A general-knowledge card states that the currency of Japan, used in Tokyo markets, is the:", "o": ["Yen", "Won", "Yuan", "Ringgit"], "a": 0, "e": "Japan's currency is the yen; won is Korean, yuan Chinese and ringgit Malaysian."}, {"q": "In an agriculture note, the crop season sown in winter and harvested in spring in India is called:", "o": ["Kharif", "Rabi", "Zaid", "Boro"], "a": 1, "e": "Rabi crops like wheat and mustard are sown in winter (Oct-Dec) and harvested in spring."}, {"q": "A quiz on inventions asks who is credited with the first practical telephone patent in 1876:", "o": ["Thomas Edison", "Nikola Tesla", "Alexander Graham Bell", "Guglielmo Marconi"], "a": 2, "e": "Alexander Graham Bell received the first telephone patent in 1876; Edison and Tesla worked on electric systems."}, {"q": "While discussing Indian Railways, the first passenger train in 1853 ran between Bombay and:", "o": ["Pune", "Kalyan", "Surat", "Thane"], "a": 3, "e": "The first passenger train ran from Bori Bunder, Bombay, to Thane on 16 April 1853, covering 34 km."}, {"q": "A sports-history note says India won its first Olympic gold medal in hockey in the year:", "o": ["1928", "1932", "1936", "1948"], "a": 0, "e": "India won hockey gold at the 1928 Amsterdam Olympics, beginning a run of six consecutive golds."}];
-let cur=0,ans=Array(QS.length).fill(-1),left=25*60,tick=null;
-function startQuiz(){document.getElementById('start').style.display='none';document.getElementById('quiz').style.display='block';render();tick=setInterval(()=>{left--;let m=String(Math.floor(left/60)).padStart(2,'0'),s=String(left%60).padStart(2,'0');document.getElementById('timer').textContent=m+':'+s;if(left<=0)submitQuiz()},1000)}
-function render(){let q=QS[cur];document.getElementById('qno').textContent='Question '+(cur+1)+' / '+QS.length;document.getElementById('qtext').textContent=q.q;
-let o=document.getElementById('opts');o.innerHTML='';q.o.forEach((t,i)=>{let b=document.createElement('button');b.className='opt'+(ans[cur]===i?' sel':'');b.textContent='ABCD'[i]+'. '+t;b.onclick=()=>{ans[cur]=i;render()};o.appendChild(b)});
-let p=document.getElementById('pal');p.innerHTML='';QS.forEach((_,i)=>{let b=document.createElement('button');b.textContent=i+1;if(ans[i]>=0)b.className='done';b.onclick=()=>{cur=i;render()};p.appendChild(b)})}
-function move(d){cur=Math.min(QS.length-1,Math.max(0,cur+d));render()}
-function submitQuiz(){clearInterval(tick);let score=0,ok=0,bad=0,skip=0,h='';
-QS.forEach((q,i)=>{if(ans[i]===-1)skip++;else if(ans[i]===q.a){score+=1;ok++}else{score-=0.25;bad++}
-h+='<div class="card"><b>Q'+(i+1)+'.</b> '+q.q+'<br>';q.o.forEach((t,j)=>{let c=j===q.a?'correct':(j===ans[i]?'wrong':'');h+='<button class="opt '+c+'" disabled>'+'ABCD'[j]+'. '+t+'</button>'});h+='<div class="exp"><b>Explanation:</b> '+q.e+'</div></div>'});
-document.getElementById('quiz').style.display='none';let r=document.getElementById('result');r.style.display='block';
-r.innerHTML='<h2>Result</h2><p><b>Score: '+score.toFixed(2)+' / 25</b></p><p>Correct: '+ok+' &bull; Wrong: '+bad+' &bull; Skipped: '+skip+'</p><button onclick="location.reload()">Restart</button>'+h;window.scrollTo(0,0)}
-</script></body></html>
+OVL_BATCH_PLAYER({"batchId": "aso-batch", "combos": ["combo-all"], "bind": "OVL-ASO-BATCH-DEVICE-BIND-v1", "asset": "../assets/set100-aso-generalawareness-enc.js?v=20261219", "global": "OVL_ENC_SET100_ASO_GENERALAWARENESS", "demoAsset": "../assets/aso-batch-demo.js?v=20261219", "demoGlobal": "OVL_DEMO_ASO_BATCH", "file": "OVL_ASO_GeneralAwareness_Set84.html", "title": "ASO General Awareness Set 84", "label": "OPSC ASO Set100"});
+</script>
+</body></html>

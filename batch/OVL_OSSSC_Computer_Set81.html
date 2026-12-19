@@ -1,44 +1,37 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
 <title>OSSSC Computer Set 81 | Odisha Virtual Library</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#fdf6e9;color:#2b2118;font-size:16px;line-height:1.55}
-header{background:#6d1020;color:#fff8ec;padding:18px 16px;text-align:center}header h1{margin:0;font-size:26px;letter-spacing:.5px}header p{margin:4px 0 0;font-style:italic;color:#f3d9a4}
-.wrap{max-width:760px;margin:0 auto;padding:16px;position:relative}
-.wrap:before{content:"Odisha Virtual Library";position:fixed;inset:45% 0 auto;text-align:center;font-size:42px;color:rgba(109,16,32,.06);transform:rotate(-18deg);pointer-events:none;font-weight:bold}
-.card{background:#fffdf7;border:1px solid #e6d3ae;border-radius:14px;padding:18px;margin:14px 0;box-shadow:0 2px 10px rgba(0,0,0,.06);position:relative}
-button{background:#6d1020;color:#fff;border:0;border-radius:10px;padding:12px 20px;font-family:inherit;font-size:16px;cursor:pointer;margin:6px 6px 6px 0}
-button.alt{background:#fff;color:#6d1020;border:2px solid #6d1020}
-.opt{display:block;width:100%;text-align:left;background:#fff8ec;color:#2b2118;border:1.5px solid #d9bd8a;margin:8px 0;padding:12px}
-.opt.sel{background:#6d1020;color:#fff}.opt.correct{background:#1e6b34;color:#fff}.opt.wrong{background:#a11;color:#fff}
-#timer{font-weight:bold;color:#6d1020}.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-.palette{display:flex;flex-wrap:wrap;gap:6px}.palette button{padding:6px 10px;font-size:13px;background:#efe0c3;color:#6d1020}.palette button.done{background:#6d1020;color:#fff}
-.exp{background:#fdf1d7;border-left:4px solid #6d1020;padding:10px 12px;margin-top:10px;white-space:pre-wrap;word-wrap:break-word}
-footer{text-align:center;padding:20px 12px;color:#6d1020;font-size:14px}footer a{color:#6d1020}
-@media(max-width:412px){body{font-size:15px}header h1{font-size:22px}.wrap{padding:10px}}
-</style></head><body>
-<header><h1>Odisha Virtual Library</h1><p>Explore. Learn. Grow.</p></header>
-<div class="wrap">
-<div class="card" id="start"><h2>OSSSC Computer Set 81</h2><p>Computer Fundamentals, Internet and Office Tools</p><p>25 Questions &bull; 25 Minutes &bull; +1 for correct, &minus;0.25 for wrong</p><button onclick="startQuiz()">Start Test</button></div>
-<div class="card" id="quiz" style="display:none">
-<div class="meta"><span id="qno"></span><span id="timer">25:00</span></div>
-<div class="palette" id="pal"></div>
-<h3 id="qtext"></h3><div id="opts"></div>
-<button class="alt" onclick="move(-1)">Previous</button><button class="alt" onclick="move(1)">Next</button>
-<button onclick="submitQuiz()">Submit</button></div>
-<div class="card" id="result" style="display:none"></div>
-</div>
-<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> &bull; <a href="https://t.me/GovernmentJob_Odisha">t.me/GovernmentJob_Odisha</a> &bull; <a href="https://t.me/CURRENT_AFFAIRS_REGULARLY">t.me/CURRENT_AFFAIRS_REGULARLY</a><br>Contact: @bunnytapas</footer>
+body{font-family:system-ui,Arial,sans-serif;margin:0;background:#fff8ec;color:#3a2a1a}
+header{background:#7b1e1e;color:#fff8ec;padding:16px;text-align:center}
+header h1{margin:0;font-size:20px}header p{margin:4px 0 0;font-size:13px;color:#f2cf6b}
+main{max-width:820px;margin:0 auto;padding:14px}
+.ovlb-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:10px 0}
+.ovlb-submit{background:#7b1e1e;color:#fff;border:0;border-radius:10px;padding:10px 18px;font-weight:700;cursor:pointer}
+.ovlb-result{background:#14532d;color:#fff;border-radius:12px;padding:14px;margin:10px 0;font-weight:700}
+.ovlb-q{background:#fff;border:1px solid #e8d9b8;border-radius:14px;padding:14px;margin:12px 0}
+.ovlb-qt{font-weight:700;white-space:pre-wrap;margin-bottom:10px}
+.ovlb-img{max-width:100%;border-radius:8px;margin:6px 0}
+.ovlb-opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border:1px solid #c9a86a;border-radius:10px;background:#fffdf6;cursor:pointer;font-size:15px}
+.ovlb-opt.ok{background:#dcfce7;border-color:#16a34a}
+.ovlb-opt.no{background:#fee2e2;border-color:#dc2626}
+.ovlb-exp{background:#fff8ec;border-left:4px solid #b8860b;border-radius:8px;padding:10px 12px;margin-top:10px;white-space:pre-wrap}
+.ovlb-demohead{background:linear-gradient(90deg,#b8860b,#e0a526);color:#fff;font-weight:700;text-align:center;padding:10px;border-radius:12px;margin:10px 0}
+.ovlb-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.ovlb-tab{border:1px solid #b8860b;background:#fff;border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:600}
+.ovlb-tab.on{background:#7b1e1e;color:#fff}
+footer{text-align:center;padding:18px;font-size:13px}
+</style>
+<script src="../assets/ovl-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-enc-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-batch-player.js?v=20261219"></script>
+</head><body>
+<header><h1 id="ovlbTitle">OSSSC Computer Set 81</h1><p>Odisha Virtual Library · 🔒 Paid Batch</p></header>
+<main><div id="ovlbApp"><p>Loading…</p></div></main>
+<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> · Contact: @bunnytapas</footer>
 <script>
-const QS=[{"q": "In a computer lab at a Cuttack institute, an instructor asks which part of the computer is called its brain because it performs calculations and controls operations.", "o": ["RAM", "Hard disk", "Monitor", "CPU"], "a": 3, "e": "The Central Processing Unit performs arithmetic, logic and control operations, so it is called the brain of the computer."}, {"q": "During a typing class in Bhubaneswar, students are asked which key combination copies selected text in most Windows applications.", "o": ["Ctrl + V", "Ctrl + C", "Ctrl + X", "Ctrl + Z"], "a": 1, "e": "Ctrl + C copies the selection to the clipboard; Ctrl + V pastes, Ctrl + X cuts and Ctrl + Z undoes."}, {"q": "A teacher in Sambalpur asks her class what the abbreviation RAM stands for in computer memory terminology.", "o": ["Read Access Memory", "Rapid Application Module", "Random Access Memory", "Remote Access Machine"], "a": 2, "e": "RAM stands for Random Access Memory, the volatile working memory used by running programs."}, {"q": "In a networking workshop at Rourkela, participants are asked which device connects multiple computers within a local area network and forwards data to the intended port.", "o": ["Switch", "Modem", "Printer", "Scanner"], "a": 0, "e": "A network switch forwards data frames to the specific device port they are addressed to within a LAN."}, {"q": "During a file-management lesson in Puri, students are asked which file extension commonly indicates a portable document format file.", "o": [".docx", ".pdf", ".xlsx", ".pptx"], "a": 1, "e": "Files with the .pdf extension are Portable Document Format files; the others are Word, Excel and PowerPoint formats."}, {"q": "A quizmaster in Berhampur asks which of the following is an example of an operating system used on personal computers.", "o": ["MS Word", "Google Chrome", "Adobe Photoshop", "Windows"], "a": 3, "e": "Windows is an operating system; Word, Chrome and Photoshop are application software running on an operating system."}, {"q": "In a spreadsheet class at Balasore, learners are asked which symbol must begin a formula in Microsoft Excel.", "o": ["= (equal sign)", "# (hash)", "@ (at sign)", "$ (dollar sign)"], "a": 0, "e": "Every Excel formula begins with an equal sign, which tells the program to calculate the following expression."}, {"q": "During an internet-awareness session in Angul, students are asked what the 'www' in a web address stands for.", "o": ["World Web Window", "Wide World Web", "World Wide Web", "Web World Wide"], "a": 2, "e": "WWW stands for World Wide Web, the system of linked web pages accessed over the internet."}, {"q": "A hardware trainer in Dhenkanal asks which storage device has no moving parts and is faster than a traditional hard disk drive.", "o": ["SSD", "HDD", "CD-ROM", "Floppy disk"], "a": 0, "e": "A Solid State Drive stores data in flash memory with no moving parts, making it faster and more shock-resistant than an HDD."}, {"q": "In a programming club at Jajpur, beginners are asked which symbol is used for a single-line comment in the Python language.", "o": ["//", "/*", "#", "--"], "a": 2, "e": "Python uses the hash symbol # to begin a single-line comment; // is used in languages like Java and C++."}, {"q": "During a cybersecurity talk in Khordha, students are asked what a 'phishing' attack attempts to do.", "o": ["Speed up a computer", "Repair damaged files", "Increase internet bandwidth", "Trick users into revealing sensitive information"], "a": 3, "e": "Phishing uses deceptive messages or websites to trick people into revealing passwords or financial details."}, {"q": "A teacher in Keonjhar asks which unit is used to measure the speed of a computer processor.", "o": ["Bytes", "Hertz (GHz)", "Pixels", "Watts"], "a": 1, "e": "Processor clock speed is measured in hertz, usually gigahertz; bytes measure storage and pixels measure display resolution."}, {"q": "In a database class at Baripada, students are asked which SQL command is used to retrieve data from a table.", "o": ["INSERT", "DELETE", "SELECT", "UPDATE"], "a": 2, "e": "The SELECT command retrieves rows from a database table; INSERT adds, UPDATE modifies and DELETE removes rows."}, {"q": "During a presentation-skills session in Jeypore, learners are asked which Microsoft Office application is mainly used for creating slide shows.", "o": ["Excel", "PowerPoint", "Access", "Outlook"], "a": 1, "e": "Microsoft PowerPoint is designed for creating slide-based presentations; Excel is for spreadsheets and Outlook for email."}, {"q": "A computer instructor in Koraput asks how many bits make up one byte in standard computer architecture.", "o": ["8 bits", "4 bits", "16 bits", "32 bits"], "a": 0, "e": "One byte consists of eight bits, enough to represent values from 0 to 255."}, {"q": "In a web-design class at Rayagada, students are asked which language is used to structure the content of web pages.", "o": ["CSS", "SQL", "Python", "HTML"], "a": 3, "e": "HTML, HyperText Markup Language, structures web page content; CSS styles it and SQL queries databases."}, {"q": "During an email-etiquette workshop in Bargarh, participants are asked what 'CC' means when sending an email.", "o": ["Computer Copy", "Central Copy", "Coded Copy", "Carbon Copy"], "a": 3, "e": "CC stands for Carbon Copy and sends a visible copy of the email to additional recipients."}, {"q": "A teacher in Nuapada asks which key is used to delete the character to the left of the cursor while typing.", "o": ["Backspace", "Delete", "Insert", "End"], "a": 0, "e": "Backspace removes the character before the cursor, while Delete removes the character after it."}, {"q": "In a graphics class at Bolangir, students are asked what the abbreviation 'JPEG' is associated with.", "o": ["Audio files", "Image files", "Video files", "Text files"], "a": 1, "e": "JPEG is a common compressed image file format used for photographs on the web and in cameras."}, {"q": "During a hardware-identification test in Malkangiri, learners are asked which port is commonly used to connect pen drives and keyboards today.", "o": ["VGA port", "PS/2 port", "USB port", "Serial port"], "a": 2, "e": "USB ports are the standard connectors for pen drives, keyboards, mice and many other peripherals."}, {"q": "A quizmaster in Boudh asks which company developed the Android operating system originally before Google acquired it.", "o": ["Android Inc.", "Microsoft", "Apple", "Nokia"], "a": 0, "e": "Android was developed by Android Inc., which Google acquired in 2005 and later released as an open platform."}, {"q": "In a spreadsheet exercise at Nayagarh, students are asked which function adds all numbers in a range of cells in Excel.", "o": ["ADD", "TOTAL", "COUNT", "SUM"], "a": 3, "e": "The SUM function totals the numbers in a specified range, such as =SUM(A1:A10)."}, {"q": "During a cloud-computing talk in Ganjam, participants are asked which of the following is a cloud storage service.", "o": ["Pen drive", "CD", "Google Drive", "External hard disk"], "a": 2, "e": "Google Drive stores files on remote servers accessed through the internet, unlike physical storage devices."}, {"q": "A teacher in Kalahandi asks which keyboard shortcut undoes the last action in most Windows programs.", "o": ["Ctrl + Y", "Ctrl + Z", "Ctrl + A", "Ctrl + S"], "a": 1, "e": "Ctrl + Z undoes the most recent action; Ctrl + Y redoes, Ctrl + A selects all and Ctrl + S saves."}, {"q": "In a binary-numbers lesson at Jharsuguda, students are asked what is the decimal value of the binary number 1010.", "o": ["8", "10", "12", "5"], "a": 1, "e": "Binary 1010 equals 8 + 0 + 2 + 0, which is 10 in decimal."}];
-let cur=0,ans=Array(QS.length).fill(-1),left=25*60,tick=null;
-function startQuiz(){document.getElementById('start').style.display='none';document.getElementById('quiz').style.display='block';render();tick=setInterval(()=>{left--;let m=String(Math.floor(left/60)).padStart(2,'0'),s=String(left%60).padStart(2,'0');document.getElementById('timer').textContent=m+':'+s;if(left<=0)submitQuiz()},1000)}
-function render(){let q=QS[cur];document.getElementById('qno').textContent='Question '+(cur+1)+' / '+QS.length;document.getElementById('qtext').textContent=q.q;
-let o=document.getElementById('opts');o.innerHTML='';q.o.forEach((t,i)=>{let b=document.createElement('button');b.className='opt'+(ans[cur]===i?' sel':'');b.textContent='ABCD'[i]+'. '+t;b.onclick=()=>{ans[cur]=i;render()};o.appendChild(b)});
-let p=document.getElementById('pal');p.innerHTML='';QS.forEach((_,i)=>{let b=document.createElement('button');b.textContent=i+1;if(ans[i]>=0)b.className='done';b.onclick=()=>{cur=i;render()};p.appendChild(b)})}
-function move(d){cur=Math.min(QS.length-1,Math.max(0,cur+d));render()}
-function submitQuiz(){clearInterval(tick);let score=0,ok=0,bad=0,skip=0,h='';
-QS.forEach((q,i)=>{if(ans[i]===-1)skip++;else if(ans[i]===q.a){score+=1;ok++}else{score-=0.25;bad++}
-h+='<div class="card"><b>Q'+(i+1)+'.</b> '+q.q+'<br>';q.o.forEach((t,j)=>{let c=j===q.a?'correct':(j===ans[i]?'wrong':'');h+='<button class="opt '+c+'" disabled>'+'ABCD'[j]+'. '+t+'</button>'});h+='<div class="exp"><b>Explanation:</b> '+q.e+'</div></div>'});
-document.getElementById('quiz').style.display='none';let r=document.getElementById('result');r.style.display='block';
-r.innerHTML='<h2>Result</h2><p><b>Score: '+score.toFixed(2)+' / 25</b></p><p>Correct: '+ok+' &bull; Wrong: '+bad+' &bull; Skipped: '+skip+'</p><button onclick="location.reload()">Restart</button>'+h;window.scrollTo(0,0)}
-</script></body></html>
+OVL_BATCH_PLAYER({"batchId": "osssc-batch", "combos": ["combo-all"], "bind": "OVL-OSSSC-BATCH-DEVICE-BIND-v1", "asset": "../assets/set100-osssc-computer-enc.js?v=20261219", "global": "OVL_ENC_SET100_OSSSC_COMPUTER", "demoAsset": "../assets/osssc-batch-demo.js?v=20261219", "demoGlobal": "OVL_DEMO_OSSSC_BATCH", "file": "OVL_OSSSC_Computer_Set81.html", "title": "OSSSC Computer Set 81", "label": "OSSSC Set100"});
+</script>
+</body></html>

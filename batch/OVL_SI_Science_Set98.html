@@ -1,44 +1,37 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
 <title>SI Science Set 98 | Odisha Virtual Library</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#fdf6e9;color:#2b2118;font-size:16px;line-height:1.55}
-header{background:#6d1020;color:#fff8ec;padding:18px 16px;text-align:center}header h1{margin:0;font-size:26px;letter-spacing:.5px}header p{margin:4px 0 0;font-style:italic;color:#f3d9a4}
-.wrap{max-width:760px;margin:0 auto;padding:16px;position:relative}
-.wrap:before{content:"Odisha Virtual Library";position:fixed;inset:45% 0 auto;text-align:center;font-size:42px;color:rgba(109,16,32,.06);transform:rotate(-18deg);pointer-events:none;font-weight:bold}
-.card{background:#fffdf7;border:1px solid #e6d3ae;border-radius:14px;padding:18px;margin:14px 0;box-shadow:0 2px 10px rgba(0,0,0,.06);position:relative}
-button{background:#6d1020;color:#fff;border:0;border-radius:10px;padding:12px 20px;font-family:inherit;font-size:16px;cursor:pointer;margin:6px 6px 6px 0}
-button.alt{background:#fff;color:#6d1020;border:2px solid #6d1020}
-.opt{display:block;width:100%;text-align:left;background:#fff8ec;color:#2b2118;border:1.5px solid #d9bd8a;margin:8px 0;padding:12px}
-.opt.sel{background:#6d1020;color:#fff}.opt.correct{background:#1e6b34;color:#fff}.opt.wrong{background:#a11;color:#fff}
-#timer{font-weight:bold;color:#6d1020}.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-.palette{display:flex;flex-wrap:wrap;gap:6px}.palette button{padding:6px 10px;font-size:13px;background:#efe0c3;color:#6d1020}.palette button.done{background:#6d1020;color:#fff}
-.exp{background:#fdf1d7;border-left:4px solid #6d1020;padding:10px 12px;margin-top:10px;white-space:pre-wrap;word-wrap:break-word}
-footer{text-align:center;padding:20px 12px;color:#6d1020;font-size:14px}footer a{color:#6d1020}
-@media(max-width:412px){body{font-size:15px}header h1{font-size:22px}.wrap{padding:10px}}
-</style></head><body>
-<header><h1>Odisha Virtual Library</h1><p>Explore. Learn. Grow.</p></header>
-<div class="wrap">
-<div class="card" id="start"><h2>SI Science Set 98</h2><p>General Science — Physics, Chemistry and Biology</p><p>25 Questions &bull; 25 Minutes &bull; +1 for correct, &minus;0.25 for wrong</p><button onclick="startQuiz()">Start Test</button></div>
-<div class="card" id="quiz" style="display:none">
-<div class="meta"><span id="qno"></span><span id="timer">25:00</span></div>
-<div class="palette" id="pal"></div>
-<h3 id="qtext"></h3><div id="opts"></div>
-<button class="alt" onclick="move(-1)">Previous</button><button class="alt" onclick="move(1)">Next</button>
-<button onclick="submitQuiz()">Submit</button></div>
-<div class="card" id="result" style="display:none"></div>
-</div>
-<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> &bull; <a href="https://t.me/GovernmentJob_Odisha">t.me/GovernmentJob_Odisha</a> &bull; <a href="https://t.me/CURRENT_AFFAIRS_REGULARLY">t.me/CURRENT_AFFAIRS_REGULARLY</a><br>Contact: @bunnytapas</footer>
+body{font-family:system-ui,Arial,sans-serif;margin:0;background:#fff8ec;color:#3a2a1a}
+header{background:#7b1e1e;color:#fff8ec;padding:16px;text-align:center}
+header h1{margin:0;font-size:20px}header p{margin:4px 0 0;font-size:13px;color:#f2cf6b}
+main{max-width:820px;margin:0 auto;padding:14px}
+.ovlb-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:10px 0}
+.ovlb-submit{background:#7b1e1e;color:#fff;border:0;border-radius:10px;padding:10px 18px;font-weight:700;cursor:pointer}
+.ovlb-result{background:#14532d;color:#fff;border-radius:12px;padding:14px;margin:10px 0;font-weight:700}
+.ovlb-q{background:#fff;border:1px solid #e8d9b8;border-radius:14px;padding:14px;margin:12px 0}
+.ovlb-qt{font-weight:700;white-space:pre-wrap;margin-bottom:10px}
+.ovlb-img{max-width:100%;border-radius:8px;margin:6px 0}
+.ovlb-opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border:1px solid #c9a86a;border-radius:10px;background:#fffdf6;cursor:pointer;font-size:15px}
+.ovlb-opt.ok{background:#dcfce7;border-color:#16a34a}
+.ovlb-opt.no{background:#fee2e2;border-color:#dc2626}
+.ovlb-exp{background:#fff8ec;border-left:4px solid #b8860b;border-radius:8px;padding:10px 12px;margin-top:10px;white-space:pre-wrap}
+.ovlb-demohead{background:linear-gradient(90deg,#b8860b,#e0a526);color:#fff;font-weight:700;text-align:center;padding:10px;border-radius:12px;margin:10px 0}
+.ovlb-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.ovlb-tab{border:1px solid #b8860b;background:#fff;border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:600}
+.ovlb-tab.on{background:#7b1e1e;color:#fff}
+footer{text-align:center;padding:18px;font-size:13px}
+</style>
+<script src="../assets/ovl-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-enc-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-batch-player.js?v=20261219"></script>
+</head><body>
+<header><h1 id="ovlbTitle">SI Science Set 98</h1><p>Odisha Virtual Library · 🔒 Paid Batch</p></header>
+<main><div id="ovlbApp"><p>Loading…</p></div></main>
+<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> · Contact: @bunnytapas</footer>
 <script>
-const QS=[{"q": "During a laboratory session in a Cuttack school, students heated a blue crystal of copper sulphate and saw it turn white. The blue colour is due to the presence of:", "o": ["Water of crystallisation", "Copper metal", "Sulphur powder", "Air bubbles"], "a": 0, "e": "Hydrated copper sulphate is blue because of water of crystallisation; on heating it loses water and turns white."}, {"q": "A physics teacher in Bargarh asked which unit is used to measure the frequency of a sound wave in a tuning fork experiment. The unit is:", "o": ["Watt", "Hertz", "Joule", "Decibel"], "a": 1, "e": "Frequency is measured in hertz, the number of cycles per second."}, {"q": "In a biology class at Sambalpur, students observed onion peel cells under a microscope and identified the structure that controls cell activities. It is the:", "o": ["Chloroplast", "Cell wall", "Nucleus", "Vacuole"], "a": 2, "e": "The nucleus controls the activities of the cell and contains genetic material."}, {"q": "A chemistry quiz in Angul asked which gas is released when dilute acid reacts with a metal carbonate, turning limewater milky. The gas is:", "o": ["Hydrogen", "Oxygen", "Nitrogen", "Carbon dioxide"], "a": 3, "e": "Metal carbonates react with dilute acids to release carbon dioxide, which turns limewater milky."}, {"q": "During a lesson in Puri on light, students learned that a convex lens is used to correct which defect of vision?", "o": ["Hypermetropia", "Astigmatism", "Cataract", "Myopia"], "a": 0, "e": "A convex lens corrects hypermetropia, or long-sightedness, by converging light rays."}, {"q": "A science teacher in Keonjhar asked which organ in the human body produces insulin to regulate blood sugar. It is the:", "o": ["Spleen", "Pancreas", "Liver", "Kidney"], "a": 1, "e": "Insulin is produced by the beta cells of the islets of Langerhans in the pancreas."}, {"q": "In a laboratory at Balangir, students tested a solution with blue litmus and it turned red. The solution is:", "o": ["Basic", "Neutral", "Acidic", "A salt solution only"], "a": 2, "e": "Acids turn blue litmus red; bases turn red litmus blue."}, {"q": "A physics quiz in Berhampur asked what happens to the resistance of a wire when its length is doubled, keeping thickness same. The resistance:", "o": ["Remains same", "Becomes four times", "Halves", "Doubles"], "a": 3, "e": "Resistance is directly proportional to length, so doubling the length doubles the resistance."}, {"q": "During a biology lesson in Mayurbhanj, students discussed the pigment that gives leaves their green colour and helps in photosynthesis. It is:", "o": ["Anthocyanin", "Chlorophyll", "Carotene", "Xanthophyll"], "a": 1, "e": "Chlorophyll is the green pigment in leaves that absorbs light for photosynthesis."}, {"q": "A chemistry teacher in Dhenkanal asked which element has the chemical symbol Fe, commonly used in steel making. The element is:", "o": ["Lead", "Fluorine", "Iron", "Zinc"], "a": 2, "e": "Fe is the chemical symbol for iron, derived from its Latin name ferrum."}, {"q": "In a science exhibition at Jajpur, a model showed the process by which plants release water vapour through stomata. That process is:", "o": ["Photosynthesis", "Condensation", "Respiration", "Transpiration"], "a": 3, "e": "Transpiration is the loss of water vapour from plant leaves through stomata."}, {"q": "A physics class in Khordha discussed why passengers jerk forward when a moving bus stops suddenly. This is due to:", "o": ["Inertia of motion", "Magnetic force", "Gravity", "Friction of air"], "a": 0, "e": "Passengers jerk forward due to inertia of motion, the tendency to continue moving."}, {"q": "In a soil-testing camp near Koraput, farmers were told that a sample showing a pH reading well below seven on the chart was unsuitable for most crops without treatment. Such a soil sample is best described as:", "o": ["Alkaline", "Acidic", "Neutral", "Saline only"], "a": 1, "e": "A pH below 7 indicates an acidic solution or soil, while pH above 7 is alkaline and pH 7 is neutral."}, {"q": "A biology quiz in Sundargarh asked which blood cells carry oxygen from the lungs to body tissues. They are:", "o": ["Platelets", "Plasma cells", "Red blood cells", "White blood cells"], "a": 2, "e": "Red blood cells contain haemoglobin, which carries oxygen to body tissues."}, {"q": "In a laboratory at Rayagada, students passed electric current through water and collected gases at electrodes. This decomposition by electricity is called:", "o": ["Sublimation", "Distillation", "Filtration", "Electrolysis"], "a": 3, "e": "Electrolysis is the decomposition of a substance by passing electric current through it."}, {"q": "A science teacher in Nayagarh asked which planet is known as the Red Planet because of iron oxide on its surface. It is:", "o": ["Mars", "Venus", "Mercury", "Jupiter"], "a": 0, "e": "Mars appears red because of iron oxide, or rust, on its surface."}, {"q": "During a physics lesson in Bhadrak, students calculated work done when a force moves an object. The SI unit of work is the:", "o": ["Watt", "Pascal", "Joule", "Newton"], "a": 2, "e": "Work is measured in joules in the SI system."}, {"q": "A chemistry quiz in Kalahandi asked which gas is filled in electric bulbs to prevent the filament from burning. It is mainly:", "o": ["Hydrogen", "Oxygen", "Carbon dioxide", "Argon"], "a": 3, "e": "Electric bulbs are filled with inert gases like argon to prevent filament oxidation."}, {"q": "In a biology class at Ganjam, students studied the part of the flower that develops into the fruit after fertilisation. It is the:", "o": ["Ovary", "Stigma", "Anther", "Petal"], "a": 0, "e": "After fertilisation, the ovary of the flower develops into the fruit."}, {"q": "A science teacher in Nuapada asked which vitamin is produced in human skin on exposure to sunlight. It is:", "o": ["Vitamin C", "Vitamin D", "Vitamin B12", "Vitamin A"], "a": 1, "e": "Vitamin D is synthesised in the skin on exposure to sunlight."}, {"q": "During a physics demonstration in Boudh, a prism split white light into seven colours. This splitting of light is called:", "o": ["Diffraction", "Reflection", "Dispersion", "Refraction only"], "a": 2, "e": "Dispersion is the splitting of white light into its component colours by a prism."}, {"q": "A chemistry lesson in Subarnapur discussed the alloy brass, made by mixing copper with which metal?", "o": ["Tin", "Lead", "Nickel", "Zinc"], "a": 3, "e": "Brass is an alloy made by mixing copper with zinc, giving it a golden colour and resistance to corrosion."}, {"q": "In a biology quiz at Jharsuguda, students were asked which is the largest gland in the human body. It is the:", "o": ["Liver", "Thyroid", "Pituitary", "Pancreas"], "a": 0, "e": "The liver is the largest gland in the human body."}, {"q": "A science class in Malkangiri discussed why the sky appears blue during the day. It is due to:", "o": ["Emission by the sun", "Scattering of light", "Reflection from oceans", "Absorption by clouds"], "a": 1, "e": "The sky appears blue because air molecules scatter blue light more than other colours."}, {"q": "During a laboratory session in Deogarh, students measured the boiling point of pure water at sea level. It is:", "o": ["90 degrees Celsius", "110 degrees Celsius", "80 degrees Celsius", "100 degrees Celsius"], "a": 3, "e": "Pure water boils at 100 degrees Celsius at standard atmospheric pressure at sea level."}];
-let cur=0,ans=Array(QS.length).fill(-1),left=25*60,tick=null;
-function startQuiz(){document.getElementById('start').style.display='none';document.getElementById('quiz').style.display='block';render();tick=setInterval(()=>{left--;let m=String(Math.floor(left/60)).padStart(2,'0'),s=String(left%60).padStart(2,'0');document.getElementById('timer').textContent=m+':'+s;if(left<=0)submitQuiz()},1000)}
-function render(){let q=QS[cur];document.getElementById('qno').textContent='Question '+(cur+1)+' / '+QS.length;document.getElementById('qtext').textContent=q.q;
-let o=document.getElementById('opts');o.innerHTML='';q.o.forEach((t,i)=>{let b=document.createElement('button');b.className='opt'+(ans[cur]===i?' sel':'');b.textContent='ABCD'[i]+'. '+t;b.onclick=()=>{ans[cur]=i;render()};o.appendChild(b)});
-let p=document.getElementById('pal');p.innerHTML='';QS.forEach((_,i)=>{let b=document.createElement('button');b.textContent=i+1;if(ans[i]>=0)b.className='done';b.onclick=()=>{cur=i;render()};p.appendChild(b)})}
-function move(d){cur=Math.min(QS.length-1,Math.max(0,cur+d));render()}
-function submitQuiz(){clearInterval(tick);let score=0,ok=0,bad=0,skip=0,h='';
-QS.forEach((q,i)=>{if(ans[i]===-1)skip++;else if(ans[i]===q.a){score+=1;ok++}else{score-=0.25;bad++}
-h+='<div class="card"><b>Q'+(i+1)+'.</b> '+q.q+'<br>';q.o.forEach((t,j)=>{let c=j===q.a?'correct':(j===ans[i]?'wrong':'');h+='<button class="opt '+c+'" disabled>'+'ABCD'[j]+'. '+t+'</button>'});h+='<div class="exp"><b>Explanation:</b> '+q.e+'</div></div>'});
-document.getElementById('quiz').style.display='none';let r=document.getElementById('result');r.style.display='block';
-r.innerHTML='<h2>Result</h2><p><b>Score: '+score.toFixed(2)+' / 25</b></p><p>Correct: '+ok+' &bull; Wrong: '+bad+' &bull; Skipped: '+skip+'</p><button onclick="location.reload()">Restart</button>'+h;window.scrollTo(0,0)}
-</script></body></html>
+OVL_BATCH_PLAYER({"batchId": "si-batch", "combos": ["combo-all"], "bind": "OVL-SI-BATCH-DEVICE-BIND-v1", "asset": "../assets/set100-si-science-enc.js?v=20261219", "global": "OVL_ENC_SET100_SI_SCIENCE", "demoAsset": "../assets/si-batch-demo.js?v=20261219", "demoGlobal": "OVL_DEMO_SI_BATCH", "file": "OVL_SI_Science_Set98.html", "title": "SI Science Set 98", "label": "Odisha Police SI Set100"});
+</script>
+</body></html>

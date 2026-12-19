@@ -1,44 +1,37 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
 <title>OSSSC Geography Set 03 | Odisha Virtual Library</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#fdf6e9;color:#2b2118;font-size:16px;line-height:1.55}
-header{background:#6d1020;color:#fff8ec;padding:18px 16px;text-align:center}header h1{margin:0;font-size:26px;letter-spacing:.5px}header p{margin:4px 0 0;font-style:italic;color:#f3d9a4}
-.wrap{max-width:760px;margin:0 auto;padding:16px;position:relative}
-.wrap:before{content:"Odisha Virtual Library";position:fixed;inset:45% 0 auto;text-align:center;font-size:42px;color:rgba(109,16,32,.06);transform:rotate(-18deg);pointer-events:none;font-weight:bold}
-.card{background:#fffdf7;border:1px solid #e6d3ae;border-radius:14px;padding:18px;margin:14px 0;box-shadow:0 2px 10px rgba(0,0,0,.06);position:relative}
-button{background:#6d1020;color:#fff;border:0;border-radius:10px;padding:12px 20px;font-family:inherit;font-size:16px;cursor:pointer;margin:6px 6px 6px 0}
-button.alt{background:#fff;color:#6d1020;border:2px solid #6d1020}
-.opt{display:block;width:100%;text-align:left;background:#fff8ec;color:#2b2118;border:1.5px solid #d9bd8a;margin:8px 0;padding:12px}
-.opt.sel{background:#6d1020;color:#fff}.opt.correct{background:#1e6b34;color:#fff}.opt.wrong{background:#a11;color:#fff}
-#timer{font-weight:bold;color:#6d1020}.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-.palette{display:flex;flex-wrap:wrap;gap:6px}.palette button{padding:6px 10px;font-size:13px;background:#efe0c3;color:#6d1020}.palette button.done{background:#6d1020;color:#fff}
-.exp{background:#fdf1d7;border-left:4px solid #6d1020;padding:10px 12px;margin-top:10px;white-space:pre-wrap;word-wrap:break-word}
-footer{text-align:center;padding:20px 12px;color:#6d1020;font-size:14px}footer a{color:#6d1020}
-@media(max-width:412px){body{font-size:15px}header h1{font-size:22px}.wrap{padding:10px}}
-</style></head><body>
-<header><h1>Odisha Virtual Library</h1><p>Explore. Learn. Grow.</p></header>
-<div class="wrap">
-<div class="card" id="start"><h2>OSSSC Geography Set 03</h2><p>India and World Geography, Rivers, Climate and Soil</p><p>25 Questions &bull; 25 Minutes &bull; +1 for correct, &minus;0.25 for wrong</p><button onclick="startQuiz()">Start Test</button></div>
-<div class="card" id="quiz" style="display:none">
-<div class="meta"><span id="qno"></span><span id="timer">25:00</span></div>
-<div class="palette" id="pal"></div>
-<h3 id="qtext"></h3><div id="opts"></div>
-<button class="alt" onclick="move(-1)">Previous</button><button class="alt" onclick="move(1)">Next</button>
-<button onclick="submitQuiz()">Submit</button></div>
-<div class="card" id="result" style="display:none"></div>
-</div>
-<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> &bull; <a href="https://t.me/GovernmentJob_Odisha">t.me/GovernmentJob_Odisha</a> &bull; <a href="https://t.me/CURRENT_AFFAIRS_REGULARLY">t.me/CURRENT_AFFAIRS_REGULARLY</a><br>Contact: @bunnytapas</footer>
+body{font-family:system-ui,Arial,sans-serif;margin:0;background:#fff8ec;color:#3a2a1a}
+header{background:#7b1e1e;color:#fff8ec;padding:16px;text-align:center}
+header h1{margin:0;font-size:20px}header p{margin:4px 0 0;font-size:13px;color:#f2cf6b}
+main{max-width:820px;margin:0 auto;padding:14px}
+.ovlb-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:10px 0}
+.ovlb-submit{background:#7b1e1e;color:#fff;border:0;border-radius:10px;padding:10px 18px;font-weight:700;cursor:pointer}
+.ovlb-result{background:#14532d;color:#fff;border-radius:12px;padding:14px;margin:10px 0;font-weight:700}
+.ovlb-q{background:#fff;border:1px solid #e8d9b8;border-radius:14px;padding:14px;margin:12px 0}
+.ovlb-qt{font-weight:700;white-space:pre-wrap;margin-bottom:10px}
+.ovlb-img{max-width:100%;border-radius:8px;margin:6px 0}
+.ovlb-opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border:1px solid #c9a86a;border-radius:10px;background:#fffdf6;cursor:pointer;font-size:15px}
+.ovlb-opt.ok{background:#dcfce7;border-color:#16a34a}
+.ovlb-opt.no{background:#fee2e2;border-color:#dc2626}
+.ovlb-exp{background:#fff8ec;border-left:4px solid #b8860b;border-radius:8px;padding:10px 12px;margin-top:10px;white-space:pre-wrap}
+.ovlb-demohead{background:linear-gradient(90deg,#b8860b,#e0a526);color:#fff;font-weight:700;text-align:center;padding:10px;border-radius:12px;margin:10px 0}
+.ovlb-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.ovlb-tab{border:1px solid #b8860b;background:#fff;border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:600}
+.ovlb-tab.on{background:#7b1e1e;color:#fff}
+footer{text-align:center;padding:18px;font-size:13px}
+</style>
+<script src="../assets/ovl-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-enc-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-batch-player.js?v=20261219"></script>
+</head><body>
+<header><h1 id="ovlbTitle">OSSSC Geography Set 03</h1><p>Odisha Virtual Library · 🔒 Paid Batch</p></header>
+<main><div id="ovlbApp"><p>Loading…</p></div></main>
+<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> · Contact: @bunnytapas</footer>
 <script>
-const QS=[{"q": "Indian Standard Time is based on the meridian of:", "o": ["82°30′E", "75°E", "90°E", "97°E"], "a": 0, "e": "Correct: IST is based on 82°30′E longitude passing near Mirzapur. The other meridians are not India's standard meridian."}, {"q": "The Arctic Circle is located at approximately which latitude?", "o": ["23.5°N", "66.5°S", "66.5°N", "90°N"], "a": 2, "e": "Correct: The Arctic Circle lies at about 66.5°N. The Tropic of Cancer is 23.5°N, the Antarctic Circle 66.5°S, and 90°N is the North Pole."}, {"q": "Nathu La pass, connecting India with Tibet, is located in which state?", "o": ["Arunachal Pradesh", "Sikkim", "Uttarakhand", "Himachal Pradesh"], "a": 1, "e": "Correct: Nathu La is in Sikkim. Arunachal has passes like Bomdi La, Uttarakhand Lipulekh, and Himachal Pradesh Shipki La."}, {"q": "The Narmada river is notable among major Indian rivers because it:", "o": ["Flows eastward into the Bay of Bengal", "Originates in the Himalayas", "Forms the largest delta in India", "Flows westward into the Arabian Sea"], "a": 3, "e": "Correct: The Narmada flows west through a rift valley into the Gulf of Khambhat, Arabian Sea. Most peninsular rivers flow east; it rises at Amarkantak, and the Ganga-Brahmaputra forms the largest delta."}, {"q": "The Son river is a major tributary of the:", "o": ["Yamuna", "Ganga", "Mahanadi", "Godavari"], "a": 1, "e": "Correct: The Son joins the Ganga near Patna. It does not join the Yamuna, Mahanadi or Godavari."}, {"q": "Tehri Dam, one of India's tallest dams, is built on which river?", "o": ["Alaknanda", "Yamuna", "Sutlej", "Bhagirathi"], "a": 3, "e": "Correct: Tehri Dam stands on the Bhagirathi in Uttarakhand. The Alaknanda meets the Bhagirathi at Devprayag; the Yamuna and Sutlej have other dams."}, {"q": "Sardar Sarovar Dam is built across which river?", "o": ["Narmada", "Tapi", "Mahi", "Sabarmati"], "a": 0, "e": "Correct: Sardar Sarovar is on the Narmada in Gujarat. The Tapi, Mahi and Sabarmati are other west-flowing rivers with different projects."}, {"q": "Black soil, ideal for cotton cultivation, is also known as:", "o": ["Laterite soil", "Alluvial soil", "Regur soil", "Red soil"], "a": 2, "e": "Correct: Black cotton soil is called regur, rich in clay and moisture-retentive. Laterite is leached and reddish, alluvial is river-deposited, and red soil is iron-rich but less clayey."}, {"q": "Laterite soil is formed mainly due to:", "o": ["Deposition by rivers", "Volcanic ash only", "Glacial deposition", "Intense leaching in heavy rainfall areas"], "a": 3, "e": "Correct: Laterite forms by intense leaching under high temperature and heavy rainfall, leaving iron and aluminium oxides. River deposition forms alluvial soil; glacial and purely volcanic origins do not explain laterite."}, {"q": "La Nina is associated with unusual cooling of surface waters in which ocean?", "o": ["Atlantic Ocean", "Pacific Ocean", "Indian Ocean", "Arctic Ocean"], "a": 1, "e": "Correct: La Nina is the cool phase of the tropical Pacific, opposite to El Nino. It is not primarily an Atlantic, Indian or Arctic phenomenon."}, {"q": "The Amazon rainforest, the world's largest tropical rainforest, is mainly in:", "o": ["Congo", "Indonesia", "Brazil", "Australia"], "a": 2, "e": "Correct: Most of the Amazon rainforest lies in Brazil. The Congo basin has the second-largest rainforest, Indonesia has Borneo forests, and Australia has smaller rainforest areas."}, {"q": "The Danube river in Europe flows into the:", "o": ["Black Sea", "Mediterranean Sea", "Baltic Sea", "North Sea"], "a": 0, "e": "Correct: The Danube flows eastward into the Black Sea. It does not empty into the Mediterranean, Baltic or North Sea."}, {"q": "Lake Superior, the largest freshwater lake by surface area, lies on the border of the USA with:", "o": ["Mexico", "Russia", "Canada", "Cuba"], "a": 2, "e": "Correct: Lake Superior borders the United States and Canada. It does not border Mexico, Russia or Cuba."}, {"q": "The Caspian Sea is best described as:", "o": ["The world's largest lake", "An ocean", "A gulf of the Atlantic", "A freshwater river"], "a": 0, "e": "Correct: The Caspian is the world's largest enclosed inland water body, regarded as the largest lake. It is not an ocean, gulf or river."}, {"q": "The English Channel separates England from which country?", "o": ["Belgium", "Netherlands", "Ireland", "France"], "a": 3, "e": "Correct: The English Channel separates southern England from northern France. Belgium and the Netherlands lie across the North Sea, and Ireland across the Irish Sea."}, {"q": "The Strait of Malacca lies between Malaysia and which Indonesian island?", "o": ["Java", "Sumatra", "Borneo", "Sulawesi"], "a": 1, "e": "Correct: The Malacca Strait separates Peninsular Malaysia from Sumatra. Java, Borneo and Sulawesi lie further east/south."}, {"q": "The Atacama Desert, one of the driest places on Earth, is located in:", "o": ["Peru", "Argentina", "Bolivia", "Chile"], "a": 3, "e": "Correct: The Atacama is in northern Chile. Peru, Argentina and Bolivia have other dry regions but not the Atacama proper."}, {"q": "Mount Everest lies on the border of Nepal with:", "o": ["India", "Bhutan", "China (Tibet)", "Pakistan"], "a": 2, "e": "Correct: Everest stands on the Nepal-China (Tibet) border in the Himalayas. It is not on India's, Bhutan's or Pakistan's border."}, {"q": "The Great Dividing Range is a major mountain system of:", "o": ["Australia", "South Africa", "Brazil", "Canada"], "a": 0, "e": "Correct: The Great Dividing Range runs along eastern Australia. South Africa has the Drakensberg, Brazil highlands, and Canada the Rockies/Appalachians."}, {"q": "Which Indian state shares the longest land border with Bangladesh?", "o": ["Assam", "West Bengal", "Tripura", "Meghalaya"], "a": 1, "e": "Correct: West Bengal shares the longest border with Bangladesh among Indian states. Assam, Tripura and Meghalaya also border Bangladesh but over shorter lengths."}, {"q": "The Chambal river is a tributary of the:", "o": ["Yamuna", "Ganga", "Son", "Betwa"], "a": 0, "e": "Correct: The Chambal joins the Yamuna in Uttar Pradesh. It is not a direct tributary of the Ganga, Son or Betwa (the Betwa also joins the Yamuna)."}, {"q": "Mettur Dam is built across which river in Tamil Nadu?", "o": ["Vaigai", "Kaveri", "Palar", "Tamiraparani"], "a": 1, "e": "Correct: Mettur Dam (Stanley Reservoir) is on the Kaveri. The Vaigai, Palar and Tamiraparani have other reservoirs."}, {"q": "The Tropic of Cancer passes through how many Indian states?", "o": ["6", "10", "12", "8"], "a": 3, "e": "Correct: The Tropic of Cancer passes through eight states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram. Six, ten and twelve are incorrect counts."}, {"q": "Which of the following is a cold ocean current?", "o": ["Gulf Stream", "Kuroshio Current", "Labrador Current", "Brazil Current"], "a": 2, "e": "Correct: The Labrador Current carries cold water southward along Canada's east coast. The Gulf Stream, Kuroshio and Brazil currents are warm currents."}, {"q": "The Steppes, vast temperate grasslands, are found mainly in:", "o": ["Central Africa", "Eurasia (Ukraine to Mongolia)", "South America", "Australia"], "a": 1, "e": "Correct: The Steppes stretch across Eurasia from Ukraine through Central Asia to Mongolia. Central Africa has savannas, South America pampas/campos, and Australia downs grasslands."}];
-let cur=0,ans=Array(QS.length).fill(-1),left=25*60,tick=null;
-function startQuiz(){document.getElementById('start').style.display='none';document.getElementById('quiz').style.display='block';render();tick=setInterval(()=>{left--;let m=String(Math.floor(left/60)).padStart(2,'0'),s=String(left%60).padStart(2,'0');document.getElementById('timer').textContent=m+':'+s;if(left<=0)submitQuiz()},1000)}
-function render(){let q=QS[cur];document.getElementById('qno').textContent='Question '+(cur+1)+' / '+QS.length;document.getElementById('qtext').textContent=q.q;
-let o=document.getElementById('opts');o.innerHTML='';q.o.forEach((t,i)=>{let b=document.createElement('button');b.className='opt'+(ans[cur]===i?' sel':'');b.textContent='ABCD'[i]+'. '+t;b.onclick=()=>{ans[cur]=i;render()};o.appendChild(b)});
-let p=document.getElementById('pal');p.innerHTML='';QS.forEach((_,i)=>{let b=document.createElement('button');b.textContent=i+1;if(ans[i]>=0)b.className='done';b.onclick=()=>{cur=i;render()};p.appendChild(b)})}
-function move(d){cur=Math.min(QS.length-1,Math.max(0,cur+d));render()}
-function submitQuiz(){clearInterval(tick);let score=0,ok=0,bad=0,skip=0,h='';
-QS.forEach((q,i)=>{if(ans[i]===-1)skip++;else if(ans[i]===q.a){score+=1;ok++}else{score-=0.25;bad++}
-h+='<div class="card"><b>Q'+(i+1)+'.</b> '+q.q+'<br>';q.o.forEach((t,j)=>{let c=j===q.a?'correct':(j===ans[i]?'wrong':'');h+='<button class="opt '+c+'" disabled>'+'ABCD'[j]+'. '+t+'</button>'});h+='<div class="exp"><b>Explanation:</b> '+q.e+'</div></div>'});
-document.getElementById('quiz').style.display='none';let r=document.getElementById('result');r.style.display='block';
-r.innerHTML='<h2>Result</h2><p><b>Score: '+score.toFixed(2)+' / 25</b></p><p>Correct: '+ok+' &bull; Wrong: '+bad+' &bull; Skipped: '+skip+'</p><button onclick="location.reload()">Restart</button>'+h;window.scrollTo(0,0)}
-</script></body></html>
+OVL_BATCH_PLAYER({"batchId": "osssc-batch", "combos": ["combo-all"], "bind": "OVL-OSSSC-BATCH-DEVICE-BIND-v1", "asset": "../assets/set100-osssc-geography-enc.js?v=20261219", "global": "OVL_ENC_SET100_OSSSC_GEOGRAPHY", "demoAsset": "../assets/osssc-batch-demo.js?v=20261219", "demoGlobal": "OVL_DEMO_OSSSC_BATCH", "file": "OVL_OSSSC_Geography_Set03.html", "title": "OSSSC Geography Set 03", "label": "OSSSC Set100"});
+</script>
+</body></html>

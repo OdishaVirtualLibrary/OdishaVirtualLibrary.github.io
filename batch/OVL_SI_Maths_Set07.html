@@ -1,44 +1,37 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
 <title>SI Maths Set 07 | Odisha Virtual Library</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#fdf6e9;color:#2b2118;font-size:16px;line-height:1.55}
-header{background:#6d1020;color:#fff8ec;padding:18px 16px;text-align:center}header h1{margin:0;font-size:26px;letter-spacing:.5px}header p{margin:4px 0 0;font-style:italic;color:#f3d9a4}
-.wrap{max-width:760px;margin:0 auto;padding:16px;position:relative}
-.wrap:before{content:"Odisha Virtual Library";position:fixed;inset:45% 0 auto;text-align:center;font-size:42px;color:rgba(109,16,32,.06);transform:rotate(-18deg);pointer-events:none;font-weight:bold}
-.card{background:#fffdf7;border:1px solid #e6d3ae;border-radius:14px;padding:18px;margin:14px 0;box-shadow:0 2px 10px rgba(0,0,0,.06);position:relative}
-button{background:#6d1020;color:#fff;border:0;border-radius:10px;padding:12px 20px;font-family:inherit;font-size:16px;cursor:pointer;margin:6px 6px 6px 0}
-button.alt{background:#fff;color:#6d1020;border:2px solid #6d1020}
-.opt{display:block;width:100%;text-align:left;background:#fff8ec;color:#2b2118;border:1.5px solid #d9bd8a;margin:8px 0;padding:12px}
-.opt.sel{background:#6d1020;color:#fff}.opt.correct{background:#1e6b34;color:#fff}.opt.wrong{background:#a11;color:#fff}
-#timer{font-weight:bold;color:#6d1020}.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-.palette{display:flex;flex-wrap:wrap;gap:6px}.palette button{padding:6px 10px;font-size:13px;background:#efe0c3;color:#6d1020}.palette button.done{background:#6d1020;color:#fff}
-.exp{background:#fdf1d7;border-left:4px solid #6d1020;padding:10px 12px;margin-top:10px;white-space:pre-wrap;word-wrap:break-word}
-footer{text-align:center;padding:20px 12px;color:#6d1020;font-size:14px}footer a{color:#6d1020}
-@media(max-width:412px){body{font-size:15px}header h1{font-size:22px}.wrap{padding:10px}}
-</style></head><body>
-<header><h1>Odisha Virtual Library</h1><p>Explore. Learn. Grow.</p></header>
-<div class="wrap">
-<div class="card" id="start"><h2>SI Maths Set 07</h2><p>Mathematics — Arithmetic and Mensuration</p><p>25 Questions &bull; 25 Minutes &bull; +1 for correct, &minus;0.25 for wrong</p><button onclick="startQuiz()">Start Test</button></div>
-<div class="card" id="quiz" style="display:none">
-<div class="meta"><span id="qno"></span><span id="timer">25:00</span></div>
-<div class="palette" id="pal"></div>
-<h3 id="qtext"></h3><div id="opts"></div>
-<button class="alt" onclick="move(-1)">Previous</button><button class="alt" onclick="move(1)">Next</button>
-<button onclick="submitQuiz()">Submit</button></div>
-<div class="card" id="result" style="display:none"></div>
-</div>
-<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> &bull; <a href="https://t.me/GovernmentJob_Odisha">t.me/GovernmentJob_Odisha</a> &bull; <a href="https://t.me/CURRENT_AFFAIRS_REGULARLY">t.me/CURRENT_AFFAIRS_REGULARLY</a><br>Contact: @bunnytapas</footer>
+body{font-family:system-ui,Arial,sans-serif;margin:0;background:#fff8ec;color:#3a2a1a}
+header{background:#7b1e1e;color:#fff8ec;padding:16px;text-align:center}
+header h1{margin:0;font-size:20px}header p{margin:4px 0 0;font-size:13px;color:#f2cf6b}
+main{max-width:820px;margin:0 auto;padding:14px}
+.ovlb-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:10px 0}
+.ovlb-submit{background:#7b1e1e;color:#fff;border:0;border-radius:10px;padding:10px 18px;font-weight:700;cursor:pointer}
+.ovlb-result{background:#14532d;color:#fff;border-radius:12px;padding:14px;margin:10px 0;font-weight:700}
+.ovlb-q{background:#fff;border:1px solid #e8d9b8;border-radius:14px;padding:14px;margin:12px 0}
+.ovlb-qt{font-weight:700;white-space:pre-wrap;margin-bottom:10px}
+.ovlb-img{max-width:100%;border-radius:8px;margin:6px 0}
+.ovlb-opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border:1px solid #c9a86a;border-radius:10px;background:#fffdf6;cursor:pointer;font-size:15px}
+.ovlb-opt.ok{background:#dcfce7;border-color:#16a34a}
+.ovlb-opt.no{background:#fee2e2;border-color:#dc2626}
+.ovlb-exp{background:#fff8ec;border-left:4px solid #b8860b;border-radius:8px;padding:10px 12px;margin-top:10px;white-space:pre-wrap}
+.ovlb-demohead{background:linear-gradient(90deg,#b8860b,#e0a526);color:#fff;font-weight:700;text-align:center;padding:10px;border-radius:12px;margin:10px 0}
+.ovlb-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.ovlb-tab{border:1px solid #b8860b;background:#fff;border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:600}
+.ovlb-tab.on{background:#7b1e1e;color:#fff}
+footer{text-align:center;padding:18px;font-size:13px}
+</style>
+<script src="../assets/ovl-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-enc-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-batch-player.js?v=20261219"></script>
+</head><body>
+<header><h1 id="ovlbTitle">SI Maths Set 07</h1><p>Odisha Virtual Library · 🔒 Paid Batch</p></header>
+<main><div id="ovlbApp"><p>Loading…</p></div></main>
+<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> · Contact: @bunnytapas</footer>
 <script>
-const QS=[{"q": "What is 15% of 640?", "o": ["96", "86", "104", "112"], "a": 0, "e": "Step 1: 10% of 640 = 64. Step 2: 5% of 640 = 32. Step 3: 15% = 64 + 32 = 96. Shortcut: 640 x 15/100 = 64 x 1.5 = 96. Answer: 96"}, {"q": "A train 240 metres long runs at 72 km/hr. How long does it take to cross a signal pole?", "o": ["15 seconds", "12 seconds", "18 seconds", "10 seconds"], "a": 1, "e": "Step 1: Convert speed: 72 km/hr = 72 x 5/18 = 20 m/s. Step 2: Time = length/speed = 240/20 = 12 seconds. Shortcut: multiply km/hr by 5/18 to get m/s, then divide length by it. Answer: 12 seconds"}, {"q": "Find the simple interest on Rs. 8,000 at 5% per annum for 3 years.", "o": ["Rs. 1,600", "Rs. 1,000", "Rs. 1,200", "Rs. 1,500"], "a": 2, "e": "Step 1: SI = P x R x T / 100. Step 2: = 8000 x 5 x 3 / 100 = 120000/100 = Rs. 1,200. Shortcut: yearly interest is 5% of 8000 = 400, times 3 years = 1200. Answer: Rs. 1,200"}, {"q": "The average of five numbers is 27. If four of them are 22, 25, 30 and 28, what is the fifth number?", "o": ["27", "32", "25", "30"], "a": 3, "e": "Step 1: Total of five numbers = 27 x 5 = 135. Step 2: Sum of known four = 22+25+30+28 = 105. Step 3: Fifth = 135 - 105 = 30. Shortcut: total minus known sum gives the missing number. Answer: 30"}, {"q": "If A : B = 3 : 4 and B : C = 5 : 6, then A : C is:", "o": ["5 : 8", "4 : 5", "15 : 20", "3 : 6"], "a": 0, "e": "Step 1: Make B common: A:B = 15:20 and B:C = 20:24. Step 2: So A:C = 15:24 = 5:8. Shortcut: A/C = (3/4) x (5/6) = 15/24 = 5/8. Answer: 5 : 8"}, {"q": "If x + y = 25 and x - y = 7, then the value of x is:", "o": ["15", "16", "18", "14"], "a": 1, "e": "Step 1: Add both equations: 2x = 25 + 7 = 32. Step 2: x = 32/2 = 16 (and y = 9). Shortcut: x = (sum + difference)/2 = (25+7)/2 = 16. Answer: 16"}, {"q": "An article bought for Rs. 450 is sold for Rs. 540. The profit percent is:", "o": ["15%", "25%", "20%", "18%"], "a": 2, "e": "Step 1: Profit = 540 - 450 = Rs. 90. Step 2: Profit% = 90/450 x 100 = 20%. Shortcut: 90 is one-fifth of 450, and 1/5 = 20%. Answer: 20%"}, {"q": "The HCF of 42, 56 and 70 is:", "o": ["21", "28", "7", "14"], "a": 3, "e": "Step 1: 42 = 2x3x7, 56 = 2x2x2x7, 70 = 2x5x7. Step 2: Common factors = 2x7 = 14. Shortcut: HCF must divide all three; 21 does not divide 56 and 28 does not divide 42, so 14 is highest. Answer: 14"}, {"q": "A can finish a work in 10 days and B in 15 days. Working together, they will finish it in:", "o": ["6 days", "8 days", "5 days", "7 days"], "a": 0, "e": "Step 1: One day's work = 1/10 + 1/15 = (3+2)/30 = 5/30 = 1/6. Step 2: Time together = 6 days. Shortcut: time = (10 x 15)/(10+15) = 150/25 = 6 days. Answer: 6 days"}, {"q": "A boat goes 24 km downstream in 2 hours. If the speed of the stream is 2 km/hr, the speed of the boat in still water is:", "o": ["12 km/hr", "14 km/hr", "10 km/hr", "8 km/hr"], "a": 2, "e": "Step 1: Downstream speed = 24/2 = 12 km/hr. Step 2: Still-water speed = downstream - stream = 12 - 2 = 10 km/hr. Shortcut: downstream speed = boat + stream, so subtract the stream. Answer: 10 km/hr"}, {"q": "The area of a circle of radius 7 cm is (take pi = 22/7):", "o": ["164 sq cm", "132 sq cm", "144 sq cm", "154 sq cm"], "a": 3, "e": "Step 1: Area = pi r^2 = 22/7 x 7 x 7. Step 2: = 22 x 7 = 154 sq cm. Shortcut: when r = 7, pi r^2 simplifies to 22 x 7 = 154. Answer: 154 sq cm"}, {"q": "The sum of the first 20 natural numbers is:", "o": ["210", "190", "200", "220"], "a": 0, "e": "Step 1: Sum = n(n+1)/2 with n = 20. Step 2: = 20 x 21/2 = 10 x 21 = 210. Shortcut: pair 1+20, 2+19 ... ten pairs of 21 give 210. Answer: 210"}, {"q": "A number increases from 80 to 92. The percentage increase is:", "o": ["12%", "15%", "18%", "10%"], "a": 1, "e": "Step 1: Increase = 92 - 80 = 12. Step 2: Percentage increase = 12/80 x 100 = 15%. Shortcut: 12/80 = 3/20 = 15%. Answer: 15%"}, {"q": "In a mixture of 40 litres, milk and water are in the ratio 3 : 1. The quantity of milk is:", "o": ["32 litres", "28 litres", "30 litres", "25 litres"], "a": 2, "e": "Step 1: Total parts = 3 + 1 = 4, so one part = 40/4 = 10 litres. Step 2: Milk = 3 x 10 = 30 litres. Shortcut: milk fraction = 3/4 of 40 = 30. Answer: 30 litres"}, {"q": "The ratio of ages of father and son is 5 : 2. If the father is 45 years old, the son's age is:", "o": ["22 years", "20 years", "15 years", "18 years"], "a": 3, "e": "Step 1: 5 parts = 45 years, so 1 part = 9 years. Step 2: Son = 2 x 9 = 18 years. Shortcut: son = 45 x 2/5 = 18. Answer: 18 years"}, {"q": "The LCM of 12, 18 and 24 is:", "o": ["72", "48", "96", "36"], "a": 0, "e": "Step 1: 12 = 2x2x3, 18 = 2x3x3, 24 = 2x2x2x3. Step 2: LCM takes highest powers: 2^3 x 3^2 = 8 x 9 = 72. Shortcut: check multiples of 24: 24, 48, 72 — 72 is the first divisible by 12 and 18. Answer: 72"}, {"q": "The square root of 2025 is:", "o": ["55", "45", "25", "35"], "a": 1, "e": "Step 1: 40^2 = 1600 and 50^2 = 2500, so the root lies between 40 and 50 and ends in 5. Step 2: 45 x 45 = 2025. Shortcut: for a number ending in 25, try the mid value ending in 5: 45^2 = 2025. Answer: 45"}, {"q": "A rectangle has length 12 cm and breadth 8 cm. Its area is:", "o": ["108 sq cm", "40 sq cm", "80 sq cm", "96 sq cm"], "a": 3, "e": "Step 1: Area = length x breadth = 12 x 8. Step 2: = 96 sq cm. Shortcut: 40 sq cm is the perimeter value, a common trap; area multiplies the sides. Answer: 96 sq cm"}, {"q": "The compound interest on Rs. 10,000 at 10% per annum for 2 years is:", "o": ["Rs. 2,100", "Rs. 2,000", "Rs. 2,200", "Rs. 1,900"], "a": 0, "e": "Step 1: Amount = 10000 x (1.10)^2 = 10000 x 1.21 = Rs. 12,100. Step 2: CI = 12100 - 10000 = Rs. 2,100. Shortcut: first year interest 1000, second year 1100, total 2100. Answer: Rs. 2,100"}, {"q": "A die is thrown once. The probability of getting an even number is:", "o": ["1/6", "1/2", "2/3", "1/3"], "a": 1, "e": "Step 1: Even outcomes are 2, 4, 6 — three out of six faces. Step 2: Probability = 3/6 = 1/2. Shortcut: half the faces of a standard die are even. Answer: 1/2"}, {"q": "Rs. 720 is divided among three persons in the ratio 2 : 3 : 4. The largest share is:", "o": ["Rs. 300", "Rs. 240", "Rs. 320", "Rs. 360"], "a": 2, "e": "Step 1: Total parts = 2+3+4 = 9, one part = 720/9 = Rs. 80. Step 2: Largest share = 4 x 80 = Rs. 320. Shortcut: largest fraction 4/9 of 720 = 320. Answer: Rs. 320"}, {"q": "A man covers 150 km in 3 hours by bus. His average speed is:", "o": ["45 km/hr", "55 km/hr", "60 km/hr", "50 km/hr"], "a": 3, "e": "Step 1: Speed = distance/time = 150/3. Step 2: = 50 km/hr. Shortcut: 15/3 = 5, so 150/3 = 50. Answer: 50 km/hr"}, {"q": "If 40% of a number is 160, the number is:", "o": ["400", "420", "320", "360"], "a": 0, "e": "Step 1: Let the number be x; 40% of x = 160, so 0.40x = 160. Step 2: x = 160/0.40 = 400. Shortcut: 10% is 40, so 100% is 400. Answer: 400"}, {"q": "The angles of a triangle are in the ratio 3 : 4 : 5. The largest angle is:", "o": ["80 degrees", "75 degrees", "60 degrees", "90 degrees"], "a": 1, "e": "Step 1: Total parts = 3+4+5 = 12, and angles sum to 180 degrees, so one part = 15 degrees. Step 2: Largest = 5 x 15 = 75 degrees. Shortcut: largest fraction 5/12 of 180 = 75. Answer: 75 degrees"}, {"q": "Simplify: 3/4 + 5/6 - 1/2 = ?", "o": ["11/12", "7/6", "13/12", "5/4"], "a": 2, "e": "Step 1: LCM of 4, 6, 2 is 12: 9/12 + 10/12 - 6/12. Step 2: = (9+10-6)/12 = 13/12. Shortcut: convert all to twelfths first, then add numerators. Answer: 13/12"}];
-let cur=0,ans=Array(QS.length).fill(-1),left=25*60,tick=null;
-function startQuiz(){document.getElementById('start').style.display='none';document.getElementById('quiz').style.display='block';render();tick=setInterval(()=>{left--;let m=String(Math.floor(left/60)).padStart(2,'0'),s=String(left%60).padStart(2,'0');document.getElementById('timer').textContent=m+':'+s;if(left<=0)submitQuiz()},1000)}
-function render(){let q=QS[cur];document.getElementById('qno').textContent='Question '+(cur+1)+' / '+QS.length;document.getElementById('qtext').textContent=q.q;
-let o=document.getElementById('opts');o.innerHTML='';q.o.forEach((t,i)=>{let b=document.createElement('button');b.className='opt'+(ans[cur]===i?' sel':'');b.textContent='ABCD'[i]+'. '+t;b.onclick=()=>{ans[cur]=i;render()};o.appendChild(b)});
-let p=document.getElementById('pal');p.innerHTML='';QS.forEach((_,i)=>{let b=document.createElement('button');b.textContent=i+1;if(ans[i]>=0)b.className='done';b.onclick=()=>{cur=i;render()};p.appendChild(b)})}
-function move(d){cur=Math.min(QS.length-1,Math.max(0,cur+d));render()}
-function submitQuiz(){clearInterval(tick);let score=0,ok=0,bad=0,skip=0,h='';
-QS.forEach((q,i)=>{if(ans[i]===-1)skip++;else if(ans[i]===q.a){score+=1;ok++}else{score-=0.25;bad++}
-h+='<div class="card"><b>Q'+(i+1)+'.</b> '+q.q+'<br>';q.o.forEach((t,j)=>{let c=j===q.a?'correct':(j===ans[i]?'wrong':'');h+='<button class="opt '+c+'" disabled>'+'ABCD'[j]+'. '+t+'</button>'});h+='<div class="exp"><b>Explanation:</b> '+q.e+'</div></div>'});
-document.getElementById('quiz').style.display='none';let r=document.getElementById('result');r.style.display='block';
-r.innerHTML='<h2>Result</h2><p><b>Score: '+score.toFixed(2)+' / 25</b></p><p>Correct: '+ok+' &bull; Wrong: '+bad+' &bull; Skipped: '+skip+'</p><button onclick="location.reload()">Restart</button>'+h;window.scrollTo(0,0)}
-</script></body></html>
+OVL_BATCH_PLAYER({"batchId": "si-batch", "combos": ["combo-all"], "bind": "OVL-SI-BATCH-DEVICE-BIND-v1", "asset": "../assets/set100-si-maths-enc.js?v=20261219", "global": "OVL_ENC_SET100_SI_MATHS", "demoAsset": "../assets/si-batch-demo.js?v=20261219", "demoGlobal": "OVL_DEMO_SI_BATCH", "file": "OVL_SI_Maths_Set07.html", "title": "SI Maths Set 07", "label": "Odisha Police SI Set100"});
+</script>
+</body></html>

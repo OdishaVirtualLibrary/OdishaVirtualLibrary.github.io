@@ -1,44 +1,37 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SI Reasoning & Computer Set 05 | Odisha Virtual Library</title>
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>SI Reasoning &amp; Computer Set 05 | Odisha Virtual Library</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#fdf6e9;color:#2b2118;font-size:16px;line-height:1.55}
-header{background:#6d1020;color:#fff8ec;padding:18px 16px;text-align:center}header h1{margin:0;font-size:26px;letter-spacing:.5px}header p{margin:4px 0 0;font-style:italic;color:#f3d9a4}
-.wrap{max-width:760px;margin:0 auto;padding:16px;position:relative}
-.wrap:before{content:"Odisha Virtual Library";position:fixed;inset:45% 0 auto;text-align:center;font-size:42px;color:rgba(109,16,32,.06);transform:rotate(-18deg);pointer-events:none;font-weight:bold}
-.card{background:#fffdf7;border:1px solid #e6d3ae;border-radius:14px;padding:18px;margin:14px 0;box-shadow:0 2px 10px rgba(0,0,0,.06);position:relative}
-button{background:#6d1020;color:#fff;border:0;border-radius:10px;padding:12px 20px;font-family:inherit;font-size:16px;cursor:pointer;margin:6px 6px 6px 0}
-button.alt{background:#fff;color:#6d1020;border:2px solid #6d1020}
-.opt{display:block;width:100%;text-align:left;background:#fff8ec;color:#2b2118;border:1.5px solid #d9bd8a;margin:8px 0;padding:12px}
-.opt.sel{background:#6d1020;color:#fff}.opt.correct{background:#1e6b34;color:#fff}.opt.wrong{background:#a11;color:#fff}
-#timer{font-weight:bold;color:#6d1020}.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-.palette{display:flex;flex-wrap:wrap;gap:6px}.palette button{padding:6px 10px;font-size:13px;background:#efe0c3;color:#6d1020}.palette button.done{background:#6d1020;color:#fff}
-.exp{background:#fdf1d7;border-left:4px solid #6d1020;padding:10px 12px;margin-top:10px;white-space:pre-wrap;word-wrap:break-word}
-footer{text-align:center;padding:20px 12px;color:#6d1020;font-size:14px}footer a{color:#6d1020}
-@media(max-width:412px){body{font-size:15px}header h1{font-size:22px}.wrap{padding:10px}}
-</style></head><body>
-<header><h1>Odisha Virtual Library</h1><p>Explore. Learn. Grow.</p></header>
-<div class="wrap">
-<div class="card" id="start"><h2>SI Reasoning & Computer Set 05</h2><p>Reasoning (13) and Computer (12) — Combined Practice</p><p>25 Questions &bull; 25 Minutes &bull; +1 for correct, &minus;0.25 for wrong</p><button onclick="startQuiz()">Start Test</button></div>
-<div class="card" id="quiz" style="display:none">
-<div class="meta"><span id="qno"></span><span id="timer">25:00</span></div>
-<div class="palette" id="pal"></div>
-<h3 id="qtext"></h3><div id="opts"></div>
-<button class="alt" onclick="move(-1)">Previous</button><button class="alt" onclick="move(1)">Next</button>
-<button onclick="submitQuiz()">Submit</button></div>
-<div class="card" id="result" style="display:none"></div>
-</div>
-<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> &bull; <a href="https://t.me/GovernmentJob_Odisha">t.me/GovernmentJob_Odisha</a> &bull; <a href="https://t.me/CURRENT_AFFAIRS_REGULARLY">t.me/CURRENT_AFFAIRS_REGULARLY</a><br>Contact: @bunnytapas</footer>
+body{font-family:system-ui,Arial,sans-serif;margin:0;background:#fff8ec;color:#3a2a1a}
+header{background:#7b1e1e;color:#fff8ec;padding:16px;text-align:center}
+header h1{margin:0;font-size:20px}header p{margin:4px 0 0;font-size:13px;color:#f2cf6b}
+main{max-width:820px;margin:0 auto;padding:14px}
+.ovlb-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:10px 0}
+.ovlb-submit{background:#7b1e1e;color:#fff;border:0;border-radius:10px;padding:10px 18px;font-weight:700;cursor:pointer}
+.ovlb-result{background:#14532d;color:#fff;border-radius:12px;padding:14px;margin:10px 0;font-weight:700}
+.ovlb-q{background:#fff;border:1px solid #e8d9b8;border-radius:14px;padding:14px;margin:12px 0}
+.ovlb-qt{font-weight:700;white-space:pre-wrap;margin-bottom:10px}
+.ovlb-img{max-width:100%;border-radius:8px;margin:6px 0}
+.ovlb-opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border:1px solid #c9a86a;border-radius:10px;background:#fffdf6;cursor:pointer;font-size:15px}
+.ovlb-opt.ok{background:#dcfce7;border-color:#16a34a}
+.ovlb-opt.no{background:#fee2e2;border-color:#dc2626}
+.ovlb-exp{background:#fff8ec;border-left:4px solid #b8860b;border-radius:8px;padding:10px 12px;margin-top:10px;white-space:pre-wrap}
+.ovlb-demohead{background:linear-gradient(90deg,#b8860b,#e0a526);color:#fff;font-weight:700;text-align:center;padding:10px;border-radius:12px;margin:10px 0}
+.ovlb-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.ovlb-tab{border:1px solid #b8860b;background:#fff;border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:600}
+.ovlb-tab.on{background:#7b1e1e;color:#fff}
+footer{text-align:center;padding:18px;font-size:13px}
+</style>
+<script src="../assets/ovl-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-enc-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-batch-player.js?v=20261219"></script>
+</head><body>
+<header><h1 id="ovlbTitle">SI Reasoning &amp; Computer Set 05</h1><p>Odisha Virtual Library · 🔒 Paid Batch</p></header>
+<main><div id="ovlbApp"><p>Loading…</p></div></main>
+<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> · Contact: @bunnytapas</footer>
 <script>
-const QS=[{"q": "Reasoning: Find the next number in the series 3, 7, 13, 21, 31, …", "o": ["41", "42", "43", "45"], "a": 2, "e": "Differences are 4, 6, 8, 10, increasing by 2, so the next difference is 12: 31 + 12 = 43. The other options break this pattern."}, {"q": "Reasoning: If CAT is coded as 3120 (C=3, A=1, T=20), how is DOG coded by letter positions?", "o": ["4157", "4158", "4147", "5157"], "a": 0, "e": "D=4, O=15, G=7, giving 4-15-7 written as 4157. The other codes misstate at least one letter position."}, {"q": "Reasoning: A constable walks 5 km north, turns right and walks 3 km, then turns right and walks 5 km. How far is he from the start?", "o": ["5 km", "8 km", "13 km", "3 km"], "a": 3, "e": "North 5 and south 5 cancel after two right turns, leaving only the 3 km eastward leg. So he is 3 km from the start; adding all legs gives the wrong 13 km."}, {"q": "Reasoning: Meena's mother's brother is her:", "o": ["Paternal uncle", "Maternal uncle", "Cousin", "Grandfather"], "a": 1, "e": "A mother's brother is a maternal uncle. A father's brother is a paternal uncle; cousins are children of uncles/aunts."}, {"q": "Reasoning: Pen is to Write as Knife is to:", "o": ["Kitchen", "Cut", "Sharp", "Steel"], "a": 1, "e": "A pen's function is to write, a knife's function is to cut — a tool-to-function relation. Kitchen is a place, sharp a quality, and steel a material."}, {"q": "Reasoning: Which is the odd one out: 121, 144, 169, 200?", "o": ["121", "144", "169", "200"], "a": 3, "e": "121=11², 144=12² and 169=13² are perfect squares, while 200 is not a perfect square. Hence 200 is the odd one out."}, {"q": "Reasoning: Statements: All constables are disciplined. Some disciplined persons are athletes. Conclusion: Some constables are athletes. This conclusion is:", "o": ["Not necessarily true", "Definitely true", "Definitely false", "True only in Odisha"], "a": 0, "e": "The disciplined athletes might not include any constable, so the conclusion does not necessarily follow, though it is not impossible either. Location is irrelevant to the logic."}, {"q": "Reasoning: In a row of 40 students, Anil is 12th from the left. His position from the right is:", "o": ["28th", "30th", "29th", "32nd"], "a": 2, "e": "Position from right = 40 − 12 + 1 = 29th. Forgetting the +1 gives 28th, a common error."}, {"q": "Reasoning: At 3:30, the angle between the hour and minute hands of a clock is:", "o": ["75°", "90°", "60°", "105°"], "a": 0, "e": "Minute hand at 6 is 180°; hour hand at 3:30 is 3.5 × 30° = 105°; difference = 75°. It is not a right angle because the hour hand has moved past 3."}, {"q": "Reasoning: If 1 January of a leap year is a Sunday, what day is 31 December of the same leap year?", "o": ["Sunday", "Tuesday", "Monday", "Saturday"], "a": 2, "e": "A leap year has 366 days; 31 December is 365 days after 1 January, and 365 mod 7 = 1, so it falls one weekday later — Monday."}, {"q": "Reasoning: Five friends sit in a row. P is left of Q but right of R; S is right of Q; T is left of R. The middle person is:", "o": ["Q", "P", "R", "S"], "a": 1, "e": "Order left to right is T, R, P, Q, S, so P is in the middle (third of five). Q is fourth, R second, S fifth."}, {"q": "Reasoning: If A > B, B ≥ C and C > D, which relation is definitely true?", "o": ["A = D", "D > A", "B < D", "A > D"], "a": 3, "e": "Chaining A > B ≥ C > D gives A > D with certainty. Equality or reverse relations contradict the chain."}, {"q": "Reasoning: Find the missing number: 2, 6, 12, 20, 30, … (pattern n² + n)", "o": ["40", "44", "36", "42"], "a": 3, "e": "Terms are 1²+1=2, 2²+2=6, 3²+3=12, 4²+4=20, 5²+5=30, so next is 6²+6=42. Differences 4,6,8,10,12 confirm it."}, {"q": "Computer: Which part of a computer is called its 'brain' and performs arithmetic and logic operations?", "o": ["RAM", "CPU", "Hard disk", "Monitor"], "a": 1, "e": "The Central Processing Unit executes instructions and calculations. RAM is temporary memory, hard disk storage, and monitor an output device."}, {"q": "Computer: Which memory is volatile, losing its contents when power is switched off?", "o": ["ROM", "SSD", "RAM", "DVD"], "a": 2, "e": "RAM is volatile working memory cleared on shutdown. ROM, SSD and DVD retain data without power."}, {"q": "Computer: The binary number 1111 is equal to which decimal number?", "o": ["15", "11", "14", "16"], "a": 0, "e": "1111₂ = 8 + 4 + 2 + 1 = 15. It is one less than 10000₂, which equals 16."}, {"q": "Computer: In most applications, which keyboard shortcut saves the current document?", "o": ["Ctrl + P", "Ctrl + Z", "Ctrl + S", "Ctrl + F"], "a": 2, "e": "Ctrl+S saves, Ctrl+P prints, Ctrl+Z undoes, and Ctrl+F finds text."}, {"q": "Computer: Which of the following is an operating system?", "o": ["MS Word", "Google Chrome", "Adobe Photoshop", "Linux"], "a": 3, "e": "Linux is an operating system managing hardware and software. Word is a word processor, Chrome a browser, and Photoshop an image editor."}, {"q": "Computer: In a web address, 'https' indicates that the connection is:", "o": ["Faster than http always", "Encrypted and secure", "Only for government sites", "Without a server"], "a": 1, "e": "The 's' in https means TLS encryption secures data in transit. It does not guarantee speed, restrict to government sites, or remove the server."}, {"q": "Computer: In a spreadsheet, which formula correctly adds cells A1 to A5?", "o": ["=SUM(A1:A5)", "=ADD(A1-A5)", "SUM(A1:A5) without equals", "=TOTAL(A1;A5)"], "a": 0, "e": "Spreadsheet formulas begin with = and SUM with a colon range adds A1 through A5. ADD/TOTAL are not standard functions and omitting = makes it text."}, {"q": "Computer: A file with the extension '.pdf' is most commonly opened as a:", "o": ["Photo editing file", "Portable Document Format file", "Program code file", "Audio file"], "a": 1, "e": "PDF stands for Portable Document Format for fixed-layout documents. Photo, code and audio files use extensions like .jpg, .py and .mp3."}, {"q": "Computer: Which device is primarily an input device?", "o": ["Keyboard", "Printer", "Speaker", "Projector"], "a": 0, "e": "A keyboard sends data into the computer. Printer, speaker and projector are output devices."}, {"q": "Computer: LAN in computer networking stands for:", "o": ["Large Area Network", "Long Access Node", "Local Access Number", "Local Area Network"], "a": 3, "e": "LAN is a Local Area Network covering a small area like an office. The other expansions are invented."}, {"q": "Computer: An email pretending to be from a bank and asking for your password is an example of:", "o": ["Spamming only", "Hacking hardware", "Phishing", "Data backup"], "a": 2, "e": "Phishing uses deceptive messages to steal credentials. Spam is bulk mail, hardware hacking is physical, and backup is copying data for safety."}, {"q": "Computer: How many bits make one byte?", "o": ["8", "4", "16", "1024"], "a": 0, "e": "One byte equals 8 bits. Four bits is a nibble, 16 bits two bytes, and 1024 bytes one kilobyte."}];
-let cur=0,ans=Array(QS.length).fill(-1),left=25*60,tick=null;
-function startQuiz(){document.getElementById('start').style.display='none';document.getElementById('quiz').style.display='block';render();tick=setInterval(()=>{left--;let m=String(Math.floor(left/60)).padStart(2,'0'),s=String(left%60).padStart(2,'0');document.getElementById('timer').textContent=m+':'+s;if(left<=0)submitQuiz()},1000)}
-function render(){let q=QS[cur];document.getElementById('qno').textContent='Question '+(cur+1)+' / '+QS.length;document.getElementById('qtext').textContent=q.q;
-let o=document.getElementById('opts');o.innerHTML='';q.o.forEach((t,i)=>{let b=document.createElement('button');b.className='opt'+(ans[cur]===i?' sel':'');b.textContent='ABCD'[i]+'. '+t;b.onclick=()=>{ans[cur]=i;render()};o.appendChild(b)});
-let p=document.getElementById('pal');p.innerHTML='';QS.forEach((_,i)=>{let b=document.createElement('button');b.textContent=i+1;if(ans[i]>=0)b.className='done';b.onclick=()=>{cur=i;render()};p.appendChild(b)})}
-function move(d){cur=Math.min(QS.length-1,Math.max(0,cur+d));render()}
-function submitQuiz(){clearInterval(tick);let score=0,ok=0,bad=0,skip=0,h='';
-QS.forEach((q,i)=>{if(ans[i]===-1)skip++;else if(ans[i]===q.a){score+=1;ok++}else{score-=0.25;bad++}
-h+='<div class="card"><b>Q'+(i+1)+'.</b> '+q.q+'<br>';q.o.forEach((t,j)=>{let c=j===q.a?'correct':(j===ans[i]?'wrong':'');h+='<button class="opt '+c+'" disabled>'+'ABCD'[j]+'. '+t+'</button>'});h+='<div class="exp"><b>Explanation:</b> '+q.e+'</div></div>'});
-document.getElementById('quiz').style.display='none';let r=document.getElementById('result');r.style.display='block';
-r.innerHTML='<h2>Result</h2><p><b>Score: '+score.toFixed(2)+' / 25</b></p><p>Correct: '+ok+' &bull; Wrong: '+bad+' &bull; Skipped: '+skip+'</p><button onclick="location.reload()">Restart</button>'+h;window.scrollTo(0,0)}
-</script></body></html>
+OVL_BATCH_PLAYER({"batchId": "si-batch", "combos": ["combo-all"], "bind": "OVL-SI-BATCH-DEVICE-BIND-v1", "asset": "../assets/set100-si-reasoningcomputer-enc.js?v=20261219", "global": "OVL_ENC_SET100_SI_REASONINGCOMPUTER", "demoAsset": "../assets/si-batch-demo.js?v=20261219", "demoGlobal": "OVL_DEMO_SI_BATCH", "file": "OVL_SI_ReasoningComputer_Set05.html", "title": "SI Reasoning & Computer Set 05", "label": "Odisha Police SI Set100"});
+</script>
+</body></html>

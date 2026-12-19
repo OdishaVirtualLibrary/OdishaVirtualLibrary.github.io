@@ -1,44 +1,37 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
 <title>OSSSC Odia Set 86 | Odisha Virtual Library</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#fdf6e9;color:#2b2118;font-size:16px;line-height:1.55}
-header{background:#6d1020;color:#fff8ec;padding:18px 16px;text-align:center}header h1{margin:0;font-size:26px;letter-spacing:.5px}header p{margin:4px 0 0;font-style:italic;color:#f3d9a4}
-.wrap{max-width:760px;margin:0 auto;padding:16px;position:relative}
-.wrap:before{content:"Odisha Virtual Library";position:fixed;inset:45% 0 auto;text-align:center;font-size:42px;color:rgba(109,16,32,.06);transform:rotate(-18deg);pointer-events:none;font-weight:bold}
-.card{background:#fffdf7;border:1px solid #e6d3ae;border-radius:14px;padding:18px;margin:14px 0;box-shadow:0 2px 10px rgba(0,0,0,.06);position:relative}
-button{background:#6d1020;color:#fff;border:0;border-radius:10px;padding:12px 20px;font-family:inherit;font-size:16px;cursor:pointer;margin:6px 6px 6px 0}
-button.alt{background:#fff;color:#6d1020;border:2px solid #6d1020}
-.opt{display:block;width:100%;text-align:left;background:#fff8ec;color:#2b2118;border:1.5px solid #d9bd8a;margin:8px 0;padding:12px}
-.opt.sel{background:#6d1020;color:#fff}.opt.correct{background:#1e6b34;color:#fff}.opt.wrong{background:#a11;color:#fff}
-#timer{font-weight:bold;color:#6d1020}.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-.palette{display:flex;flex-wrap:wrap;gap:6px}.palette button{padding:6px 10px;font-size:13px;background:#efe0c3;color:#6d1020}.palette button.done{background:#6d1020;color:#fff}
-.exp{background:#fdf1d7;border-left:4px solid #6d1020;padding:10px 12px;margin-top:10px;white-space:pre-wrap;word-wrap:break-word}
-footer{text-align:center;padding:20px 12px;color:#6d1020;font-size:14px}footer a{color:#6d1020}
-@media(max-width:412px){body{font-size:15px}header h1{font-size:22px}.wrap{padding:10px}}
-</style></head><body>
-<header><h1>Odisha Virtual Library</h1><p>Explore. Learn. Grow.</p></header>
-<div class="wrap">
-<div class="card" id="start"><h2>OSSSC Odia Set 86</h2><p>ଓଡ଼ିଆ ବ୍ୟାକରଣ ଏବଂ ସାହିତ୍ୟ</p><p>25 Questions &bull; 25 Minutes &bull; +1 for correct, &minus;0.25 for wrong</p><button onclick="startQuiz()">Start Test</button></div>
-<div class="card" id="quiz" style="display:none">
-<div class="meta"><span id="qno"></span><span id="timer">25:00</span></div>
-<div class="palette" id="pal"></div>
-<h3 id="qtext"></h3><div id="opts"></div>
-<button class="alt" onclick="move(-1)">Previous</button><button class="alt" onclick="move(1)">Next</button>
-<button onclick="submitQuiz()">Submit</button></div>
-<div class="card" id="result" style="display:none"></div>
-</div>
-<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> &bull; <a href="https://t.me/GovernmentJob_Odisha">t.me/GovernmentJob_Odisha</a> &bull; <a href="https://t.me/CURRENT_AFFAIRS_REGULARLY">t.me/CURRENT_AFFAIRS_REGULARLY</a><br>Contact: @bunnytapas</footer>
+body{font-family:system-ui,Arial,sans-serif;margin:0;background:#fff8ec;color:#3a2a1a}
+header{background:#7b1e1e;color:#fff8ec;padding:16px;text-align:center}
+header h1{margin:0;font-size:20px}header p{margin:4px 0 0;font-size:13px;color:#f2cf6b}
+main{max-width:820px;margin:0 auto;padding:14px}
+.ovlb-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:10px 0}
+.ovlb-submit{background:#7b1e1e;color:#fff;border:0;border-radius:10px;padding:10px 18px;font-weight:700;cursor:pointer}
+.ovlb-result{background:#14532d;color:#fff;border-radius:12px;padding:14px;margin:10px 0;font-weight:700}
+.ovlb-q{background:#fff;border:1px solid #e8d9b8;border-radius:14px;padding:14px;margin:12px 0}
+.ovlb-qt{font-weight:700;white-space:pre-wrap;margin-bottom:10px}
+.ovlb-img{max-width:100%;border-radius:8px;margin:6px 0}
+.ovlb-opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border:1px solid #c9a86a;border-radius:10px;background:#fffdf6;cursor:pointer;font-size:15px}
+.ovlb-opt.ok{background:#dcfce7;border-color:#16a34a}
+.ovlb-opt.no{background:#fee2e2;border-color:#dc2626}
+.ovlb-exp{background:#fff8ec;border-left:4px solid #b8860b;border-radius:8px;padding:10px 12px;margin-top:10px;white-space:pre-wrap}
+.ovlb-demohead{background:linear-gradient(90deg,#b8860b,#e0a526);color:#fff;font-weight:700;text-align:center;padding:10px;border-radius:12px;margin:10px 0}
+.ovlb-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.ovlb-tab{border:1px solid #b8860b;background:#fff;border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:600}
+.ovlb-tab.on{background:#7b1e1e;color:#fff}
+footer{text-align:center;padding:18px;font-size:13px}
+</style>
+<script src="../assets/ovl-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-enc-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-batch-player.js?v=20261219"></script>
+</head><body>
+<header><h1 id="ovlbTitle">OSSSC Odia Set 86</h1><p>Odisha Virtual Library · 🔒 Paid Batch</p></header>
+<main><div id="ovlbApp"><p>Loading…</p></div></main>
+<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> · Contact: @bunnytapas</footer>
 <script>
-const QS=[{"q": "ବିଦ୍ୟାଳୟ ପରିସରରେ ଛାତ୍ରମାନେ ପ୍ରତିଦିନ ସକାଳେ ଗଛକୁ ପାଣି ଦିଅନ୍ତି — ଏହି ବାକ୍ୟରେ 'ପ୍ରତିଦିନ' ଶବ୍ଦଟି କେଉଁ ପ୍ରକାର ଅବ୍ୟୟ?", "o": ["କାଳବାଚକ ଅବ୍ୟୟ", "ସ୍ଥାନବାଚକ ଅବ୍ୟୟ", "ପରିମାଣବାଚକ ଅବ୍ୟୟ", "ସମୁଚ୍ଚୟବାଚକ ଅବ୍ୟୟ"], "a": 0, "e": "ପ୍ରତିଦିନ ଶବ୍ଦଟି କାର୍ଯ୍ୟ କେବେ ହେଉଛି ତାହା ବୁଝାଉଥିବାରୁ ଏହା କାଳବାଚକ ଅବ୍ୟୟ। ଏହା ସ୍ଥାନ, ପରିମାଣ କିମ୍ବା ଯୋଗ ବୁଝାଉନାହିଁ।"}, {"q": "ଓଡ଼ିଆ ବ୍ୟାକରଣରେ 'ପୁସ୍ତକ' ଶବ୍ଦର ବହୁବଚନ ରୂପ ଭାବେ ସାଧାରଣତଃ କେଉଁ ରୂପଟି ବ୍ୟବହୃତ ହୁଏ?", "o": ["ପୁସ୍ତକମାନେ", "ପୁସ୍ତକଟି", "ପୁସ୍ତକଗୁଡ଼ିକ", "ପୁସ୍ତକରେ"], "a": 2, "e": "ଅଚେତନ ବସ୍ତୁ ପାଇଁ ଗୁଡ଼ିକ ଯୋଗ କରି ବହୁବଚନ ଗଠନ ହୁଏ, ତେଣୁ ପୁସ୍ତକଗୁଡ଼ିକ ଠିକ୍। ମାନେ ପ୍ରାୟତଃ ସଚେତନ ପ୍ରାଣୀଙ୍କ ପାଇଁ ବ୍ୟବହୃତ ହୁଏ।"}, {"q": "ନିମ୍ନ ଶବ୍ଦଗୁଡ଼ିକ ମଧ୍ୟରୁ 'ସୂର୍ଯ୍ୟ' ଶବ୍ଦର ସମାନାର୍ଥକ ଶବ୍ଦ କେଉଁଟି ବୋଲି ଶବ୍ଦକୋଷରେ ମିଳେ?", "o": ["ଚନ୍ଦ୍ର", "ତାରକା", "ମେଘ", "ଭାସ୍କର"], "a": 3, "e": "ଭାସ୍କର ସୂର୍ଯ୍ୟଙ୍କ ଏକ ପର୍ଯ୍ୟାୟ ଶବ୍ଦ। ଚନ୍ଦ୍ର, ତାରକା ଏବଂ ମେଘ ଆକାଶ ସହ ଜଡ଼ିତ ହେଲେ ମଧ୍ୟ ସୂର୍ଯ୍ୟଙ୍କ ସମାନାର୍ଥକ ନୁହଁନ୍ତି।"}, {"q": "ବିପରୀତାର୍ଥକ ଶବ୍ଦ ବାଛନ୍ତୁ: ଗ୍ରାମାଞ୍ଚଳରେ ବର୍ଷା ଅଭାବରୁ ଜମି 'ଶୁଷ୍କ' ହୋଇଯାଇଛି ବୋଲି ଖବରରେ କୁହାଯାଇଛି।", "o": ["ଖରା", "ଆର୍ଦ୍ର", "ଧୂଳି", "କଠିନ"], "a": 1, "e": "ଶୁଷ୍କ ମାନେ ପାଣି ନଥିବା ବା ଶୁଖିଲା, ତାହାର ବିପରୀତ ଆର୍ଦ୍ର ଅର୍ଥାତ୍ ଓଦା। ଖରା, ଧୂଳି ଏବଂ କଠିନ ଏହି ଅର୍ଥର ବିପରୀତ ନୁହଁନ୍ତି।"}, {"q": "ସନ୍ଧି ବିଚ୍ଛେଦ କରନ୍ତୁ: ଗ୍ରାମ ମେଳାରେ ବ୍ୟବହୃତ 'ମହୋତ୍ସବ' ଶବ୍ଦଟି କେଉଁ ଦୁଇ ଅଂଶରେ ବିଭକ୍ତ ହେବ?", "o": ["ମହୋ + ତ୍ସବ", "ମହା + ତ୍ସବ", "ମହା + ଉତ୍ସବ", "ମ + ହୋତ୍ସବ"], "a": 2, "e": "ମହା ଏବଂ ଉତ୍ସବ ମିଶି ମହୋତ୍ସବ ହୋଇଛି, ଯେଉଁଠାରେ ଆ + ଉ ମିଶି ଓ ହୋଇଛି। ଏହା ଗୁଣ ସନ୍ଧିର ଏକ ଉଦାହରଣ।"}, {"q": "ସମାସ ନିର୍ଣ୍ଣୟ କରନ୍ତୁ: 'ଦେଶଭକ୍ତି' ଶବ୍ଦରେ ଦେଶ ପ୍ରତି ଭକ୍ତି ଅର୍ଥ ରହିଥିବାରୁ ଏହା କେଉଁ ସମାସ?", "o": ["ତତ୍ପୁରୁଷ ସମାସ", "ଦ୍ୱନ୍ଦ୍ୱ ସମାସ", "ବହୁବ୍ରୀହି ସମାସ", "ଅବ୍ୟୟୀଭାବ ସମାସ"], "a": 0, "e": "ଦେଶଭକ୍ତିର ବିଗ୍ରହ ବାକ୍ୟ 'ଦେଶ ପ୍ରତି ଭକ୍ତି' ହେଉଥିବାରୁ ଏହା ତତ୍ପୁରୁଷ ସମାସ। ଏଠାରେ ଦୁଇ ପଦ ସମାନ ଗୁରୁତ୍ୱ ନେଉନାହାନ୍ତି।"}, {"q": "କୃଦନ୍ତ ପ୍ରତ୍ୟୟ ଚିହ୍ନଟ କରନ୍ତୁ: 'ପଠନ' ଶବ୍ଦରେ ପଠ୍ ଧାତୁ ସହ କେଉଁ ପ୍ରତ୍ୟୟ ଯୋଗ ହୋଇଛି?", "o": ["କ", "ଅନ", "ତା", "ଇକ"], "a": 1, "e": "ପଠ୍ ଧାତୁରେ ଅନ ପ୍ରତ୍ୟୟ ଯୋଗ ହୋଇ ପଠନ ଶବ୍ଦ ଗଠିତ ହୋଇଛି। କ, ତା ଏବଂ ଇକ ଯୋଗ ହେଲେ ଭିନ୍ନ ରୂପ ମିଳିଥାନ୍ତା।"}, {"q": "ବାକ୍ୟରେ କର୍ତ୍ତା ଚିହ୍ନଟ କରନ୍ତୁ: 'କୃଷକ କ୍ଷେତରେ ଧାନ ବୁଣୁଛନ୍ତି।' ଏଠାରେ କାର୍ଯ୍ୟ କରୁଥିବା ବ୍ୟକ୍ତି କିଏ?", "o": ["କ୍ଷେତ", "ଧାନ", "ବୁଣୁଛନ୍ତି", "କୃଷକ"], "a": 3, "e": "ବୁଣିବା କାର୍ଯ୍ୟ କୃଷକ କରୁଥିବାରୁ କୃଷକ ହେଉଛନ୍ତି କର୍ତ୍ତା। ଧାନ କର୍ମ, କ୍ଷେତ ସ୍ଥାନ ଏବଂ ବୁଣୁଛନ୍ତି କ୍ରିୟା।"}, {"q": "ଲିଙ୍ଗ ପରିବର୍ତ୍ତନ କରନ୍ତୁ: 'ଶିକ୍ଷକ' ଶବ୍ଦର ସ୍ତ୍ରୀଲିଙ୍ଗ ରୂପ ଭାବେ କେଉଁ ଶବ୍ଦଟି ସାଧାରଣତଃ ବ୍ୟବହୃତ ହୁଏ?", "o": ["ଶିକ୍ଷକା", "ଶିକ୍ଷୟିତ୍ରୀ", "ଶିକ୍ଷିକା", "ଶିକ୍ଷକୀ"], "a": 1, "e": "ଶିକ୍ଷକର ସ୍ତ୍ରୀଲିଙ୍ଗ ରୂପ ଶିକ୍ଷୟିତ୍ରୀ ଭାବେ ପ୍ରଚଳିତ। ଅନ୍ୟ ରୂପଗୁଡ଼ିକ ମାନକ ବ୍ୟବହାରରେ ଗ୍ରହଣୀୟ ନୁହେଁ।"}, {"q": "ବାଗ୍ଧାରାର ଅର୍ଥ ବାଛନ୍ତୁ: 'ଆଖିରେ ଧୂଳି ପକାଇବା' କହିଲେ କୌଣସି ବ୍ୟକ୍ତିଙ୍କ ସହ କ'ଣ କରିବାକୁ ବୁଝାଏ?", "o": ["ଆଖି ଚିକିତ୍ସା କରିବା", "ସାହାଯ୍ୟ କରିବା", "ସତ କହିବା", "ଠକିବା ବା ପ୍ରତାରଣା କରିବା"], "a": 3, "e": "ଆଖିରେ ଧୂଳି ପକାଇବା ଏକ ବାଗ୍ଧାରା, ଯାହାର ଅର୍ଥ କାହାକୁ ଠକିବା ବା ପ୍ରତାରଣା କରିବା। ଏହା ଆଖି ଚିକିତ୍ସା ସହ ଜଡ଼ିତ ନୁହେଁ।"}, {"q": "ଏକ ଶବ୍ଦରେ ପ୍ରକାଶ କରନ୍ତୁ: ଯେଉଁ ବ୍ୟକ୍ତି କେବେ ମିଛ କହନ୍ତି ନାହିଁ ଏବଂ ସବୁବେଳେ ସତ୍ୟ କହନ୍ତି, ତାଙ୍କୁ କ'ଣ କୁହାଯାଏ?", "o": ["ସତ୍ୟବାଦୀ", "ମିଥ୍ୟାବାଦୀ", "ଚତୁର", "ନୀରବ"], "a": 0, "e": "ସବୁବେଳେ ସତ୍ୟ କହୁଥିବା ବ୍ୟକ୍ତିଙ୍କୁ ସତ୍ୟବାଦୀ କୁହାଯାଏ। ମିଥ୍ୟାବାଦୀ ତାହାର ଠିକ୍ ବିପରୀତ ଅର୍ଥ ଦେଇଥାଏ।"}, {"q": "ଶୁଦ୍ଧ ବନାନ ବାଛନ୍ତୁ: ପରୀକ୍ଷା ହଲରେ ବ୍ୟବହୃତ ହେଉଥିବା 'ପରୀକ୍ଷା' ଶବ୍ଦର ସଠିକ୍ ବନାନ କେଉଁଟି?", "o": ["ପରିକ୍ଷା", "ପରୀକ୍ଷ୍ୟା", "ପରୀକ୍ଷା", "ପରିକ୍ଷ୍ୟା"], "a": 2, "e": "ପରୀକ୍ଷା ଶବ୍ଦରେ ଦୀର୍ଘ ଈ କାର ରହିଛି, ତେଣୁ ସେହି ବନାନଟି ଶୁଦ୍ଧ। ହ୍ରସ୍ୱ ଇ କାର ଦେଲେ ବନାନ ଭୁଲ ହୋଇଯାଏ।"}, {"q": "କାରକ ଚିହ୍ନଟ କରନ୍ତୁ: 'ରାମ କଲମରେ ଚିଠି ଲେଖିଲେ।' ଏଠାରେ 'କଲମରେ' କେଉଁ କାରକରେ ରହିଛି?", "o": ["କର୍ମ କାରକ", "ଅଧିକରଣ କାରକ", "ସମ୍ପ୍ରଦାନ କାରକ", "କରଣ କାରକ"], "a": 3, "e": "ଚିଠି ଲେଖିବାର ଉପକରଣ ହେଉଛି କଲମ, ତେଣୁ କଲମରେ କରଣ କାରକ। ଚିଠି ଏଠାରେ କର୍ମ ଭାବେ ରହିଛି।"}, {"q": "ଉପସର୍ଗ ଚିହ୍ନଟ କରନ୍ତୁ: 'ପ୍ରତିଦିନ' ଶବ୍ଦରେ 'ଦିନ' ପୂର୍ବରୁ ଯୋଗ ହୋଇଥିବା ଅଂଶଟି କ'ଣ?", "o": ["ଦିନ", "ପ୍ର", "ପ୍ରତି", "ତିଦିନ"], "a": 2, "e": "ପ୍ରତିଦିନ ଶବ୍ଦରେ ପ୍ରତି ଏକ ଉପସର୍ଗ ଭାବେ ଦିନ ପୂର୍ବରୁ ବସିଛି। ଏହା ପ୍ରତ୍ୟେକ ଦିନ ଅର୍ଥ ପ୍ରକାଶ କରେ।"}, {"q": "ତଦ୍ଧିତ ପ୍ରତ୍ୟୟ ବାଛନ୍ତୁ: 'ମାନବତା' ଶବ୍ଦରେ 'ମାନବ' ପରେ ଯୋଗ ହୋଇଥିବା ପ୍ରତ୍ୟୟଟି କେଉଁଟି?", "o": ["ବ", "ତା", "ମା", "ନବତା"], "a": 1, "e": "ମାନବ ଶବ୍ଦରେ ତା ପ୍ରତ୍ୟୟ ଯୋଗ ହୋଇ ମାନବତା ଗଠିତ ହୋଇଛି, ଯାହା ଭାବ ବୁଝାଏ। ଅନ୍ୟ ଅଂଶଗୁଡ଼ିକ ପ୍ରତ୍ୟୟ ନୁହଁନ୍ତି।"}, {"q": "ବିଶେଷଣ ଚିହ୍ନଟ କରନ୍ତୁ: 'ସୁନ୍ଦର ଫୁଲଟି ବଗିଚାରେ ଫୁଟିଛି।' ଏଠାରେ ଫୁଲର ଗୁଣ ବୁଝାଉଥିବା ଶବ୍ଦ କେଉଁଟି?", "o": ["ସୁନ୍ଦର", "ଫୁଲଟି", "ବଗିଚାରେ", "ଫୁଟିଛି"], "a": 0, "e": "ସୁନ୍ଦର ଶବ୍ଦଟି ଫୁଲର ଗୁଣ ବର୍ଣ୍ଣନା କରୁଥିବାରୁ ଏହା ବିଶେଷଣ। ଫୁଲ ବିଶେଷ୍ୟ ଏବଂ ଫୁଟିଛି କ୍ରିୟା।"}, {"q": "ସର୍ବନାମ ବାଛନ୍ତୁ: 'ସେ ମୋତେ ଏକ ବହି ଦେଲେ।' ଏହି ବାକ୍ୟରେ ବ୍ୟକ୍ତିବାଚକ ସର୍ବନାମ କେଉଁଟି ପ୍ରଥମେ ରହିଛି?", "o": ["ସେ", "ବହି", "ଦେଲେ", "ଏକ"], "a": 0, "e": "ସେ ଏକ ବ୍ୟକ୍ତିବାଚକ ସର୍ବନାମ, ଯାହା ନାମ ପରିବର୍ତ୍ତେ ବ୍ୟବହୃତ ହୋଇଛି। ବହି ବିଶେଷ୍ୟ ଏବଂ ଦେଲେ କ୍ରିୟା।"}, {"q": "କ୍ରିୟାର କାଳ ନିର୍ଣ୍ଣୟ କରନ୍ତୁ: 'ମୁଁ ଆସନ୍ତାକାଲି ଗାଁକୁ ଯିବି।' ଏଠାରେ 'ଯିବି' କେଉଁ କାଳକୁ ବୁଝାଉଛି?", "o": ["ବର୍ତ୍ତମାନ କାଳ", "ଭବିଷ୍ୟତ କାଳ", "ଅତୀତ କାଳ", "ନିତ୍ୟ ବର୍ତ୍ତମାନ"], "a": 1, "e": "ଆସନ୍ତାକାଲି ଏବଂ ଯିବି ଶବ୍ଦ ଆଗାମୀ କାର୍ଯ୍ୟକୁ ବୁଝାଉଥିବାରୁ ଏହା ଭବିଷ୍ୟତ କାଳ। ଅତୀତ କାଳରେ ଯାଇଥିଲି ରୂପ ହୋଇଥାନ୍ତା।"}, {"q": "ରୂଢ଼ି ଶବ୍ଦର ଅର୍ଥ ବାଛନ୍ତୁ: 'ହାତ ଧୋଇ ପଛରେ ପଡ଼ିବା' କହିଲେ କୌଣସି କାମ ପାଇଁ କିପରି ଚେଷ୍ଟା କରିବାକୁ ବୁଝାଏ?", "o": ["ହାତ ସଫା କରିବା", "କାମ ଛାଡ଼ିଦେବା", "ଦୃଢ଼ ଭାବେ ଲାଗି ରହିବା", "ଭୁଲିଯିବା"], "a": 2, "e": "ହାତ ଧୋଇ ପଛରେ ପଡ଼ିବା ମାନେ କୌଣସି କାମ ପାଇଁ ଦୃଢ଼ ଭାବେ ଲାଗି ରହିବା। ଏହା ଶାବ୍ଦିକ ହାତ ଧୋଇବା ଅର୍ଥରେ ବ୍ୟବହୃତ ହୁଏ ନାହିଁ।"}, {"q": "ବାକ୍ୟ ଶୁଦ୍ଧି କରନ୍ତୁ: 'ମୁଁ ଗତକାଲି ବଜାରକୁ ଯାଇବି' — ଏହି ବାକ୍ୟରେ କାଳ ଅସଙ୍ଗତି ଥିବାରୁ ଶୁଦ୍ଧ ରୂପ କେଉଁଟି?", "o": ["ମୁଁ ଗତକାଲି ବଜାରକୁ ଯାଉଛି।", "ମୁଁ ଗତକାଲି ବଜାରକୁ ଯାଏ।", "ମୁଁ ଗତକାଲି ବଜାରକୁ ଯିବି।", "ମୁଁ ଗତକାଲି ବଜାରକୁ ଯାଇଥିଲି।"], "a": 3, "e": "ଗତକାଲି ଅତୀତ ସମୟକୁ ବୁଝାଉଥିବାରୁ କ୍ରିୟା ଯାଇଥିଲି ହେବା ଉଚିତ। ଯିବି ଭବିଷ୍ୟତ କାଳ ହେତୁ ଅସଙ୍ଗତ।"}, {"q": "ପ୍ରତ୍ୟୟ ଯୋଗେ ଶବ୍ଦ ଗଠନ: 'ଦୟା' ଶବ୍ଦରେ 'ବାନ' ପ୍ରତ୍ୟୟ ଯୋଗ ହେଲେ କେଉଁ ଶବ୍ଦ ମିଳିବ?", "o": ["ଦୟାଳୁ", "ଦୟାବାନ", "ଦୟାମୟ", "ଦୟାହୀନ"], "a": 1, "e": "ଦୟା ସହ ବାନ ପ୍ରତ୍ୟୟ ଯୋଗ ହେଲେ ଦୟାବାନ ଶବ୍ଦ ଗଠିତ ହୁଏ। ଦୟାଳୁ ଏବଂ ଦୟାମୟ ଭିନ୍ନ ପ୍ରତ୍ୟୟରେ ଗଠିତ।"}, {"q": "ଶବ୍ଦର ଅର୍ଥ ବାଛନ୍ତୁ: କବିତାରେ ବ୍ୟବହୃତ 'ନଭ' ଶବ୍ଦଟି ସାଧାରଣତଃ କେଉଁ ଅର୍ଥରେ ବ୍ୟବହୃତ ହୁଏ?", "o": ["ଆକାଶ", "ନଦୀ", "ପର୍ବତ", "ସମୁଦ୍ର"], "a": 0, "e": "ନଭ ଶବ୍ଦର ଅର୍ଥ ଆକାଶ, ଯାହା କବିତାରେ ବହୁଳ ଭାବେ ବ୍ୟବହୃତ ହୁଏ। ନଦୀ, ପର୍ବତ ଏବଂ ସମୁଦ୍ର ପାଇଁ ଅଲଗା ଶବ୍ଦ ଅଛି।"}, {"q": "ବଚନ ନିର୍ଣ୍ଣୟ କରନ୍ତୁ: 'ଛାତ୍ରମାନେ ମଇଦାନରେ ଖେଳୁଛନ୍ତି।' ଏଠାରେ 'ଛାତ୍ରମାନେ' କେଉଁ ବଚନରେ ରହିଛି?", "o": ["ଏକବଚନ", "ଦ୍ୱିବଚନ", "କୌଣସିଟି ନୁହେଁ", "ବହୁବଚନ"], "a": 3, "e": "ମାନେ ପ୍ରତ୍ୟୟ ଏକାଧିକ ଛାତ୍ରଙ୍କୁ ବୁଝାଉଥିବାରୁ ଛାତ୍ରମାନେ ବହୁବଚନ। ଏକବଚନରେ କେବଳ ଛାତ୍ର ରହିଥାନ୍ତା।"}, {"q": "ସନ୍ଧି ନାମ ବାଛନ୍ତୁ: 'ଦେବାଳୟ' ଶବ୍ଦରେ ଅ + ଆ ମିଶି ଆ ହେବା କେଉଁ ସ୍ୱର ସନ୍ଧିର ଉଦାହରଣ?", "o": ["ଗୁଣ ସନ୍ଧି", "ବୃଦ୍ଧି ସନ୍ଧି", "ଦୀର୍ଘ ସନ୍ଧି", "ଯଣ ସନ୍ଧି"], "a": 2, "e": "ଦେବ + ଆଳୟ = ଦେବାଳୟ, ଯେଉଁଠାରେ ଅ ଏବଂ ଆ ମିଶି ଦୀର୍ଘ ଆ ହୋଇଛି। ତେଣୁ ଏହା ଦୀର୍ଘ ସନ୍ଧିର ଉଦାହରଣ।"}, {"q": "ଅବ୍ୟୟ ଚିହ୍ନଟ କରନ୍ତୁ: 'ରାମ ଏବଂ ଶ୍ୟାମ ବଜାରକୁ ଗଲେ।' ଏଠାରେ ଦୁଇ ନାମକୁ ଯୋଡ଼ୁଥିବା ଶବ୍ଦ କେଉଁଟି?", "o": ["ରାମ", "ବଜାରକୁ", "ଏବଂ", "ଗଲେ"], "a": 2, "e": "ଏବଂ ଶବ୍ଦଟି ରାମ ଏବଂ ଶ୍ୟାମ ନାମ ଦୁଇଟିକୁ ଯୋଡ଼ୁଥିବାରୁ ଏହା ସମୁଚ୍ଚୟବାଚକ ଅବ୍ୟୟ। ଅନ୍ୟ ଶବ୍ଦଗୁଡ଼ିକ ବିଶେଷ୍ୟ କିମ୍ବା କ୍ରିୟା।"}];
-let cur=0,ans=Array(QS.length).fill(-1),left=25*60,tick=null;
-function startQuiz(){document.getElementById('start').style.display='none';document.getElementById('quiz').style.display='block';render();tick=setInterval(()=>{left--;let m=String(Math.floor(left/60)).padStart(2,'0'),s=String(left%60).padStart(2,'0');document.getElementById('timer').textContent=m+':'+s;if(left<=0)submitQuiz()},1000)}
-function render(){let q=QS[cur];document.getElementById('qno').textContent='Question '+(cur+1)+' / '+QS.length;document.getElementById('qtext').textContent=q.q;
-let o=document.getElementById('opts');o.innerHTML='';q.o.forEach((t,i)=>{let b=document.createElement('button');b.className='opt'+(ans[cur]===i?' sel':'');b.textContent='ABCD'[i]+'. '+t;b.onclick=()=>{ans[cur]=i;render()};o.appendChild(b)});
-let p=document.getElementById('pal');p.innerHTML='';QS.forEach((_,i)=>{let b=document.createElement('button');b.textContent=i+1;if(ans[i]>=0)b.className='done';b.onclick=()=>{cur=i;render()};p.appendChild(b)})}
-function move(d){cur=Math.min(QS.length-1,Math.max(0,cur+d));render()}
-function submitQuiz(){clearInterval(tick);let score=0,ok=0,bad=0,skip=0,h='';
-QS.forEach((q,i)=>{if(ans[i]===-1)skip++;else if(ans[i]===q.a){score+=1;ok++}else{score-=0.25;bad++}
-h+='<div class="card"><b>Q'+(i+1)+'.</b> '+q.q+'<br>';q.o.forEach((t,j)=>{let c=j===q.a?'correct':(j===ans[i]?'wrong':'');h+='<button class="opt '+c+'" disabled>'+'ABCD'[j]+'. '+t+'</button>'});h+='<div class="exp"><b>Explanation:</b> '+q.e+'</div></div>'});
-document.getElementById('quiz').style.display='none';let r=document.getElementById('result');r.style.display='block';
-r.innerHTML='<h2>Result</h2><p><b>Score: '+score.toFixed(2)+' / 25</b></p><p>Correct: '+ok+' &bull; Wrong: '+bad+' &bull; Skipped: '+skip+'</p><button onclick="location.reload()">Restart</button>'+h;window.scrollTo(0,0)}
-</script></body></html>
+OVL_BATCH_PLAYER({"batchId": "osssc-batch", "combos": ["combo-all"], "bind": "OVL-OSSSC-BATCH-DEVICE-BIND-v1", "asset": "../assets/set100-osssc-odia-enc.js?v=20261219", "global": "OVL_ENC_SET100_OSSSC_ODIA", "demoAsset": "../assets/osssc-batch-demo.js?v=20261219", "demoGlobal": "OVL_DEMO_OSSSC_BATCH", "file": "OVL_OSSSC_Odia_Set86.html", "title": "OSSSC Odia Set 86", "label": "OSSSC Set100"});
+</script>
+</body></html>

@@ -1,44 +1,37 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
 <title>SI Science Set 88 | Odisha Virtual Library</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#fdf6e9;color:#2b2118;font-size:16px;line-height:1.55}
-header{background:#6d1020;color:#fff8ec;padding:18px 16px;text-align:center}header h1{margin:0;font-size:26px;letter-spacing:.5px}header p{margin:4px 0 0;font-style:italic;color:#f3d9a4}
-.wrap{max-width:760px;margin:0 auto;padding:16px;position:relative}
-.wrap:before{content:"Odisha Virtual Library";position:fixed;inset:45% 0 auto;text-align:center;font-size:42px;color:rgba(109,16,32,.06);transform:rotate(-18deg);pointer-events:none;font-weight:bold}
-.card{background:#fffdf7;border:1px solid #e6d3ae;border-radius:14px;padding:18px;margin:14px 0;box-shadow:0 2px 10px rgba(0,0,0,.06);position:relative}
-button{background:#6d1020;color:#fff;border:0;border-radius:10px;padding:12px 20px;font-family:inherit;font-size:16px;cursor:pointer;margin:6px 6px 6px 0}
-button.alt{background:#fff;color:#6d1020;border:2px solid #6d1020}
-.opt{display:block;width:100%;text-align:left;background:#fff8ec;color:#2b2118;border:1.5px solid #d9bd8a;margin:8px 0;padding:12px}
-.opt.sel{background:#6d1020;color:#fff}.opt.correct{background:#1e6b34;color:#fff}.opt.wrong{background:#a11;color:#fff}
-#timer{font-weight:bold;color:#6d1020}.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-.palette{display:flex;flex-wrap:wrap;gap:6px}.palette button{padding:6px 10px;font-size:13px;background:#efe0c3;color:#6d1020}.palette button.done{background:#6d1020;color:#fff}
-.exp{background:#fdf1d7;border-left:4px solid #6d1020;padding:10px 12px;margin-top:10px;white-space:pre-wrap;word-wrap:break-word}
-footer{text-align:center;padding:20px 12px;color:#6d1020;font-size:14px}footer a{color:#6d1020}
-@media(max-width:412px){body{font-size:15px}header h1{font-size:22px}.wrap{padding:10px}}
-</style></head><body>
-<header><h1>Odisha Virtual Library</h1><p>Explore. Learn. Grow.</p></header>
-<div class="wrap">
-<div class="card" id="start"><h2>SI Science Set 88</h2><p>General Science — Physics, Chemistry and Biology</p><p>25 Questions &bull; 25 Minutes &bull; +1 for correct, &minus;0.25 for wrong</p><button onclick="startQuiz()">Start Test</button></div>
-<div class="card" id="quiz" style="display:none">
-<div class="meta"><span id="qno"></span><span id="timer">25:00</span></div>
-<div class="palette" id="pal"></div>
-<h3 id="qtext"></h3><div id="opts"></div>
-<button class="alt" onclick="move(-1)">Previous</button><button class="alt" onclick="move(1)">Next</button>
-<button onclick="submitQuiz()">Submit</button></div>
-<div class="card" id="result" style="display:none"></div>
-</div>
-<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> &bull; <a href="https://t.me/GovernmentJob_Odisha">t.me/GovernmentJob_Odisha</a> &bull; <a href="https://t.me/CURRENT_AFFAIRS_REGULARLY">t.me/CURRENT_AFFAIRS_REGULARLY</a><br>Contact: @bunnytapas</footer>
+body{font-family:system-ui,Arial,sans-serif;margin:0;background:#fff8ec;color:#3a2a1a}
+header{background:#7b1e1e;color:#fff8ec;padding:16px;text-align:center}
+header h1{margin:0;font-size:20px}header p{margin:4px 0 0;font-size:13px;color:#f2cf6b}
+main{max-width:820px;margin:0 auto;padding:14px}
+.ovlb-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:10px 0}
+.ovlb-submit{background:#7b1e1e;color:#fff;border:0;border-radius:10px;padding:10px 18px;font-weight:700;cursor:pointer}
+.ovlb-result{background:#14532d;color:#fff;border-radius:12px;padding:14px;margin:10px 0;font-weight:700}
+.ovlb-q{background:#fff;border:1px solid #e8d9b8;border-radius:14px;padding:14px;margin:12px 0}
+.ovlb-qt{font-weight:700;white-space:pre-wrap;margin-bottom:10px}
+.ovlb-img{max-width:100%;border-radius:8px;margin:6px 0}
+.ovlb-opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border:1px solid #c9a86a;border-radius:10px;background:#fffdf6;cursor:pointer;font-size:15px}
+.ovlb-opt.ok{background:#dcfce7;border-color:#16a34a}
+.ovlb-opt.no{background:#fee2e2;border-color:#dc2626}
+.ovlb-exp{background:#fff8ec;border-left:4px solid #b8860b;border-radius:8px;padding:10px 12px;margin-top:10px;white-space:pre-wrap}
+.ovlb-demohead{background:linear-gradient(90deg,#b8860b,#e0a526);color:#fff;font-weight:700;text-align:center;padding:10px;border-radius:12px;margin:10px 0}
+.ovlb-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.ovlb-tab{border:1px solid #b8860b;background:#fff;border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:600}
+.ovlb-tab.on{background:#7b1e1e;color:#fff}
+footer{text-align:center;padding:18px;font-size:13px}
+</style>
+<script src="../assets/ovl-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-enc-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-batch-player.js?v=20261219"></script>
+</head><body>
+<header><h1 id="ovlbTitle">SI Science Set 88</h1><p>Odisha Virtual Library · 🔒 Paid Batch</p></header>
+<main><div id="ovlbApp"><p>Loading…</p></div></main>
+<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> · Contact: @bunnytapas</footer>
 <script>
-const QS=[{"q": "In a school laboratory, a teacher said the SI unit of electric current, named after a French physicist, is the:", "o": ["Ampere", "Volt", "Ohm", "Watt"], "a": 0, "e": "The ampere measures electric current; volt measures potential difference, ohm resistance and watt power."}, {"q": "A nurse explaining blood reports said the oxygen-carrying pigment in red blood cells is:", "o": ["Keratin", "Haemoglobin", "Albumin", "Melanin"], "a": 1, "e": "Haemoglobin in red blood cells binds oxygen in the lungs and releases it in body tissues, giving blood its red colour."}, {"q": "During a physics demonstration with a prism, white light split into colours because different wavelengths undergo different amounts of:", "o": ["Polarisation", "Reflection", "Refraction", "Diffraction only"], "a": 2, "e": "Dispersion occurs because glass refracts shorter violet wavelengths more than longer red wavelengths, spreading white light into a spectrum."}, {"q": "A chemistry student noted that the pH of a neutral solution at 25 degrees Celsius is:", "o": ["0", "1", "14", "7"], "a": 3, "e": "At 25 degrees Celsius a neutral solution has pH 7; values below 7 are acidic and above 7 are alkaline."}, {"q": "At a botany practical, students observed that the green pigment essential for photosynthesis in leaves is:", "o": ["Chlorophyll", "Xanthophyll", "Anthocyanin", "Carotene"], "a": 0, "e": "Chlorophyll in chloroplasts absorbs mainly blue and red light to drive photosynthesis, reflecting green light to our eyes."}, {"q": "An electrician warned apprentices that a fuse wire is made of an alloy with a low:", "o": ["Boiling point", "Melting point", "Resistance only", "Density"], "a": 1, "e": "Fuse wire melts quickly when current exceeds the safe limit because its alloy has a low melting point, breaking the circuit."}, {"q": "In a human-body quiz, the largest gland in the human body, which produces bile, is the:", "o": ["Pancreas", "Thyroid", "Liver", "Spleen"], "a": 2, "e": "The liver is the body's largest gland; it produces bile, stores glycogen and detoxifies substances in blood."}, {"q": "A chemistry teacher asked which gas is evolved when dilute hydrochloric acid reacts with zinc metal.", "o": ["Chlorine", "Carbon dioxide", "Oxygen", "Hydrogen"], "a": 3, "e": "Zinc displaces hydrogen from dilute hydrochloric acid, forming zinc chloride and releasing hydrogen gas with effervescence."}, {"q": "During an astronomy night, the instructor said the planet known as the Red Planet due to iron oxide dust is:", "o": ["Mercury", "Mars", "Venus", "Jupiter"], "a": 1, "e": "Mars appears red because its surface dust is rich in iron oxide, essentially rust, covering much of the planet."}, {"q": "A pharmacist explained that insulin, used to control blood sugar in diabetes, is secreted by which organ?", "o": ["Liver", "Kidney", "Pancreas", "Adrenal gland"], "a": 2, "e": "Insulin is secreted by beta cells of the islets of Langerhans in the pancreas and lowers blood glucose levels."}, {"q": "In a sound-wave demonstration, students learned that sound travels fastest through which medium at room temperature?", "o": ["Air", "Vacuum", "Water", "Steel"], "a": 3, "e": "Sound needs a medium and travels fastest in solids like steel, slower in liquids and slowest in gases; it cannot travel through vacuum."}, {"q": "A metallurgy note said stainless steel resists rust mainly because it contains which alloying element?", "o": ["Chromium", "Tin", "Nickel only", "Copper"], "a": 0, "e": "Chromium in stainless steel forms a passive oxide layer on the surface that prevents rusting of the iron beneath."}, {"q": "At a genetics class, the teacher said the number of chromosomes in a normal human body cell is:", "o": ["44", "46", "48", "23"], "a": 1, "e": "Normal human somatic cells contain 46 chromosomes in 23 pairs; gametes carry half that number, 23."}, {"q": "A water-treatment engineer said bleaching powder is used to disinfect water because it releases which gas in solution?", "o": ["Hydrogen", "Ammonia", "Chlorine", "Oxygen"], "a": 2, "e": "Bleaching powder, calcium oxychloride, releases chlorine in water which kills bacteria and disinfects the supply."}, {"q": "During a mechanics lesson, the quantity that is the product of mass and velocity of a moving body is called:", "o": ["Acceleration", "Force", "Energy", "Momentum"], "a": 3, "e": "Momentum equals mass multiplied by velocity and is conserved in collisions when no external force acts."}, {"q": "A zoology quiz asked which animal group is characterised by a four-chambered heart and feathers.", "o": ["Birds", "Reptiles", "Amphibians", "Mammals"], "a": 0, "e": "Birds have feathers and a fully four-chambered heart separating oxygenated and deoxygenated blood; mammals have hair instead of feathers."}, {"q": "In a chemistry practical, the flame test giving a brick-red colour indicates the presence of which metal ion?", "o": ["Potassium", "Copper", "Calcium", "Sodium"], "a": 2, "e": "Calcium compounds give a brick-red flame test; sodium gives golden yellow and potassium gives lilac."}, {"q": "An optics technician explained that a convex lens is used to correct which defect of vision?", "o": ["Colour blindness", "Myopia (short sight)", "Astigmatism only", "Hypermetropia (long sight)"], "a": 3, "e": "A convex lens converges light to correct hypermetropia, where the image forms behind the retina; myopia needs a concave lens."}, {"q": "At a nutrition workshop, the vitamin whose deficiency causes night blindness is:", "o": ["Vitamin A", "Vitamin C", "Vitamin D", "Vitamin B12"], "a": 0, "e": "Vitamin A is needed for rhodopsin in the retina; its deficiency causes night blindness and dryness of the eyes."}, {"q": "A physics teacher asked which device converts electrical energy into mechanical energy in a ceiling fan.", "o": ["Transformer", "Electric motor", "Capacitor", "Generator"], "a": 1, "e": "An electric motor converts electrical energy into mechanical rotation, while a generator does the reverse conversion."}, {"q": "During a soil-chemistry talk, farmers were told that gypsum is applied to alkaline soils mainly to supply which element?", "o": ["Potassium", "Nitrogen", "Calcium", "Phosphorus"], "a": 2, "e": "Gypsum supplies calcium that replaces sodium in alkaline soils, improving structure and reducing sodicity."}, {"q": "A biology student noted that the powerhouse of the cell, generating most ATP, is the:", "o": ["Ribosome", "Golgi body", "Nucleus", "Mitochondrion"], "a": 3, "e": "Mitochondria carry out aerobic respiration and produce most of the cell's ATP, earning the name powerhouse of the cell."}, {"q": "A greenish-yellow gas used for disinfecting swimming pools has atoms whose nuclei contain seventeen protons. Which element is this gas made of?", "o": ["Chlorine", "Bromine", "Sulphur", "Fluorine"], "a": 0, "e": "Step 1: The number of protons is the atomic number, here 17. Step 2: Element 17 in the periodic table is chlorine, a greenish-yellow disinfectant gas. Shortcut: Atomic number 17 means chlorine. Answer: Chlorine"}, {"q": "An environmental-science lecture said the gas mainly responsible for the greenhouse effect from burning fossil fuels is:", "o": ["Argon", "Carbon dioxide", "Nitrogen", "Oxygen"], "a": 1, "e": "Burning coal, oil and gas releases carbon dioxide, the chief long-lived greenhouse gas driving climate change."}, {"q": "At a first-aid training, instructors said the normal resting pulse rate of a healthy adult is roughly:", "o": ["30 to 40 beats per minute", "120 to 140 beats per minute", "150 to 180 beats per minute", "60 to 100 beats per minute"], "a": 3, "e": "A healthy adult's resting heart rate normally lies between 60 and 100 beats per minute, lower in trained athletes."}];
-let cur=0,ans=Array(QS.length).fill(-1),left=25*60,tick=null;
-function startQuiz(){document.getElementById('start').style.display='none';document.getElementById('quiz').style.display='block';render();tick=setInterval(()=>{left--;let m=String(Math.floor(left/60)).padStart(2,'0'),s=String(left%60).padStart(2,'0');document.getElementById('timer').textContent=m+':'+s;if(left<=0)submitQuiz()},1000)}
-function render(){let q=QS[cur];document.getElementById('qno').textContent='Question '+(cur+1)+' / '+QS.length;document.getElementById('qtext').textContent=q.q;
-let o=document.getElementById('opts');o.innerHTML='';q.o.forEach((t,i)=>{let b=document.createElement('button');b.className='opt'+(ans[cur]===i?' sel':'');b.textContent='ABCD'[i]+'. '+t;b.onclick=()=>{ans[cur]=i;render()};o.appendChild(b)});
-let p=document.getElementById('pal');p.innerHTML='';QS.forEach((_,i)=>{let b=document.createElement('button');b.textContent=i+1;if(ans[i]>=0)b.className='done';b.onclick=()=>{cur=i;render()};p.appendChild(b)})}
-function move(d){cur=Math.min(QS.length-1,Math.max(0,cur+d));render()}
-function submitQuiz(){clearInterval(tick);let score=0,ok=0,bad=0,skip=0,h='';
-QS.forEach((q,i)=>{if(ans[i]===-1)skip++;else if(ans[i]===q.a){score+=1;ok++}else{score-=0.25;bad++}
-h+='<div class="card"><b>Q'+(i+1)+'.</b> '+q.q+'<br>';q.o.forEach((t,j)=>{let c=j===q.a?'correct':(j===ans[i]?'wrong':'');h+='<button class="opt '+c+'" disabled>'+'ABCD'[j]+'. '+t+'</button>'});h+='<div class="exp"><b>Explanation:</b> '+q.e+'</div></div>'});
-document.getElementById('quiz').style.display='none';let r=document.getElementById('result');r.style.display='block';
-r.innerHTML='<h2>Result</h2><p><b>Score: '+score.toFixed(2)+' / 25</b></p><p>Correct: '+ok+' &bull; Wrong: '+bad+' &bull; Skipped: '+skip+'</p><button onclick="location.reload()">Restart</button>'+h;window.scrollTo(0,0)}
-</script></body></html>
+OVL_BATCH_PLAYER({"batchId": "si-batch", "combos": ["combo-all"], "bind": "OVL-SI-BATCH-DEVICE-BIND-v1", "asset": "../assets/set100-si-science-enc.js?v=20261219", "global": "OVL_ENC_SET100_SI_SCIENCE", "demoAsset": "../assets/si-batch-demo.js?v=20261219", "demoGlobal": "OVL_DEMO_SI_BATCH", "file": "OVL_SI_Science_Set88.html", "title": "SI Science Set 88", "label": "Odisha Police SI Set100"});
+</script>
+</body></html>

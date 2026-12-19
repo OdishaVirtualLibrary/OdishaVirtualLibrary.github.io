@@ -1,44 +1,37 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
 <title>OSSSC Computer Set 03 | Odisha Virtual Library</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#fdf6e9;color:#2b2118;font-size:16px;line-height:1.55}
-header{background:#6d1020;color:#fff8ec;padding:18px 16px;text-align:center}header h1{margin:0;font-size:26px;letter-spacing:.5px}header p{margin:4px 0 0;font-style:italic;color:#f3d9a4}
-.wrap{max-width:760px;margin:0 auto;padding:16px;position:relative}
-.wrap:before{content:"Odisha Virtual Library";position:fixed;inset:45% 0 auto;text-align:center;font-size:42px;color:rgba(109,16,32,.06);transform:rotate(-18deg);pointer-events:none;font-weight:bold}
-.card{background:#fffdf7;border:1px solid #e6d3ae;border-radius:14px;padding:18px;margin:14px 0;box-shadow:0 2px 10px rgba(0,0,0,.06);position:relative}
-button{background:#6d1020;color:#fff;border:0;border-radius:10px;padding:12px 20px;font-family:inherit;font-size:16px;cursor:pointer;margin:6px 6px 6px 0}
-button.alt{background:#fff;color:#6d1020;border:2px solid #6d1020}
-.opt{display:block;width:100%;text-align:left;background:#fff8ec;color:#2b2118;border:1.5px solid #d9bd8a;margin:8px 0;padding:12px}
-.opt.sel{background:#6d1020;color:#fff}.opt.correct{background:#1e6b34;color:#fff}.opt.wrong{background:#a11;color:#fff}
-#timer{font-weight:bold;color:#6d1020}.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-.palette{display:flex;flex-wrap:wrap;gap:6px}.palette button{padding:6px 10px;font-size:13px;background:#efe0c3;color:#6d1020}.palette button.done{background:#6d1020;color:#fff}
-.exp{background:#fdf1d7;border-left:4px solid #6d1020;padding:10px 12px;margin-top:10px;white-space:pre-wrap;word-wrap:break-word}
-footer{text-align:center;padding:20px 12px;color:#6d1020;font-size:14px}footer a{color:#6d1020}
-@media(max-width:412px){body{font-size:15px}header h1{font-size:22px}.wrap{padding:10px}}
-</style></head><body>
-<header><h1>Odisha Virtual Library</h1><p>Explore. Learn. Grow.</p></header>
-<div class="wrap">
-<div class="card" id="start"><h2>OSSSC Computer Set 03</h2><p>Fundamentals, MS Office, Internet and Cyber Safety</p><p>25 Questions &bull; 25 Minutes &bull; +1 for correct, &minus;0.25 for wrong</p><button onclick="startQuiz()">Start Test</button></div>
-<div class="card" id="quiz" style="display:none">
-<div class="meta"><span id="qno"></span><span id="timer">25:00</span></div>
-<div class="palette" id="pal"></div>
-<h3 id="qtext"></h3><div id="opts"></div>
-<button class="alt" onclick="move(-1)">Previous</button><button class="alt" onclick="move(1)">Next</button>
-<button onclick="submitQuiz()">Submit</button></div>
-<div class="card" id="result" style="display:none"></div>
-</div>
-<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> &bull; <a href="https://t.me/GovernmentJob_Odisha">t.me/GovernmentJob_Odisha</a> &bull; <a href="https://t.me/CURRENT_AFFAIRS_REGULARLY">t.me/CURRENT_AFFAIRS_REGULARLY</a><br>Contact: @bunnytapas</footer>
+body{font-family:system-ui,Arial,sans-serif;margin:0;background:#fff8ec;color:#3a2a1a}
+header{background:#7b1e1e;color:#fff8ec;padding:16px;text-align:center}
+header h1{margin:0;font-size:20px}header p{margin:4px 0 0;font-size:13px;color:#f2cf6b}
+main{max-width:820px;margin:0 auto;padding:14px}
+.ovlb-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:10px 0}
+.ovlb-submit{background:#7b1e1e;color:#fff;border:0;border-radius:10px;padding:10px 18px;font-weight:700;cursor:pointer}
+.ovlb-result{background:#14532d;color:#fff;border-radius:12px;padding:14px;margin:10px 0;font-weight:700}
+.ovlb-q{background:#fff;border:1px solid #e8d9b8;border-radius:14px;padding:14px;margin:12px 0}
+.ovlb-qt{font-weight:700;white-space:pre-wrap;margin-bottom:10px}
+.ovlb-img{max-width:100%;border-radius:8px;margin:6px 0}
+.ovlb-opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border:1px solid #c9a86a;border-radius:10px;background:#fffdf6;cursor:pointer;font-size:15px}
+.ovlb-opt.ok{background:#dcfce7;border-color:#16a34a}
+.ovlb-opt.no{background:#fee2e2;border-color:#dc2626}
+.ovlb-exp{background:#fff8ec;border-left:4px solid #b8860b;border-radius:8px;padding:10px 12px;margin-top:10px;white-space:pre-wrap}
+.ovlb-demohead{background:linear-gradient(90deg,#b8860b,#e0a526);color:#fff;font-weight:700;text-align:center;padding:10px;border-radius:12px;margin:10px 0}
+.ovlb-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.ovlb-tab{border:1px solid #b8860b;background:#fff;border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:600}
+.ovlb-tab.on{background:#7b1e1e;color:#fff}
+footer{text-align:center;padding:18px;font-size:13px}
+</style>
+<script src="../assets/ovl-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-enc-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-batch-player.js?v=20261219"></script>
+</head><body>
+<header><h1 id="ovlbTitle">OSSSC Computer Set 03</h1><p>Odisha Virtual Library · 🔒 Paid Batch</p></header>
+<main><div id="ovlbApp"><p>Loading…</p></div></main>
+<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> · Contact: @bunnytapas</footer>
 <script>
-const QS=[{"q": "In MS Excel, the formula =MIN(B2:B20) will return:", "o": ["The smallest value in the range", "The largest value in the range", "The total of the range", "The count of the range"], "a": 0, "e": "Correct: MIN returns the smallest value in B2:B20. MAX gives the largest, SUM the total, and COUNT the number of numeric entries."}, {"q": "Which key is used to cancel a dialog box or stop a running slideshow in many applications?", "o": ["Enter", "Spacebar", "Esc", "Caps Lock"], "a": 2, "e": "Correct: The Escape (Esc) key cancels dialogs and exits a slideshow. Enter confirms, Spacebar inserts space/advances, and Caps Lock toggles capital letters."}, {"q": "In MS Word, the shortcut key to save a document is:", "o": ["Ctrl + P", "Ctrl + S", "Ctrl + F", "Ctrl + H"], "a": 1, "e": "Correct: Ctrl + S saves the document. Ctrl + P opens Print, Ctrl + F opens Find, and Ctrl + H opens Replace."}, {"q": "In MS Excel, which function returns the arithmetic mean of numbers in a range?", "o": ["SUM", "COUNT", "MAX", "AVERAGE"], "a": 3, "e": "Correct: AVERAGE calculates the mean of the values. SUM adds them, COUNT counts numeric entries, and MAX returns the largest value."}, {"q": "Which of the following is an open-source operating system?", "o": ["Windows", "Linux", "macOS", "MS-DOS"], "a": 1, "e": "Correct: Linux is open-source, with its source code freely available. Windows and macOS are proprietary, and MS-DOS was also a proprietary system."}, {"q": "A file with the extension '.jpg' is normally:", "o": ["An audio file", "A spreadsheet", "An executable program", "An image file"], "a": 3, "e": "Correct: JPG (JPEG) is an image format. Audio files use extensions like MP3, spreadsheets XLSX, and executables EXE."}, {"q": "Which key combination is used to switch between open windows in Windows?", "o": ["Alt + Tab", "Ctrl + Tab only", "Shift + Delete", "Windows + L"], "a": 0, "e": "Correct: Alt + Tab switches between open applications/windows. Ctrl + Tab switches tabs within an application, Shift + Delete deletes permanently, and Windows + L locks the computer."}, {"q": "Bluetooth technology is mainly used for:", "o": ["Long-distance satellite communication", "Printing only", "Short-range wireless communication between devices", "Storing data permanently"], "a": 2, "e": "Correct: Bluetooth connects devices over short distances, such as headphones to a phone. It is not satellite communication, a printing-only technology, or permanent storage."}, {"q": "A CAPTCHA test on a website is mainly used to:", "o": ["Speed up loading", "Store passwords", "Compress images", "Distinguish human users from automated bots"], "a": 3, "e": "Correct: CAPTCHA checks that the user is human, blocking automated bots from abusing forms. It does not speed loading, store passwords or compress images."}, {"q": "An antivirus program mainly protects a computer by:", "o": ["Increasing RAM", "Detecting and removing malicious software", "Cooling the processor", "Printing documents faster"], "a": 1, "e": "Correct: Antivirus software detects, quarantines and removes malware. It does not add memory, cool hardware or speed up printing."}, {"q": "Which HTML tag is used to insert an image in a web page?", "o": ["<image>", "<pic>", "<img>", "<src>"], "a": 2, "e": "Correct: The <img> tag embeds an image, with the source given in its src attribute. There are no standard <image>, <pic> or <src> tags for this purpose."}, {"q": "In a spreadsheet, the intersection of a row and a column is called a:", "o": ["Cell", "Table", "Field", "Record"], "a": 0, "e": "Correct: Each box formed by a row and column is a cell, identified like A1 or B3. Table, field and record are database terms."}, {"q": "Which device is used to produce a hard copy of a document on paper?", "o": ["Scanner", "Monitor", "Printer", "Speaker"], "a": 2, "e": "Correct: A printer produces hard copy on paper. A scanner creates a digital copy, a monitor displays soft copy, and a speaker outputs sound."}, {"q": "The full form of 'PDF' is:", "o": ["Portable Document Format", "Personal Data File", "Printed Document Form", "Public Document Folder"], "a": 0, "e": "Correct: PDF stands for Portable Document Format, designed to look the same on different devices. The other expansions are incorrect."}, {"q": "Which of the following is an example of application software?", "o": ["Windows", "Linux", "BIOS", "MS Word"], "a": 3, "e": "Correct: MS Word is application software used for a specific task, word processing. Windows and Linux are operating systems, and BIOS is firmware."}, {"q": "UPI, widely used for instant bank transfers in India, stands for:", "o": ["Universal Payment Instrument", "Unified Payments Interface", "United Pay India", "Unique Payment Identity"], "a": 1, "e": "Correct: UPI stands for Unified Payments Interface, developed for instant inter-bank transfers. The other expansions are incorrect."}, {"q": "A strong password should ideally contain:", "o": ["Only your date of birth", "Your name repeated", "A simple sequence like 123456", "A mix of letters, numbers and symbols"], "a": 3, "e": "Correct: A mix of upper/lowercase letters, numbers and symbols is hardest to guess. Birth dates, names and simple sequences are easily cracked."}, {"q": "In a URL, 'https' at the beginning indicates that:", "o": ["The website is free", "The page has images", "The connection is encrypted and secure", "The site is government-owned"], "a": 2, "e": "Correct: HTTPS means the connection uses encryption (TLS), protecting data in transit. It does not mean the site is free, image-heavy or government-owned."}, {"q": "Which storage device has no moving parts and is faster than a traditional hard disk?", "o": ["SSD", "CD-ROM", "Floppy disk", "Magnetic tape"], "a": 0, "e": "Correct: A Solid State Drive (SSD) uses flash memory with no moving parts and is much faster than an HDD. CD-ROM, floppy disks and magnetic tape are older, slower media."}, {"q": "The 'cloud' in cloud computing refers to:", "o": ["Weather data only", "Servers accessed over the internet", "A type of monitor", "A computer virus"], "a": 1, "e": "Correct: Cloud computing delivers storage and services from remote servers over the internet. It is not weather data, hardware like a monitor, or malware."}, {"q": "Which shortcut is used to print a document in most applications?", "o": ["Ctrl + P", "Ctrl + S", "Ctrl + N", "Ctrl + O"], "a": 0, "e": "Correct: Ctrl + P opens the Print dialog. Ctrl + S saves, Ctrl + N creates a new document, and Ctrl + O opens an existing file."}, {"q": "A QR code is best described as:", "o": ["A type of computer virus", "A two-dimensional barcode readable by a camera", "A storage disk", "A programming language"], "a": 1, "e": "Correct: A QR code is a 2D barcode scanned by a phone camera to open links or make payments. It is not a virus, disk or language."}, {"q": "Which of the following is an input device?", "o": ["Monitor", "Printer", "Projector", "Mouse"], "a": 3, "e": "Correct: A mouse sends input to the computer. Monitor, printer and projector are output devices that present information to the user."}, {"q": "In MS PowerPoint, the feature that adds movement to text or objects on a slide is called:", "o": ["Transition", "Layout", "Animation", "Theme"], "a": 2, "e": "Correct: Animation applies movement effects to objects within a slide. Transition is the effect between slides, layout arranges placeholders, and theme sets overall design."}, {"q": "The first page of a website, which usually opens when its address is entered, is called the:", "o": ["Web server", "Home page", "Browser tab", "Search engine"], "a": 1, "e": "Correct: The home page is the main entry page of a website. A web server hosts sites, a tab is a browser element, and a search engine finds web pages."}];
-let cur=0,ans=Array(QS.length).fill(-1),left=25*60,tick=null;
-function startQuiz(){document.getElementById('start').style.display='none';document.getElementById('quiz').style.display='block';render();tick=setInterval(()=>{left--;let m=String(Math.floor(left/60)).padStart(2,'0'),s=String(left%60).padStart(2,'0');document.getElementById('timer').textContent=m+':'+s;if(left<=0)submitQuiz()},1000)}
-function render(){let q=QS[cur];document.getElementById('qno').textContent='Question '+(cur+1)+' / '+QS.length;document.getElementById('qtext').textContent=q.q;
-let o=document.getElementById('opts');o.innerHTML='';q.o.forEach((t,i)=>{let b=document.createElement('button');b.className='opt'+(ans[cur]===i?' sel':'');b.textContent='ABCD'[i]+'. '+t;b.onclick=()=>{ans[cur]=i;render()};o.appendChild(b)});
-let p=document.getElementById('pal');p.innerHTML='';QS.forEach((_,i)=>{let b=document.createElement('button');b.textContent=i+1;if(ans[i]>=0)b.className='done';b.onclick=()=>{cur=i;render()};p.appendChild(b)})}
-function move(d){cur=Math.min(QS.length-1,Math.max(0,cur+d));render()}
-function submitQuiz(){clearInterval(tick);let score=0,ok=0,bad=0,skip=0,h='';
-QS.forEach((q,i)=>{if(ans[i]===-1)skip++;else if(ans[i]===q.a){score+=1;ok++}else{score-=0.25;bad++}
-h+='<div class="card"><b>Q'+(i+1)+'.</b> '+q.q+'<br>';q.o.forEach((t,j)=>{let c=j===q.a?'correct':(j===ans[i]?'wrong':'');h+='<button class="opt '+c+'" disabled>'+'ABCD'[j]+'. '+t+'</button>'});h+='<div class="exp"><b>Explanation:</b> '+q.e+'</div></div>'});
-document.getElementById('quiz').style.display='none';let r=document.getElementById('result');r.style.display='block';
-r.innerHTML='<h2>Result</h2><p><b>Score: '+score.toFixed(2)+' / 25</b></p><p>Correct: '+ok+' &bull; Wrong: '+bad+' &bull; Skipped: '+skip+'</p><button onclick="location.reload()">Restart</button>'+h;window.scrollTo(0,0)}
-</script></body></html>
+OVL_BATCH_PLAYER({"batchId": "osssc-batch", "combos": ["combo-all"], "bind": "OVL-OSSSC-BATCH-DEVICE-BIND-v1", "asset": "../assets/set100-osssc-computer-enc.js?v=20261219", "global": "OVL_ENC_SET100_OSSSC_COMPUTER", "demoAsset": "../assets/osssc-batch-demo.js?v=20261219", "demoGlobal": "OVL_DEMO_OSSSC_BATCH", "file": "OVL_OSSSC_Computer_Set03.html", "title": "OSSSC Computer Set 03", "label": "OSSSC Set100"});
+</script>
+</body></html>

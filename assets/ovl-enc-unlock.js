@@ -1,4 +1,5 @@
-/* OVL encrypted paid content unlock (2026-12-19 loophole fix WS2).
+/* OVL merged encrypted paid content unlock (pay link works phase1+phase2; upload THIS as assets/ovl-enc-unlock.js)
+   OVL encrypted paid content unlock (2026-12-19 loophole fix WS2).
    Full data lives in assets/<batch>-enc.js, AES-GCM encrypted with a per-batch
    content secret. The secret is never in the repo: after a verified unlock code
    (ECDSA ovlCheck for the batch or a combo that includes it) the payment Worker
@@ -72,7 +73,7 @@ window.OVL_ENC_BOOT=function(cfg){
     +'<p style="margin:6px 0;font-size:13px">Already paid on this device? It opens automatically. New device / code mile to paste karo:</p>'
     +'<div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap"><input id="ovlEncCode" placeholder="Paste unlock code" autocomplete="off" style="flex:1;min-width:200px;max-width:420px;padding:10px;border:1px solid #c9a86a;border-radius:10px">'
     +'<button id="ovlEncBtn" style="padding:10px 18px;border:0;border-radius:10px;background:#7b1e1e;color:#fff;font-weight:700;cursor:pointer">Unlock</button></div>'
-    +'<p style="margin:8px 0 2px;font-size:13px">Device ID: <b id="ovlEncDev">…</b> · <a href="index.html?pay='+batchId+'">Pay &amp; Unlock</a> · <a target="_blank" href="https://t.me/bunnytapas">Telegram @bunnytapas</a></p>'
+    +'<p style="margin:8px 0 2px;font-size:13px">Device ID: <b id="ovlEncDev">…</b> · <a href="'+(cfg.payBase!=null?cfg.payBase:(location.pathname.indexOf("/batch/")>=0?"../":""))+'index.html?pay='+batchId+'">Pay &amp; Unlock</a> · <a target="_blank" href="https://t.me/bunnytapas">Telegram @bunnytapas</a></p>'
     +'<p id="ovlEncMsg" style="margin:4px 0;font-size:13px"></p>';
    var host=document.body;host.insertBefore(banner,host.firstChild);
    msgEl=banner.querySelector("#ovlEncMsg");

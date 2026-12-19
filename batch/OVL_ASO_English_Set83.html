@@ -1,44 +1,37 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
 <title>ASO English Set 83 | Odisha Virtual Library</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#fdf6e9;color:#2b2118;font-size:16px;line-height:1.55}
-header{background:#6d1020;color:#fff8ec;padding:18px 16px;text-align:center}header h1{margin:0;font-size:26px;letter-spacing:.5px}header p{margin:4px 0 0;font-style:italic;color:#f3d9a4}
-.wrap{max-width:760px;margin:0 auto;padding:16px;position:relative}
-.wrap:before{content:"Odisha Virtual Library";position:fixed;inset:45% 0 auto;text-align:center;font-size:42px;color:rgba(109,16,32,.06);transform:rotate(-18deg);pointer-events:none;font-weight:bold}
-.card{background:#fffdf7;border:1px solid #e6d3ae;border-radius:14px;padding:18px;margin:14px 0;box-shadow:0 2px 10px rgba(0,0,0,.06);position:relative}
-button{background:#6d1020;color:#fff;border:0;border-radius:10px;padding:12px 20px;font-family:inherit;font-size:16px;cursor:pointer;margin:6px 6px 6px 0}
-button.alt{background:#fff;color:#6d1020;border:2px solid #6d1020}
-.opt{display:block;width:100%;text-align:left;background:#fff8ec;color:#2b2118;border:1.5px solid #d9bd8a;margin:8px 0;padding:12px}
-.opt.sel{background:#6d1020;color:#fff}.opt.correct{background:#1e6b34;color:#fff}.opt.wrong{background:#a11;color:#fff}
-#timer{font-weight:bold;color:#6d1020}.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-.palette{display:flex;flex-wrap:wrap;gap:6px}.palette button{padding:6px 10px;font-size:13px;background:#efe0c3;color:#6d1020}.palette button.done{background:#6d1020;color:#fff}
-.exp{background:#fdf1d7;border-left:4px solid #6d1020;padding:10px 12px;margin-top:10px;white-space:pre-wrap;word-wrap:break-word}
-footer{text-align:center;padding:20px 12px;color:#6d1020;font-size:14px}footer a{color:#6d1020}
-@media(max-width:412px){body{font-size:15px}header h1{font-size:22px}.wrap{padding:10px}}
-</style></head><body>
-<header><h1>Odisha Virtual Library</h1><p>Explore. Learn. Grow.</p></header>
-<div class="wrap">
-<div class="card" id="start"><h2>ASO English Set 83</h2><p>English — Grammar, Vocabulary and Usage</p><p>25 Questions &bull; 25 Minutes &bull; +1 for correct, &minus;0.25 for wrong</p><button onclick="startQuiz()">Start Test</button></div>
-<div class="card" id="quiz" style="display:none">
-<div class="meta"><span id="qno"></span><span id="timer">25:00</span></div>
-<div class="palette" id="pal"></div>
-<h3 id="qtext"></h3><div id="opts"></div>
-<button class="alt" onclick="move(-1)">Previous</button><button class="alt" onclick="move(1)">Next</button>
-<button onclick="submitQuiz()">Submit</button></div>
-<div class="card" id="result" style="display:none"></div>
-</div>
-<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> &bull; <a href="https://t.me/GovernmentJob_Odisha">t.me/GovernmentJob_Odisha</a> &bull; <a href="https://t.me/CURRENT_AFFAIRS_REGULARLY">t.me/CURRENT_AFFAIRS_REGULARLY</a><br>Contact: @bunnytapas</footer>
+body{font-family:system-ui,Arial,sans-serif;margin:0;background:#fff8ec;color:#3a2a1a}
+header{background:#7b1e1e;color:#fff8ec;padding:16px;text-align:center}
+header h1{margin:0;font-size:20px}header p{margin:4px 0 0;font-size:13px;color:#f2cf6b}
+main{max-width:820px;margin:0 auto;padding:14px}
+.ovlb-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:10px 0}
+.ovlb-submit{background:#7b1e1e;color:#fff;border:0;border-radius:10px;padding:10px 18px;font-weight:700;cursor:pointer}
+.ovlb-result{background:#14532d;color:#fff;border-radius:12px;padding:14px;margin:10px 0;font-weight:700}
+.ovlb-q{background:#fff;border:1px solid #e8d9b8;border-radius:14px;padding:14px;margin:12px 0}
+.ovlb-qt{font-weight:700;white-space:pre-wrap;margin-bottom:10px}
+.ovlb-img{max-width:100%;border-radius:8px;margin:6px 0}
+.ovlb-opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border:1px solid #c9a86a;border-radius:10px;background:#fffdf6;cursor:pointer;font-size:15px}
+.ovlb-opt.ok{background:#dcfce7;border-color:#16a34a}
+.ovlb-opt.no{background:#fee2e2;border-color:#dc2626}
+.ovlb-exp{background:#fff8ec;border-left:4px solid #b8860b;border-radius:8px;padding:10px 12px;margin-top:10px;white-space:pre-wrap}
+.ovlb-demohead{background:linear-gradient(90deg,#b8860b,#e0a526);color:#fff;font-weight:700;text-align:center;padding:10px;border-radius:12px;margin:10px 0}
+.ovlb-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.ovlb-tab{border:1px solid #b8860b;background:#fff;border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:600}
+.ovlb-tab.on{background:#7b1e1e;color:#fff}
+footer{text-align:center;padding:18px;font-size:13px}
+</style>
+<script src="../assets/ovl-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-enc-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-batch-player.js?v=20261219"></script>
+</head><body>
+<header><h1 id="ovlbTitle">ASO English Set 83</h1><p>Odisha Virtual Library · 🔒 Paid Batch</p></header>
+<main><div id="ovlbApp"><p>Loading…</p></div></main>
+<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> · Contact: @bunnytapas</footer>
 <script>
-const QS=[{"q": "A school circular reads: 'The list of selected candidates ___ been displayed on the notice board since morning.' The verb that correctly agrees with the subject is:", "o": ["have", "has", "are", "were"], "a": 1, "e": "The subject is 'list' (singular), so the singular auxiliary 'has' is correct despite the plural noun 'candidates' nearby."}, {"q": "A household budget note praises a frugal grandmother who repairs clothes, wastes no food and saves every coin. The word frugal most nearly means:", "o": ["generous", "wealthy", "economical", "careless"], "a": 2, "e": "Frugal means careful with money and resources, avoiding waste; 'economical' is the closest synonym here."}, {"q": "Choose the word opposite in meaning to 'scarce' in the sentence 'Water was scarce in the village during the long summer':", "o": ["rare", "limited", "meagre", "plentiful"], "a": 3, "e": "Scarce means in short supply; its opposite is plentiful, meaning available in large quantities."}, {"q": "Fill the blank: 'She has been working in this office ___ 2019, when she joined as a junior clerk.'", "o": ["since", "for", "from", "by"], "a": 0, "e": "With a point of time (2019) and present perfect continuous, 'since' is used; 'for' takes a duration."}, {"q": "Identify the correctly spelt word for the quality of being able to read and write, tested in the adult-education survey:", "o": ["litracy", "literacy", "literasy", "litteracy"], "a": 1, "e": "The correct spelling is 'literacy', from literate; the other forms misplace or double letters wrongly."}, {"q": "In the sentence 'The manager asked me whether I could finish the report by evening,' the clause 'whether I could finish the report by evening' is a:", "o": ["adjective clause", "adverb clause of time", "noun clause", "main clause"], "a": 2, "e": "The whether-clause functions as the object of 'asked', so it is a noun clause, not a modifier."}, {"q": "Choose the correct passive form: 'Someone has stolen my bicycle from the hostel shed.'", "o": ["My bicycle is stolen from the hostel shed yesterday", "My bicycle has stolen from the hostel shed", "My bicycle was being steal from the hostel shed", "My bicycle has been stolen from the hostel shed"], "a": 3, "e": "Present perfect active 'has stolen' becomes 'has been stolen' in the passive, keeping the same tense."}, {"q": "Fill the blank with the suitable preposition: 'The committee congratulated her ___ winning the national award.'", "o": ["on", "for", "at", "with"], "a": 0, "e": "The verb congratulate takes the preposition 'on' before the achievement: congratulated her on winning."}, {"q": "During a surprise-party planning chat, Rina accidentally reveals the secret plan to the guest of honour. The idiom for this slip is to:", "o": ["break the ice", "spill the beans", "hit the sack", "call it a day"], "a": 1, "e": "To spill the beans means to reveal secret information unintentionally, spoiling the surprise."}, {"q": "Choose the one-word substitute for 'a person who can use both hands with equal ease', as in the ambidextrous wicket-keeper:", "o": ["ambivalent", "ambiguous", "ambidextrous", "amphibious"], "a": 2, "e": "Ambidextrous describes equal skill with both hands; ambivalent means having mixed feelings."}, {"q": "Spot the error: 'Each of the boys were given a certificate for participating in the science exhibition.' The error lies in:", "o": ["Each", "given", "participating", "were"], "a": 3, "e": "After 'each of', the verb must be singular: 'Each of the boys was given', not 'were given'."}, {"q": "Fill the blank: 'No sooner had the bell rung ___ the students rushed out of the classroom.'", "o": ["than", "when", "then", "that"], "a": 0, "e": "The correlative pair is 'no sooner ... than'; 'hardly/scarcely' pairs with 'when'."}, {"q": "In reported speech, 'He said, \"I am busy today\"' correctly becomes:", "o": ["He said that he is busy today", "He said that he was busy that day", "He told that he was busy today", "He said that I was busy that day"], "a": 1, "e": "Backshift changes 'am' to 'was', 'I' to 'he', and 'today' to 'that day' in reported speech."}, {"q": "Choose the synonym of 'candid' in 'a candid admission of the mistake by the officer':", "o": ["secretive", "rude", "frank", "hesitant"], "a": 2, "e": "Candid means truthful and straightforward; 'frank' is its synonym in this context."}, {"q": "Fill the blank: 'The new bridge, ___ construction took three years, was opened to traffic yesterday.'", "o": ["which", "who", "whom", "whose"], "a": 3, "e": "Possession ('bridge's construction') requires the relative pronoun 'whose', even for things."}, {"q": "Identify the sentence in the future perfect tense among the office notices:", "o": ["By June, we shall have completed the survey", "By June, we shall complete the survey", "By June, we are completing the survey", "By June, we completed the survey"], "a": 0, "e": "Future perfect ('shall have completed') shows an action finished before a future point, here June."}, {"q": "Choose the correct article: 'He is ___ honest officer and never accepts a bribe.'", "o": ["a", "an", "the", "no article"], "a": 1, "e": "Honest begins with a vowel sound (the h is silent), so 'an honest officer' is correct."}, {"q": "The phrasal verb in 'The meeting was put off because the chairman was unwell' means the meeting was:", "o": ["cancelled forever", "started early", "postponed", "held secretly"], "a": 2, "e": "Put off means postponed to a later time, not cancelled permanently."}, {"q": "Choose the antonym of 'transparent' describing a deal whose terms nobody could examine:", "o": ["clear", "obvious", "fragile", "opaque"], "a": 3, "e": "Transparent means see-through or open; opaque, meaning not allowing light or scrutiny through, is its opposite."}, {"q": "Fill the blank: 'If you had informed me earlier, I ___ helped you with the application form.'", "o": ["would have", "will have", "would", "shall"], "a": 0, "e": "Third conditional uses 'if + had + past participle' with 'would have' in the main clause."}, {"q": "In 'Walking along the river bank, we saw a kingfisher dive into the water,' the opening phrase 'Walking along the river bank' is a:", "o": ["gerund phrase as subject", "participial phrase", "infinitive phrase", "prepositional phrase"], "a": 1, "e": "The -ing phrase modifies 'we' and functions participially, describing the subject's action."}, {"q": "Choose the correctly punctuated sentence for the invitation card:", "o": ["You are cordially invited, to the annual day function on Saturday at 5 p.m.", "You are cordially invited to the annual day function on Saturday, at 5 p.m.", "You are cordially invited to the annual day function, on Saturday, at 5 p.m.", "You are cordially, invited to the annual day function on Saturday at 5 p.m."], "a": 2, "e": "A comma before the time phrase after the day is acceptable standard punctuation; the other options break the verb phrase wrongly."}, {"q": "The word 'venerable', used for the old professor respected by generations of students, most nearly means:", "o": ["very wealthy", "extremely strict", "easily angered", "worthy of deep respect"], "a": 3, "e": "Venerable describes someone accorded great respect because of age, wisdom or character."}, {"q": "Fill the blank: 'The teacher divided the sweets ___ the thirty children of the class.'", "o": ["among", "between", "amid", "within"], "a": 0, "e": "For distribution to more than two persons, 'among' is used; 'between' suits two parties."}, {"q": "Choose the sentence with correct subject-verb agreement for the annual report:", "o": ["The quality of the mangoes are excellent this year", "The quality of the mangoes is excellent this year", "The qualities of the mango is excellent this year", "The quality of the mangoes were excellent this year"], "a": 1, "e": "The subject 'quality' is singular, so 'is' agrees, regardless of the plural 'mangoes' in the phrase."}];
-let cur=0,ans=Array(QS.length).fill(-1),left=25*60,tick=null;
-function startQuiz(){document.getElementById('start').style.display='none';document.getElementById('quiz').style.display='block';render();tick=setInterval(()=>{left--;let m=String(Math.floor(left/60)).padStart(2,'0'),s=String(left%60).padStart(2,'0');document.getElementById('timer').textContent=m+':'+s;if(left<=0)submitQuiz()},1000)}
-function render(){let q=QS[cur];document.getElementById('qno').textContent='Question '+(cur+1)+' / '+QS.length;document.getElementById('qtext').textContent=q.q;
-let o=document.getElementById('opts');o.innerHTML='';q.o.forEach((t,i)=>{let b=document.createElement('button');b.className='opt'+(ans[cur]===i?' sel':'');b.textContent='ABCD'[i]+'. '+t;b.onclick=()=>{ans[cur]=i;render()};o.appendChild(b)});
-let p=document.getElementById('pal');p.innerHTML='';QS.forEach((_,i)=>{let b=document.createElement('button');b.textContent=i+1;if(ans[i]>=0)b.className='done';b.onclick=()=>{cur=i;render()};p.appendChild(b)})}
-function move(d){cur=Math.min(QS.length-1,Math.max(0,cur+d));render()}
-function submitQuiz(){clearInterval(tick);let score=0,ok=0,bad=0,skip=0,h='';
-QS.forEach((q,i)=>{if(ans[i]===-1)skip++;else if(ans[i]===q.a){score+=1;ok++}else{score-=0.25;bad++}
-h+='<div class="card"><b>Q'+(i+1)+'.</b> '+q.q+'<br>';q.o.forEach((t,j)=>{let c=j===q.a?'correct':(j===ans[i]?'wrong':'');h+='<button class="opt '+c+'" disabled>'+'ABCD'[j]+'. '+t+'</button>'});h+='<div class="exp"><b>Explanation:</b> '+q.e+'</div></div>'});
-document.getElementById('quiz').style.display='none';let r=document.getElementById('result');r.style.display='block';
-r.innerHTML='<h2>Result</h2><p><b>Score: '+score.toFixed(2)+' / 25</b></p><p>Correct: '+ok+' &bull; Wrong: '+bad+' &bull; Skipped: '+skip+'</p><button onclick="location.reload()">Restart</button>'+h;window.scrollTo(0,0)}
-</script></body></html>
+OVL_BATCH_PLAYER({"batchId": "aso-batch", "combos": ["combo-all"], "bind": "OVL-ASO-BATCH-DEVICE-BIND-v1", "asset": "../assets/set100-aso-english-enc.js?v=20261219", "global": "OVL_ENC_SET100_ASO_ENGLISH", "demoAsset": "../assets/aso-batch-demo.js?v=20261219", "demoGlobal": "OVL_DEMO_ASO_BATCH", "file": "OVL_ASO_English_Set83.html", "title": "ASO English Set 83", "label": "OPSC ASO Set100"});
+</script>
+</body></html>

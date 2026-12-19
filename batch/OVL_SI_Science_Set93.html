@@ -1,44 +1,37 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
 <title>SI Science Set 93 | Odisha Virtual Library</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#fdf6e9;color:#2b2118;font-size:16px;line-height:1.55}
-header{background:#6d1020;color:#fff8ec;padding:18px 16px;text-align:center}header h1{margin:0;font-size:26px;letter-spacing:.5px}header p{margin:4px 0 0;font-style:italic;color:#f3d9a4}
-.wrap{max-width:760px;margin:0 auto;padding:16px;position:relative}
-.wrap:before{content:"Odisha Virtual Library";position:fixed;inset:45% 0 auto;text-align:center;font-size:42px;color:rgba(109,16,32,.06);transform:rotate(-18deg);pointer-events:none;font-weight:bold}
-.card{background:#fffdf7;border:1px solid #e6d3ae;border-radius:14px;padding:18px;margin:14px 0;box-shadow:0 2px 10px rgba(0,0,0,.06);position:relative}
-button{background:#6d1020;color:#fff;border:0;border-radius:10px;padding:12px 20px;font-family:inherit;font-size:16px;cursor:pointer;margin:6px 6px 6px 0}
-button.alt{background:#fff;color:#6d1020;border:2px solid #6d1020}
-.opt{display:block;width:100%;text-align:left;background:#fff8ec;color:#2b2118;border:1.5px solid #d9bd8a;margin:8px 0;padding:12px}
-.opt.sel{background:#6d1020;color:#fff}.opt.correct{background:#1e6b34;color:#fff}.opt.wrong{background:#a11;color:#fff}
-#timer{font-weight:bold;color:#6d1020}.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-.palette{display:flex;flex-wrap:wrap;gap:6px}.palette button{padding:6px 10px;font-size:13px;background:#efe0c3;color:#6d1020}.palette button.done{background:#6d1020;color:#fff}
-.exp{background:#fdf1d7;border-left:4px solid #6d1020;padding:10px 12px;margin-top:10px;white-space:pre-wrap;word-wrap:break-word}
-footer{text-align:center;padding:20px 12px;color:#6d1020;font-size:14px}footer a{color:#6d1020}
-@media(max-width:412px){body{font-size:15px}header h1{font-size:22px}.wrap{padding:10px}}
-</style></head><body>
-<header><h1>Odisha Virtual Library</h1><p>Explore. Learn. Grow.</p></header>
-<div class="wrap">
-<div class="card" id="start"><h2>SI Science Set 93</h2><p>General Science — Physics, Chemistry and Biology</p><p>25 Questions &bull; 25 Minutes &bull; +1 for correct, &minus;0.25 for wrong</p><button onclick="startQuiz()">Start Test</button></div>
-<div class="card" id="quiz" style="display:none">
-<div class="meta"><span id="qno"></span><span id="timer">25:00</span></div>
-<div class="palette" id="pal"></div>
-<h3 id="qtext"></h3><div id="opts"></div>
-<button class="alt" onclick="move(-1)">Previous</button><button class="alt" onclick="move(1)">Next</button>
-<button onclick="submitQuiz()">Submit</button></div>
-<div class="card" id="result" style="display:none"></div>
-</div>
-<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> &bull; <a href="https://t.me/GovernmentJob_Odisha">t.me/GovernmentJob_Odisha</a> &bull; <a href="https://t.me/CURRENT_AFFAIRS_REGULARLY">t.me/CURRENT_AFFAIRS_REGULARLY</a><br>Contact: @bunnytapas</footer>
+body{font-family:system-ui,Arial,sans-serif;margin:0;background:#fff8ec;color:#3a2a1a}
+header{background:#7b1e1e;color:#fff8ec;padding:16px;text-align:center}
+header h1{margin:0;font-size:20px}header p{margin:4px 0 0;font-size:13px;color:#f2cf6b}
+main{max-width:820px;margin:0 auto;padding:14px}
+.ovlb-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:10px 0}
+.ovlb-submit{background:#7b1e1e;color:#fff;border:0;border-radius:10px;padding:10px 18px;font-weight:700;cursor:pointer}
+.ovlb-result{background:#14532d;color:#fff;border-radius:12px;padding:14px;margin:10px 0;font-weight:700}
+.ovlb-q{background:#fff;border:1px solid #e8d9b8;border-radius:14px;padding:14px;margin:12px 0}
+.ovlb-qt{font-weight:700;white-space:pre-wrap;margin-bottom:10px}
+.ovlb-img{max-width:100%;border-radius:8px;margin:6px 0}
+.ovlb-opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border:1px solid #c9a86a;border-radius:10px;background:#fffdf6;cursor:pointer;font-size:15px}
+.ovlb-opt.ok{background:#dcfce7;border-color:#16a34a}
+.ovlb-opt.no{background:#fee2e2;border-color:#dc2626}
+.ovlb-exp{background:#fff8ec;border-left:4px solid #b8860b;border-radius:8px;padding:10px 12px;margin-top:10px;white-space:pre-wrap}
+.ovlb-demohead{background:linear-gradient(90deg,#b8860b,#e0a526);color:#fff;font-weight:700;text-align:center;padding:10px;border-radius:12px;margin:10px 0}
+.ovlb-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.ovlb-tab{border:1px solid #b8860b;background:#fff;border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:600}
+.ovlb-tab.on{background:#7b1e1e;color:#fff}
+footer{text-align:center;padding:18px;font-size:13px}
+</style>
+<script src="../assets/ovl-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-enc-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-batch-player.js?v=20261219"></script>
+</head><body>
+<header><h1 id="ovlbTitle">SI Science Set 93</h1><p>Odisha Virtual Library · 🔒 Paid Batch</p></header>
+<main><div id="ovlbApp"><p>Loading…</p></div></main>
+<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> · Contact: @bunnytapas</footer>
 <script>
-const QS=[{"q": "A laboratory assistant asks which organelle is called the powerhouse of the cell because it produces most ATP. It is the:", "o": ["Mitochondrion", "Ribosome", "Golgi body", "Nucleus"], "a": 0, "e": "Mitochondria generate most of the cell's ATP through cellular respiration, hence the name powerhouse."}, {"q": "During a physics demo, a teacher shows that a convex lens can form a real inverted image and is used to correct which eye defect?", "o": ["Colour blindness", "Hypermetropia (long sight)", "Astigmatism alone", "Myopia (short sight)"], "a": 1, "e": "A convex lens converges light and corrects hypermetropia, where the image forms behind the retina."}, {"q": "A chemistry student asks the pH value of a neutral solution at room temperature, such as pure water. It is:", "o": ["14", "0", "7", "1"], "a": 2, "e": "Pure water is neutral with pH 7; values below 7 are acidic and above 7 are alkaline."}, {"q": "In a biology class, the professor explains that insulin, controlling blood sugar, is secreted by which gland organ?", "o": ["Liver", "Thyroid", "Adrenal gland", "Pancreas"], "a": 3, "e": "Insulin is secreted by beta cells of the islets of Langerhans in the pancreas."}, {"q": "A swimming instructor explains why a person feels lighter in water, citing the upward force described by which principle?", "o": ["Archimedes' principle", "Bernoulli's principle alone", "Newton's third law alone", "Pascal's law"], "a": 0, "e": "Archimedes' principle states that a body immersed in fluid experiences an upward buoyant force equal to the weight of displaced fluid."}, {"q": "During a nutrition talk, a doctor says night blindness is commonly caused by deficiency of which vitamin?", "o": ["Vitamin K", "Vitamin A", "Vitamin C", "Vitamin B12"], "a": 1, "e": "Vitamin A deficiency impairs vision in dim light, causing night blindness and dryness of the eyes."}, {"q": "An electrical workshop trainee asks which form of carbon conducts electricity and is used as electrodes and pencil lead. It is:", "o": ["Diamond", "Coal tar", "Graphite", "Charcoal ash"], "a": 2, "e": "Graphite conducts electricity because of free electrons between its layers and is used in electrodes and pencils."}, {"q": "In a physics quiz, the SI unit of electric resistance is named after which scientist and called the:", "o": ["Ampere", "Watt", "Volt", "Ohm"], "a": 3, "e": "Resistance is measured in ohms, named after Georg Simon Ohm who formulated Ohm's law."}, {"q": "A gardener notes that earthworms improve soil because they help in:", "o": ["hardening the topsoil", "aeration and mixing of soil", "making soil acidic", "removing all microbes"], "a": 1, "e": "Earthworm burrowing aerates soil and their castings enrich it, aiding plant growth."}, {"q": "During a chemistry practical, students test a gas that turns limewater milky, identifying it as:", "o": ["Oxygen", "Hydrogen", "Carbon dioxide", "Nitrogen"], "a": 2, "e": "Carbon dioxide turns limewater milky by forming insoluble calcium carbonate."}, {"q": "A doctor explains that the largest gland in the human body, producing bile, is the:", "o": ["Salivary gland", "Thyroid gland", "Pancreas", "Liver"], "a": 3, "e": "The liver is the largest gland, producing bile and performing many metabolic functions."}, {"q": "In an optics lesson, a teacher states that the splitting of white light into seven colours by a prism is called:", "o": ["Dispersion", "Diffraction", "Reflection", "Refraction alone"], "a": 0, "e": "Dispersion separates white light into its component colours because each colour bends by a different amount."}, {"q": "A blood-bank nurse explains that the small cell fragments which help stop bleeding by forming clots are called:", "o": ["Red blood cells", "Platelets", "White blood cells", "Plasma proteins alone"], "a": 1, "e": "Platelets gather at an injury site and help form a clot that stops bleeding."}, {"q": "During a sound experiment, students learn that sound travels fastest through which medium among these?", "o": ["Air", "Vacuum", "Steel rod", "Water"], "a": 2, "e": "Sound travels fastest in solids like steel, slower in liquids and slowest in gases; it cannot travel in vacuum."}, {"q": "A chemistry teacher asks the chemical formula of washing soda, used in cleaning and water softening. It is:", "o": ["CaCO3", "NaHCO3", "NaOH", "Na2CO3·10H2O"], "a": 3, "e": "Washing soda is sodium carbonate decahydrate, Na2CO3·10H2O, while NaHCO3 is baking soda."}, {"q": "In a human body quiz, the part of the brain controlling balance and coordination of movements is the:", "o": ["Cerebellum", "Cerebrum", "Medulla oblongata", "Hypothalamus"], "a": 0, "e": "The cerebellum coordinates voluntary movements and maintains posture and balance."}, {"q": "A physics student calculates work done and recalls its SI unit is the same as energy, namely the:", "o": ["Pascal", "Hertz", "Joule", "Newton"], "a": 2, "e": "Work and energy are both measured in joules; newton is force and pascal is pressure."}, {"q": "During a plant physiology class, the pigment that captures sunlight for photosynthesis is identified as:", "o": ["Melanin", "Carotene alone", "Haemoglobin", "Chlorophyll"], "a": 3, "e": "Chlorophyll in chloroplasts absorbs sunlight, mainly blue and red, for photosynthesis."}, {"q": "A laboratory safety chart warns that concentrated acid should be diluted by adding:", "o": ["acid slowly to water", "water rapidly to acid", "acid to hot oil", "water to dry acid powder"], "a": 0, "e": "Acid is added slowly to water so the heat of dilution is absorbed safely, never the reverse."}, {"q": "In an electricity lesson, a fuse wire protects a circuit mainly because it has a:", "o": ["very thick diameter", "low melting point", "magnetic coating", "high melting point"], "a": 1, "e": "A fuse wire melts at low temperature when excess current flows, breaking the circuit and preventing damage."}, {"q": "A biology teacher asks which disease is caused by a virus and spread by the bite of an infected dog. It is:", "o": ["Malaria", "Tetanus", "Rabies", "Cholera"], "a": 2, "e": "Rabies is a viral disease transmitted through saliva of infected animals, commonly dogs."}, {"q": "During a materials quiz, students identify the hardest naturally occurring substance used for cutting tools. It is:", "o": ["Quartz", "Graphite", "Corundum", "Diamond"], "a": 3, "e": "Diamond, a form of carbon, is the hardest natural substance and is used in cutting and drilling."}, {"q": "A student asks what force keeps planets in orbit around the Sun, as described by Newton. It is:", "o": ["Gravitation", "Friction", "Electrostatic force", "Magnetism"], "a": 0, "e": "Gravitational attraction between the Sun and planets keeps them in their orbits."}, {"q": "In a chemistry class, the process of coating iron with zinc to prevent rusting is called:", "o": ["Annealing", "Galvanisation", "Electroplating with copper", "Alloying"], "a": 1, "e": "Galvanisation coats iron or steel with zinc, which protects it from rusting."}, {"q": "A health worker explains that the normal body temperature of a healthy adult is approximately:", "o": ["35 degrees Celsius", "39 degrees Celsius", "40 degrees Celsius", "37 degrees Celsius"], "a": 3, "e": "Normal human body temperature is about 37 degrees Celsius, or 98.6 degrees Fahrenheit."}];
-let cur=0,ans=Array(QS.length).fill(-1),left=25*60,tick=null;
-function startQuiz(){document.getElementById('start').style.display='none';document.getElementById('quiz').style.display='block';render();tick=setInterval(()=>{left--;let m=String(Math.floor(left/60)).padStart(2,'0'),s=String(left%60).padStart(2,'0');document.getElementById('timer').textContent=m+':'+s;if(left<=0)submitQuiz()},1000)}
-function render(){let q=QS[cur];document.getElementById('qno').textContent='Question '+(cur+1)+' / '+QS.length;document.getElementById('qtext').textContent=q.q;
-let o=document.getElementById('opts');o.innerHTML='';q.o.forEach((t,i)=>{let b=document.createElement('button');b.className='opt'+(ans[cur]===i?' sel':'');b.textContent='ABCD'[i]+'. '+t;b.onclick=()=>{ans[cur]=i;render()};o.appendChild(b)});
-let p=document.getElementById('pal');p.innerHTML='';QS.forEach((_,i)=>{let b=document.createElement('button');b.textContent=i+1;if(ans[i]>=0)b.className='done';b.onclick=()=>{cur=i;render()};p.appendChild(b)})}
-function move(d){cur=Math.min(QS.length-1,Math.max(0,cur+d));render()}
-function submitQuiz(){clearInterval(tick);let score=0,ok=0,bad=0,skip=0,h='';
-QS.forEach((q,i)=>{if(ans[i]===-1)skip++;else if(ans[i]===q.a){score+=1;ok++}else{score-=0.25;bad++}
-h+='<div class="card"><b>Q'+(i+1)+'.</b> '+q.q+'<br>';q.o.forEach((t,j)=>{let c=j===q.a?'correct':(j===ans[i]?'wrong':'');h+='<button class="opt '+c+'" disabled>'+'ABCD'[j]+'. '+t+'</button>'});h+='<div class="exp"><b>Explanation:</b> '+q.e+'</div></div>'});
-document.getElementById('quiz').style.display='none';let r=document.getElementById('result');r.style.display='block';
-r.innerHTML='<h2>Result</h2><p><b>Score: '+score.toFixed(2)+' / 25</b></p><p>Correct: '+ok+' &bull; Wrong: '+bad+' &bull; Skipped: '+skip+'</p><button onclick="location.reload()">Restart</button>'+h;window.scrollTo(0,0)}
-</script></body></html>
+OVL_BATCH_PLAYER({"batchId": "si-batch", "combos": ["combo-all"], "bind": "OVL-SI-BATCH-DEVICE-BIND-v1", "asset": "../assets/set100-si-science-enc.js?v=20261219", "global": "OVL_ENC_SET100_SI_SCIENCE", "demoAsset": "../assets/si-batch-demo.js?v=20261219", "demoGlobal": "OVL_DEMO_SI_BATCH", "file": "OVL_SI_Science_Set93.html", "title": "SI Science Set 93", "label": "Odisha Police SI Set100"});
+</script>
+</body></html>

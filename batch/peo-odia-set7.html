@@ -1,44 +1,37 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
 <title>OSSSC PEO/JA PEO/JA Odia Set 7 | Odisha Virtual Library</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#fdf6e9;color:#2b2118;font-size:16px;line-height:1.55}
-header{background:#6d1020;color:#fff8ec;padding:18px 16px;text-align:center}header h1{margin:0;font-size:26px;letter-spacing:.5px}header p{margin:4px 0 0;font-style:italic;color:#f3d9a4}
-.wrap{max-width:760px;margin:0 auto;padding:16px;position:relative}
-.wrap:before{content:"Odisha Virtual Library";position:fixed;inset:45% 0 auto;text-align:center;font-size:42px;color:rgba(109,16,32,.06);transform:rotate(-18deg);pointer-events:none;font-weight:bold}
-.card{background:#fffdf7;border:1px solid #e6d3ae;border-radius:14px;padding:18px;margin:14px 0;box-shadow:0 2px 10px rgba(0,0,0,.06);position:relative}
-button{background:#6d1020;color:#fff;border:0;border-radius:10px;padding:12px 20px;font-family:inherit;font-size:16px;cursor:pointer;margin:6px 6px 6px 0}
-button.alt{background:#fff;color:#6d1020;border:2px solid #6d1020}
-.opt{display:block;width:100%;text-align:left;background:#fff8ec;color:#2b2118;border:1.5px solid #d9bd8a;margin:8px 0;padding:12px}
-.opt.sel{background:#6d1020;color:#fff}.opt.correct{background:#1e6b34;color:#fff}.opt.wrong{background:#a11;color:#fff}
-#timer{font-weight:bold;color:#6d1020}.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-.palette{display:flex;flex-wrap:wrap;gap:6px}.palette button{padding:6px 10px;font-size:13px;background:#efe0c3;color:#6d1020}.palette button.done{background:#6d1020;color:#fff}
-.exp{background:#fdf1d7;border-left:4px solid #6d1020;padding:10px 12px;margin-top:10px;white-space:pre-wrap;word-wrap:break-word}
-footer{text-align:center;padding:20px 12px;color:#6d1020;font-size:14px}footer a{color:#6d1020}
-@media(max-width:412px){body{font-size:15px}header h1{font-size:22px}.wrap{padding:10px}}
-</style></head><body>
-<header><h1>Odisha Virtual Library</h1><p>Explore. Learn. Grow.</p></header>
-<div class="wrap">
-<div class="card" id="start"><h2>OSSSC PEO/JA PEO/JA Odia Set 7</h2><p>Mathematics — Arithmetic, Algebra, Geometry and Mensuration</p><p>25 Questions &bull; 25 Minutes &bull; +1 for correct, &minus;0.25 for wrong</p><button onclick="startQuiz()">Start Test</button></div>
-<div class="card" id="quiz" style="display:none">
-<div class="meta"><span id="qno"></span><span id="timer">25:00</span></div>
-<div class="palette" id="pal"></div>
-<h3 id="qtext"></h3><div id="opts"></div>
-<button class="alt" onclick="move(-1)">Previous</button><button class="alt" onclick="move(1)">Next</button>
-<button onclick="submitQuiz()">Submit</button></div>
-<div class="card" id="result" style="display:none"></div>
-</div>
-<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> &bull; <a href="https://t.me/GovernmentJob_Odisha">t.me/GovernmentJob_Odisha</a> &bull; <a href="https://t.me/CURRENT_AFFAIRS_REGULARLY">t.me/CURRENT_AFFAIRS_REGULARLY</a><br>Contact: @bunnytapas</footer>
+body{font-family:system-ui,Arial,sans-serif;margin:0;background:#fff8ec;color:#3a2a1a}
+header{background:#7b1e1e;color:#fff8ec;padding:16px;text-align:center}
+header h1{margin:0;font-size:20px}header p{margin:4px 0 0;font-size:13px;color:#f2cf6b}
+main{max-width:820px;margin:0 auto;padding:14px}
+.ovlb-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:10px 0}
+.ovlb-submit{background:#7b1e1e;color:#fff;border:0;border-radius:10px;padding:10px 18px;font-weight:700;cursor:pointer}
+.ovlb-result{background:#14532d;color:#fff;border-radius:12px;padding:14px;margin:10px 0;font-weight:700}
+.ovlb-q{background:#fff;border:1px solid #e8d9b8;border-radius:14px;padding:14px;margin:12px 0}
+.ovlb-qt{font-weight:700;white-space:pre-wrap;margin-bottom:10px}
+.ovlb-img{max-width:100%;border-radius:8px;margin:6px 0}
+.ovlb-opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border:1px solid #c9a86a;border-radius:10px;background:#fffdf6;cursor:pointer;font-size:15px}
+.ovlb-opt.ok{background:#dcfce7;border-color:#16a34a}
+.ovlb-opt.no{background:#fee2e2;border-color:#dc2626}
+.ovlb-exp{background:#fff8ec;border-left:4px solid #b8860b;border-radius:8px;padding:10px 12px;margin-top:10px;white-space:pre-wrap}
+.ovlb-demohead{background:linear-gradient(90deg,#b8860b,#e0a526);color:#fff;font-weight:700;text-align:center;padding:10px;border-radius:12px;margin:10px 0}
+.ovlb-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.ovlb-tab{border:1px solid #b8860b;background:#fff;border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:600}
+.ovlb-tab.on{background:#7b1e1e;color:#fff}
+footer{text-align:center;padding:18px;font-size:13px}
+</style>
+<script src="../assets/ovl-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-enc-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-batch-player.js?v=20261219"></script>
+</head><body>
+<header><h1 id="ovlbTitle">OSSSC PEO/JA PEO/JA Odia Set 7</h1><p>Odisha Virtual Library · 🔒 Paid Batch</p></header>
+<main><div id="ovlbApp"><p>Loading…</p></div></main>
+<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> · Contact: @bunnytapas</footer>
 <script>
-const QS=[{"q": "ଏମାନଙ୍କ ମଧ୍ଯରୁ କେଉଁଟି ରେଡକ୍ରସର ଭୂମିକା ଗୁରୁତ୍ଵପୂର୍ଣ ଟୁହେଁ ?", "o": ["ଆନ୍ତର୍ଜାତିକ ସଭାବ", "ବିଶ୍ଵ ଭାତୃତ୍ଵ ଏ", "ଶିକ୍ଷା ଓ ସ୍ଵାସ୍ଥ୍ୟ", "ବିଶ୍ଵ ମୈତ୍ରୀ"], "a": 1, "e": "OVL Practice: Odia Grammar Previous Year & Practice Sets (2019)\nସଠିକ୍ ଉତ୍ତର: ବିଶ୍ଵ ଭାତୃତ୍ଵ ଏ। Answer: ବିଶ୍ଵ ଭାତୃତ୍ଵ ଏ"}, {"q": "ଭିନ୍ନ ସ୍ଥାନରେ ଭିନ୍ନ ଚଳଣି ବା ପ୍ରଥା - ଏହି ଅର୍ଥ ପ୍ରକାଶ କରୁଥିବା ଲୋକବାଣୀଟି କେଉଁଟି ?", "o": ["ବୋକେ ପି' ବଣ୍ଡେ କା", "ନଈକେ ବାଙ୍କ, ଦେଶକେ ଫାଙ୍କ", "ଖୋଳ ପର୍ବତ ମାର ମୂଷା", "ତୋର ମନ ତୋର ଗଣ୍ଠିଲିରେ"], "a": 1, "e": "ଭିନ୍ନ ସ୍ଥାନରେ ଭିନ୍ନ ଚଳଣି ଅର୍ଥରେ 'ନଈକେ ବାଙ୍କ, ଦେଶକେ ଫାଙ୍କ' ଲୋକବାଣୀ ବ୍ୟବହୃତ । Answer: ନଈକେ ବାଙ୍କ, ଦେଶକେ ଫାଙ୍କ"}, {"q": "ଖାଏ କ୍ରିୟାର ପ୍ରେରଣାର୍ଥକ ରୂପ କେଉଁଟି?", "o": ["ଖାଇବ", "ଖାଉଛି", "ଖାଇଲା", "ଖୁଆଏ"], "a": 3, "e": "ପ୍ରେରଣାର୍ଥକ କ୍ରିୟା ଅନ୍ୟକୁ କାମ କରାଇବା ଅର୍ଥ ଦିଏ। ଖାଏ ଧାତୁର ପ୍ରେରଣାର୍ଥକ ରୂପ ଖୁଆଏ (ଅନ୍ୟକୁ ଖୁଆଇବା)। ଖାଇବ ଭବିଷ୍ୟତ ଏବଂ ଖାଇଲା ଅତୀତର ସାଧାରଣ ରୂପ। Answer: ଖୁଆଏ"}, {"q": "ପିଲାଟି ଘରକୁ ଯାଉଛି। ଏହି ବାକ୍ୟରେ 'ଯା' ଧାତୁ ପରିବର୍ତ୍ତନର କାରଣ:", "o": ["କର୍ତ୍ତା ପଦର ଲିଙ୍ଗ", "କର୍ତ୍ତା ପଦର ବଚନ", "କର୍ତ୍ତା ପଦର ପୁରୁଷ", "କର୍ତ୍ତା ପଦର ପୁରୁଷ ଓ ବଚନ"], "a": 3, "e": "PYQ: OPSC ASO 2019 • ଯାଉଛି ତୃତୀୟ ପୁରୁଷ ଏକବଚନର ରୂପ, ତେଣୁ ପୁରୁଷ ଓ ବଚନ ଦୁହେଁ କାରଣ। Answer: କର୍ତ୍ତା ପଦର ପୁରୁଷ ଓ ବଚନ"}, {"q": "ଲିଙ୍ଗରାଜ ମନ୍ଦିର କେଉଁ ସ୍ଥାପତ୍ୟ ଶୈଳୀର ଉଦାହରଣ?", "o": ["କଳିଙ୍ଗ", "ଦ୍ରାବିଡ଼", "ନାଗର", "ବେସର"], "a": 0, "e": "ଗଦ୍ୟାଂଶ ଅନୁସାରେ ଏହା କଳିଙ୍ଗ ସ୍ଥାପତ୍ୟ ଶୈଳୀର ଏକ ଉତ୍କୃଷ୍ଟ ଉଦାହରଣ ଅଟେ। ତେଣୁ ସଠିକ୍ ଉତ୍ତର 'କଳିଙ୍ଗ'। Answer: କଳିଙ୍ଗ"}, {"q": "ରାଧା ଗୀତ ଗାଉଥିଲା ବେଳେ ବିଜୁଳି ଗଲା ବାକ୍ୟରେ ଗାଉଥିଲା କେଉଁ କାଳର?", "o": ["ଅପୂର୍ଣ୍ଣ ଅତୀତ", "ପୂର୍ଣ୍ଣ ଅତୀତ", "ସାମାନ୍ୟ ଅତୀତ", "ଅପୂର୍ଣ୍ଣ ବର୍ତ୍ତମାନ"], "a": 0, "e": "ଗାଉଥିଲା ରୂପ ଦ୍ୱାରା ଅତୀତରେ ଗୀତ ଗାଇବା କାମ ଚାଲୁଥିବା ଜଣାପଡ଼େ, ଯାହା ବିଜୁଳି ଯିବା ଦ୍ୱାରା ବାଧାପ୍ରାପ୍ତ ହେଲା। ଅତୀତରେ ଚାଲୁଥିବା ଅସମାପ୍ତ କାମ ଅପୂର୍ଣ୍ଣ ଅତୀତ କାଳ। ଗଲା ସାମାନ୍ୟ ଅତୀତର ରୂପ। Answer: ଅପୂର୍ଣ୍ଣ ଅତୀତ"}, {"q": "ଇନ୍ଦ୍ର ପ୍ରସ୍ଥ ରାଜଧାନୀ କିଏ ନିର୍ମାଣ କରିଥିଲା?", "o": ["ଲୋଦି", "ମୌର୍ଯ୍ୟ", "ମୋଗଲ", "ପାଣ୍ଡବ"], "a": 3, "e": "PYQ: OSSSC PEO/JA CRE-II 2025 • Response sheet\nମହାଭାରତ ଅନୁସାରେ ଇନ୍ଦ୍ରପ୍ରସ୍ଥ ପାଣ୍ଡବମାନଙ୍କ ରାଜଧାନୀ ଥିଲା। Answer: ପାଣ୍ଡବ"}, {"q": "‘ଆଡ଼ ଆଖିରେ ନ ଚାହିଁବା’ ରୂଢ଼ିର ଅର୍ଥ କେଉଁଟି?", "o": ["ମୃତ୍ୟୁବରଣ କରିବା", "ଆତ୍ମନିର୍ଭରଶୀଳ ହେବା", "ସାମାନ୍ୟ ଦୃଷ୍ଟି ନ ଦେବା, ସ୍ନେହ ଆଦର ନ କରିବା", "ଲକ୍ଷ୍ୟ ସ୍ଥିର କରି ନ ପାରିବା, ବାଟବଣା ହେବା"], "a": 2, "e": "‘ଆଡ଼ ଆଖିରେ ନ ଚାହିଁବା’ ର ଅର୍ଥ ସାମାନ୍ୟ ଦୃଷ୍ଟି ନ ଦେବା, ସ୍ନେହ ଆଦର ନ କରିବା। Answer: ସାମାନ୍ୟ ଦୃଷ୍ଟି ନ ଦେବା, ସ୍ନେହ ଆଦର ନ କରିବା"}, {"q": "ଛୋଟ କଥାକୁ ବଡ଼ କରିବା - ଏହି ଅର୍ଥ ବୁଝାଇବା ପାଇଁ କେଉଁ ରୂଢ଼ିର ପ୍ରୟୋଗ କରାଯାଏ ?", "o": ["ଜିରାରୁ ଶିରା କାଡ଼ିବା", "ତିଳକୁ ତାଳ କରିବା", "ଝିଙ୍କିକା ମାରି ବଣି ପୋଷିବା", "ମହରଗରୁ ଯାଇ କାଜାରରେ ପଡ଼ିବା"], "a": 1, "e": "ଛୋଟ କଥାକୁ ବଡ଼ କରିବା ଅର୍ଥରେ 'ତିଳକୁ ତାଳ କରିବା' ରୂଢ଼ି ବ୍ୟବହୃତ । Answer: ତିଳକୁ ତାଳ କରିବା"}, {"q": "‘ମାଛ ପାଣିରେ ବଞ୍ଚନ୍ତି’ — ‘ପାଣିରେ’ କେଉଁ ବିଭକ୍ତି?", "o": ["ସପ୍ତମୀ", "ଷଷ୍ଠୀ", "ତୃତୀୟା", "ପଞ୍ଚମୀ"], "a": 0, "e": "‘ରେ’ ପ୍ରତ୍ୟୟ ସପ୍ତମୀ ବିଭକ୍ତିର ଅଟେ। ପାଣି ଏଠାରେ ଅଧିକରଣ କାରକ, ଯେଉଁଠାରେ ବଞ୍ଚିବା କ୍ରିୟା ଘଟୁଛି। Answer: ସପ୍ତମୀ"}, {"q": "ତୁଳସୀ ଦୁଇପତ୍ରରୁ ବାସେ, ବିଛୁଆତି ଦୁଇପତ୍ରରୁ କୁଣ୍ଡାଇ ହୁଏ - ଏହା କେଉଁ ଅର୍ଥକୁ ପ୍ରକାଶ କରେ :", "o": ["ତୁଳସୀ ପରି ବାସନାଯୁକ୍ତ ହୁଏ", "ବିଛୁଆତି ପରି କୁଣ୍ଡେଗବା ଗୁଣ ଶିଖ", "ପ୍ରକୃତ ଗୁଣ ପ୍ରାଥମିକ ସ୍ତରରୁ ହିଁ ଜଣାପଡ଼ିଥାଏ", "କେଉଁଟି ନୁହେଁ"], "a": 2, "e": "ଏହି ଲୋକବାଣୀର ଅର୍ଥ ପ୍ରକୃତ ଗୁଣ ପ୍ରାଥମିକ ସ୍ତରରୁ ହିଁ ଜଣାପଡ଼ିଥାଏ । Answer: ପ୍ରକୃତ ଗୁଣ ପ୍ରାଥମିକ ସ୍ତରରୁ ହିଁ ଜଣାପଡ଼ିଥାଏ"}, {"q": "କୌଣସି ସଂଖ୍ୟାବାଚକ ବିଶେଷଣପଦ କ୍ରମାନ୍ୱୟରେ ସବୁସଂଖ୍ୟା ବା ସମଷ୍ଟିକୁ ନ ବୁଝାଇ ଏକ ନିର୍ଦ୍ଦିଷ୍ଟ ସଂଖ୍ୟାକୁ ବୁଝାଇଲେ ତାକୁ କି ପ୍ରକାର ବିଶେଷଣ କୁହାଯାଏ ?", "o": ["ଅବସ୍ଥାବାଚକ", "ସଂଖ୍ୟାବାଚକ", "ପୂରଣବାଚକ", "ଗୁଣବାଚକ"], "a": 2, "e": "କ୍ରମ ଅନୁସାରେ ନିର୍ଦ୍ଦିଷ୍ଟ ସଂଖ୍ୟା ବୁଝାଇଲେ ତାହାକୁ ପୂରଣବାଚକ ବିଶେଷଣ କୁହାଯାଏ। Answer: ପୂରଣବାଚକ"}, {"q": "ଗୋପାଳ ତା’ ସାଙ୍ଗକୁ କହିଲା, “ଦୟାକରି ମୋତେ ଦୁଇଦିନ ପାଇଁ ତୁମର ବ୍ୟାକରଣ ବହିଟି ଦିଅ ।” ଉକ୍ତି ପରିବର୍ତ୍ତନ କଲେ କ’ଣ ହେବ ?", "o": ["ଦୁଇଦିନ ପାଇଁ ବ୍ୟାକରଣ ବହି ଗୋପାଳ ମାଗିଲା", "ଗୋପାଳ ଦୁଇଦିନ ପାଇଁ ବ୍ୟାକରଣ ବହି ନେଲା", "ବ୍ୟାକରଣ ବହିଟି ଗୋପାଳ ଦୁଇଦିନ ପାଇଁ ନେଲା", "ଦୁଇଦିନ ପାଇଁ ବ୍ୟାକରଣ ବହିଟି ଦେବାକୁ ଗୋପାଳ ତା’ର ସାଙ୍ଗକୁ ଅନୁରୋଧ କଲା"], "a": 3, "e": "ଉକ୍ତି ପରିବର୍ତ୍ତନ: ‘ଦୁଇଦିନ ପାଇଁ ବ୍ୟାକରଣ ବହିଟି ଦେବାକୁ ଗୋପାଳ ତା’ର ସାଙ୍ଗକୁ ଅନୁରୋଧ କଲା’। Answer: ଦୁଇଦିନ ପାଇଁ ବ୍ୟାକରଣ ବହିଟି ଦେବାକୁ ଗୋପାଳ ତା’ର ସାଙ୍ଗକୁ ଅନୁରୋଧ କଲା"}, {"q": "ନିମ୍ନଲିଖିତ ମଧ୍ୟରୁ &#34; ଅଦ୍ଧଚନ୍ଦ୍ର ଦେବା &#34;- ରୂଢିର ଅଥ କଣ ?", "o": ["ଅଧା ଚନ୍ଦ୍ର ଦେବା", "ତଣ୍ଟିଆ ଦେବା", "ଆମନ୍ତ୍ରଣ କରିବା", "ଦୋଷ ଦେବା"], "a": 1, "e": "PYQ: OSSC CRE 2025 • RankMitra\nଅଦ୍ଧଚନ୍ଦ୍ର ଦେବା ମାନେ ଗଳା ଧରି ବାହାର କରିବା, ତଣ୍ଟିଆ ଦେବା ସେହି ଅର୍ଥ। Answer: ତଣ୍ଟିଆ ଦେବା"}, {"q": "‘ଅଳ୍ପବିଦ୍ୟା ଭୟଙ୍କରୀ’ ଲୋକବାଣୀର ଅର୍ଥ କେଉଁଟି?", "o": ["ଦାରିଦ୍ର୍ୟର ବିକଳତା", "ଉତ୍ତମ ଆଚରଣରୁ ଧନାଗମ ହୁଏ ଏବଂ ଉତ୍ତମ", "ଅଳସୁଆର ବଡ଼ଯୋଜନା, ଅଳସୁଆ ଲୋକ ବଡ଼ବଡ଼ କଥା କୁହେ", "ସୀମିତଜ୍ଞାନ ବିଷମ ପରିସ୍ଥିତି ସୃଷ୍ଟି କରେ"], "a": 3, "e": "‘ଅଳ୍ପବିଦ୍ୟା ଭୟଙ୍କରୀ’ ର ଅର୍ଥ ସୀମିତଜ୍ଞାନ ବିଷମ ପରିସ୍ଥିତି ସୃଷ୍ଟି କରେ। Answer: ସୀମିତଜ୍ଞାନ ବିଷମ ପରିସ୍ଥିତି ସୃଷ୍ଟି କରେ"}, {"q": "“` ଶର୍ମିଷ୍ା ହସୁଥିଲା' | ଭକ୍ତ ବାକ୍ୟରେ କ୍ରିୟାର କାଳ ନିର୍ଣ୍ଣୟ କର ?", "o": ["ସାଧାରଣ ଅତୀତ", "ଅସଂପନ୍ନ ଅତୀତ", "ସଂପନ୍ନ ଅତୀତ", "ଅକମକ କ୍ରିୟା"], "a": 1, "e": "OVL Practice: Odia Grammar Previous Year & Practice Sets (2019)\nସଠିକ୍ ଉତ୍ତର: ଅସଂପନ୍ନ ଅତୀତ। Answer: ଅସଂପନ୍ନ ଅତୀତ"}, {"q": "ବର୍ଭମାନ ନଇରେ ଆଣ୍ଠୁଏ ପାଣି । ରେଖା୍କିତ ପଦଟି କେଉଁ ବିଶେଷଣ ସ୍ଥିର କର ?", "o": ["ଗୁଣ", "ଅବସ୍ଥା", "ସଂଖ୍ୟା", "ପରିମାଣ"], "a": 3, "e": "OVL Practice: Odia Grammar Previous Year & Practice Sets (2019)\nସଠିକ୍ ଉତ୍ତର: ପରିମାଣ। Answer: ପରିମାଣ"}, {"q": "‘ଉଣା ହିଡ଼ ଯେଉଁଠି, ପାଣି ଗଡ଼େ ସେଇଠି’ ଲୋକବାଣୀର ଅର୍ଥ କେଉଁଟି?", "o": ["ମୁଖରେ ମଧୁର କଥା କହି କପଟ ଆଚରଣ କରିବା", "ଏକତା ବଳରେ ଅସାଧ୍ ସାଧନ କରିହୁଏ", "ଜଣକଦ୍ଵାରା କଳି ସମ୍ଭବ ନୁହେଁ", "ଦୁର୍ବଳତା ପରାଜୟର କାରଣ"], "a": 3, "e": "‘ଉଣା ହିଡ଼ ଯେଉଁଠି, ପାଣି ଗଡ଼େ ସେଇଠି’ ର ଅର୍ଥ ଦୁର୍ବଳତା ପରାଜୟର କାରଣ। Answer: ଦୁର୍ବଳତା ପରାଜୟର କାରଣ"}, {"q": "ବିପଦ ନ ଆସୁଣୁ ଛାନିଆ ହେବା - ଏହି ଅର୍ଥ ବୁଝାଉଥିବା ରୂଢ଼ିଟି କେଉଁଟି ?", "o": ["ବାଥାକୁ ବଡା", "କୁହୁଡ଼ି ପହଁରିବା", "ନଈ ନ ଦେଖୁଣୁ ଲଙ୍ଗଳା", "କଳାକାଠ ପଡ଼ିବା"], "a": 2, "e": "ବିପଦ ନ ଆସୁଣୁ ଛାନିଆ ହେବା ଅର୍ଥରେ 'ନଈ ନ ଦେଖୁଣୁ ଲଙ୍ଗଳା' ରୂଢ଼ି ବ୍ୟବହୃତ । Answer: ନଈ ନ ଦେଖୁଣୁ ଲଙ୍ଗଳା"}, {"q": "ଅନୁସରଣ, ବିଶାଳ - ଆଦି ଶବ୍ଦରେ 'ସ' କାହିଁକି 'ଷ' ହୋଇନାହିଁ ?", "o": ["'ଇ' ଓ 'ଇ' ପରେ 'ଷ' ଅଛି ।", "ବସର୍ଗ ସନ୍ଧିଜାତ ଶବ୍ଦ ହୋଇଥିବାରୁ ।", "'ଷ' ତ୍ୱ ବିଧିର ବ୍ୟତିକ୍ରମ ।", "ବୈଦେଶିକ ଶବ୍ଦ ହୋଇଥିବାରୁ ।"], "a": 2, "e": "'ଷ' ତ୍ୱ ବିଧିର ବ୍ୟତିକ୍ରମ ଯୋଗୁଁ ଏହି ଶବ୍ଦଗୁଡିକରେ 'ସ' 'ଷ' ହୋଇନାହିଁ । Answer: 'ଷ' ତ୍ୱ ବିଧିର ବ୍ୟତିକ୍ରମ ।"}, {"q": "ଉଭୟଙ୍କର ବ୍ୟବହାର ସୁନ୍ଦର । ଉକ୍ତ ରେଖାକ୍ତିତ ପଦଟିର ୧ ସର୍ବନାମ ଚିହ୍ନଟ କର ?", "o": ["ନିଣ୍ଠାୟକ", "ନିର୍ଦଦୈଶାମ୍ରକ", "ପୁରୁଷବାଚକ", "ପ୍ରଶ୍ନବାଚକ"], "a": 0, "e": "OVL Practice: Odia Grammar Previous Year & Practice Sets (2019)\nସଠିକ୍ ଉତ୍ତର: ନିଣ୍ଠାୟକ। Answer: ନିଣ୍ଠାୟକ"}, {"q": "ନିମ୍ନଲିଖିତ ପଦଗୁଡ଼ିକ ମଧ୍ୟରେ କେଉଁଟି ବୈଦେଶିକ ଅବ୍ୟୟଯୁକ୍ତ ପଦ?", "o": ["ଫାରୋଜ", "ସଠିକ୍", "ସଜୋର", "ବେଢଙ୍ଗ"], "a": 3, "e": "PYQ: OPSC ASO 2022 • ବେଢଙ୍ଗର ବେ ଫାରସୀ ଉପସର୍ଗ, ତେଣୁ ଏହା ବୈଦେଶିକ ଅବ୍ୟୟଯୁକ୍ତ ପଦ। Answer: ବେଢଙ୍ଗ"}, {"q": "“ ଯୁଗେ ଯୁଗେ ଦୁର୍ଯ୍ୟୋଧନମାନେ ଦ୍ରୈପଦୀମାନଙ୍କ ୪ ୮ କରିଥାନ୍ତି ” । ଉକ୍ତ ବାକ୍ୟରେ | ପଦ ଦ୍ଵୟର ବିଶେଷ୍ୟ ସ୍ଥିର କର ?", "o": ["ବ୍ୟକ୍ତି", "ଜାଢ଼ି । .?୧", "ଗୁଣ", "କ୍ରିୟା"], "a": 1, "e": "OVL Practice: Odia Grammar Previous Year & Practice Sets (2019)\nସଠିକ୍ ଉତ୍ତର: ଜାଢ଼ି । .?୧। Answer: ଜାଢ଼ି । .?୧"}, {"q": "କର୍ତ୍ତା ପଦର ବଚନ ଅନୁସାରେ କ୍ରିୟା ପଦ ପରିବର୍ତ୍ତିତ ହୁଏ:", "o": ["ଠିକ୍", "ଭୁଲ୍", "ବିଭକ୍ତିର ପରିବର୍ତ୍ତନ ଘଟେ", "ବିଶେଷ୍ୟର ପରିବର୍ତ୍ତନ ଘଟେ"], "a": 0, "e": "PYQ: OPSC ASO 2018 • କର୍ତ୍ତା ଓ କ୍ରିୟା ମଧ୍ୟରେ ବଚନଗତ ସଙ୍ଗତି ରହିବା ଓଡ଼ିଆ ବ୍ୟାକରଣର ନିୟମ। Answer: ଠିକ୍"}, {"q": "ତୁମେମାନେ କାଲି ଆସିବ ବାକ୍ୟରେ ଆସିବ କ୍ରିୟାଟି କେଉଁ ପୁରୁଷର?", "o": ["ଉତ୍ତମ ପୁରୁଷ", "ପ୍ରଥମ ପୁରୁଷ", "ଉତ୍ତମ ପୁରୁଷ ବହୁବଚନ", "ମଧ୍ୟମ ପୁରୁଷ"], "a": 3, "e": "କର୍ତ୍ତା ତୁମେମାନେ ଅର୍ଥାତ ଶ୍ରୋତାମାନେ ଅଟନ୍ତି। ଶ୍ରୋତା କର୍ତ୍ତା ହେଲେ କ୍ରିୟା ମଧ୍ୟମ ପୁରୁଷରେ ରହେ। ଆସିବ ମଧ୍ୟମ ପୁରୁଷ ବହୁବଚନର ରୂପ; ଉତ୍ତମ ପୁରୁଷରେ ଆସିବୁ ହୋଇଥାନ୍ତା। Answer: ମଧ୍ୟମ ପୁରୁଷ"}];
-let cur=0,ans=Array(QS.length).fill(-1),left=25*60,tick=null;
-function startQuiz(){document.getElementById('start').style.display='none';document.getElementById('quiz').style.display='block';render();tick=setInterval(()=>{left--;let m=String(Math.floor(left/60)).padStart(2,'0'),s=String(left%60).padStart(2,'0');document.getElementById('timer').textContent=m+':'+s;if(left<=0)submitQuiz()},1000)}
-function render(){let q=QS[cur];document.getElementById('qno').textContent='Question '+(cur+1)+' / '+QS.length;document.getElementById('qtext').textContent=q.q;
-let o=document.getElementById('opts');o.innerHTML='';q.o.forEach((t,i)=>{let b=document.createElement('button');b.className='opt'+(ans[cur]===i?' sel':'');b.textContent='ABCD'[i]+'. '+t;b.onclick=()=>{ans[cur]=i;render()};o.appendChild(b)});
-let p=document.getElementById('pal');p.innerHTML='';QS.forEach((_,i)=>{let b=document.createElement('button');b.textContent=i+1;if(ans[i]>=0)b.className='done';b.onclick=()=>{cur=i;render()};p.appendChild(b)})}
-function move(d){cur=Math.min(QS.length-1,Math.max(0,cur+d));render()}
-function submitQuiz(){clearInterval(tick);let score=0,ok=0,bad=0,skip=0,h='';
-QS.forEach((q,i)=>{if(ans[i]===-1)skip++;else if(ans[i]===q.a){score+=1;ok++}else{score-=0.25;bad++}
-h+='<div class="card"><b>Q'+(i+1)+'.</b> '+q.q+'<br>';q.o.forEach((t,j)=>{let c=j===q.a?'correct':(j===ans[i]?'wrong':'');h+='<button class="opt '+c+'" disabled>'+'ABCD'[j]+'. '+t+'</button>'});h+='<div class="exp"><b>Explanation:</b> '+q.e+'</div></div>'});
-document.getElementById('quiz').style.display='none';let r=document.getElementById('result');r.style.display='block';
-r.innerHTML='<h2>Result</h2><p><b>Score: '+score.toFixed(2)+' / 25</b></p><p>Correct: '+ok+' &bull; Wrong: '+bad+' &bull; Skipped: '+skip+'</p><button onclick="location.reload()">Restart</button>'+h;window.scrollTo(0,0)}
-</script></body></html>
+OVL_BATCH_PLAYER({"batchId": "peo-batch", "combos": ["combo-all"], "bind": "OVL-PEO-BATCH-DEVICE-BIND-v1", "asset": "../assets/peo-batch-enc.js?v=20261219", "global": "OVL_ENC_PEO_BATCH", "demoAsset": "../assets/peo-batch-demo.js?v=20261219", "demoGlobal": "OVL_DEMO_PEO_BATCH", "file": "peo-odia-set7.html", "title": "OSSSC PEO/JA PEO/JA Odia Set 7", "label": "OSSSC PEO/JA Paid Batch (100 sets)"});
+</script>
+</body></html>

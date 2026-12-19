@@ -1,44 +1,37 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
 <title>SI Science Set 36 | Odisha Virtual Library</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#fdf6e9;color:#2b2118;font-size:16px;line-height:1.55}
-header{background:#6d1020;color:#fff8ec;padding:18px 16px;text-align:center}header h1{margin:0;font-size:26px;letter-spacing:.5px}header p{margin:4px 0 0;font-style:italic;color:#f3d9a4}
-.wrap{max-width:760px;margin:0 auto;padding:16px;position:relative}
-.wrap:before{content:"Odisha Virtual Library";position:fixed;inset:45% 0 auto;text-align:center;font-size:42px;color:rgba(109,16,32,.06);transform:rotate(-18deg);pointer-events:none;font-weight:bold}
-.card{background:#fffdf7;border:1px solid #e6d3ae;border-radius:14px;padding:18px;margin:14px 0;box-shadow:0 2px 10px rgba(0,0,0,.06);position:relative}
-button{background:#6d1020;color:#fff;border:0;border-radius:10px;padding:12px 20px;font-family:inherit;font-size:16px;cursor:pointer;margin:6px 6px 6px 0}
-button.alt{background:#fff;color:#6d1020;border:2px solid #6d1020}
-.opt{display:block;width:100%;text-align:left;background:#fff8ec;color:#2b2118;border:1.5px solid #d9bd8a;margin:8px 0;padding:12px}
-.opt.sel{background:#6d1020;color:#fff}.opt.correct{background:#1e6b34;color:#fff}.opt.wrong{background:#a11;color:#fff}
-#timer{font-weight:bold;color:#6d1020}.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-.palette{display:flex;flex-wrap:wrap;gap:6px}.palette button{padding:6px 10px;font-size:13px;background:#efe0c3;color:#6d1020}.palette button.done{background:#6d1020;color:#fff}
-.exp{background:#fdf1d7;border-left:4px solid #6d1020;padding:10px 12px;margin-top:10px;white-space:pre-wrap;word-wrap:break-word}
-footer{text-align:center;padding:20px 12px;color:#6d1020;font-size:14px}footer a{color:#6d1020}
-@media(max-width:412px){body{font-size:15px}header h1{font-size:22px}.wrap{padding:10px}}
-</style></head><body>
-<header><h1>Odisha Virtual Library</h1><p>Explore. Learn. Grow.</p></header>
-<div class="wrap">
-<div class="card" id="start"><h2>SI Science Set 36</h2><p>General Science — Physics, Chemistry and Biology</p><p>25 Questions &bull; 25 Minutes &bull; +1 for correct, &minus;0.25 for wrong</p><button onclick="startQuiz()">Start Test</button></div>
-<div class="card" id="quiz" style="display:none">
-<div class="meta"><span id="qno"></span><span id="timer">25:00</span></div>
-<div class="palette" id="pal"></div>
-<h3 id="qtext"></h3><div id="opts"></div>
-<button class="alt" onclick="move(-1)">Previous</button><button class="alt" onclick="move(1)">Next</button>
-<button onclick="submitQuiz()">Submit</button></div>
-<div class="card" id="result" style="display:none"></div>
-</div>
-<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> &bull; <a href="https://t.me/GovernmentJob_Odisha">t.me/GovernmentJob_Odisha</a> &bull; <a href="https://t.me/CURRENT_AFFAIRS_REGULARLY">t.me/CURRENT_AFFAIRS_REGULARLY</a><br>Contact: @bunnytapas</footer>
+body{font-family:system-ui,Arial,sans-serif;margin:0;background:#fff8ec;color:#3a2a1a}
+header{background:#7b1e1e;color:#fff8ec;padding:16px;text-align:center}
+header h1{margin:0;font-size:20px}header p{margin:4px 0 0;font-size:13px;color:#f2cf6b}
+main{max-width:820px;margin:0 auto;padding:14px}
+.ovlb-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:10px 0}
+.ovlb-submit{background:#7b1e1e;color:#fff;border:0;border-radius:10px;padding:10px 18px;font-weight:700;cursor:pointer}
+.ovlb-result{background:#14532d;color:#fff;border-radius:12px;padding:14px;margin:10px 0;font-weight:700}
+.ovlb-q{background:#fff;border:1px solid #e8d9b8;border-radius:14px;padding:14px;margin:12px 0}
+.ovlb-qt{font-weight:700;white-space:pre-wrap;margin-bottom:10px}
+.ovlb-img{max-width:100%;border-radius:8px;margin:6px 0}
+.ovlb-opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border:1px solid #c9a86a;border-radius:10px;background:#fffdf6;cursor:pointer;font-size:15px}
+.ovlb-opt.ok{background:#dcfce7;border-color:#16a34a}
+.ovlb-opt.no{background:#fee2e2;border-color:#dc2626}
+.ovlb-exp{background:#fff8ec;border-left:4px solid #b8860b;border-radius:8px;padding:10px 12px;margin-top:10px;white-space:pre-wrap}
+.ovlb-demohead{background:linear-gradient(90deg,#b8860b,#e0a526);color:#fff;font-weight:700;text-align:center;padding:10px;border-radius:12px;margin:10px 0}
+.ovlb-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.ovlb-tab{border:1px solid #b8860b;background:#fff;border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:600}
+.ovlb-tab.on{background:#7b1e1e;color:#fff}
+footer{text-align:center;padding:18px;font-size:13px}
+</style>
+<script src="../assets/ovl-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-enc-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-batch-player.js?v=20261219"></script>
+</head><body>
+<header><h1 id="ovlbTitle">SI Science Set 36</h1><p>Odisha Virtual Library · 🔒 Paid Batch</p></header>
+<main><div id="ovlbApp"><p>Loading…</p></div></main>
+<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> · Contact: @bunnytapas</footer>
 <script>
-const QS=[{"q": "In a school laboratory, a student tests a leaf for starch after decolourising it with alcohol and adding ___.", "o": ["iodine solution", "Benedict's solution", "lime water", "litmus only"], "a": 0, "e": "Iodine turns blue-black with starch. Benedict's tests reducing sugar; lime water tests carbon dioxide."}, {"q": "A health worker explains the vitamin whose deficiency causes night blindness is ___.", "o": ["Vitamin D", "Vitamin A", "Vitamin B12", "Vitamin C"], "a": 1, "e": "Vitamin A deficiency impairs rhodopsin, causing night blindness. Vitamin C prevents scurvy; D rickets."}, {"q": "During a physics demonstration, the unit of electric resistance is the ___.", "o": ["watt", "ampere", "ohm", "volt"], "a": 2, "e": "Resistance is measured in ohms. Ampere is current, volt potential difference, watt power."}, {"q": "A chemistry teacher asks the pH of a neutral solution at 25°C is ___.", "o": ["0", "14", "1", "7"], "a": 3, "e": "Neutral pH is 7 at 25°C. Below 7 is acidic, above 7 alkaline; 0 and 14 are extremes."}, {"q": "In a biology class, the organelle called the powerhouse of the cell is the ___.", "o": ["mitochondrion", "Golgi body", "nucleus", "ribosome"], "a": 0, "e": "Mitochondria produce ATP by respiration, hence powerhouse. Ribosomes make proteins; nucleus controls cell."}, {"q": "A student revising human body notes insulin is secreted by which gland organ?", "o": ["Adrenal", "Pancreas", "Liver as secreting insulin", "Thyroid"], "a": 1, "e": "Pancreatic beta cells in islets of Langerhans secrete insulin. Liver stores glycogen but does not secrete insulin."}, {"q": "During a sound experiment, sound travels fastest through which medium among these?", "o": ["Water", "Air", "Steel rod", "Vacuum"], "a": 2, "e": "Sound travels fastest in solids like steel, slower in liquids, slowest in gases, and not in vacuum."}, {"q": "Iron railings near the sea coast rust faster than inland ones because rusting of iron requires both oxygen and ___.", "o": ["nitrogen only", "sunlight only", "carbon dioxide only", "moisture"], "a": 3, "e": "Rusting is oxidation of iron in presence of oxygen and moisture; salty coastal air speeds it. Carbon dioxide, nitrogen or sunlight alone do not cause rust."}, {"q": "In an optics lesson, a concave mirror is used by dentists because it gives a ___.", "o": ["real image on screen only", "magnified erect image when close", "diminished inverted only", "virtual image at infinity only"], "a": 1, "e": "Close to a concave mirror, image is magnified and erect, useful for teeth. Convex mirrors give diminished view."}, {"q": "A student asks the chemical formula of washing soda is ___.", "o": ["NaHCO3", "NaOH", "Na2CO3·10H2O", "CaCO3"], "a": 2, "e": "Washing soda is sodium carbonate decahydrate. NaHCO3 is baking soda; NaOH caustic soda."}, {"q": "During a lesson on diseases, malaria is caused by a protozoan transmitted by ___.", "o": ["housefly", "Aedes only for malaria", "male Anopheles", "female Anopheles mosquito"], "a": 3, "e": "Female Anopheles mosquitoes transmit Plasmodium causing malaria. Aedes transmits dengue."}, {"q": "A physics teacher asks the SI unit of force is the ___.", "o": ["newton", "hertz", "joule", "pascal"], "a": 0, "e": "Force is measured in newtons. Joule is energy, pascal pressure, hertz frequency."}, {"q": "In a plant physiology class, transpiration mainly occurs through tiny pores called ___.", "o": ["lenticels only as main", "stomata", "root hairs", "xylem vessels"], "a": 1, "e": "Stomata on leaves regulate transpiration and gas exchange. Root hairs absorb water; xylem transports it."}, {"q": "A student revising metals notes which metal is liquid at room temperature.", "o": ["Aluminium", "Zinc", "Mercury", "Sodium"], "a": 2, "e": "Mercury is liquid at room temperature. Sodium, aluminium and zinc are solid metals."}, {"q": "During a chemistry practical, blue litmus turning red indicates the solution is ___.", "o": ["salty only", "alkaline", "neutral", "acidic"], "a": 3, "e": "Acids turn blue litmus red. Alkalis turn red litmus blue; neutral causes no change."}, {"q": "A biology teacher asks the number of chambers in the human heart is ___.", "o": ["four", "two", "three", "five"], "a": 0, "e": "Human heart has four chambers: two atria and two ventricles. Fish have two; frogs three."}, {"q": "In a lesson on light, the splitting of white light into colours by a prism is called ___.", "o": ["refraction only as name", "diffraction only", "dispersion", "reflection only"], "a": 2, "e": "Dispersion splits white light into spectrum because colours refract differently. Reflection bounces light."}, {"q": "A student asks which blood cells carry oxygen using haemoglobin.", "o": ["Plasma cells only", "White blood cells", "Platelets", "Red blood cells"], "a": 3, "e": "Red blood cells contain haemoglobin carrying oxygen. White cells fight infection; platelets aid clotting."}, {"q": "During a heat experiment, the process of heat transfer in liquids and gases by movement of particles is ___.", "o": ["convection", "conduction only", "radiation only", "insulation"], "a": 0, "e": "Convection transfers heat by bulk movement in fluids. Conduction is through solids; radiation needs no medium."}, {"q": "A chemistry class notes the atomic number of carbon is ___.", "o": ["14", "6", "4", "12"], "a": 1, "e": "Carbon has six protons, atomic number 6. Twelve is its common mass number; fourteen is carbon-14."}, {"q": "In an environment lesson, the gas mainly responsible for the greenhouse effect among these is ___.", "o": ["argon", "oxygen", "carbon dioxide", "nitrogen"], "a": 2, "e": "Carbon dioxide is a major greenhouse gas from fossil fuels. Oxygen, nitrogen and argon are not significant greenhouse gases."}, {"q": "A student asks which part of the eye controls the amount of light entering.", "o": ["Retina", "Cornea only as controller", "Optic nerve", "Iris"], "a": 3, "e": "Iris adjusts pupil size to control light entry. Retina receives image; optic nerve carries signals."}, {"q": "During a mechanics demo, a lever where effort is between fulcrum and load is of which class?", "o": ["Third class lever", "Second class lever", "No class", "First class lever"], "a": 0, "e": "Third-class levers have effort between fulcrum and load, like tweezers. First has fulcrum middle; second load middle."}, {"q": "A teacher asks the main ore of aluminium is ___.", "o": ["cinnabar", "bauxite", "haematite", "galena"], "a": 1, "e": "Bauxite is aluminium ore. Haematite is iron ore, galena lead, cinnabar mercury."}, {"q": "In a microbiology class, penicillin was discovered by ___.", "o": ["Louis Pasteur", "Robert Koch", "Edward Jenner", "Alexander Fleming"], "a": 3, "e": "Fleming discovered penicillin in 1928 from Penicillium mould. Jenner pioneered smallpox vaccination."}];
-let cur=0,ans=Array(QS.length).fill(-1),left=25*60,tick=null;
-function startQuiz(){document.getElementById('start').style.display='none';document.getElementById('quiz').style.display='block';render();tick=setInterval(()=>{left--;let m=String(Math.floor(left/60)).padStart(2,'0'),s=String(left%60).padStart(2,'0');document.getElementById('timer').textContent=m+':'+s;if(left<=0)submitQuiz()},1000)}
-function render(){let q=QS[cur];document.getElementById('qno').textContent='Question '+(cur+1)+' / '+QS.length;document.getElementById('qtext').textContent=q.q;
-let o=document.getElementById('opts');o.innerHTML='';q.o.forEach((t,i)=>{let b=document.createElement('button');b.className='opt'+(ans[cur]===i?' sel':'');b.textContent='ABCD'[i]+'. '+t;b.onclick=()=>{ans[cur]=i;render()};o.appendChild(b)});
-let p=document.getElementById('pal');p.innerHTML='';QS.forEach((_,i)=>{let b=document.createElement('button');b.textContent=i+1;if(ans[i]>=0)b.className='done';b.onclick=()=>{cur=i;render()};p.appendChild(b)})}
-function move(d){cur=Math.min(QS.length-1,Math.max(0,cur+d));render()}
-function submitQuiz(){clearInterval(tick);let score=0,ok=0,bad=0,skip=0,h='';
-QS.forEach((q,i)=>{if(ans[i]===-1)skip++;else if(ans[i]===q.a){score+=1;ok++}else{score-=0.25;bad++}
-h+='<div class="card"><b>Q'+(i+1)+'.</b> '+q.q+'<br>';q.o.forEach((t,j)=>{let c=j===q.a?'correct':(j===ans[i]?'wrong':'');h+='<button class="opt '+c+'" disabled>'+'ABCD'[j]+'. '+t+'</button>'});h+='<div class="exp"><b>Explanation:</b> '+q.e+'</div></div>'});
-document.getElementById('quiz').style.display='none';let r=document.getElementById('result');r.style.display='block';
-r.innerHTML='<h2>Result</h2><p><b>Score: '+score.toFixed(2)+' / 25</b></p><p>Correct: '+ok+' &bull; Wrong: '+bad+' &bull; Skipped: '+skip+'</p><button onclick="location.reload()">Restart</button>'+h;window.scrollTo(0,0)}
-</script></body></html>
+OVL_BATCH_PLAYER({"batchId": "si-batch", "combos": ["combo-all"], "bind": "OVL-SI-BATCH-DEVICE-BIND-v1", "asset": "../assets/set100-si-science-enc.js?v=20261219", "global": "OVL_ENC_SET100_SI_SCIENCE", "demoAsset": "../assets/si-batch-demo.js?v=20261219", "demoGlobal": "OVL_DEMO_SI_BATCH", "file": "OVL_SI_Science_Set36.html", "title": "SI Science Set 36", "label": "Odisha Police SI Set100"});
+</script>
+</body></html>

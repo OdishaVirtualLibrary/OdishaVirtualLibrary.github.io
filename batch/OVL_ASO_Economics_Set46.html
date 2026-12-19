@@ -1,44 +1,37 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
 <title>ASO Economics Set 46 | Odisha Virtual Library</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#fdf6e9;color:#2b2118;font-size:16px;line-height:1.55}
-header{background:#6d1020;color:#fff8ec;padding:18px 16px;text-align:center}header h1{margin:0;font-size:26px;letter-spacing:.5px}header p{margin:4px 0 0;font-style:italic;color:#f3d9a4}
-.wrap{max-width:760px;margin:0 auto;padding:16px;position:relative}
-.wrap:before{content:"Odisha Virtual Library";position:fixed;inset:45% 0 auto;text-align:center;font-size:42px;color:rgba(109,16,32,.06);transform:rotate(-18deg);pointer-events:none;font-weight:bold}
-.card{background:#fffdf7;border:1px solid #e6d3ae;border-radius:14px;padding:18px;margin:14px 0;box-shadow:0 2px 10px rgba(0,0,0,.06);position:relative}
-button{background:#6d1020;color:#fff;border:0;border-radius:10px;padding:12px 20px;font-family:inherit;font-size:16px;cursor:pointer;margin:6px 6px 6px 0}
-button.alt{background:#fff;color:#6d1020;border:2px solid #6d1020}
-.opt{display:block;width:100%;text-align:left;background:#fff8ec;color:#2b2118;border:1.5px solid #d9bd8a;margin:8px 0;padding:12px}
-.opt.sel{background:#6d1020;color:#fff}.opt.correct{background:#1e6b34;color:#fff}.opt.wrong{background:#a11;color:#fff}
-#timer{font-weight:bold;color:#6d1020}.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-.palette{display:flex;flex-wrap:wrap;gap:6px}.palette button{padding:6px 10px;font-size:13px;background:#efe0c3;color:#6d1020}.palette button.done{background:#6d1020;color:#fff}
-.exp{background:#fdf1d7;border-left:4px solid #6d1020;padding:10px 12px;margin-top:10px;white-space:pre-wrap;word-wrap:break-word}
-footer{text-align:center;padding:20px 12px;color:#6d1020;font-size:14px}footer a{color:#6d1020}
-@media(max-width:412px){body{font-size:15px}header h1{font-size:22px}.wrap{padding:10px}}
-</style></head><body>
-<header><h1>Odisha Virtual Library</h1><p>Explore. Learn. Grow.</p></header>
-<div class="wrap">
-<div class="card" id="start"><h2>ASO Economics Set 46</h2><p>Economics — Concepts, Banking and Indian Economy</p><p>25 Questions &bull; 25 Minutes &bull; +1 for correct, &minus;0.25 for wrong</p><button onclick="startQuiz()">Start Test</button></div>
-<div class="card" id="quiz" style="display:none">
-<div class="meta"><span id="qno"></span><span id="timer">25:00</span></div>
-<div class="palette" id="pal"></div>
-<h3 id="qtext"></h3><div id="opts"></div>
-<button class="alt" onclick="move(-1)">Previous</button><button class="alt" onclick="move(1)">Next</button>
-<button onclick="submitQuiz()">Submit</button></div>
-<div class="card" id="result" style="display:none"></div>
-</div>
-<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> &bull; <a href="https://t.me/GovernmentJob_Odisha">t.me/GovernmentJob_Odisha</a> &bull; <a href="https://t.me/CURRENT_AFFAIRS_REGULARLY">t.me/CURRENT_AFFAIRS_REGULARLY</a><br>Contact: @bunnytapas</footer>
+body{font-family:system-ui,Arial,sans-serif;margin:0;background:#fff8ec;color:#3a2a1a}
+header{background:#7b1e1e;color:#fff8ec;padding:16px;text-align:center}
+header h1{margin:0;font-size:20px}header p{margin:4px 0 0;font-size:13px;color:#f2cf6b}
+main{max-width:820px;margin:0 auto;padding:14px}
+.ovlb-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:10px 0}
+.ovlb-submit{background:#7b1e1e;color:#fff;border:0;border-radius:10px;padding:10px 18px;font-weight:700;cursor:pointer}
+.ovlb-result{background:#14532d;color:#fff;border-radius:12px;padding:14px;margin:10px 0;font-weight:700}
+.ovlb-q{background:#fff;border:1px solid #e8d9b8;border-radius:14px;padding:14px;margin:12px 0}
+.ovlb-qt{font-weight:700;white-space:pre-wrap;margin-bottom:10px}
+.ovlb-img{max-width:100%;border-radius:8px;margin:6px 0}
+.ovlb-opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border:1px solid #c9a86a;border-radius:10px;background:#fffdf6;cursor:pointer;font-size:15px}
+.ovlb-opt.ok{background:#dcfce7;border-color:#16a34a}
+.ovlb-opt.no{background:#fee2e2;border-color:#dc2626}
+.ovlb-exp{background:#fff8ec;border-left:4px solid #b8860b;border-radius:8px;padding:10px 12px;margin-top:10px;white-space:pre-wrap}
+.ovlb-demohead{background:linear-gradient(90deg,#b8860b,#e0a526);color:#fff;font-weight:700;text-align:center;padding:10px;border-radius:12px;margin:10px 0}
+.ovlb-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.ovlb-tab{border:1px solid #b8860b;background:#fff;border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:600}
+.ovlb-tab.on{background:#7b1e1e;color:#fff}
+footer{text-align:center;padding:18px;font-size:13px}
+</style>
+<script src="../assets/ovl-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-enc-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-batch-player.js?v=20261219"></script>
+</head><body>
+<header><h1 id="ovlbTitle">ASO Economics Set 46</h1><p>Odisha Virtual Library · 🔒 Paid Batch</p></header>
+<main><div id="ovlbApp"><p>Loading…</p></div></main>
+<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> · Contact: @bunnytapas</footer>
 <script>
-const QS=[{"q": "A shopkeeper finds that when he raises the price of salt slightly, quantity demanded barely changes. Demand for salt is described as what?", "o": ["Elastic", "Unit elastic", "Inelastic", "Perfectly elastic"], "a": 2, "e": "Salt is a necessity with few substitutes, so its demand is inelastic: quantity changes little when price changes."}, {"q": "In national income accounting, GDP at market prices minus depreciation gives which measure?", "o": ["Gross National Product", "Personal Income", "Disposable Income", "Net Domestic Product"], "a": 3, "e": "Net Domestic Product equals GDP minus depreciation, showing income after accounting for capital wear and tear."}, {"q": "A central bank raises the repo rate to control inflation. This makes borrowing by commercial banks what?", "o": ["More expensive", "Cheaper", "Unchanged", "Interest-free"], "a": 0, "e": "Raising the repo rate increases banks' cost of borrowing from the RBI, tightening credit and cooling inflation."}, {"q": "The curve showing combinations of two goods a consumer can buy with given income and prices is called what?", "o": ["Indifference curve", "Budget line", "Supply curve", "Demand curve"], "a": 1, "e": "The budget line shows all combinations of two goods affordable with a given income at given prices."}, {"q": "A farmer sells his paddy through a cooperative and receives payment after deduction of loan interest. This is an example of which type of credit linkage?", "o": ["Barter exchange", "Hire purchase", "Credit linked with marketing", "Lease financing"], "a": 2, "e": "When produce sale proceeds are adjusted against loans, credit is linked with marketing, common in cooperatives."}, {"q": "In a market with only one seller of a product with no close substitutes, the market structure is called what?", "o": ["Oligopoly", "Monopolistic competition", "Perfect competition", "Monopoly"], "a": 3, "e": "A monopoly has a single seller with no close substitutes; oligopoly has a few large sellers."}, {"q": "The difference between total revenue and total cost of a firm is called what?", "o": ["Profit", "Turnover", "Dividend", "Surplus value only"], "a": 0, "e": "Profit is total revenue minus total cost, including both explicit and implicit costs in economic terms."}, {"q": "A government budget where total expenditure exceeds total receipts excluding borrowings shows which deficit?", "o": ["Revenue deficit", "Fiscal deficit", "Primary deficit alone", "Budget surplus"], "a": 1, "e": "Fiscal deficit is total expenditure minus total receipts excluding borrowings, indicating the government's borrowing requirement."}, {"q": "When a country's currency depreciates, its exports generally become what for foreign buyers?", "o": ["Costlier", "Unchanged", "Cheaper", "Banned"], "a": 2, "e": "Depreciation makes exports cheaper in foreign currency terms, tending to boost export demand."}, {"q": "The law stating that bad money drives out good money when both circulate at fixed value is known as whose law?", "o": ["Say's Law", "Engel's Law", "Okun's Law", "Gresham's Law"], "a": 3, "e": "Gresham's Law says bad money drives out good when both are legal tender at the same face value."}, {"q": "A worker's real wage falls even though money wage rises, because prices rise faster. This is due to which phenomenon?", "o": ["Inflation", "Deflation", "Stagflation only", "Recession"], "a": 0, "e": "Inflation erodes purchasing power; if prices rise faster than money wages, real wages decline."}, {"q": "In India, the body that recommends minimum support prices for agricultural crops is which commission?", "o": ["NITI Aayog", "Commission for Agricultural Costs and Prices", "Finance Commission", "Planning Commission"], "a": 1, "e": "The CACP recommends MSPs for crops, which the Cabinet Committee on Economic Affairs then approves."}, {"q": "A tax whose rate increases with the income of the taxpayer is described as what?", "o": ["Regressive tax", "Proportional tax", "Progressive tax", "Indirect tax"], "a": 2, "e": "A progressive tax charges higher rates on higher incomes, as with India's income tax slabs."}, {"q": "The total value of final goods and services produced by residents of a country in a year is called what?", "o": ["Gross Domestic Product", "Net National Income", "Personal Income", "Gross National Product"], "a": 3, "e": "GNP measures output by a country's residents wherever produced, including net factor income from abroad."}, {"q": "A bank must keep a certain fraction of its deposits as cash with the central bank. This fraction is called what?", "o": ["Cash Reserve Ratio", "Statutory Liquidity Ratio", "Repo rate", "Bank rate"], "a": 0, "e": "The Cash Reserve Ratio is the share of deposits banks must keep as cash balances with the RBI."}, {"q": "When supply of a good increases while demand stays constant, equilibrium price generally does what?", "o": ["Rises", "Falls", "Stays fixed by law", "Doubles"], "a": 1, "e": "Increased supply with unchanged demand creates surplus at old price, pushing equilibrium price down."}, {"q": "The concept of human development index was developed under the leadership of which economist?", "o": ["Amartya Sen alone as sole creator", "Jagdish Bhagwati", "Mahbub ul Haq", "Manmohan Singh"], "a": 2, "e": "Mahbub ul Haq led the creation of the Human Development Index for UNDP in 1990, with Amartya Sen's contributions."}, {"q": "A country imports more goods than it exports in value terms. Its balance of trade is said to be what?", "o": ["In surplus", "Balanced", "Invisible", "In deficit"], "a": 3, "e": "When import value exceeds export value, the balance of trade is in deficit or unfavourable."}, {"q": "After eating three mangoes, a boy finds the fourth gives him less extra satisfaction than the first did. Economists call this additional satisfaction from one more unit what?", "o": ["Marginal utility", "Total utility", "Average utility", "Consumer surplus"], "a": 0, "e": "Marginal utility is the extra satisfaction gained from consuming one additional unit of a good."}, {"q": "After independence, the government took over ownership of the Reserve Bank of India from private shareholders. In which year was the RBI nationalised?", "o": ["1935", "1949", "1955", "1969"], "a": 1, "e": "The RBI, established in 1935, was nationalised on 1 January 1949 after independence."}, {"q": "A monopoly firm can earn supernormal profit in the long run mainly because of what?", "o": ["Perfect information", "Free entry", "Barriers to entry", "Homogeneous product"], "a": 2, "e": "Barriers to entry prevent competitors from entering, allowing a monopolist to sustain supernormal profits."}, {"q": "Fiscal policy of a government deals mainly with which two instruments?", "o": ["Money supply and interest rate", "Exports and imports only", "Wages and prices", "Taxation and public expenditure"], "a": 3, "e": "Fiscal policy uses taxation and government expenditure to influence demand, growth and distribution."}, {"q": "A consumer's demand for a good falls when income rises, marking the good as which type?", "o": ["Inferior good", "Normal good", "Luxury good", "Complementary good"], "a": 0, "e": "Inferior goods see demand fall as income rises, as consumers shift to better alternatives."}, {"q": "The institution that provides long-term finance and refinance for agriculture and rural development in India is which?", "o": ["SIDBI", "NABARD", "EXIM Bank", "NHB"], "a": 1, "e": "NABARD, set up in 1982, refinances agriculture and rural development lending in India."}, {"q": "When the general price level falls continuously over time, the economy experiences what?", "o": ["Inflation", "Hyperinflation", "Deflation", "Stagflation"], "a": 2, "e": "Deflation is a sustained fall in the general price level, opposite of inflation."}];
-let cur=0,ans=Array(QS.length).fill(-1),left=25*60,tick=null;
-function startQuiz(){document.getElementById('start').style.display='none';document.getElementById('quiz').style.display='block';render();tick=setInterval(()=>{left--;let m=String(Math.floor(left/60)).padStart(2,'0'),s=String(left%60).padStart(2,'0');document.getElementById('timer').textContent=m+':'+s;if(left<=0)submitQuiz()},1000)}
-function render(){let q=QS[cur];document.getElementById('qno').textContent='Question '+(cur+1)+' / '+QS.length;document.getElementById('qtext').textContent=q.q;
-let o=document.getElementById('opts');o.innerHTML='';q.o.forEach((t,i)=>{let b=document.createElement('button');b.className='opt'+(ans[cur]===i?' sel':'');b.textContent='ABCD'[i]+'. '+t;b.onclick=()=>{ans[cur]=i;render()};o.appendChild(b)});
-let p=document.getElementById('pal');p.innerHTML='';QS.forEach((_,i)=>{let b=document.createElement('button');b.textContent=i+1;if(ans[i]>=0)b.className='done';b.onclick=()=>{cur=i;render()};p.appendChild(b)})}
-function move(d){cur=Math.min(QS.length-1,Math.max(0,cur+d));render()}
-function submitQuiz(){clearInterval(tick);let score=0,ok=0,bad=0,skip=0,h='';
-QS.forEach((q,i)=>{if(ans[i]===-1)skip++;else if(ans[i]===q.a){score+=1;ok++}else{score-=0.25;bad++}
-h+='<div class="card"><b>Q'+(i+1)+'.</b> '+q.q+'<br>';q.o.forEach((t,j)=>{let c=j===q.a?'correct':(j===ans[i]?'wrong':'');h+='<button class="opt '+c+'" disabled>'+'ABCD'[j]+'. '+t+'</button>'});h+='<div class="exp"><b>Explanation:</b> '+q.e+'</div></div>'});
-document.getElementById('quiz').style.display='none';let r=document.getElementById('result');r.style.display='block';
-r.innerHTML='<h2>Result</h2><p><b>Score: '+score.toFixed(2)+' / 25</b></p><p>Correct: '+ok+' &bull; Wrong: '+bad+' &bull; Skipped: '+skip+'</p><button onclick="location.reload()">Restart</button>'+h;window.scrollTo(0,0)}
-</script></body></html>
+OVL_BATCH_PLAYER({"batchId": "aso-batch", "combos": ["combo-all"], "bind": "OVL-ASO-BATCH-DEVICE-BIND-v1", "asset": "../assets/set100-aso-economics-enc.js?v=20261219", "global": "OVL_ENC_SET100_ASO_ECONOMICS", "demoAsset": "../assets/aso-batch-demo.js?v=20261219", "demoGlobal": "OVL_DEMO_ASO_BATCH", "file": "OVL_ASO_Economics_Set46.html", "title": "ASO Economics Set 46", "label": "OPSC ASO Set100"});
+</script>
+</body></html>

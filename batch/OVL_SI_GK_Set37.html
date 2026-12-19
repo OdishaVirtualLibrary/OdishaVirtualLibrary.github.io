@@ -1,44 +1,37 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
 <title>SI GK Set 37 | Odisha Virtual Library</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#fdf6e9;color:#2b2118;font-size:16px;line-height:1.55}
-header{background:#6d1020;color:#fff8ec;padding:18px 16px;text-align:center}header h1{margin:0;font-size:26px;letter-spacing:.5px}header p{margin:4px 0 0;font-style:italic;color:#f3d9a4}
-.wrap{max-width:760px;margin:0 auto;padding:16px;position:relative}
-.wrap:before{content:"Odisha Virtual Library";position:fixed;inset:45% 0 auto;text-align:center;font-size:42px;color:rgba(109,16,32,.06);transform:rotate(-18deg);pointer-events:none;font-weight:bold}
-.card{background:#fffdf7;border:1px solid #e6d3ae;border-radius:14px;padding:18px;margin:14px 0;box-shadow:0 2px 10px rgba(0,0,0,.06);position:relative}
-button{background:#6d1020;color:#fff;border:0;border-radius:10px;padding:12px 20px;font-family:inherit;font-size:16px;cursor:pointer;margin:6px 6px 6px 0}
-button.alt{background:#fff;color:#6d1020;border:2px solid #6d1020}
-.opt{display:block;width:100%;text-align:left;background:#fff8ec;color:#2b2118;border:1.5px solid #d9bd8a;margin:8px 0;padding:12px}
-.opt.sel{background:#6d1020;color:#fff}.opt.correct{background:#1e6b34;color:#fff}.opt.wrong{background:#a11;color:#fff}
-#timer{font-weight:bold;color:#6d1020}.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-.palette{display:flex;flex-wrap:wrap;gap:6px}.palette button{padding:6px 10px;font-size:13px;background:#efe0c3;color:#6d1020}.palette button.done{background:#6d1020;color:#fff}
-.exp{background:#fdf1d7;border-left:4px solid #6d1020;padding:10px 12px;margin-top:10px;white-space:pre-wrap;word-wrap:break-word}
-footer{text-align:center;padding:20px 12px;color:#6d1020;font-size:14px}footer a{color:#6d1020}
-@media(max-width:412px){body{font-size:15px}header h1{font-size:22px}.wrap{padding:10px}}
-</style></head><body>
-<header><h1>Odisha Virtual Library</h1><p>Explore. Learn. Grow.</p></header>
-<div class="wrap">
-<div class="card" id="start"><h2>SI GK Set 37</h2><p>General Knowledge — India and the World</p><p>25 Questions &bull; 25 Minutes &bull; +1 for correct, &minus;0.25 for wrong</p><button onclick="startQuiz()">Start Test</button></div>
-<div class="card" id="quiz" style="display:none">
-<div class="meta"><span id="qno"></span><span id="timer">25:00</span></div>
-<div class="palette" id="pal"></div>
-<h3 id="qtext"></h3><div id="opts"></div>
-<button class="alt" onclick="move(-1)">Previous</button><button class="alt" onclick="move(1)">Next</button>
-<button onclick="submitQuiz()">Submit</button></div>
-<div class="card" id="result" style="display:none"></div>
-</div>
-<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> &bull; <a href="https://t.me/GovernmentJob_Odisha">t.me/GovernmentJob_Odisha</a> &bull; <a href="https://t.me/CURRENT_AFFAIRS_REGULARLY">t.me/CURRENT_AFFAIRS_REGULARLY</a><br>Contact: @bunnytapas</footer>
+body{font-family:system-ui,Arial,sans-serif;margin:0;background:#fff8ec;color:#3a2a1a}
+header{background:#7b1e1e;color:#fff8ec;padding:16px;text-align:center}
+header h1{margin:0;font-size:20px}header p{margin:4px 0 0;font-size:13px;color:#f2cf6b}
+main{max-width:820px;margin:0 auto;padding:14px}
+.ovlb-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:10px 0}
+.ovlb-submit{background:#7b1e1e;color:#fff;border:0;border-radius:10px;padding:10px 18px;font-weight:700;cursor:pointer}
+.ovlb-result{background:#14532d;color:#fff;border-radius:12px;padding:14px;margin:10px 0;font-weight:700}
+.ovlb-q{background:#fff;border:1px solid #e8d9b8;border-radius:14px;padding:14px;margin:12px 0}
+.ovlb-qt{font-weight:700;white-space:pre-wrap;margin-bottom:10px}
+.ovlb-img{max-width:100%;border-radius:8px;margin:6px 0}
+.ovlb-opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border:1px solid #c9a86a;border-radius:10px;background:#fffdf6;cursor:pointer;font-size:15px}
+.ovlb-opt.ok{background:#dcfce7;border-color:#16a34a}
+.ovlb-opt.no{background:#fee2e2;border-color:#dc2626}
+.ovlb-exp{background:#fff8ec;border-left:4px solid #b8860b;border-radius:8px;padding:10px 12px;margin-top:10px;white-space:pre-wrap}
+.ovlb-demohead{background:linear-gradient(90deg,#b8860b,#e0a526);color:#fff;font-weight:700;text-align:center;padding:10px;border-radius:12px;margin:10px 0}
+.ovlb-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.ovlb-tab{border:1px solid #b8860b;background:#fff;border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:600}
+.ovlb-tab.on{background:#7b1e1e;color:#fff}
+footer{text-align:center;padding:18px;font-size:13px}
+</style>
+<script src="../assets/ovl-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-enc-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-batch-player.js?v=20261219"></script>
+</head><body>
+<header><h1 id="ovlbTitle">SI GK Set 37</h1><p>Odisha Virtual Library · 🔒 Paid Batch</p></header>
+<main><div id="ovlbApp"><p>Loading…</p></div></main>
+<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> · Contact: @bunnytapas</footer>
 <script>
-const QS=[{"q": "A quiz card shows the chemical symbol W on a tungsten filament lamp; W comes from which older name of the metal?", "o": ["Wolfram", "Wollastonite", "Wurtzite", "Willemite"], "a": 0, "e": "Tungsten's symbol W derives from wolfram, its older name. The other three are mineral names, not the source of the symbol."}, {"q": "At a stamp exhibition, the first adhesive postage stamp Penny Black of 1840 carried the portrait of which monarch?", "o": ["King George V", "Queen Victoria", "King Edward VII", "Queen Elizabeth II"], "a": 1, "e": "The Penny Black issued in Britain in 1840 bore Queen Victoria's profile. The other monarchs reigned much later."}, {"q": "A museum label credits the printing press with movable type in Europe around 1440 mainly to which craftsman?", "o": ["Isaac Newton", "Leonardo da Vinci", "Johannes Gutenberg", "Galileo Galilei"], "a": 2, "e": "Gutenberg developed movable-type printing in Mainz around 1440. Leonardo, Galileo and Newton belong to art and science, not this press."}, {"q": "In a sports almanac, the term 'hat-trick' in cricket means a bowler taking wickets on how many consecutive deliveries?", "o": ["Two", "Four", "Five", "Three"], "a": 3, "e": "A cricket hat-trick is three wickets with three consecutive deliveries. Two is merely back-to-back, four and five exceed the term."}, {"q": "A calendar note says the Gregorian calendar was introduced in 1582 under which Pope?", "o": ["Pope Gregory XIII", "Pope Urban II", "Pope Pius IX", "Pope Leo X"], "a": 0, "e": "Pope Gregory XIII promulgated the Gregorian calendar in 1582, hence its name. The other popes belong to different centuries."}, {"q": "On a world map exercise, the Strait of Gibraltar separates Spain from which African country?", "o": ["Egypt", "Morocco", "Algeria", "Tunisia"], "a": 1, "e": "Gibraltar strait lies between Spain and Morocco at the Mediterranean's western entrance. Algeria, Tunisia and Egypt lie farther east."}, {"q": "A banking glossary defines a cheque that the bank returns unpaid for lack of funds as a cheque that has ___.", "o": ["matured", "cleared", "bounced", "endorsed"], "a": 2, "e": "A cheque returned for insufficient funds is said to have bounced. Matured, cleared and endorsed describe successful or transferred instruments."}, {"q": "In a music room chart, how many keys does a standard modern piano have in total?", "o": ["96", "108", "76", "88"], "a": 3, "e": "A standard piano has 88 keys, 52 white and 36 black. The other counts belong to smaller or extended keyboards."}, {"q": "A geography poster calls the imaginary line at 0 degrees latitude the ___.", "o": ["International Date Line", "Equator", "Prime Meridian", "Tropic of Cancer"], "a": 1, "e": "Zero latitude is the Equator dividing northern and southern hemispheres. The Prime Meridian is zero longitude."}, {"q": "At an awards function note, India's highest civilian award, the Bharat Ratna, was first awarded in which year?", "o": ["1947", "1950", "1954", "1962"], "a": 2, "e": "Bharat Ratna was instituted and first awarded in 1954. Independence, Republic Day and the 1962 war are unrelated milestones."}, {"q": "A library shelf label for 'The Discovery of India' names which author?", "o": ["B. R. Ambedkar", "Rajendra Prasad", "Sardar Patel", "Jawaharlal Nehru"], "a": 3, "e": "Nehru wrote The Discovery of India during imprisonment in the 1940s. The others wrote different works on law, polity and history."}, {"q": "In an Olympic quiz, the five interlaced rings symbolise the union of how many inhabited continents in the original design?", "o": ["Five", "Seven", "Four", "Six"], "a": 0, "e": "The five rings represented five inhabited continents in Coubertin's design. Four, six and seven do not match the emblem."}, {"q": "A science corner card says the SI unit of electric current is named after which scientist?", "o": ["Alessandro Volta", "Andre-Marie Ampere", "Georg Ohm", "James Watt"], "a": 1, "e": "The ampere honours Andre-Marie Ampere. Volta gives the volt, Ohm the ohm and Watt the watt for power."}, {"q": "On a railway timetable quiz, the headquarters of Indian Railways' East Coast Railway zone is at which city?", "o": ["Visakhapatnam", "Patna", "Bhubaneswar", "Kolkata"], "a": 2, "e": "East Coast Railway is headquartered at Bhubaneswar. Kolkata, Visakhapatnam and Patna host other zonal headquarters."}, {"q": "A philately note asks: which country issued the world's first adhesive postage stamp?", "o": ["Switzerland", "France", "United States", "United Kingdom"], "a": 3, "e": "Britain issued the Penny Black in 1840, the first adhesive stamp. France, the USA and Switzerland followed later."}, {"q": "While preparing a Paris study-tour itinerary for cultural heritage sites, a student noted the headquarters of UNESCO in that city; UNESCO is chiefly concerned with which fields?", "o": ["Education, science and culture", "Military alliances", "Oil production", "Maritime shipping"], "a": 0, "e": "UNESCO stands for United Nations Educational, Scientific and Cultural Organization, headquartered in Paris. Military, oil and shipping bodies are separate organisations."}, {"q": "A quizmaster asks which organ in the human body is chiefly responsible for producing insulin.", "o": ["Spleen", "Kidney", "Pancreas", "Liver"], "a": 2, "e": "Insulin is secreted by beta cells of the pancreas. Liver, spleen and kidney perform other metabolic and filtering roles."}, {"q": "On a currency note specimen, the denomination is printed in how many languages in the language panel of Indian rupee notes?", "o": ["22", "12", "17", "15"], "a": 3, "e": "The language panel lists the denomination in 15 languages besides Hindi and English on the note. The other figures are common confusions."}, {"q": "A sports desk note: in badminton, a standard rally-scoring game is won by the first side to reach how many points, subject to the two-point rule?", "o": ["21", "15", "11", "25"], "a": 0, "e": "Modern badminton games are to 21 points with a two-point lead needed. Fifteen was the older system, 11 and 25 belong elsewhere."}, {"q": "In a museum of inventions, the telephone patent of 1876 is most associated with which name?", "o": ["Nikola Tesla", "Alexander Graham Bell", "Guglielmo Marconi", "Thomas Edison"], "a": 1, "e": "Bell received the key telephone patent in 1876. Edison, Tesla and Marconi are linked to light, AC power and wireless telegraphy."}, {"q": "A map-work question places the headquarters of the International Court of Justice at which city?", "o": ["Luxembourg", "Brussels", "The Hague", "Strasbourg"], "a": 2, "e": "The ICJ sits at the Peace Palace in The Hague. Brussels, Strasbourg and Luxembourg host European institutions."}, {"q": "At a literary festival banner, the Nobel Prize in Literature for 'Gitanjali' went to which Indian poet?", "o": ["Sarojini Naidu", "Bankim Chandra Chattopadhyay", "Subramania Bharati", "Rabindranath Tagore"], "a": 3, "e": "Tagore won the 1913 Nobel Prize, with Gitanjali central to the citation. The other poets received no Nobel Prize."}, {"q": "A GK flashcard asks which is the largest planet in the solar system by diameter.", "o": ["Jupiter", "Neptune", "Earth", "Saturn"], "a": 0, "e": "Jupiter is the largest planet by both diameter and mass. Saturn is second, Neptune and Earth are far smaller."}, {"q": "In a civics corner, the first woman President of India was ___.", "o": ["Meira Kumar", "Pratibha Patil", "Indira Gandhi", "Sarojini Naidu"], "a": 1, "e": "Pratibha Patil served as President from 2007, the first woman in the office. Indira Gandhi was Prime Minister, the others held different posts."}, {"q": "A travel quiz notes that the currency of Japan is the ___.", "o": ["won", "yuan", "yen", "ringgit"], "a": 2, "e": "Japan uses the yen. The won is Korean, yuan Chinese and ringgit Malaysian."}];
-let cur=0,ans=Array(QS.length).fill(-1),left=25*60,tick=null;
-function startQuiz(){document.getElementById('start').style.display='none';document.getElementById('quiz').style.display='block';render();tick=setInterval(()=>{left--;let m=String(Math.floor(left/60)).padStart(2,'0'),s=String(left%60).padStart(2,'0');document.getElementById('timer').textContent=m+':'+s;if(left<=0)submitQuiz()},1000)}
-function render(){let q=QS[cur];document.getElementById('qno').textContent='Question '+(cur+1)+' / '+QS.length;document.getElementById('qtext').textContent=q.q;
-let o=document.getElementById('opts');o.innerHTML='';q.o.forEach((t,i)=>{let b=document.createElement('button');b.className='opt'+(ans[cur]===i?' sel':'');b.textContent='ABCD'[i]+'. '+t;b.onclick=()=>{ans[cur]=i;render()};o.appendChild(b)});
-let p=document.getElementById('pal');p.innerHTML='';QS.forEach((_,i)=>{let b=document.createElement('button');b.textContent=i+1;if(ans[i]>=0)b.className='done';b.onclick=()=>{cur=i;render()};p.appendChild(b)})}
-function move(d){cur=Math.min(QS.length-1,Math.max(0,cur+d));render()}
-function submitQuiz(){clearInterval(tick);let score=0,ok=0,bad=0,skip=0,h='';
-QS.forEach((q,i)=>{if(ans[i]===-1)skip++;else if(ans[i]===q.a){score+=1;ok++}else{score-=0.25;bad++}
-h+='<div class="card"><b>Q'+(i+1)+'.</b> '+q.q+'<br>';q.o.forEach((t,j)=>{let c=j===q.a?'correct':(j===ans[i]?'wrong':'');h+='<button class="opt '+c+'" disabled>'+'ABCD'[j]+'. '+t+'</button>'});h+='<div class="exp"><b>Explanation:</b> '+q.e+'</div></div>'});
-document.getElementById('quiz').style.display='none';let r=document.getElementById('result');r.style.display='block';
-r.innerHTML='<h2>Result</h2><p><b>Score: '+score.toFixed(2)+' / 25</b></p><p>Correct: '+ok+' &bull; Wrong: '+bad+' &bull; Skipped: '+skip+'</p><button onclick="location.reload()">Restart</button>'+h;window.scrollTo(0,0)}
-</script></body></html>
+OVL_BATCH_PLAYER({"batchId": "si-batch", "combos": ["combo-all"], "bind": "OVL-SI-BATCH-DEVICE-BIND-v1", "asset": "../assets/set100-si-gk-enc.js?v=20261219", "global": "OVL_ENC_SET100_SI_GK", "demoAsset": "../assets/si-batch-demo.js?v=20261219", "demoGlobal": "OVL_DEMO_SI_BATCH", "file": "OVL_SI_GK_Set37.html", "title": "SI GK Set 37", "label": "Odisha Police SI Set100"});
+</script>
+</body></html>

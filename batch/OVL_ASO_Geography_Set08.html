@@ -1,44 +1,37 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
 <title>ASO Geography Set 08 | Odisha Virtual Library</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#fdf6e9;color:#2b2118;font-size:16px;line-height:1.55}
-header{background:#6d1020;color:#fff8ec;padding:18px 16px;text-align:center}header h1{margin:0;font-size:26px;letter-spacing:.5px}header p{margin:4px 0 0;font-style:italic;color:#f3d9a4}
-.wrap{max-width:760px;margin:0 auto;padding:16px;position:relative}
-.wrap:before{content:"Odisha Virtual Library";position:fixed;inset:45% 0 auto;text-align:center;font-size:42px;color:rgba(109,16,32,.06);transform:rotate(-18deg);pointer-events:none;font-weight:bold}
-.card{background:#fffdf7;border:1px solid #e6d3ae;border-radius:14px;padding:18px;margin:14px 0;box-shadow:0 2px 10px rgba(0,0,0,.06);position:relative}
-button{background:#6d1020;color:#fff;border:0;border-radius:10px;padding:12px 20px;font-family:inherit;font-size:16px;cursor:pointer;margin:6px 6px 6px 0}
-button.alt{background:#fff;color:#6d1020;border:2px solid #6d1020}
-.opt{display:block;width:100%;text-align:left;background:#fff8ec;color:#2b2118;border:1.5px solid #d9bd8a;margin:8px 0;padding:12px}
-.opt.sel{background:#6d1020;color:#fff}.opt.correct{background:#1e6b34;color:#fff}.opt.wrong{background:#a11;color:#fff}
-#timer{font-weight:bold;color:#6d1020}.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-.palette{display:flex;flex-wrap:wrap;gap:6px}.palette button{padding:6px 10px;font-size:13px;background:#efe0c3;color:#6d1020}.palette button.done{background:#6d1020;color:#fff}
-.exp{background:#fdf1d7;border-left:4px solid #6d1020;padding:10px 12px;margin-top:10px;white-space:pre-wrap;word-wrap:break-word}
-footer{text-align:center;padding:20px 12px;color:#6d1020;font-size:14px}footer a{color:#6d1020}
-@media(max-width:412px){body{font-size:15px}header h1{font-size:22px}.wrap{padding:10px}}
-</style></head><body>
-<header><h1>Odisha Virtual Library</h1><p>Explore. Learn. Grow.</p></header>
-<div class="wrap">
-<div class="card" id="start"><h2>ASO Geography Set 08</h2><p>Geography — India and the World</p><p>25 Questions &bull; 25 Minutes &bull; +1 for correct, &minus;0.25 for wrong</p><button onclick="startQuiz()">Start Test</button></div>
-<div class="card" id="quiz" style="display:none">
-<div class="meta"><span id="qno"></span><span id="timer">25:00</span></div>
-<div class="palette" id="pal"></div>
-<h3 id="qtext"></h3><div id="opts"></div>
-<button class="alt" onclick="move(-1)">Previous</button><button class="alt" onclick="move(1)">Next</button>
-<button onclick="submitQuiz()">Submit</button></div>
-<div class="card" id="result" style="display:none"></div>
-</div>
-<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> &bull; <a href="https://t.me/GovernmentJob_Odisha">t.me/GovernmentJob_Odisha</a> &bull; <a href="https://t.me/CURRENT_AFFAIRS_REGULARLY">t.me/CURRENT_AFFAIRS_REGULARLY</a><br>Contact: @bunnytapas</footer>
+body{font-family:system-ui,Arial,sans-serif;margin:0;background:#fff8ec;color:#3a2a1a}
+header{background:#7b1e1e;color:#fff8ec;padding:16px;text-align:center}
+header h1{margin:0;font-size:20px}header p{margin:4px 0 0;font-size:13px;color:#f2cf6b}
+main{max-width:820px;margin:0 auto;padding:14px}
+.ovlb-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:10px 0}
+.ovlb-submit{background:#7b1e1e;color:#fff;border:0;border-radius:10px;padding:10px 18px;font-weight:700;cursor:pointer}
+.ovlb-result{background:#14532d;color:#fff;border-radius:12px;padding:14px;margin:10px 0;font-weight:700}
+.ovlb-q{background:#fff;border:1px solid #e8d9b8;border-radius:14px;padding:14px;margin:12px 0}
+.ovlb-qt{font-weight:700;white-space:pre-wrap;margin-bottom:10px}
+.ovlb-img{max-width:100%;border-radius:8px;margin:6px 0}
+.ovlb-opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border:1px solid #c9a86a;border-radius:10px;background:#fffdf6;cursor:pointer;font-size:15px}
+.ovlb-opt.ok{background:#dcfce7;border-color:#16a34a}
+.ovlb-opt.no{background:#fee2e2;border-color:#dc2626}
+.ovlb-exp{background:#fff8ec;border-left:4px solid #b8860b;border-radius:8px;padding:10px 12px;margin-top:10px;white-space:pre-wrap}
+.ovlb-demohead{background:linear-gradient(90deg,#b8860b,#e0a526);color:#fff;font-weight:700;text-align:center;padding:10px;border-radius:12px;margin:10px 0}
+.ovlb-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.ovlb-tab{border:1px solid #b8860b;background:#fff;border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:600}
+.ovlb-tab.on{background:#7b1e1e;color:#fff}
+footer{text-align:center;padding:18px;font-size:13px}
+</style>
+<script src="../assets/ovl-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-enc-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-batch-player.js?v=20261219"></script>
+</head><body>
+<header><h1 id="ovlbTitle">ASO Geography Set 08</h1><p>Odisha Virtual Library · 🔒 Paid Batch</p></header>
+<main><div id="ovlbApp"><p>Loading…</p></div></main>
+<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> · Contact: @bunnytapas</footer>
 <script>
-const QS=[{"q": "Which Indian state is crossed by both the Tropic of Cancer and the Standard Meridian (82.5°E)?", "o": ["Madhya Pradesh", "Chhattisgarh", "Jharkhand", "Odisha"], "a": 1, "e": "Correct: Chhattisgarh is crossed by both lines. Madhya Pradesh has the Tropic but not 82.5°E; Odisha has the meridian but lies south of the Tropic."}, {"q": "Which river forms the Sundarbans delta along with the Ganga?", "o": ["Godavari", "Krishna", "Brahmaputra", "Mahanadi"], "a": 2, "e": "Correct: The Ganga-Brahmaputra-Meghna system forms the world's largest delta, the Sundarbans. The peninsular rivers form smaller deltas on the east coast."}, {"q": "The Eastern Ghats are discontinuous mainly because they are cut by:", "o": ["Glaciers", "Desert winds", "Volcanic eruptions", "East-flowing rivers like Mahanadi, Godavari and Krishna"], "a": 3, "e": "Correct: Peninsular rivers breach the Eastern Ghats, making them broken and lower than the Western Ghats. Glaciers and volcanoes are not factors here."}, {"q": "Which west-flowing peninsular river forms an estuary rather than a delta at its mouth?", "o": ["Narmada", "Godavari", "Mahanadi", "Kaveri"], "a": 0, "e": "Correct: The Narmada (like Tapti) forms an estuary in the Gulf of Khambhat due to rift-valley flow and tides. Godavari, Mahanadi and Kaveri form east-coast deltas."}, {"q": "The Bering Strait separates Russia from which US state?", "o": ["Washington", "Alaska", "California", "Hawaii"], "a": 1, "e": "Correct: The Bering Strait lies between Siberia (Russia) and Alaska (USA). The other states are far to the south/east."}, {"q": "The Gobi Desert is located mainly in:", "o": ["Kazakhstan", "Iran", "Mongolia and northern China", "Australia"], "a": 2, "e": "Correct: The cold Gobi spans southern Mongolia and northern China. Australian deserts include the Great Victoria; Iran has the Dasht-e Kavir."}, {"q": "The International Date Line roughly follows which meridian?", "o": ["0° longitude", "90° east", "90° west", "180° longitude"], "a": 3, "e": "Correct: The date line zigzags around 180° longitude in the Pacific. 0° is the Prime Meridian through Greenwich."}, {"q": "Which is the second-highest mountain in the world?", "o": ["K2 (Godwin-Austen)", "Kanchenjunga", "Lhotse", "Makalu"], "a": 0, "e": "Correct: K2 at 8,611 m is second only to Everest. Kanchenjunga is third, Lhotse fourth, Makalu fifth."}, {"q": "Which ocean current warms the western coast of Europe?", "o": ["Canary Current", "North Atlantic Drift (Gulf Stream extension)", "Labrador Current", "Benguela Current"], "a": 1, "e": "Correct: Warm North Atlantic Drift keeps western Europe milder than its latitude suggests. Canary and Benguela are cold currents; Labrador is cold."}, {"q": "The 'Ring of Fire' is associated with:", "o": ["Deserts around the tropics", "Coral reefs in the Indian Ocean", "Earthquakes and volcanoes around the Pacific", "Monsoon winds"], "a": 2, "e": "Correct: The Pacific Ring of Fire is a zone of subduction with frequent quakes and volcanoes. It is unrelated to deserts or monsoons."}, {"q": "Odisha's coastline along the Bay of Bengal is approximately:", "o": ["320 km", "650 km", "800 km", "480 km"], "a": 3, "e": "Correct: Odisha has about 480 km of coastline from Balasore to Ganjam. The other figures overstate or understate it considerably."}, {"q": "The soil best suited for cotton cultivation is:", "o": ["Black soil", "Red soil", "Laterite soil", "Alluvial soil"], "a": 0, "e": "Correct: Moisture-retentive black (regur) soil of the Deccan suits cotton. Laterite is leached and acidic; red soil suits groundnut and millets."}, {"q": "Which pass connects India with China in Sikkim and was a Silk Route branch?", "o": ["Zoji La", "Nathu La", "Rohtang", "Banihal"], "a": 1, "e": "Correct: Nathu La in Sikkim was a historic trade pass to Tibet. Zoji La and Banihal are in Jammu-Kashmir/Ladakh region; Rohtang is in Himachal."}, {"q": "The equator passes through which of these countries?", "o": ["India", "Egypt", "Kenya", "Australia"], "a": 2, "e": "Correct: The equator crosses Kenya in East Africa. India, Egypt and Australia lie entirely north or south of it."}, {"q": "Which layer of the atmosphere contains most weather phenomena?", "o": ["Stratosphere", "Mesosphere", "Exosphere", "Troposphere"], "a": 3, "e": "Correct: Clouds and weather occur in the troposphere, the lowest layer. The stratosphere holds ozone; exosphere merges into space."}, {"q": "The Amazon rainforest is located mainly in which continent?", "o": ["South America", "Africa", "Asia", "North America"], "a": 0, "e": "Correct: The Amazon basin lies in South America, mostly Brazil. Africa's Congo rainforest is the second largest."}, {"q": "Which river crosses the equator twice?", "o": ["Nile", "Congo River", "Amazon", "Zambezi"], "a": 1, "e": "Correct: The Congo arcs across the equator twice in central Africa. The Nile flows north without crossing it twice; Amazon stays near it."}, {"q": "The Malwa Plateau is located mainly in which state?", "o": ["Rajasthan", "Gujarat", "Madhya Pradesh", "Chhattisgarh"], "a": 2, "e": "Correct: The Malwa plateau covers western Madhya Pradesh. Rajasthan has the Marwar/Aravalli region; Chhattisgarh has its own plain and plateau."}, {"q": "Which type of rainfall is common in equatorial regions in the afternoon?", "o": ["Cyclonic rainfall", "Orographic rainfall", "Frontal rainfall", "Convectional rainfall"], "a": 3, "e": "Correct: Intense heating causes rising air and afternoon convectional showers near the equator. Orographic rain needs mountains; frontal rain needs air-mass fronts."}, {"q": "The Panama Canal connects the Atlantic Ocean with the:", "o": ["Pacific Ocean", "Indian Ocean", "Arctic Ocean", "Southern Ocean"], "a": 0, "e": "Correct: Panama Canal links Atlantic (Caribbean) to Pacific across Panama. Suez links Mediterranean to Red Sea."}, {"q": "Which Indian river is known as 'Dakshin Ganga'?", "o": ["Tungabhadra", "Godavari", "Krishna", "Pennar"], "a": 1, "e": "Correct: The Godavari's length and sanctity earn it the name Dakshin Ganga. Tungabhadra, Krishna and Pennar are other peninsular rivers."}, {"q": "Laterite soil is rich in:", "o": ["Nitrogen and humus", "Calcium carbonate", "Iron and aluminium oxides", "Potash and lime"], "a": 2, "e": "Correct: Leaching leaves laterite rich in iron/aluminium oxides but poor in nitrogen and humus. Black soil is rich in lime and potash."}, {"q": "The highest waterfall in India, Kunchikal, is on which river in Karnataka?", "o": ["Sharavathi", "Kaveri", "Netravati", "Varahi"], "a": 3, "e": "Correct: Kunchikal Falls on the Varahi river is India's highest waterfall. Jog Falls is on the Sharavathi."}, {"q": "Which wind brings most rainfall to the Tamil Nadu coast in winter?", "o": ["North-east monsoon", "South-west monsoon", "Western disturbances", "Trade winds alone"], "a": 0, "e": "Correct: The retreating/north-east monsoon picks moisture from the Bay of Bengal and rains on Tamil Nadu in Oct-Dec. Western disturbances bring winter rain to north India."}, {"q": "The 'Chota Nagpur Plateau' is rich in:", "o": ["Alluvial soil", "Minerals like coal and iron ore", "Petroleum", "Natural gas"], "a": 1, "e": "Correct: Chota Nagpur is India's mineral heartland with coal, iron, mica and copper. Petroleum is mainly in Assam and offshore Mumbai."}];
-let cur=0,ans=Array(QS.length).fill(-1),left=25*60,tick=null;
-function startQuiz(){document.getElementById('start').style.display='none';document.getElementById('quiz').style.display='block';render();tick=setInterval(()=>{left--;let m=String(Math.floor(left/60)).padStart(2,'0'),s=String(left%60).padStart(2,'0');document.getElementById('timer').textContent=m+':'+s;if(left<=0)submitQuiz()},1000)}
-function render(){let q=QS[cur];document.getElementById('qno').textContent='Question '+(cur+1)+' / '+QS.length;document.getElementById('qtext').textContent=q.q;
-let o=document.getElementById('opts');o.innerHTML='';q.o.forEach((t,i)=>{let b=document.createElement('button');b.className='opt'+(ans[cur]===i?' sel':'');b.textContent='ABCD'[i]+'. '+t;b.onclick=()=>{ans[cur]=i;render()};o.appendChild(b)});
-let p=document.getElementById('pal');p.innerHTML='';QS.forEach((_,i)=>{let b=document.createElement('button');b.textContent=i+1;if(ans[i]>=0)b.className='done';b.onclick=()=>{cur=i;render()};p.appendChild(b)})}
-function move(d){cur=Math.min(QS.length-1,Math.max(0,cur+d));render()}
-function submitQuiz(){clearInterval(tick);let score=0,ok=0,bad=0,skip=0,h='';
-QS.forEach((q,i)=>{if(ans[i]===-1)skip++;else if(ans[i]===q.a){score+=1;ok++}else{score-=0.25;bad++}
-h+='<div class="card"><b>Q'+(i+1)+'.</b> '+q.q+'<br>';q.o.forEach((t,j)=>{let c=j===q.a?'correct':(j===ans[i]?'wrong':'');h+='<button class="opt '+c+'" disabled>'+'ABCD'[j]+'. '+t+'</button>'});h+='<div class="exp"><b>Explanation:</b> '+q.e+'</div></div>'});
-document.getElementById('quiz').style.display='none';let r=document.getElementById('result');r.style.display='block';
-r.innerHTML='<h2>Result</h2><p><b>Score: '+score.toFixed(2)+' / 25</b></p><p>Correct: '+ok+' &bull; Wrong: '+bad+' &bull; Skipped: '+skip+'</p><button onclick="location.reload()">Restart</button>'+h;window.scrollTo(0,0)}
-</script></body></html>
+OVL_BATCH_PLAYER({"batchId": "aso-batch", "combos": ["combo-all"], "bind": "OVL-ASO-BATCH-DEVICE-BIND-v1", "asset": "../assets/set100-aso-geography-enc.js?v=20261219", "global": "OVL_ENC_SET100_ASO_GEOGRAPHY", "demoAsset": "../assets/aso-batch-demo.js?v=20261219", "demoGlobal": "OVL_DEMO_ASO_BATCH", "file": "OVL_ASO_Geography_Set08.html", "title": "ASO Geography Set 08", "label": "OPSC ASO Set100"});
+</script>
+</body></html>

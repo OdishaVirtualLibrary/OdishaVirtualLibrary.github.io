@@ -1,44 +1,37 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
 <title>SI Science Set 05 | Odisha Virtual Library</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#fdf6e9;color:#2b2118;font-size:16px;line-height:1.55}
-header{background:#6d1020;color:#fff8ec;padding:18px 16px;text-align:center}header h1{margin:0;font-size:26px;letter-spacing:.5px}header p{margin:4px 0 0;font-style:italic;color:#f3d9a4}
-.wrap{max-width:760px;margin:0 auto;padding:16px;position:relative}
-.wrap:before{content:"Odisha Virtual Library";position:fixed;inset:45% 0 auto;text-align:center;font-size:42px;color:rgba(109,16,32,.06);transform:rotate(-18deg);pointer-events:none;font-weight:bold}
-.card{background:#fffdf7;border:1px solid #e6d3ae;border-radius:14px;padding:18px;margin:14px 0;box-shadow:0 2px 10px rgba(0,0,0,.06);position:relative}
-button{background:#6d1020;color:#fff;border:0;border-radius:10px;padding:12px 20px;font-family:inherit;font-size:16px;cursor:pointer;margin:6px 6px 6px 0}
-button.alt{background:#fff;color:#6d1020;border:2px solid #6d1020}
-.opt{display:block;width:100%;text-align:left;background:#fff8ec;color:#2b2118;border:1.5px solid #d9bd8a;margin:8px 0;padding:12px}
-.opt.sel{background:#6d1020;color:#fff}.opt.correct{background:#1e6b34;color:#fff}.opt.wrong{background:#a11;color:#fff}
-#timer{font-weight:bold;color:#6d1020}.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-.palette{display:flex;flex-wrap:wrap;gap:6px}.palette button{padding:6px 10px;font-size:13px;background:#efe0c3;color:#6d1020}.palette button.done{background:#6d1020;color:#fff}
-.exp{background:#fdf1d7;border-left:4px solid #6d1020;padding:10px 12px;margin-top:10px;white-space:pre-wrap;word-wrap:break-word}
-footer{text-align:center;padding:20px 12px;color:#6d1020;font-size:14px}footer a{color:#6d1020}
-@media(max-width:412px){body{font-size:15px}header h1{font-size:22px}.wrap{padding:10px}}
-</style></head><body>
-<header><h1>Odisha Virtual Library</h1><p>Explore. Learn. Grow.</p></header>
-<div class="wrap">
-<div class="card" id="start"><h2>SI Science Set 05</h2><p>General Science — Physics, Chemistry and Biology</p><p>25 Questions &bull; 25 Minutes &bull; +1 for correct, &minus;0.25 for wrong</p><button onclick="startQuiz()">Start Test</button></div>
-<div class="card" id="quiz" style="display:none">
-<div class="meta"><span id="qno"></span><span id="timer">25:00</span></div>
-<div class="palette" id="pal"></div>
-<h3 id="qtext"></h3><div id="opts"></div>
-<button class="alt" onclick="move(-1)">Previous</button><button class="alt" onclick="move(1)">Next</button>
-<button onclick="submitQuiz()">Submit</button></div>
-<div class="card" id="result" style="display:none"></div>
-</div>
-<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> &bull; <a href="https://t.me/GovernmentJob_Odisha">t.me/GovernmentJob_Odisha</a> &bull; <a href="https://t.me/CURRENT_AFFAIRS_REGULARLY">t.me/CURRENT_AFFAIRS_REGULARLY</a><br>Contact: @bunnytapas</footer>
+body{font-family:system-ui,Arial,sans-serif;margin:0;background:#fff8ec;color:#3a2a1a}
+header{background:#7b1e1e;color:#fff8ec;padding:16px;text-align:center}
+header h1{margin:0;font-size:20px}header p{margin:4px 0 0;font-size:13px;color:#f2cf6b}
+main{max-width:820px;margin:0 auto;padding:14px}
+.ovlb-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:10px 0}
+.ovlb-submit{background:#7b1e1e;color:#fff;border:0;border-radius:10px;padding:10px 18px;font-weight:700;cursor:pointer}
+.ovlb-result{background:#14532d;color:#fff;border-radius:12px;padding:14px;margin:10px 0;font-weight:700}
+.ovlb-q{background:#fff;border:1px solid #e8d9b8;border-radius:14px;padding:14px;margin:12px 0}
+.ovlb-qt{font-weight:700;white-space:pre-wrap;margin-bottom:10px}
+.ovlb-img{max-width:100%;border-radius:8px;margin:6px 0}
+.ovlb-opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border:1px solid #c9a86a;border-radius:10px;background:#fffdf6;cursor:pointer;font-size:15px}
+.ovlb-opt.ok{background:#dcfce7;border-color:#16a34a}
+.ovlb-opt.no{background:#fee2e2;border-color:#dc2626}
+.ovlb-exp{background:#fff8ec;border-left:4px solid #b8860b;border-radius:8px;padding:10px 12px;margin-top:10px;white-space:pre-wrap}
+.ovlb-demohead{background:linear-gradient(90deg,#b8860b,#e0a526);color:#fff;font-weight:700;text-align:center;padding:10px;border-radius:12px;margin:10px 0}
+.ovlb-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.ovlb-tab{border:1px solid #b8860b;background:#fff;border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:600}
+.ovlb-tab.on{background:#7b1e1e;color:#fff}
+footer{text-align:center;padding:18px;font-size:13px}
+</style>
+<script src="../assets/ovl-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-enc-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-batch-player.js?v=20261219"></script>
+</head><body>
+<header><h1 id="ovlbTitle">SI Science Set 05</h1><p>Odisha Virtual Library · 🔒 Paid Batch</p></header>
+<main><div id="ovlbApp"><p>Loading…</p></div></main>
+<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> · Contact: @bunnytapas</footer>
 <script>
-const QS=[{"q": "Which organelle is known as the powerhouse of the cell because it produces ATP?", "o": ["Ribosome", "Golgi apparatus", "Mitochondria", "Nucleus"], "a": 2, "e": "Mitochondria generate ATP through respiration. Ribosomes make proteins, Golgi packages materials, and the nucleus controls cell activities."}, {"q": "The SI unit of force, named after the scientist who formulated the laws of motion, is:", "o": ["Newton", "Joule", "Pascal", "Watt"], "a": 0, "e": "Force is measured in newtons. Joule is energy, pascal pressure, and watt power."}, {"q": "Which gas is released when baking soda reacts with vinegar in a kitchen experiment?", "o": ["Hydrogen", "Oxygen", "Nitrogen", "Carbon dioxide"], "a": 3, "e": "Sodium bicarbonate + acetic acid releases carbon dioxide, causing fizzing. Hydrogen, oxygen and nitrogen are not produced in this acid–carbonate reaction."}, {"q": "Plants absorb water from the soil mainly through which structures on roots?", "o": ["Stomata", "Root hairs", "Xylem vessels in leaves", "Flower petals"], "a": 1, "e": "Root hairs greatly increase surface area for absorbing water and minerals. Stomata exchange gases, xylem transports water upward, and petals aid reproduction."}, {"q": "Which blood components help in clotting to stop bleeding from a cut?", "o": ["Red blood cells", "Platelets", "White blood cells", "Plasma proteins only"], "a": 1, "e": "Platelets aggregate at injury sites and trigger clot formation. Red cells carry oxygen, white cells fight infection, and plasma is the fluid medium."}, {"q": "The speed of sound in dry air at about 20°C is approximately:", "o": ["150 m/s", "1,500 m/s", "3,000 m/s", "343 m/s"], "a": 3, "e": "Sound travels about 343 m/s in air at 20°C, much faster in water (~1,500 m/s) and solids. 150 and 3,000 m/s do not match air."}, {"q": "Which acid is present in vinegar, giving it a sour taste?", "o": ["Acetic acid", "Citric acid", "Lactic acid", "Formic acid"], "a": 0, "e": "Vinegar is dilute acetic acid. Citric is in citrus fruits, lactic in curd, and formic in ant stings."}, {"q": "The deficiency of which vitamin causes night blindness?", "o": ["Vitamin C", "Vitamin D", "Vitamin A", "Vitamin B1"], "a": 2, "e": "Vitamin A deficiency impairs rhodopsin, causing night blindness. Vitamin C deficiency causes scurvy, D rickets, and B1 beriberi."}, {"q": "Which force keeps planets in orbit around the Sun?", "o": ["Gravitational force", "Magnetic force", "Frictional force", "Electrostatic force"], "a": 0, "e": "Gravity between Sun and planets provides centripetal force for orbits. Magnetism, friction and electrostatics do not govern planetary motion."}, {"q": "The chemical formula of plaster of Paris, used for casts and moulds, is:", "o": ["CaSO₄·2H₂O", "CaCO₃", "CaSO₄·½H₂O", "Ca(OH)₂"], "a": 2, "e": "Plaster of Paris is calcium sulphate hemihydrate, CaSO₄·½H₂O. CaSO₄·2H₂O is gypsum, CaCO₃ limestone, and Ca(OH)₂ slaked lime."}, {"q": "Which part of the human brain controls balance and coordination of voluntary movements?", "o": ["Cerebrum", "Cerebellum", "Medulla oblongata", "Hypothalamus"], "a": 1, "e": "The cerebellum coordinates balance and fine movement. Cerebrum handles thought, medulla involuntary reflexes, and hypothalamus temperature/hunger."}, {"q": "An echo is heard when sound waves undergo which phenomenon at a hard surface?", "o": ["Refraction only", "Absorption completely", "Diffraction only", "Reflection"], "a": 3, "e": "Echoes result from reflection of sound off cliffs or walls back to the listener. Refraction bends sound, absorption reduces it, and diffraction spreads it around obstacles."}, {"q": "Which element has the chemical symbol 'Fe', derived from its Latin name ferrum?", "o": ["Lead", "Fluorine", "Zinc", "Iron"], "a": 3, "e": "Fe stands for iron (ferrum). Lead is Pb, fluorine F, and zinc Zn."}, {"q": "Photosynthesis in plants primarily occurs in which cell organelle containing chlorophyll?", "o": ["Mitochondria", "Chloroplast", "Vacuole", "Endoplasmic reticulum"], "a": 1, "e": "Chloroplasts contain chlorophyll and carry out photosynthesis. Mitochondria respire, vacuoles store, and ER transports/processes materials."}, {"q": "Lemon juice tastes sour because its pH is approximately:", "o": ["7 (neutral)", "10 (alkaline)", "2 (acidic)", "14 (strongly alkaline)"], "a": 2, "e": "Lemon juice contains citric acid with pH around 2, well below neutral 7. Values 10 and 14 are alkaline, opposite of sour acidic taste."}, {"q": "Which disease is caused by deficiency of iodine, leading to swelling of the thyroid gland?", "o": ["Goitre", "Scurvy", "Rickets", "Anaemia"], "a": 0, "e": "Iodine deficiency enlarges the thyroid — goitre. Scurvy is vitamin C, rickets vitamin D, and anaemia usually iron deficiency."}, {"q": "A convex lens is also called a converging lens because it:", "o": ["Spreads rays apart", "Forms only virtual images", "Bends parallel rays to a focal point", "Reflects light"], "a": 2, "e": "Convex lenses converge parallel rays to the principal focus and can form real images. Concave lenses diverge rays; reflection is for mirrors."}, {"q": "Which non-metal is a good conductor of electricity and is used in electrodes?", "o": ["Sulphur", "Phosphorus", "Iodine", "Graphite"], "a": 3, "e": "Graphite, a form of carbon, conducts electricity due to free electrons and serves as electrodes. Sulphur, phosphorus and iodine are poor conductors."}, {"q": "The smallest unit of heredity that carries genetic information is:", "o": ["Chromosome alone without DNA", "Gene", "Ribosome", "Protein"], "a": 1, "e": "A gene is a DNA segment coding for a trait/protein. Chromosomes carry many genes, ribosomes make proteins, and proteins are products, not hereditary units."}, {"q": "Which gas in the atmosphere is essential for respiration and supports combustion?", "o": ["Oxygen", "Nitrogen", "Carbon dioxide", "Argon"], "a": 0, "e": "Oxygen is needed for respiration and burning. Nitrogen is inert diluent, CO₂ extinguishes fire, and argon is inert."}, {"q": "The unit of frequency of a sound wave is:", "o": ["Decibel", "Hertz", "Metre", "Second"], "a": 1, "e": "Frequency is hertz (cycles per second). Decibel measures loudness, metre wavelength, and second period."}, {"q": "Bile juice produced by the liver is stored and concentrated in which organ?", "o": ["Gall bladder", "Pancreas", "Spleen", "Kidney"], "a": 0, "e": "The gall bladder stores and concentrates bile before releasing it into the intestine. Pancreas makes insulin/enzymes, spleen filters blood, and kidney filters waste."}, {"q": "Rust formation on iron requires presence of:", "o": ["Nitrogen only", "Carbon dioxide only", "Sunlight only", "Oxygen and moisture"], "a": 3, "e": "Iron rusts with oxygen and water forming hydrated iron oxide. Nitrogen, CO₂ alone or sunlight alone do not rust iron."}, {"q": "Which type of mirror is used as a rear-view mirror in vehicles to give a wider field of view?", "o": ["Concave mirror", "Plane mirror", "Convex mirror", "Parabolic mirror only"], "a": 2, "e": "Convex mirrors diverge rays, giving erect diminished images with wide field — ideal for rear-view. Concave magnifies narrowly, plane gives limited field."}, {"q": "The main source of energy for the Earth is:", "o": ["The Sun", "Geothermal heat", "Tidal energy", "Wind"], "a": 0, "e": "Solar radiation drives climate, photosynthesis and most energy flows. Geothermal, tidal and wind are minor or derivative sources."}];
-let cur=0,ans=Array(QS.length).fill(-1),left=25*60,tick=null;
-function startQuiz(){document.getElementById('start').style.display='none';document.getElementById('quiz').style.display='block';render();tick=setInterval(()=>{left--;let m=String(Math.floor(left/60)).padStart(2,'0'),s=String(left%60).padStart(2,'0');document.getElementById('timer').textContent=m+':'+s;if(left<=0)submitQuiz()},1000)}
-function render(){let q=QS[cur];document.getElementById('qno').textContent='Question '+(cur+1)+' / '+QS.length;document.getElementById('qtext').textContent=q.q;
-let o=document.getElementById('opts');o.innerHTML='';q.o.forEach((t,i)=>{let b=document.createElement('button');b.className='opt'+(ans[cur]===i?' sel':'');b.textContent='ABCD'[i]+'. '+t;b.onclick=()=>{ans[cur]=i;render()};o.appendChild(b)});
-let p=document.getElementById('pal');p.innerHTML='';QS.forEach((_,i)=>{let b=document.createElement('button');b.textContent=i+1;if(ans[i]>=0)b.className='done';b.onclick=()=>{cur=i;render()};p.appendChild(b)})}
-function move(d){cur=Math.min(QS.length-1,Math.max(0,cur+d));render()}
-function submitQuiz(){clearInterval(tick);let score=0,ok=0,bad=0,skip=0,h='';
-QS.forEach((q,i)=>{if(ans[i]===-1)skip++;else if(ans[i]===q.a){score+=1;ok++}else{score-=0.25;bad++}
-h+='<div class="card"><b>Q'+(i+1)+'.</b> '+q.q+'<br>';q.o.forEach((t,j)=>{let c=j===q.a?'correct':(j===ans[i]?'wrong':'');h+='<button class="opt '+c+'" disabled>'+'ABCD'[j]+'. '+t+'</button>'});h+='<div class="exp"><b>Explanation:</b> '+q.e+'</div></div>'});
-document.getElementById('quiz').style.display='none';let r=document.getElementById('result');r.style.display='block';
-r.innerHTML='<h2>Result</h2><p><b>Score: '+score.toFixed(2)+' / 25</b></p><p>Correct: '+ok+' &bull; Wrong: '+bad+' &bull; Skipped: '+skip+'</p><button onclick="location.reload()">Restart</button>'+h;window.scrollTo(0,0)}
-</script></body></html>
+OVL_BATCH_PLAYER({"batchId": "si-batch", "combos": ["combo-all"], "bind": "OVL-SI-BATCH-DEVICE-BIND-v1", "asset": "../assets/set100-si-science-enc.js?v=20261219", "global": "OVL_ENC_SET100_SI_SCIENCE", "demoAsset": "../assets/si-batch-demo.js?v=20261219", "demoGlobal": "OVL_DEMO_SI_BATCH", "file": "OVL_SI_Science_Set05.html", "title": "SI Science Set 05", "label": "Odisha Police SI Set100"});
+</script>
+</body></html>

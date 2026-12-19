@@ -1,44 +1,37 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
 <title>ASO General Awareness Set 98 | Odisha Virtual Library</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#fdf6e9;color:#2b2118;font-size:16px;line-height:1.55}
-header{background:#6d1020;color:#fff8ec;padding:18px 16px;text-align:center}header h1{margin:0;font-size:26px;letter-spacing:.5px}header p{margin:4px 0 0;font-style:italic;color:#f3d9a4}
-.wrap{max-width:760px;margin:0 auto;padding:16px;position:relative}
-.wrap:before{content:"Odisha Virtual Library";position:fixed;inset:45% 0 auto;text-align:center;font-size:42px;color:rgba(109,16,32,.06);transform:rotate(-18deg);pointer-events:none;font-weight:bold}
-.card{background:#fffdf7;border:1px solid #e6d3ae;border-radius:14px;padding:18px;margin:14px 0;box-shadow:0 2px 10px rgba(0,0,0,.06);position:relative}
-button{background:#6d1020;color:#fff;border:0;border-radius:10px;padding:12px 20px;font-family:inherit;font-size:16px;cursor:pointer;margin:6px 6px 6px 0}
-button.alt{background:#fff;color:#6d1020;border:2px solid #6d1020}
-.opt{display:block;width:100%;text-align:left;background:#fff8ec;color:#2b2118;border:1.5px solid #d9bd8a;margin:8px 0;padding:12px}
-.opt.sel{background:#6d1020;color:#fff}.opt.correct{background:#1e6b34;color:#fff}.opt.wrong{background:#a11;color:#fff}
-#timer{font-weight:bold;color:#6d1020}.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-.palette{display:flex;flex-wrap:wrap;gap:6px}.palette button{padding:6px 10px;font-size:13px;background:#efe0c3;color:#6d1020}.palette button.done{background:#6d1020;color:#fff}
-.exp{background:#fdf1d7;border-left:4px solid #6d1020;padding:10px 12px;margin-top:10px;white-space:pre-wrap;word-wrap:break-word}
-footer{text-align:center;padding:20px 12px;color:#6d1020;font-size:14px}footer a{color:#6d1020}
-@media(max-width:412px){body{font-size:15px}header h1{font-size:22px}.wrap{padding:10px}}
-</style></head><body>
-<header><h1>Odisha Virtual Library</h1><p>Explore. Learn. Grow.</p></header>
-<div class="wrap">
-<div class="card" id="start"><h2>ASO General Awareness Set 98</h2><p>General Awareness — Science, World and India</p><p>25 Questions &bull; 25 Minutes &bull; +1 for correct, &minus;0.25 for wrong</p><button onclick="startQuiz()">Start Test</button></div>
-<div class="card" id="quiz" style="display:none">
-<div class="meta"><span id="qno"></span><span id="timer">25:00</span></div>
-<div class="palette" id="pal"></div>
-<h3 id="qtext"></h3><div id="opts"></div>
-<button class="alt" onclick="move(-1)">Previous</button><button class="alt" onclick="move(1)">Next</button>
-<button onclick="submitQuiz()">Submit</button></div>
-<div class="card" id="result" style="display:none"></div>
-</div>
-<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> &bull; <a href="https://t.me/GovernmentJob_Odisha">t.me/GovernmentJob_Odisha</a> &bull; <a href="https://t.me/CURRENT_AFFAIRS_REGULARLY">t.me/CURRENT_AFFAIRS_REGULARLY</a><br>Contact: @bunnytapas</footer>
+body{font-family:system-ui,Arial,sans-serif;margin:0;background:#fff8ec;color:#3a2a1a}
+header{background:#7b1e1e;color:#fff8ec;padding:16px;text-align:center}
+header h1{margin:0;font-size:20px}header p{margin:4px 0 0;font-size:13px;color:#f2cf6b}
+main{max-width:820px;margin:0 auto;padding:14px}
+.ovlb-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:10px 0}
+.ovlb-submit{background:#7b1e1e;color:#fff;border:0;border-radius:10px;padding:10px 18px;font-weight:700;cursor:pointer}
+.ovlb-result{background:#14532d;color:#fff;border-radius:12px;padding:14px;margin:10px 0;font-weight:700}
+.ovlb-q{background:#fff;border:1px solid #e8d9b8;border-radius:14px;padding:14px;margin:12px 0}
+.ovlb-qt{font-weight:700;white-space:pre-wrap;margin-bottom:10px}
+.ovlb-img{max-width:100%;border-radius:8px;margin:6px 0}
+.ovlb-opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border:1px solid #c9a86a;border-radius:10px;background:#fffdf6;cursor:pointer;font-size:15px}
+.ovlb-opt.ok{background:#dcfce7;border-color:#16a34a}
+.ovlb-opt.no{background:#fee2e2;border-color:#dc2626}
+.ovlb-exp{background:#fff8ec;border-left:4px solid #b8860b;border-radius:8px;padding:10px 12px;margin-top:10px;white-space:pre-wrap}
+.ovlb-demohead{background:linear-gradient(90deg,#b8860b,#e0a526);color:#fff;font-weight:700;text-align:center;padding:10px;border-radius:12px;margin:10px 0}
+.ovlb-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.ovlb-tab{border:1px solid #b8860b;background:#fff;border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:600}
+.ovlb-tab.on{background:#7b1e1e;color:#fff}
+footer{text-align:center;padding:18px;font-size:13px}
+</style>
+<script src="../assets/ovl-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-enc-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-batch-player.js?v=20261219"></script>
+</head><body>
+<header><h1 id="ovlbTitle">ASO General Awareness Set 98</h1><p>Odisha Virtual Library · 🔒 Paid Batch</p></header>
+<main><div id="ovlbApp"><p>Loading…</p></div></main>
+<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> · Contact: @bunnytapas</footer>
 <script>
-const QS=[{"q": "A chemist labels the gas that makes up about 78 percent of dry air by volume; that gas is what?", "o": ["Nitrogen", "Oxygen", "Carbon dioxide", "Argon"], "a": 0, "e": "Dry air is about 78 percent nitrogen, 21 percent oxygen, with argon and carbon dioxide making most of the remainder."}, {"q": "A doctor explains that insulin, controlling blood sugar, is secreted by islets in which organ?", "o": ["Liver", "Pancreas", "Kidney", "Spleen"], "a": 1, "e": "Insulin is produced by beta cells of the islets of Langerhans in the pancreas and lowers blood glucose levels."}, {"q": "An astronomer notes the planet with the largest ring system clearly visible in small telescopes; that planet is what?", "o": ["Jupiter", "Uranus", "Saturn", "Neptune"], "a": 2, "e": "Saturn's broad bright rings of ice particles are the most prominent in the solar system and visible in small telescopes."}, {"q": "A physics teacher defines the SI unit of electric current, named after a French scientist; that unit is what?", "o": ["Volt", "Ohm", "Watt", "Ampere"], "a": 3, "e": "The ampere is the SI base unit of electric current; volt measures potential, ohm resistance and watt power."}, {"q": "A botanist says the green pigment capturing light for photosynthesis in leaves is called what?", "o": ["Chlorophyll", "Carotene", "Xanthophyll", "Anthocyanin"], "a": 0, "e": "Chlorophyll in chloroplasts absorbs mainly blue and red light and drives photosynthesis, giving leaves their green colour."}, {"q": "A geographer lists the longest river entirely within India, flowing west to the Arabian Sea; that river is what?", "o": ["Godavari", "Narmada", "Krishna", "Mahanadi"], "a": 1, "e": "The Narmada, about 1,312 km, is the longest west-flowing river entirely in India, draining into the Gulf of Khambhat."}, {"q": "A historian credits the printing press with movable type in Europe around 1440 to which German craftsman?", "o": ["Leonardo da Vinci", "Galileo Galilei", "Johannes Gutenberg", "Isaac Newton"], "a": 2, "e": "Johannes Gutenberg developed movable-type printing in Mainz around 1440, greatly reducing the cost of books in Europe."}, {"q": "A nutritionist warns that deficiency of vitamin D in children causes soft, weak bones known as what?", "o": ["Scurvy", "Beriberi", "Night blindness", "Rickets"], "a": 3, "e": "Vitamin D deficiency impairs calcium absorption and causes rickets in children; scurvy is vitamin C deficiency."}, {"q": "An engineer says the device converting mechanical energy into electrical energy in a power plant is a what?", "o": ["Generator", "Motor", "Transformer", "Capacitor"], "a": 0, "e": "A generator uses electromagnetic induction to convert mechanical energy into electrical energy; a motor does the reverse."}, {"q": "A librarian shelves works by the author of 'Gitanjali', who won the Nobel Prize in Literature in 1913; he was whom?", "o": ["Sarojini Naidu", "Rabindranath Tagore", "Bankim Chandra", "Munshi Premchand"], "a": 1, "e": "Rabindranath Tagore won the 1913 Nobel Prize in Literature, largely for Gitanjali, the first Asian to receive it."}, {"q": "A chemist gives the chemical symbol 'Fe' for which metal used in steelmaking?", "o": ["Lead", "Tin", "Iron", "Zinc"], "a": 2, "e": "Fe, from Latin ferrum, is iron; lead is Pb, tin is Sn and zinc is Zn in chemical symbols."}, {"q": "A meteorologist measures atmospheric pressure with an instrument called a what?", "o": ["Thermometer", "Hygrometer", "Anemometer", "Barometer"], "a": 3, "e": "A barometer measures air pressure; a hygrometer measures humidity and an anemometer measures wind speed."}, {"q": "A zoologist classifies the blue whale, the largest known animal, as belonging to which group?", "o": ["Mammal", "Fish", "Amphibian", "Reptile"], "a": 0, "e": "The blue whale is a mammal: warm-blooded, breathing air and nursing young with milk, despite living in the ocean."}, {"q": "A computer teacher says the brain of a computer that executes instructions is abbreviated as what?", "o": ["RAM", "CPU", "ROM", "GPU"], "a": 1, "e": "The Central Processing Unit executes program instructions; RAM and ROM are memory, GPU handles graphics."}, {"q": "A sports quiz asks how many players of a football team are on the field at one time; the number is what?", "o": ["9", "10", "11", "12"], "a": 2, "e": "Association football is played with eleven players per side on the field, including the goalkeeper."}, {"q": "A geologist says molten rock below Earth's surface, before erupting as lava, is called what?", "o": ["Sediment", "Granite", "Basalt", "Magma"], "a": 3, "e": "Magma is molten rock underground; once it erupts at the surface it is called lava."}, {"q": "A pharmacist notes the drug aspirin was originally derived from compounds in bark of which tree?", "o": ["Willow", "Neem", "Teak", "Mango"], "a": 0, "e": "Salicin from willow bark led to salicylic acid and then aspirin, a widely used painkiller and anti-inflammatory."}, {"q": "An economist defines the total market value of final goods and services produced in a country in a year as what?", "o": ["Fiscal deficit", "Gross Domestic Product", "Trade balance", "Per capita income"], "a": 1, "e": "GDP measures the total value of final goods and services produced within a country during a given period."}, {"q": "A musician identifies the Indian stringed instrument with a gourd resonator played by Ravi Shankar; that instrument is what?", "o": ["Veena", "Sarod", "Sitar", "Tanpura"], "a": 2, "e": "Ravi Shankar popularised the sitar worldwide; the veena and sarod are related but distinct Indian string instruments."}, {"q": "A chemist states water is composed of hydrogen and oxygen in a molecular ratio of what?", "o": ["1:1", "1:2", "3:1", "2:1"], "a": 3, "e": "A water molecule H2O contains two hydrogen atoms for every one oxygen atom, a ratio of 2:1."}, {"q": "Space history: in October 1957 a beeping metal sphere became humanity's first artificial satellite; which state launched it?", "o": ["Soviet Union", "United States", "United Kingdom", "France"], "a": 0, "e": "The Soviet Union launched Sputnik 1 on 4 October 1957, starting the space age."}, {"q": "A biologist says the powerhouse organelle producing most ATP in a cell is the what?", "o": ["Ribosome", "Mitochondrion", "Golgi body", "Nucleus"], "a": 1, "e": "Mitochondria generate most ATP through respiration, hence the nickname powerhouse of the cell."}, {"q": "A cartographer draws lines joining places of equal temperature on a weather map; those lines are called what?", "o": ["Isobars", "Isohyets", "Isotherms", "Contours"], "a": 2, "e": "Isotherms join equal temperature; isobars equal pressure, isohyets equal rainfall and contours equal elevation."}, {"q": "A teacher explains that the force pulling objects toward Earth is known as what?", "o": ["Friction", "Magnetism", "Inertia", "Gravity"], "a": 3, "e": "Gravity is the attraction between masses; Earth's gravity pulls objects toward its centre."}, {"q": "A quizmaster asks which organ in the human body produces bile for digesting fats; the answer is what?", "o": ["Liver", "Gall bladder", "Pancreas", "Stomach"], "a": 0, "e": "The liver produces bile, which is stored and concentrated in the gall bladder before release into the intestine."}];
-let cur=0,ans=Array(QS.length).fill(-1),left=25*60,tick=null;
-function startQuiz(){document.getElementById('start').style.display='none';document.getElementById('quiz').style.display='block';render();tick=setInterval(()=>{left--;let m=String(Math.floor(left/60)).padStart(2,'0'),s=String(left%60).padStart(2,'0');document.getElementById('timer').textContent=m+':'+s;if(left<=0)submitQuiz()},1000)}
-function render(){let q=QS[cur];document.getElementById('qno').textContent='Question '+(cur+1)+' / '+QS.length;document.getElementById('qtext').textContent=q.q;
-let o=document.getElementById('opts');o.innerHTML='';q.o.forEach((t,i)=>{let b=document.createElement('button');b.className='opt'+(ans[cur]===i?' sel':'');b.textContent='ABCD'[i]+'. '+t;b.onclick=()=>{ans[cur]=i;render()};o.appendChild(b)});
-let p=document.getElementById('pal');p.innerHTML='';QS.forEach((_,i)=>{let b=document.createElement('button');b.textContent=i+1;if(ans[i]>=0)b.className='done';b.onclick=()=>{cur=i;render()};p.appendChild(b)})}
-function move(d){cur=Math.min(QS.length-1,Math.max(0,cur+d));render()}
-function submitQuiz(){clearInterval(tick);let score=0,ok=0,bad=0,skip=0,h='';
-QS.forEach((q,i)=>{if(ans[i]===-1)skip++;else if(ans[i]===q.a){score+=1;ok++}else{score-=0.25;bad++}
-h+='<div class="card"><b>Q'+(i+1)+'.</b> '+q.q+'<br>';q.o.forEach((t,j)=>{let c=j===q.a?'correct':(j===ans[i]?'wrong':'');h+='<button class="opt '+c+'" disabled>'+'ABCD'[j]+'. '+t+'</button>'});h+='<div class="exp"><b>Explanation:</b> '+q.e+'</div></div>'});
-document.getElementById('quiz').style.display='none';let r=document.getElementById('result');r.style.display='block';
-r.innerHTML='<h2>Result</h2><p><b>Score: '+score.toFixed(2)+' / 25</b></p><p>Correct: '+ok+' &bull; Wrong: '+bad+' &bull; Skipped: '+skip+'</p><button onclick="location.reload()">Restart</button>'+h;window.scrollTo(0,0)}
-</script></body></html>
+OVL_BATCH_PLAYER({"batchId": "aso-batch", "combos": ["combo-all"], "bind": "OVL-ASO-BATCH-DEVICE-BIND-v1", "asset": "../assets/set100-aso-generalawareness-enc.js?v=20261219", "global": "OVL_ENC_SET100_ASO_GENERALAWARENESS", "demoAsset": "../assets/aso-batch-demo.js?v=20261219", "demoGlobal": "OVL_DEMO_ASO_BATCH", "file": "OVL_ASO_GeneralAwareness_Set98.html", "title": "ASO General Awareness Set 98", "label": "OPSC ASO Set100"});
+</script>
+</body></html>

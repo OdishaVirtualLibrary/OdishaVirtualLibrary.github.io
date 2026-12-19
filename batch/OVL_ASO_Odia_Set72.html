@@ -1,44 +1,37 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
 <title>ASO Odia Set 72 | Odisha Virtual Library</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#fdf6e9;color:#2b2118;font-size:16px;line-height:1.55}
-header{background:#6d1020;color:#fff8ec;padding:18px 16px;text-align:center}header h1{margin:0;font-size:26px;letter-spacing:.5px}header p{margin:4px 0 0;font-style:italic;color:#f3d9a4}
-.wrap{max-width:760px;margin:0 auto;padding:16px;position:relative}
-.wrap:before{content:"Odisha Virtual Library";position:fixed;inset:45% 0 auto;text-align:center;font-size:42px;color:rgba(109,16,32,.06);transform:rotate(-18deg);pointer-events:none;font-weight:bold}
-.card{background:#fffdf7;border:1px solid #e6d3ae;border-radius:14px;padding:18px;margin:14px 0;box-shadow:0 2px 10px rgba(0,0,0,.06);position:relative}
-button{background:#6d1020;color:#fff;border:0;border-radius:10px;padding:12px 20px;font-family:inherit;font-size:16px;cursor:pointer;margin:6px 6px 6px 0}
-button.alt{background:#fff;color:#6d1020;border:2px solid #6d1020}
-.opt{display:block;width:100%;text-align:left;background:#fff8ec;color:#2b2118;border:1.5px solid #d9bd8a;margin:8px 0;padding:12px}
-.opt.sel{background:#6d1020;color:#fff}.opt.correct{background:#1e6b34;color:#fff}.opt.wrong{background:#a11;color:#fff}
-#timer{font-weight:bold;color:#6d1020}.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-.palette{display:flex;flex-wrap:wrap;gap:6px}.palette button{padding:6px 10px;font-size:13px;background:#efe0c3;color:#6d1020}.palette button.done{background:#6d1020;color:#fff}
-.exp{background:#fdf1d7;border-left:4px solid #6d1020;padding:10px 12px;margin-top:10px;white-space:pre-wrap;word-wrap:break-word}
-footer{text-align:center;padding:20px 12px;color:#6d1020;font-size:14px}footer a{color:#6d1020}
-@media(max-width:412px){body{font-size:15px}header h1{font-size:22px}.wrap{padding:10px}}
-</style></head><body>
-<header><h1>Odisha Virtual Library</h1><p>Explore. Learn. Grow.</p></header>
-<div class="wrap">
-<div class="card" id="start"><h2>ASO Odia Set 72</h2><p>ଓଡ଼ିଆ — ବ୍ୟାକରଣ ଓ ଶବ୍ଦଭଣ୍ଡାର</p><p>25 Questions &bull; 25 Minutes &bull; +1 for correct, &minus;0.25 for wrong</p><button onclick="startQuiz()">Start Test</button></div>
-<div class="card" id="quiz" style="display:none">
-<div class="meta"><span id="qno"></span><span id="timer">25:00</span></div>
-<div class="palette" id="pal"></div>
-<h3 id="qtext"></h3><div id="opts"></div>
-<button class="alt" onclick="move(-1)">Previous</button><button class="alt" onclick="move(1)">Next</button>
-<button onclick="submitQuiz()">Submit</button></div>
-<div class="card" id="result" style="display:none"></div>
-</div>
-<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> &bull; <a href="https://t.me/GovernmentJob_Odisha">t.me/GovernmentJob_Odisha</a> &bull; <a href="https://t.me/CURRENT_AFFAIRS_REGULARLY">t.me/CURRENT_AFFAIRS_REGULARLY</a><br>Contact: @bunnytapas</footer>
+body{font-family:system-ui,Arial,sans-serif;margin:0;background:#fff8ec;color:#3a2a1a}
+header{background:#7b1e1e;color:#fff8ec;padding:16px;text-align:center}
+header h1{margin:0;font-size:20px}header p{margin:4px 0 0;font-size:13px;color:#f2cf6b}
+main{max-width:820px;margin:0 auto;padding:14px}
+.ovlb-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:10px 0}
+.ovlb-submit{background:#7b1e1e;color:#fff;border:0;border-radius:10px;padding:10px 18px;font-weight:700;cursor:pointer}
+.ovlb-result{background:#14532d;color:#fff;border-radius:12px;padding:14px;margin:10px 0;font-weight:700}
+.ovlb-q{background:#fff;border:1px solid #e8d9b8;border-radius:14px;padding:14px;margin:12px 0}
+.ovlb-qt{font-weight:700;white-space:pre-wrap;margin-bottom:10px}
+.ovlb-img{max-width:100%;border-radius:8px;margin:6px 0}
+.ovlb-opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border:1px solid #c9a86a;border-radius:10px;background:#fffdf6;cursor:pointer;font-size:15px}
+.ovlb-opt.ok{background:#dcfce7;border-color:#16a34a}
+.ovlb-opt.no{background:#fee2e2;border-color:#dc2626}
+.ovlb-exp{background:#fff8ec;border-left:4px solid #b8860b;border-radius:8px;padding:10px 12px;margin-top:10px;white-space:pre-wrap}
+.ovlb-demohead{background:linear-gradient(90deg,#b8860b,#e0a526);color:#fff;font-weight:700;text-align:center;padding:10px;border-radius:12px;margin:10px 0}
+.ovlb-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.ovlb-tab{border:1px solid #b8860b;background:#fff;border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:600}
+.ovlb-tab.on{background:#7b1e1e;color:#fff}
+footer{text-align:center;padding:18px;font-size:13px}
+</style>
+<script src="../assets/ovl-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-enc-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-batch-player.js?v=20261219"></script>
+</head><body>
+<header><h1 id="ovlbTitle">ASO Odia Set 72</h1><p>Odisha Virtual Library · 🔒 Paid Batch</p></header>
+<main><div id="ovlbApp"><p>Loading…</p></div></main>
+<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> · Contact: @bunnytapas</footer>
 <script>
-const QS=[{"q": "ବ୍ୟାକରଣରେ 'ସନ୍ଧି' ଶବ୍ଦର ଅର୍ଥ କ'ଣ ବୋଲି ବୁଝାଯାଏ?", "o": ["ଶବ୍ଦର ବିଭାଜନ", "ବାକ୍ୟର ସମାପ୍ତି", "ଦୁଇ ବର୍ଣ୍ଣର ମିଶ୍ରଣ", "କ୍ରିୟାର କାଳ"], "a": 2, "e": "ସନ୍ଧି ହେଉଛି ପାଖାପାଖି ଥିବା ଦୁଇ ବର୍ଣ୍ଣର ମିଶ୍ରଣରେ ହେଉଥିବା ପରିବର୍ତ୍ତନ, ଯେପରି ବିଦ୍ୟା + ଆଳୟ = ବିଦ୍ୟାଳୟ।"}, {"q": "'ମହେଶ' ଶବ୍ଦରେ କେଉଁ ପ୍ରକାର ସନ୍ଧି ହୋଇଛି?", "o": ["ଦୀର୍ଘ ସନ୍ଧି", "ବୃଦ୍ଧି ସନ୍ଧି", "ଯଣ୍ ସନ୍ଧି", "ଗୁଣ ସନ୍ଧି"], "a": 3, "e": "ମହା + ଈଶ = ମହେଶ; ଆ + ଈ ମିଶି ଏ ହେବା ଗୁଣ ସନ୍ଧିର ଲକ୍ଷଣ, କାରଣ ଅ/ଆ ପରେ ଇ/ଈ ଥିଲେ ଏ ହୁଏ।"}, {"q": "'ସୂର୍ଯ୍ୟୋଦୟ' ଶବ୍ଦକୁ ସନ୍ଧି ବିଚ୍ଛେଦ କଲେ କ'ଣ ହେବ?", "o": ["ସୂର୍ଯ୍ୟ + ଉଦୟ", "ସୂର୍ଯ୍ୟ + ଓଦୟ", "ସୂର୍ଯ + ଉଦୟ", "ସୂର୍ଯ୍ୟୋ + ଦୟ"], "a": 0, "e": "ସୂର୍ଯ୍ୟ + ଉଦୟ = ସୂର୍ଯ୍ୟୋଦୟ; ଅ ପରେ ଉ ଥିଲେ ଓ ହୁଏ, ଏହା ଗୁଣ ସନ୍ଧିର ଉଦାହରଣ।"}, {"q": "ଯେଉଁ ସମାସରେ ଉଭୟ ପଦ ପ୍ରଧାନ ଏବଂ 'ଓ' ବା 'ଏବଂ' ଲୋପ ପାଏ, ତାହାକୁ କ'ଣ କୁହାଯାଏ?", "o": ["ଦ୍ୱିଗୁ ସମାସ", "ଦ୍ୱନ୍ଦ୍ୱ ସମାସ", "କର୍ମଧାରୟ ସମାସ", "ଅବ୍ୟୟୀଭାବ ସମାସ"], "a": 1, "e": "ଦ୍ୱନ୍ଦ୍ୱ ସମାସରେ ଦୁଇ ପଦ ସମାନ ପ୍ରଧାନ ଏବଂ ମଝିରେ ଥିବା 'ଓ' ଲୋପ ପାଏ, ଯେପରି ମାତାପିତା।"}, {"q": "ପାଞ୍ଚଟି ବଟବୃକ୍ଷର ସମାହାରକୁ ବୁଝାଉଥିବା 'ପଞ୍ଚବଟୀ' ଶବ୍ଦଟି ବ୍ୟାକରଣ ଦୃଷ୍ଟିରୁ କେଉଁ ସମାସ ଭିତରେ ପଡ଼େ?", "o": ["ଦ୍ୱନ୍ଦ୍ୱ ସମାସ", "ବହୁବ୍ରୀହି ସମାସ", "ଦ୍ୱିଗୁ ସମାସ", "ଅବ୍ୟୟୀଭାବ ସମାସ"], "a": 2, "e": "ପ୍ରଥମ ପଦ ସଂଖ୍ୟାବାଚକ (ପଞ୍ଚ) ଏବଂ ସମାହାର ଅର୍ଥ ଥିବାରୁ ପଞ୍ଚବଟୀ ଦ୍ୱିଗୁ ସମାସ।"}, {"q": "'ଦଶାନନ' ଶବ୍ଦରେ କେଉଁ ସମାସ ରହିଛି?", "o": ["ଦ୍ୱିଗୁ ସମାସ", "କର୍ମଧାରୟ ସମାସ", "ତତ୍ପୁରୁଷ ସମାସ", "ବହୁବ୍ରୀହି ସମାସ"], "a": 3, "e": "ଦଶ ଆନନ ଯାହାର (ରାବଣ) ବୋଲି ତୃତୀୟ ବ୍ୟକ୍ତିକୁ ବୁଝାଉଥିବାରୁ ଦଶାନନ ବହୁବ୍ରୀହି ସମାସ।"}, {"q": "ଧାତୁ ପଛରେ ଯୋଡ଼ାଯାଇ ନୂଆ ଶବ୍ଦ ଗଢ଼ୁଥିବା ପ୍ରତ୍ୟୟକୁ କ'ଣ କୁହାଯାଏ?", "o": ["କୃତ୍ ପ୍ରତ୍ୟୟ", "ତଦ୍ଧିତ ପ୍ରତ୍ୟୟ", "ଉପସର୍ଗ", "ବିଭକ୍ତି"], "a": 0, "e": "ଧାତୁ ସହ ଯୋଡ଼ାହେଉଥିବା ପ୍ରତ୍ୟୟ କୃତ୍ ପ୍ରତ୍ୟୟ ଏବଂ ସେଥିରୁ ଗଢ଼ା ଶବ୍ଦ କୃଦନ୍ତ ଶବ୍ଦ।"}, {"q": "ଗେଇ ଧାତୁ ପଛରେ 'ଅକ' ଯୋଡ଼ାହୋଇ ଗଢ଼ାହୋଇଥିବା 'ଗାୟକ' ଶବ୍ଦରେ ସେହି ପ୍ରତ୍ୟୟଟି କେଉଁ ଶ୍ରେଣୀର ବୋଲି ଧରାଯାଏ?", "o": ["ତଦ୍ଧିତ ପ୍ରତ୍ୟୟ", "କୃତ୍ ପ୍ରତ୍ୟୟ", "ସ୍ତ୍ରୀ ପ୍ରତ୍ୟୟ", "ବିଭକ୍ତି"], "a": 1, "e": "ଧାତୁ ସହ ଯୋଡ଼ାହେଉଥିବା ପ୍ରତ୍ୟୟ କୃତ୍ ପ୍ରତ୍ୟୟ; ଗେଇ + ଅକ = ଗାୟକ ଏହାର ଉଦାହରଣ।"}, {"q": "'ଧାର୍ମିକ' ଶବ୍ଦରେ ଥିବା 'ଇକ' ପ୍ରତ୍ୟୟ କେଉଁ ଶ୍ରେଣୀର?", "o": ["କୃତ୍ ପ୍ରତ୍ୟୟ", "ଉପସର୍ଗ", "ତଦ୍ଧିତ ପ୍ରତ୍ୟୟ", "କାରକ ବିଭକ୍ତି"], "a": 2, "e": "ଧର୍ମ ଏକ ଶବ୍ଦ, ତା' ସହ 'ଇକ' ଯୋଡ଼ାହେବାରୁ ଏହା ତଦ୍ଧିତ ପ୍ରତ୍ୟୟ, କାରଣ ତଦ୍ଧିତ ଶବ୍ଦ ପଛରେ ଲାଗେ।"}, {"q": "ଶବ୍ଦ ଆଗରେ ବସି ତା'ର ଅର୍ଥ ବଦଳାଉଥିବା ଅବ୍ୟୟକୁ ବ୍ୟାକରଣରେ କ'ଣ କୁହାଯାଏ?", "o": ["ପ୍ରତ୍ୟୟ", "ସନ୍ଧି", "ସମାସ", "ଉପସର୍ଗ"], "a": 3, "e": "ଉପସର୍ଗ ଧାତୁ ବା ଶବ୍ଦ ଆଗରେ ବସି ଅର୍ଥକୁ ବଦଳାଏ ବା ବିଶେଷ କରେ, ଯେପରି ପ୍ର, ପରା, ଅପ।"}, {"q": "'ଅପମାନ' ଶବ୍ଦରେ ଥିବା ଉପସର୍ଗ କେଉଁଟି?", "o": ["ଅପ", "ଅ", "ମାନ", "ଅପମା"], "a": 0, "e": "ଅପ + ମାନ = ଅପମାନ; ଏଠାରେ 'ଅପ' ଉପସର୍ଗ ମାନ ଶବ୍ଦର ଅର୍ଥକୁ ବିପରୀତ କରିଦେଇଛି।"}, {"q": "ବାକ୍ୟରେ କ୍ରିୟା ସହ ସମ୍ବନ୍ଧ ରଖୁଥିବା ପଦକୁ କ'ଣ କୁହାଯାଏ?", "o": ["ବିଶେଷ୍ୟ", "କାରକ", "ଅବ୍ୟୟ", "ସର୍ବନାମ"], "a": 1, "e": "କ୍ରିୟା ସହ ଅନ୍ୱୟ ଥିବା ପଦ କାରକ; କର୍ତ୍ତା, କର୍ମ, କରଣ ଆଦି ମୋଟ ଛଅ ପ୍ରକାର କାରକ ଅଛି।"}, {"q": "ଭୋଜନ ସମୟରେ 'ପିଲାଟି ଚାମଚରେ ଖାଉଛି' ବୋଲି କହିଲେ ସେଠାରେ 'ଚାମଚରେ' ପଦଟି କେଉଁ କାରକକୁ ସୂଚାଏ?", "o": ["ଅଧିକରଣ କାରକ", "କର୍ମ କାରକ", "କରଣ କାରକ", "ସମ୍ପ୍ରଦାନ କାରକ"], "a": 2, "e": "ଖାଇବା କାର୍ଯ୍ୟର ସାଧନ ଚାମଚ, ତେଣୁ 'ଚାମଚରେ' କରଣ କାରକ, ସ୍ଥାନ ବୁଝାଉନଥିବାରୁ ଅଧିକରଣ ନୁହେଁ।"}, {"q": "ଝଡ଼ ପବନରେ 'ବୃକ୍ଷରୁ ଫଳ ଖସି ପଡ଼ିଲା' ବାକ୍ୟରେ ବିଚ୍ଛେଦ ବୁଝାଉଥିବା 'ବୃକ୍ଷରୁ' ପଦଟି କେଉଁ କାରକ?", "o": ["କରଣ କାରକ", "କର୍ତ୍ତା କାରକ", "ଅଧିକରଣ କାରକ", "ଅପାଦାନ କାରକ"], "a": 3, "e": "ଫଳ ବୃକ୍ଷରୁ ଅଲଗା ହେଉଥିବାରୁ ବିଚ୍ଛେଦର ଉତ୍ସ 'ବୃକ୍ଷରୁ' ଅପାଦାନ କାରକ।"}, {"q": "'ମୁଁ ଭିକ୍ଷୁକକୁ ଟଙ୍କା ଦେଲି' ବାକ୍ୟରେ 'ଭିକ୍ଷୁକକୁ' କେଉଁ କାରକ?", "o": ["ସମ୍ପ୍ରଦାନ କାରକ", "କର୍ମ କାରକ", "କରଣ କାରକ", "ଅଧିକରଣ କାରକ"], "a": 0, "e": "ଯାହାକୁ କିଛି ଦିଆଯାଏ ସେ ସମ୍ପ୍ରଦାନ କାରକ; ଏଠାରେ ଟଙ୍କା ପାଉଥିବା ଭିକ୍ଷୁକ ସମ୍ପ୍ରଦାନ।"}, {"q": "ଯେଉଁ ଶବ୍ଦ ବିଶେଷ୍ୟ ବା ସର୍ବନାମର ଗୁଣ, ଅବସ୍ଥା ବା ପରିମାଣ ବୁଝାଏ, ତାହାକୁ କ'ଣ କୁହାଯାଏ?", "o": ["କ୍ରିୟା", "ବିଶେଷଣ", "ଅବ୍ୟୟ", "ଯୋଜକ"], "a": 1, "e": "ବିଶେଷ୍ୟର ଗୁଣ ବା ବିଶେଷତା ଦର୍ଶାଉଥିବା ଶବ୍ଦ ବିଶେଷଣ, ଯେପରି ଭଲ ପିଲା, ଲାଲ ଫୁଲ।"}, {"q": "ଜୀବନରେ 'ଉନ୍ନତି' ଶବ୍ଦର ଠିକ୍ ବିପରୀତ ଅର୍ଥ ଦେଉଥିବା ଶବ୍ଦଟି ତଳେ ଦିଆଯାଇଥିବା ବିକଳ୍ପମାନଙ୍କ ମଧ୍ୟରୁ ବାଛନ୍ତୁ।", "o": ["ପ୍ରଗତି", "ଉତ୍କର୍ଷ", "ଅବନତି", "ବିକାଶ"], "a": 2, "e": "ଉନ୍ନତିର ବିପରୀତ ଅବନତି; ପ୍ରଗତି, ଉତ୍କର୍ଷ ଓ ବିକାଶ ସବୁ ଉନ୍ନତିର ସମାନାର୍ଥକ ଭାବ ଦିଏ।"}, {"q": "ପ୍ରକୃତିର ପଞ୍ଚଭୂତ ମଧ୍ୟରୁ 'ବାୟୁ' ଶବ୍ଦ ପାଇଁ ବ୍ୟବହୃତ ହେଉଥିବା ଏକ ସମାନାର୍ଥକ ଶବ୍ଦ କେଉଁଟି?", "o": ["ଅନଳ", "ସଲିଳ", "ମେଦିନୀ", "ପବନ"], "a": 3, "e": "ପବନ ବାୟୁର ପର୍ଯ୍ୟାୟ; ଅନଳ ଅଗ୍ନି, ସଲିଳ ଜଳ ଏବଂ ମେଦିନୀ ପୃଥିବୀକୁ ବୁଝାଏ।"}, {"q": "ରାତ୍ରି ଆକାଶରେ ଦେଖାଯାଉଥିବା 'ଚନ୍ଦ୍ର' ଶବ୍ଦର ଏକ ପ୍ରଚଳିତ ସମାନାର୍ଥକ ଶବ୍ଦ ବାଛନ୍ତୁ।", "o": ["ଶଶୀ", "ଭାନୁ", "ତାରା", "ଗ୍ରହ"], "a": 0, "e": "ଶଶୀ ଚନ୍ଦ୍ରର ପର୍ଯ୍ୟାୟ ଶବ୍ଦ; ଭାନୁ ସୂର୍ଯ୍ୟକୁ ବୁଝାଏ, ତାରା ଓ ଗ୍ରହ ଅଲଗା ଜ୍ୟୋତିଷ୍କ।"}, {"q": "ବାକ୍ୟରେ କ୍ରିୟାର କାଳ ବୁଝାଉଥିବା 'ଖାଉଥିଲା' କେଉଁ କାଳର ରୂପ?", "o": ["ବର୍ତ୍ତମାନ କାଳ", "ଅତୀତ କାଳ", "ଭବିଷ୍ୟତ କାଳ", "ଅନୁଜ୍ଞା କାଳ"], "a": 1, "e": "'ଖାଉଥିଲା' ଅତୀତରେ ଚାଲୁଥିବା କାର୍ଯ୍ୟ ବୁଝାଏ, ତେଣୁ ଏହା ଅତୀତ କାଳର ଘଟମାନ ରୂପ।"}, {"q": "ଯେଉଁ ବାକ୍ୟରେ କର୍ମ ପ୍ରଧାନ ଏବଂ କର୍ତ୍ତା ଗୌଣ ହୁଏ, ତାହା କେଉଁ ବାଚ୍ୟ?", "o": ["କର୍ତ୍ତୃବାଚ୍ୟ", "ଭାବବାଚ୍ୟ", "କର୍ମବାଚ୍ୟ", "କୌଣସିଟି ନୁହେଁ"], "a": 2, "e": "କର୍ମବାଚ୍ୟରେ କର୍ମ ପ୍ରଧାନ ଏବଂ କ୍ରିୟା କର୍ମ ଅନୁସାରେ ହୁଏ, ଯେପରି 'ଚିଠି ଲେଖାଗଲା'।"}, {"q": "'ତା' ଦ୍ୱାରା ବହି ପଢ଼ାଗଲା' ବାକ୍ୟଟି କେଉଁ ବାଚ୍ୟରେ ଅଛି?", "o": ["କର୍ତ୍ତୃବାଚ୍ୟ", "ଭାବବାଚ୍ୟ", "ମିଶ୍ର ବାଚ୍ୟ", "କର୍ମବାଚ୍ୟ"], "a": 3, "e": "ଏଠାରେ 'ବହି' କର୍ମ ପ୍ରଧାନ ଏବଂ କର୍ତ୍ତା 'ତା' ଦ୍ୱାରା ଯୋଗେ ଆସିଥିବାରୁ ବାକ୍ୟଟି କର୍ମବାଚ୍ୟ।"}, {"q": "ରୂଢ଼ି ଅର୍ଥରେ ବ୍ୟବହୃତ ଶବ୍ଦସମୂହକୁ ଓଡ଼ିଆ ବ୍ୟାକରଣରେ କ'ଣ କୁହାଯାଏ?", "o": ["ରୂଢ଼ି", "ପ୍ରବାଦ", "ଉକ୍ତି", "ଛନ୍ଦ"], "a": 0, "e": "ଶାବ୍ଦିକ ଅର୍ଥ ଛାଡ଼ି ବିଶେଷ ରୂଢ଼ି ଅର୍ଥ ଦେଉଥିବା ଶବ୍ଦସମୂହ ରୂଢ଼ି, ଯେପରି 'ଆଖି ମାରିବା'।"}, {"q": "'ମାଠିଆ ସାପ' ରୂଢ଼ିର ଅର୍ଥ କ'ଣ?", "o": ["ବିଷଧର ସାପ", "ଅଳସୁଆ ଲୋକ", "ଚତୁର ଲୋକ", "ରାଗୀ ଲୋକ"], "a": 1, "e": "'ମାଠିଆ ସାପ' ରୂଢ଼ି ଅଳସୁଆ ଏବଂ କାମଚୋରା ବ୍ୟକ୍ତିକୁ ବୁଝାଏ, ପ୍ରକୃତ ସାପକୁ ନୁହେଁ।"}, {"q": "ଦୁଇଟି ଶବ୍ଦ ମଧ୍ୟରେ ଶୁଦ୍ଧ ବନାନ ଥିବା ଶବ୍ଦଟି ବାଛନ୍ତୁ।", "o": ["ବିଦ୍ୟାଲୟ", "ବିଦ୍ୟାଳଯ", "ବିଦ୍ୟାଳୟ", "ବିଦ୍ୟାଳେ"], "a": 2, "e": "ବିଦ୍ୟା + ଆଳୟ = ବିଦ୍ୟାଳୟ; ଶେଷରେ 'ଳୟ' ରହିବା ଶୁଦ୍ଧ ବନାନ, ଅନ୍ୟଗୁଡ଼ିକ ଭୁଲ।"}];
-let cur=0,ans=Array(QS.length).fill(-1),left=25*60,tick=null;
-function startQuiz(){document.getElementById('start').style.display='none';document.getElementById('quiz').style.display='block';render();tick=setInterval(()=>{left--;let m=String(Math.floor(left/60)).padStart(2,'0'),s=String(left%60).padStart(2,'0');document.getElementById('timer').textContent=m+':'+s;if(left<=0)submitQuiz()},1000)}
-function render(){let q=QS[cur];document.getElementById('qno').textContent='Question '+(cur+1)+' / '+QS.length;document.getElementById('qtext').textContent=q.q;
-let o=document.getElementById('opts');o.innerHTML='';q.o.forEach((t,i)=>{let b=document.createElement('button');b.className='opt'+(ans[cur]===i?' sel':'');b.textContent='ABCD'[i]+'. '+t;b.onclick=()=>{ans[cur]=i;render()};o.appendChild(b)});
-let p=document.getElementById('pal');p.innerHTML='';QS.forEach((_,i)=>{let b=document.createElement('button');b.textContent=i+1;if(ans[i]>=0)b.className='done';b.onclick=()=>{cur=i;render()};p.appendChild(b)})}
-function move(d){cur=Math.min(QS.length-1,Math.max(0,cur+d));render()}
-function submitQuiz(){clearInterval(tick);let score=0,ok=0,bad=0,skip=0,h='';
-QS.forEach((q,i)=>{if(ans[i]===-1)skip++;else if(ans[i]===q.a){score+=1;ok++}else{score-=0.25;bad++}
-h+='<div class="card"><b>Q'+(i+1)+'.</b> '+q.q+'<br>';q.o.forEach((t,j)=>{let c=j===q.a?'correct':(j===ans[i]?'wrong':'');h+='<button class="opt '+c+'" disabled>'+'ABCD'[j]+'. '+t+'</button>'});h+='<div class="exp"><b>Explanation:</b> '+q.e+'</div></div>'});
-document.getElementById('quiz').style.display='none';let r=document.getElementById('result');r.style.display='block';
-r.innerHTML='<h2>Result</h2><p><b>Score: '+score.toFixed(2)+' / 25</b></p><p>Correct: '+ok+' &bull; Wrong: '+bad+' &bull; Skipped: '+skip+'</p><button onclick="location.reload()">Restart</button>'+h;window.scrollTo(0,0)}
-</script></body></html>
+OVL_BATCH_PLAYER({"batchId": "aso-batch", "combos": ["combo-all"], "bind": "OVL-ASO-BATCH-DEVICE-BIND-v1", "asset": "../assets/set100-aso-odia-enc.js?v=20261219", "global": "OVL_ENC_SET100_ASO_ODIA", "demoAsset": "../assets/aso-batch-demo.js?v=20261219", "demoGlobal": "OVL_DEMO_ASO_BATCH", "file": "OVL_ASO_Odia_Set72.html", "title": "ASO Odia Set 72", "label": "OPSC ASO Set100"});
+</script>
+</body></html>

@@ -1,44 +1,37 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
 <title>SI GK Set 01 | Odisha Virtual Library</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#fdf6e9;color:#2b2118;font-size:16px;line-height:1.55}
-header{background:#6d1020;color:#fff8ec;padding:18px 16px;text-align:center}header h1{margin:0;font-size:26px;letter-spacing:.5px}header p{margin:4px 0 0;font-style:italic;color:#f3d9a4}
-.wrap{max-width:760px;margin:0 auto;padding:16px;position:relative}
-.wrap:before{content:"Odisha Virtual Library";position:fixed;inset:45% 0 auto;text-align:center;font-size:42px;color:rgba(109,16,32,.06);transform:rotate(-18deg);pointer-events:none;font-weight:bold}
-.card{background:#fffdf7;border:1px solid #e6d3ae;border-radius:14px;padding:18px;margin:14px 0;box-shadow:0 2px 10px rgba(0,0,0,.06);position:relative}
-button{background:#6d1020;color:#fff;border:0;border-radius:10px;padding:12px 20px;font-family:inherit;font-size:16px;cursor:pointer;margin:6px 6px 6px 0}
-button.alt{background:#fff;color:#6d1020;border:2px solid #6d1020}
-.opt{display:block;width:100%;text-align:left;background:#fff8ec;color:#2b2118;border:1.5px solid #d9bd8a;margin:8px 0;padding:12px}
-.opt.sel{background:#6d1020;color:#fff}.opt.correct{background:#1e6b34;color:#fff}.opt.wrong{background:#a11;color:#fff}
-#timer{font-weight:bold;color:#6d1020}.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-.palette{display:flex;flex-wrap:wrap;gap:6px}.palette button{padding:6px 10px;font-size:13px;background:#efe0c3;color:#6d1020}.palette button.done{background:#6d1020;color:#fff}
-.exp{background:#fdf1d7;border-left:4px solid #6d1020;padding:10px 12px;margin-top:10px;white-space:pre-wrap;word-wrap:break-word}
-footer{text-align:center;padding:20px 12px;color:#6d1020;font-size:14px}footer a{color:#6d1020}
-@media(max-width:412px){body{font-size:15px}header h1{font-size:22px}.wrap{padding:10px}}
-</style></head><body>
-<header><h1>Odisha Virtual Library</h1><p>Explore. Learn. Grow.</p></header>
-<div class="wrap">
-<div class="card" id="start"><h2>SI GK Set 01</h2><p>Odisha Police SI Paper-II General Knowledge</p><p>25 Questions &bull; 25 Minutes &bull; +1 for correct, &minus;0.25 for wrong</p><button onclick="startQuiz()">Start Test</button></div>
-<div class="card" id="quiz" style="display:none">
-<div class="meta"><span id="qno"></span><span id="timer">25:00</span></div>
-<div class="palette" id="pal"></div>
-<h3 id="qtext"></h3><div id="opts"></div>
-<button class="alt" onclick="move(-1)">Previous</button><button class="alt" onclick="move(1)">Next</button>
-<button onclick="submitQuiz()">Submit</button></div>
-<div class="card" id="result" style="display:none"></div>
-</div>
-<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> &bull; <a href="https://t.me/GovernmentJob_Odisha">t.me/GovernmentJob_Odisha</a> &bull; <a href="https://t.me/CURRENT_AFFAIRS_REGULARLY">t.me/CURRENT_AFFAIRS_REGULARLY</a><br>Contact: @bunnytapas</footer>
+body{font-family:system-ui,Arial,sans-serif;margin:0;background:#fff8ec;color:#3a2a1a}
+header{background:#7b1e1e;color:#fff8ec;padding:16px;text-align:center}
+header h1{margin:0;font-size:20px}header p{margin:4px 0 0;font-size:13px;color:#f2cf6b}
+main{max-width:820px;margin:0 auto;padding:14px}
+.ovlb-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:10px 0}
+.ovlb-submit{background:#7b1e1e;color:#fff;border:0;border-radius:10px;padding:10px 18px;font-weight:700;cursor:pointer}
+.ovlb-result{background:#14532d;color:#fff;border-radius:12px;padding:14px;margin:10px 0;font-weight:700}
+.ovlb-q{background:#fff;border:1px solid #e8d9b8;border-radius:14px;padding:14px;margin:12px 0}
+.ovlb-qt{font-weight:700;white-space:pre-wrap;margin-bottom:10px}
+.ovlb-img{max-width:100%;border-radius:8px;margin:6px 0}
+.ovlb-opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border:1px solid #c9a86a;border-radius:10px;background:#fffdf6;cursor:pointer;font-size:15px}
+.ovlb-opt.ok{background:#dcfce7;border-color:#16a34a}
+.ovlb-opt.no{background:#fee2e2;border-color:#dc2626}
+.ovlb-exp{background:#fff8ec;border-left:4px solid #b8860b;border-radius:8px;padding:10px 12px;margin-top:10px;white-space:pre-wrap}
+.ovlb-demohead{background:linear-gradient(90deg,#b8860b,#e0a526);color:#fff;font-weight:700;text-align:center;padding:10px;border-radius:12px;margin:10px 0}
+.ovlb-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.ovlb-tab{border:1px solid #b8860b;background:#fff;border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:600}
+.ovlb-tab.on{background:#7b1e1e;color:#fff}
+footer{text-align:center;padding:18px;font-size:13px}
+</style>
+<script src="../assets/ovl-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-enc-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-batch-player.js?v=20261219"></script>
+</head><body>
+<header><h1 id="ovlbTitle">SI GK Set 01</h1><p>Odisha Virtual Library · 🔒 Paid Batch</p></header>
+<main><div id="ovlbApp"><p>Loading…</p></div></main>
+<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> · Contact: @bunnytapas</footer>
 <script>
-const QS=[{"a": 1, "e": "The first Jnanpith went to Malayalam poet G. Sankara Kurup in 1965. Bengali, Hindi and Odia writers received it in later years, so they are plausible but not the first.", "o": ["Bengali", "Malayalam", "Hindi", "Odia"], "q": "The Jnanpith Award was first conferred in 1965 on a writer of which language?"}, {"a": 3, "e": "Jawaharlal Nehru wrote 'The Discovery of India' during imprisonment in 1942-46. Gandhi wrote 'My Experiments with Truth', while Ambedkar and Patel are not its author.", "o": ["Mahatma Gandhi", "B. R. Ambedkar", "Sardar Patel", "Jawaharlal Nehru"], "q": "'The Discovery of India' was written by:"}, {"a": 2, "e": "It is India's highest award in cinema, named after the father of Indian cinema. Literature has awards such as Jnanpith, and sports has Arjuna/Khel Ratna, so those fields do not fit.", "o": ["literature", "classical music", "Indian cinema", "sports"], "q": "The Dadasaheb Phalke Award is given for outstanding contribution to:"}, {"a": 0, "e": "The Thomas Cup is the men's team championship in badminton; the women's equivalent is the Uber Cup. Table tennis, hockey and football have their own team trophies.", "o": ["badminton", "table tennis", "hockey", "football"], "q": "The Thomas Cup is associated with which sport?"}, {"a": 0, "e": "WHO is headquartered in Geneva, Switzerland. UNESCO is in Paris, the UN headquarters is in New York, and Vienna hosts other UN agencies, making them close distractors.", "o": ["Geneva", "Paris", "New York", "Vienna"], "q": "Headquarters of the World Health Organization (WHO) is at:"}, {"a": 3, "e": "World Environment Day is 5 June. 22 April is Earth Day, 16 September is Ozone Day, and 2 October is Gandhi Jayanti/International Day of Non-Violence.", "o": ["22 April", "16 September", "2 October", "5 June"], "q": "World Environment Day is observed on:"}, {"a": 2, "e": "Tagore's Nobel was for the English 'Gitanjali' (Song Offerings). 'Gora' and 'Chokher Bali' are novels and 'Kabuliwala' a short story, none of which was the cited work.", "o": ["Gora", "Chokher Bali", "Gitanjali", "Kabuliwala"], "q": "Rabindranath Tagore received the Nobel Prize in Literature in 1913 mainly for:"}, {"a": 3, "e": "The Ranji Trophy is India's premier domestic first-class cricket tournament. Football, hockey and kabaddi have separate domestic trophies such as Durand Cup and others.", "o": ["football", "hockey", "kabaddi", "cricket"], "q": "The Ranji Trophy is a domestic championship in:"}, {"a": 2, "e": "There are five permanent members with veto power. Fifteen is the total Council membership including ten elected members, so 10 and 15 confuse total/elected numbers with permanent seats.", "o": ["4", "10", "5", "15"], "q": "How many permanent members does the UN Security Council have?"}, {"a": 1, "e": "29 August is hockey legend Dhyan Chand's birthday. Milkha Singh, Kapil Dev and P. T. Usha are eminent sportspersons but their birthdays are not National Sports Day.", "o": ["Milkha Singh", "Dhyan Chand", "Kapil Dev", "P. T. Usha"], "q": "National Sports Day in India (29 August) marks the birth anniversary of:"}, {"a": 0, "e": "'Wings of Fire' is A. P. J. Abdul Kalam's autobiography. Sarabhai, Dhawan and Bhabha were also leading scientists, but the book is Kalam's life story.", "o": ["A. P. J. Abdul Kalam", "Vikram Sarabhai", "Satish Dhawan", "Homi Bhabha"], "q": "'Wings of Fire' is the autobiography of:"}, {"a": 0, "e": "UNESCO is headquartered in Paris, France. Geneva hosts WHO, Rome hosts FAO, and London is not a UN specialised agency headquarters in this sense.", "o": ["Paris", "Geneva", "Rome", "London"], "q": "Headquarters of UNESCO is located in:"}, {"a": 2, "e": "International Day of Yoga is 21 June, near the summer solstice. The other 21st dates correspond to other observances/seasons and are common date confusions.", "o": ["21 March", "21 September", "21 June", "21 December"], "q": "International Day of Yoga is observed on:"}, {"a": 1, "e": "The Arjuna Award honours outstanding achievement in sports. Gallantry awards cover bravery, Jnanpith/Sahitya Akademi cover literature, and social service has separate honours.", "o": ["bravery in war", "outstanding performance in sports", "literary excellence", "social service"], "q": "The Arjuna Award is given in India for:"}, {"a": 1, "e": "Japan's currency is the yen. Won is South Korea's, yuan is China's, and ringgit is Malaysia's currency.", "o": ["won", "yen", "yuan", "ringgit"], "q": "The currency of Japan is:"}, {"a": 0, "e": "R. K. Narayan created the fictional town Malgudi and wrote 'Malgudi Days'. The other authors wrote in English too, but Malgudi is Narayan's signature setting.", "o": ["R. K. Narayan", "Mulk Raj Anand", "Khushwant Singh", "Ruskin Bond"], "q": "Malgudi Days was written by:"}, {"a": 3, "e": "The Durand Cup is a historic Indian football tournament. Cricket, badminton and tennis have different named trophies, so they do not fit.", "o": ["cricket", "badminton", "tennis", "football"], "q": "The Durand Cup is associated with:"}, {"a": 2, "e": "The SAARC Secretariat is in Kathmandu, Nepal. Dhaka, Colombo and New Delhi are member-state capitals, which makes them plausible but incorrect.", "o": ["Dhaka", "Colombo", "Kathmandu", "New Delhi"], "q": "SAARC headquarters is located in:"}, {"a": 1, "e": "5 September is Dr Sarvepalli Radhakrishnan's birthday, observed as Teachers' Day. Kalam, Tagore and Zakir Husain were also education-linked figures but with different birth dates.", "o": ["A. P. J. Abdul Kalam", "Sarvepalli Radhakrishnan", "Rabindranath Tagore", "Zakir Husain"], "q": "Teachers' Day in India on 5 September marks the birth anniversary of:"}, {"a": 3, "e": "The interlaced rings symbolise the five inhabited continents united by Olympism. They do not stand for five sports, countries or a fixed list of five values.", "o": ["five sports", "five founding countries", "five Olympic values", "five inhabited continents"], "q": "The five Olympic rings represent:"}, {"a": 0, "e": "The IMF is headquartered in Washington, D.C. WHO is in Geneva, UNESCO in Paris, and UNICEF in New York.", "o": ["International Monetary Fund", "WHO", "UNESCO", "UNICEF"], "q": "Which organisation's headquarters is in Washington, D.C.?"}, {"a": 1, "e": "Hindi Diwas is 14 September, when Hindi was adopted as an official language in 1949. 10 January is World Hindi Day, while 5 September and 26 January mark Teachers' Day and Republic Day.", "o": ["10 January", "14 September", "5 September", "26 January"], "q": "Hindi Diwas is observed in India on:"}, {"a": 2, "e": "Arundhati Roy won the 1997 Booker for 'The God of Small Things'. Kiran Desai won later for a different novel, Rushdie for 'Midnight's Children', and Lahiri is known for other works.", "o": ["Kiran Desai", "Salman Rushdie", "Arundhati Roy", "Jhumpa Lahiri"], "q": "'God of Small Things', which won the Booker Prize in 1997, was written by:"}, {"a": 3, "e": "The Uber Cup is women's team badminton, paired with the men's Thomas Cup. The other sports have separate world team championships.", "o": ["table tennis", "volleyball", "hockey", "badminton"], "q": "The Uber Cup is the women's team championship in:"}, {"a": 2, "e": "Bharat Ratna was instituted and first awarded in 1954. 1947 and 1950 mark Independence and the Republic, and 1961 is later, so they are date distractors.", "o": ["1947", "1950", "1954", "1961"], "q": "Bharat Ratna, India's highest civilian award, was first awarded in which year?"}];
-let cur=0,ans=Array(QS.length).fill(-1),left=25*60,tick=null;
-function startQuiz(){document.getElementById('start').style.display='none';document.getElementById('quiz').style.display='block';render();tick=setInterval(()=>{left--;let m=String(Math.floor(left/60)).padStart(2,'0'),s=String(left%60).padStart(2,'0');document.getElementById('timer').textContent=m+':'+s;if(left<=0)submitQuiz()},1000)}
-function render(){let q=QS[cur];document.getElementById('qno').textContent='Question '+(cur+1)+' / '+QS.length;document.getElementById('qtext').textContent=q.q;
-let o=document.getElementById('opts');o.innerHTML='';q.o.forEach((t,i)=>{let b=document.createElement('button');b.className='opt'+(ans[cur]===i?' sel':'');b.textContent='ABCD'[i]+'. '+t;b.onclick=()=>{ans[cur]=i;render()};o.appendChild(b)});
-let p=document.getElementById('pal');p.innerHTML='';QS.forEach((_,i)=>{let b=document.createElement('button');b.textContent=i+1;if(ans[i]>=0)b.className='done';b.onclick=()=>{cur=i;render()};p.appendChild(b)})}
-function move(d){cur=Math.min(QS.length-1,Math.max(0,cur+d));render()}
-function submitQuiz(){clearInterval(tick);let score=0,ok=0,bad=0,skip=0,h='';
-QS.forEach((q,i)=>{if(ans[i]===-1)skip++;else if(ans[i]===q.a){score+=1;ok++}else{score-=0.25;bad++}
-h+='<div class="card"><b>Q'+(i+1)+'.</b> '+q.q+'<br>';q.o.forEach((t,j)=>{let c=j===q.a?'correct':(j===ans[i]?'wrong':'');h+='<button class="opt '+c+'" disabled>'+'ABCD'[j]+'. '+t+'</button>'});h+='<div class="exp"><b>Explanation:</b> '+q.e+'</div></div>'});
-document.getElementById('quiz').style.display='none';let r=document.getElementById('result');r.style.display='block';
-r.innerHTML='<h2>Result</h2><p><b>Score: '+score.toFixed(2)+' / 25</b></p><p>Correct: '+ok+' &bull; Wrong: '+bad+' &bull; Skipped: '+skip+'</p><button onclick="location.reload()">Restart</button>'+h;window.scrollTo(0,0)}
-</script></body></html>
+OVL_BATCH_PLAYER({"batchId": "si-batch", "combos": ["combo-all"], "bind": "OVL-SI-BATCH-DEVICE-BIND-v1", "asset": "../assets/set100-si-gk-enc.js?v=20261219", "global": "OVL_ENC_SET100_SI_GK", "demoAsset": "../assets/si-batch-demo.js?v=20261219", "demoGlobal": "OVL_DEMO_SI_BATCH", "file": "OVL_SI_GK_Set01.html", "title": "SI GK Set 01", "label": "Odisha Police SI Set100"});
+</script>
+</body></html>

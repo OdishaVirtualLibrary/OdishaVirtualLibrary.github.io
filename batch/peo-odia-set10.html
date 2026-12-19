@@ -1,44 +1,37 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
 <title>OSSSC PEO/JA PEO/JA Odia Set 10 | Odisha Virtual Library</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#fdf6e9;color:#2b2118;font-size:16px;line-height:1.55}
-header{background:#6d1020;color:#fff8ec;padding:18px 16px;text-align:center}header h1{margin:0;font-size:26px;letter-spacing:.5px}header p{margin:4px 0 0;font-style:italic;color:#f3d9a4}
-.wrap{max-width:760px;margin:0 auto;padding:16px;position:relative}
-.wrap:before{content:"Odisha Virtual Library";position:fixed;inset:45% 0 auto;text-align:center;font-size:42px;color:rgba(109,16,32,.06);transform:rotate(-18deg);pointer-events:none;font-weight:bold}
-.card{background:#fffdf7;border:1px solid #e6d3ae;border-radius:14px;padding:18px;margin:14px 0;box-shadow:0 2px 10px rgba(0,0,0,.06);position:relative}
-button{background:#6d1020;color:#fff;border:0;border-radius:10px;padding:12px 20px;font-family:inherit;font-size:16px;cursor:pointer;margin:6px 6px 6px 0}
-button.alt{background:#fff;color:#6d1020;border:2px solid #6d1020}
-.opt{display:block;width:100%;text-align:left;background:#fff8ec;color:#2b2118;border:1.5px solid #d9bd8a;margin:8px 0;padding:12px}
-.opt.sel{background:#6d1020;color:#fff}.opt.correct{background:#1e6b34;color:#fff}.opt.wrong{background:#a11;color:#fff}
-#timer{font-weight:bold;color:#6d1020}.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-.palette{display:flex;flex-wrap:wrap;gap:6px}.palette button{padding:6px 10px;font-size:13px;background:#efe0c3;color:#6d1020}.palette button.done{background:#6d1020;color:#fff}
-.exp{background:#fdf1d7;border-left:4px solid #6d1020;padding:10px 12px;margin-top:10px;white-space:pre-wrap;word-wrap:break-word}
-footer{text-align:center;padding:20px 12px;color:#6d1020;font-size:14px}footer a{color:#6d1020}
-@media(max-width:412px){body{font-size:15px}header h1{font-size:22px}.wrap{padding:10px}}
-</style></head><body>
-<header><h1>Odisha Virtual Library</h1><p>Explore. Learn. Grow.</p></header>
-<div class="wrap">
-<div class="card" id="start"><h2>OSSSC PEO/JA PEO/JA Odia Set 10</h2><p>Mathematics — Arithmetic, Algebra, Geometry and Mensuration</p><p>25 Questions &bull; 25 Minutes &bull; +1 for correct, &minus;0.25 for wrong</p><button onclick="startQuiz()">Start Test</button></div>
-<div class="card" id="quiz" style="display:none">
-<div class="meta"><span id="qno"></span><span id="timer">25:00</span></div>
-<div class="palette" id="pal"></div>
-<h3 id="qtext"></h3><div id="opts"></div>
-<button class="alt" onclick="move(-1)">Previous</button><button class="alt" onclick="move(1)">Next</button>
-<button onclick="submitQuiz()">Submit</button></div>
-<div class="card" id="result" style="display:none"></div>
-</div>
-<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> &bull; <a href="https://t.me/GovernmentJob_Odisha">t.me/GovernmentJob_Odisha</a> &bull; <a href="https://t.me/CURRENT_AFFAIRS_REGULARLY">t.me/CURRENT_AFFAIRS_REGULARLY</a><br>Contact: @bunnytapas</footer>
+body{font-family:system-ui,Arial,sans-serif;margin:0;background:#fff8ec;color:#3a2a1a}
+header{background:#7b1e1e;color:#fff8ec;padding:16px;text-align:center}
+header h1{margin:0;font-size:20px}header p{margin:4px 0 0;font-size:13px;color:#f2cf6b}
+main{max-width:820px;margin:0 auto;padding:14px}
+.ovlb-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:10px 0}
+.ovlb-submit{background:#7b1e1e;color:#fff;border:0;border-radius:10px;padding:10px 18px;font-weight:700;cursor:pointer}
+.ovlb-result{background:#14532d;color:#fff;border-radius:12px;padding:14px;margin:10px 0;font-weight:700}
+.ovlb-q{background:#fff;border:1px solid #e8d9b8;border-radius:14px;padding:14px;margin:12px 0}
+.ovlb-qt{font-weight:700;white-space:pre-wrap;margin-bottom:10px}
+.ovlb-img{max-width:100%;border-radius:8px;margin:6px 0}
+.ovlb-opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border:1px solid #c9a86a;border-radius:10px;background:#fffdf6;cursor:pointer;font-size:15px}
+.ovlb-opt.ok{background:#dcfce7;border-color:#16a34a}
+.ovlb-opt.no{background:#fee2e2;border-color:#dc2626}
+.ovlb-exp{background:#fff8ec;border-left:4px solid #b8860b;border-radius:8px;padding:10px 12px;margin-top:10px;white-space:pre-wrap}
+.ovlb-demohead{background:linear-gradient(90deg,#b8860b,#e0a526);color:#fff;font-weight:700;text-align:center;padding:10px;border-radius:12px;margin:10px 0}
+.ovlb-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.ovlb-tab{border:1px solid #b8860b;background:#fff;border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:600}
+.ovlb-tab.on{background:#7b1e1e;color:#fff}
+footer{text-align:center;padding:18px;font-size:13px}
+</style>
+<script src="../assets/ovl-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-enc-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-batch-player.js?v=20261219"></script>
+</head><body>
+<header><h1 id="ovlbTitle">OSSSC PEO/JA PEO/JA Odia Set 10</h1><p>Odisha Virtual Library · 🔒 Paid Batch</p></header>
+<main><div id="ovlbApp"><p>Loading…</p></div></main>
+<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> · Contact: @bunnytapas</footer>
 <script>
-const QS=[{"q": "ପିଳେହି ପାଣି ହେବା । ଏହି ଋଢିର ଅଥ କ ' ଣ ?", "o": ["ଆଶ୍ଚଯ ହେବା", "ଅଧକ ଖୁସି ହେବା", "ଭୟରେ ଛାନିଆ ହେବା", "ରାଗିଯିବା"], "a": 2, "e": "PYQ: OSSC CRE 2025 • RankMitra\nଭୟରେ ଶରୀର ନିସ୍ତେଜ ହୋଇଯିବାକୁ ପିଳେହି ପାଣି ହେବା କୁହାଯାଏ। Answer: ଭୟରେ ଛାନିଆ ହେବା"}, {"q": "'ଅରେ! ତୁମେ ଆସିଗଲ?' — 'ଅରେ' କେଉଁ ଅବ୍ୟୟ?", "o": ["ଅନୁକରଣ", "ସମୁଚ୍ଚୟ", "କ୍ରିୟା ବିଶେଷଣ", "ସମ୍ବୋଧନ"], "a": 3, "e": "'ଅରେ' ଆଶ୍ଚର୍ଯ୍ୟ ଭାବ ପ୍ରକାଶ କରି ସମ୍ବୋଧନ କରୁଥିବାରୁ ସମ୍ବୋଧନ ଅବ୍ୟୟ। ଭାବ ପ୍ରକାଶକ ଶବ୍ଦ ଏହି ବର୍ଗରେ ପଡ଼େ। Answer: ସମ୍ବୋଧନ"}, {"q": "ଶଦ୍ଧାବାନ' କେଉଁ ପଯ୍ଯୀୟର ପଦ ଚିହ୍ନାଅ ?", "o": ["କୃଦନ୍ତ", "କ୍ରିୟା", "ତବିତ", "କାରକ"], "a": 2, "e": "OVL Practice: Odia Grammar Previous Year & Practice Sets (2019)\nସଠିକ୍ ଉତ୍ତର: ତବିତ। Answer: ତବିତ"}, {"q": "'ଦୁଗୁଣ ଲାଭ।' — 'ଦୁଗୁଣ' କେଉଁ ବିଶେଷଣ?", "o": ["ପରିମାଣବାଚକ", "ସଂଖ୍ୟାବାଚକ (ଗୁଣିତବାଚକ)", "ଗୁଣବାଚକ", "ନିର୍ଦ୍ଦେଶବାଚକ"], "a": 1, "e": "'ଦୁଗୁଣ' ଗୁଣନ ସଂଖ୍ୟା ବୁଝାଉଥିବାରୁ ଗୁଣିତବାଚକ ସଂଖ୍ୟାବାଚକ ବିଶେଷଣ। ଦୁଇଗୁଣ, ତିନିଗୁଣ ଏହି ବର୍ଗର ଉଦାହରଣ। Answer: ସଂଖ୍ୟାବାଚକ (ଗୁଣିତବାଚକ)"}, {"q": "'ନିଜେ ନିଜର କାମ କର।' — 'ନିଜେ' କେଉଁ ସର୍ବନାମ?", "o": ["ପୁରୁଷବାଚକ", "ଅନିଶ୍ଚୟବାଚକ", "ଆତ୍ମବାଚକ", "ସମ୍ବନ୍ଧବାଚକ"], "a": 2, "e": "'ନିଜେ' ବାକ୍ୟର କର୍ତ୍ତାଙ୍କ ନିଜକୁ ଫେରି ବୁଝାଉଥିବାରୁ ଆତ୍ମବାଚକ ସର୍ବନାମ। ଆତ୍ମବାଚକ ସର୍ବନାମ ଜୋର ଦେବା ପାଇଁ ପୁରୁଷବାଚକ ସହିତ ମିଶି ବ୍ୟବହୃତ ହୁଏ। Answer: ଆତ୍ମବାଚକ"}, {"q": "‘ଚିହ୍ନା ବ୍ରାହ୍ମଣର ପଇତା ଲୋଡ଼ା ନାହିଁ’ ଲୋକବାଣୀର ଅର୍ଥ କେଉଁଟି?", "o": ["ଚିନ୍ତା ଶରୀରକୁ ଓ ଲୁଣ ହାଣ୍ଡିକୁ ଅଳ୍ପାୟୁ କରେ", "ଶକ୍ତିଶାଳୀର ଶକ୍ତି ସୀମିତ", "ମୂଲ୍ୟହୀନ ଜିନିଷ ହଜିଲେ ମୂଲ୍ୟବାନ କହିବା", "ପରିଚିତ ବ୍ୟକିର ପରିଚୟ ପ୍ରଦାନ ଅନାବଶ୍ୟକ"], "a": 3, "e": "‘ଚିହ୍ନା ବ୍ରାହ୍ମଣର ପଇତା ଲୋଡ଼ା ନାହିଁ’ ର ଅର୍ଥ ପରିଚିତ ବ୍ୟକିର ପରିଚୟ ପ୍ରଦାନ ଅନାବଶ୍ୟକ। Answer: ପରିଚିତ ବ୍ୟକିର ପରିଚୟ ପ୍ରଦାନ ଅନାବଶ୍ୟକ"}, {"q": "ଘୁଷୁରିକୁ ପାରିଲା କବଳା - କେଉଁ ଅର୍ଥରେ ବ୍ୟବହୃତ ?", "o": ["ଅଯୋଗ୍ୟ ବ୍ୟକ୍ତି ପାଇଁ ଉନ୍ନତ ପରିଚର୍ଯ୍ୟା", "ଘୁଷୁରିକୁ କବଳା ଭଲ ଲାଗେ", "ଘୁଷୁରିକି କବଳା ଦେବା", "କବଳା ଘୁଷୁରି ପାଇଁ ଭଲ ଖାଦ୍ୟ"], "a": 0, "e": "'ଘୁଷୁରିକୁ ପାରିଲା କବଳା' ରୂଢ଼ିର ଅର୍ଥ ଅଯୋଗ୍ୟ ବ୍ୟକ୍ତି ପାଇଁ ଉନ୍ନତ ପରିଚର୍ଯ୍ୟା । Answer: ଅଯୋଗ୍ୟ ବ୍ୟକ୍ତି ପାଇଁ ଉନ୍ନତ ପରିଚର୍ଯ୍ୟା"}, {"q": "'ପ୍ରଥମ ଶ୍ରେଣୀ।' — 'ପ୍ରଥମ' କେଉଁ ବିଶେଷଣ?", "o": ["ସଂଖ୍ୟାବାଚକ (କ୍ରମବାଚକ)", "ସଂଖ୍ୟାବାଚକ", "ସଂଖ୍ୟାବାଚକ (ଗୁଣିତବାଚକ)", "ବାଚକ"], "a": 0, "e": "'ପ୍ରଥମ' କ୍ରମ ବୁଝାଉଥିବାରୁ କ୍ରମବାଚକ ସଂଖ୍ୟାବାଚକ ବିଶେଷଣ। କ୍ରମବାଚକ ଶବ୍ଦ ସଂଖ୍ୟାବାଚକର ଏକ ଉପବର୍ଗ ଅଟେ। Answer: ସଂଖ୍ୟାବାଚକ (କ୍ରମବାଚକ)"}, {"q": "ତା ଆଖିରୁ ଲୁହ ଝରୁଛି | ରେଖାର୍କିତ ପଦ କେଉଁ ବିଶେଷ୍ଯ ଅନ୍ତର୍ଗତ ?", "o": ["ନାମ", "ଜାତି", "ବସ୍ତୁ", "ଗୁଣ"], "a": 2, "e": "OVL Practice: Odia Grammar Previous Year & Practice Sets (2019)\nସଠିକ୍ ଉତ୍ତର: ବସ୍ତୁ। Answer: ବସ୍ତୁ"}, {"q": "‘ଏକା ତୁଣ୍ଡରେ ଉଆ ଉଷୁନା’ ଲୋକବାଣୀର ଅର୍ଥ କେଉଁଟି?", "o": ["ସମସ୍ତଙ୍କୁ ଅବଜ୍ଞା କରିବା ପ୍ରାଣୀହିତ ନିହିତ", "ସବୁ କାମକୁ ଅର୍ଥ ଦରକାର", "ବାଛବିଚାର ନ କରି ଖାଦ୍ୟଖାଇବା ଉଚିତ", "ଜଣେ ଲୋକର ମୁହଁରେ ଦୁଇଟି ବିପରୀତ କଥା"], "a": 3, "e": "‘ଏକା ତୁଣ୍ଡରେ ଉଆ ଉଷୁନା’ ର ଅର୍ଥ ଜଣେ ଲୋକର ମୁହଁରେ ଦୁଇଟି ବିପରୀତ କଥା। Answer: ଜଣେ ଲୋକର ମୁହଁରେ ଦୁଇଟି ବିପରୀତ କଥା"}, {"q": "'ଟପର ଟପର ମେଘ ବରଷିଲା' - ଏଠାରେ 'ଟପର ଟପର' କେଉଁ ପ୍ରକାର ପଦ?", "o": ["କ୍ରିୟା ପଦ", "ସର୍ବନାମ ପଦ", "ବିଶେଷଣ ପଦ", "ଅବ୍ୟୟ ପଦ"], "a": 3, "e": "PYQ: Odisha Police SI 2023 • ଟପର ଟପର ଶବ୍ଦର ରୂପ ବଦଳେ ନାହିଁ, ତେଣୁ ଅବ୍ୟୟ ପଦ। Answer: ଅବ୍ୟୟ ପଦ"}, {"q": "ସମ୍ବନ୍ଧ ପଦ ସହିତ କେଉଁ ବିଭକ୍ତି ଯୋଗ ହୁଏ?", "o": ["ଚତୁର୍ଥୀ", "ଷଷ୍ଠୀ", "ସପ୍ତମୀ", "ପ୍ରଥମା"], "a": 1, "e": "PYQ: OPSC ASO 2022 • ସମ୍ବନ୍ଧ ଦେଖାଇବାକୁ ଷଷ୍ଠୀ ବିଭକ୍ତି ଯୋଗ ହୁଏ। Answer: ଷଷ୍ଠୀ"}, {"q": "ଛୋଟ କଥାକୁ ବଡ଼ କରି ପ୍ରଚାର କରିବା - ଏହି ଅର୍ଥ ବୁଝାଉଥିବା ରୂଢ଼ିଟି କେଉଁଟି ?", "o": ["ତିଳକୁ ତାଳ କରିବା", "ଜିରାରୁ ଶିରା କାଡ଼ିବା", "ଛାଣ୍ଡି ଛାଙ୍କିବା", "ତାଳକୁ ତିଳ କରିବା"], "a": 0, "e": "ଛୋଟ କଥାକୁ ବଡ଼ କରି ପ୍ରଚାର କରିବା ଅର୍ଥରେ 'ତିଳକୁ ତାଳ କରିବା' ରୂଢ଼ି ବ୍ୟବହୃତ । Answer: ତିଳକୁ ତାଳ କରିବା"}, {"q": "‘ପବନ ଅତି ଧୀରେ ବହୁଅଛି’ — ଉକ୍ତ ବାକ୍ୟରେ କେଉଁଟି କ୍ରିୟା ବିଶେଷଣର ବିଶେଷଣ?", "o": ["ପବନ", "ଅତି", "ଧୀରେ", "ବହୁଅଛି"], "a": 1, "e": "PYQ: OPSC ASO 2022 • ଧୀରେ କ୍ରିୟା ବିଶେଷଣ, ଆଉ ଅତି ତାର ବିଶେଷଣ ଅଟେ। Answer: ଅତି"}, {"q": "‘ଅନ୍ନ’ ଏବଂ ‘ଅନ୍ୟ’ ଶବ୍ଦ ଦୁଇଟିର ଅର୍ଥ କ୍ରମରେ କେଉଁଟି?", "o": ["ଅପର ଓ ଖାଦ୍ୟ", "ଖାଦ୍ୟ ଓ ଅପର", "ଖାଦ୍ୟ ଓ ଜଳ", "ଭାତ ଓ ଅପର"], "a": 1, "e": "‘ଅନ୍ନ’ ଶବ୍ଦର ଅର୍ଥ ଖାଦ୍ୟ ବା ଭାତ। ‘ଅନ୍ୟ’ ଶବ୍ଦର ଅର୍ଥ ଅପର ବା ଭିନ୍ନ ଲୋକ। ସଠିକ୍ ଉତ୍ତର: ଖାଦ୍ୟ ଓ ଅପର। Answer: ଖାଦ୍ୟ ଓ ଅପର"}, {"q": "ସାଧନା ହିଁ ସିଦ୍ଧିର ଜନକ - ଏହି ଅର୍ଥ ବୁଝାଉଥିବା ଲୋକବାଣୀଟି କଣ ?", "o": ["ଖୋଳ ପର୍ବତ ମାର ମୂଷା", "ଅଳସୁଆର ବାରବାଟୀ ଚାଷ", "ଜୋର ଯାର ମୁଲକ ତାର", "କଷ୍ଟ କଲେ କୃଷ୍ଣ ମିଳେ"], "a": 3, "e": "ସାଧନା ହିଁ ସିଦ୍ଧିର ଜନକ ଅର୍ଥରେ 'କଷ୍ଟ କଲେ କୃଷ୍ଣ ମିଳେ' ଲୋକବାଣୀ ବ୍ୟବହୃତ । Answer: କଷ୍ଟ କଲେ କୃଷ୍ଣ ମିଳେ"}, {"q": "ସୀତା କହିଲେ, “ହନୁମାନ ଏ ମୁଦ୍ରିକା ଗ୍ରହଣ କର” – କେଉଁ ପ୍ରକାରର ବାକ୍ୟ?", "o": ["ପରୋକ୍ଷ ଉକ୍ତି ମୂଳକ ବାକ୍ୟ", "ପ୍ରତ୍ୟକ୍ଷ ଉକ୍ତି ମୂଳକ ବାକ୍ୟ", "ବିସ୍ମୟାତ୍ମକ ବାକ୍ୟ", "ପ୍ରଶ୍ନାତ୍ମକ ବାକ୍ୟ"], "a": 1, "e": "PYQ: OPSC ASO 2025 • ବକ୍ତାଙ୍କ କଥା ଯେପରି ଅଛି ସେପରି ରହିଲେ ପ୍ରତ୍ୟକ୍ଷ ଉକ୍ତି। Answer: ପ୍ରତ୍ୟକ୍ଷ ଉକ୍ତି ମୂଳକ ବାକ୍ୟ"}, {"q": "ପଣ୍ତିତ ଗୋପବନ୍ଧୁ ଦାସଙ୍କର ଓଡିଶାର ଜନ- ସାଧାରଣଙ୍କୁ ଜାଗ୍ରତ କରିବାର ଲକ୍ଷ୍ୟ କଣ ଥଲା ?", "o": ["ଓଡିଶାକୁ ଦାରିଦ୍ୟ୍ ଓ ଅଶିକ୍ଷାରୁ ମୁକ୍ତ କରିବା ଦାବୀ", "ସ୍ଵତନ୍ତ୍ର ଓଡିଶା ପ୍ରଦେଶ ଗଠନ କରିବା ଦାବୀ", "ଓଡିଆଙ୍କର ସ୍ଵତନ୍ତ୍ର ପରିଚୟ ରକ୍ଷାକରିବା ଦାବୀ", "ସଚେତନତା ସ୍ତର ବୃଦ୍ଧିରେ ସମର୍ଥ ହେବା ଦାବୀ"], "a": 1, "e": "OVL Practice: Odia Grammar Previous Year & Practice Sets (2019)\nସଠିକ୍ ଉତ୍ତର: ସ୍ଵତନ୍ତ୍ର ଓଡିଶା ପ୍ରଦେଶ ଗଠନ କରିବା ଦାବୀ। Answer: ସ୍ଵତନ୍ତ୍ର ଓଡିଶା ପ୍ରଦେଶ ଗଠନ କରିବା ଦାବୀ"}, {"q": "“ ସମାନେ ନିଜ ପରିଶ୍ରମରେ ଚଳନ୍ତି” ବାକ୍ୟର ଗଠନ ଦୃଷ୍ଟିରୁ କେଉ ପ୍ରକାର ସୂଚାଅ ?", "o": ["ସରଳ", "ଜଟିଳ", "ଯୋଗିକ", "ଅକ୍ଷର"], "a": 0, "e": "OVL Practice: Odia Grammar Previous Year & Practice Sets (2019)\nସଠିକ୍ ଉତ୍ତର: ସରଳ। Answer: ସରଳ"}, {"q": "ଦ୍ଵିକର୍ମକ କ୍ରିୟାରେ ସାଧାରଣତଃ କେଉଁ କର୍ମ ଗୌଣ?", "o": ["ପ୍ରାଣୀବାଚକ", "ଅପ୍ରାଣୀବାଚକ", "ସ୍ଥାନବାଚକ", "କାଳବାଚକ"], "a": 0, "e": "PYQ: OPSC ASO 2022 • ଦ୍ଵିକର୍ମକ କ୍ରିୟାରେ ପ୍ରାଣୀବାଚକ କର୍ମଟି ଗୌଣ ବୋଲି ଧରାଯାଏ। Answer: ପ୍ରାଣୀବାଚକ"}, {"q": "ଶିଷ୍ୟ ଗୁରୁଙ୍କୁ ପ୍ରଣାମପୂର୍ବକ କହିଲା ଧୈର୍ଯ୍ୟ ସହକାରେ ଅପେକ୍ଷା କରନ୍ତୁ । ରେଖାର୍କିତ ପଦ ଦୟ ର ବିଶେଷଣ ସ୍ଥିର କର ?", "o": ["କ୍ରିୟାଜ ବିଶେଷଣ", "କ୍ରିୟା ବିଶେଷଣ", "କ୍ରିୟା ବିଶେଷଣର ବିଶେଷଣ", "ବିଶେଷଣର ବିଶେଷଣ"], "a": 1, "e": "OVL Practice: Odia Grammar Previous Year & Practice Sets (2019)\nସଠିକ୍ ଉତ୍ତର: କ୍ରିୟା ବିଶେଷଣ। Answer: କ୍ରିୟା ବିଶେଷଣ"}, {"q": "'ସୁନ୍ଦର ଫୁଲ।' — 'ସୁନ୍ଦର' କେଉଁ ବିଶେଷଣ?", "o": ["ଗୁଣବାଚକ", "ସଂଖ୍ୟାବାଚକ", "ପରିମାଣବାଚକ", "ନିର୍ଦ୍ଦେଶବାଚକ"], "a": 0, "e": "'ସୁନ୍ଦର' ଫୁଲର ଗୁଣ ବୁଝାଉଥିବାରୁ ଗୁଣବାଚକ ବିଶେଷଣ। ଗୁଣବାଚକ ନାମର ଗୁଣ, ରୂପ ବା ଅବସ୍ଥା ପ୍ରକାଶ କରେ। Answer: ଗୁଣବାଚକ"}, {"q": "‘ଢିଙ୍କିଶାଳ କଥା ନ ଜାଣି ଢେଙ୍କାନାଳ କଥା କହିବା’ ଲୋକବାଣୀର ଅର୍ଥ କେଉଁଟି?", "o": ["ନିଜ ଅଞ୍ଚଳ ବିଷୟରେ ଅଜ୍ଞ ରହି ଦୂରଦେଶ ସମ୍ବନ୍ଧରେ ବଖାଣିବା", "କାମିକା ଲୋକ ସବୁ ସ୍ଥାନରେ କାମ କରିପାରେ", "ଧନହୀନ ଲୋକର ଦେଖେଇହେବା ଢଙ୍ଗ", "ସତର୍କତା ଲୋକକୁ ବିପଦମୁକ୍ତ କରେ"], "a": 0, "e": "‘ଢିଙ୍କିଶାଳ କଥା ନ ଜାଣି ଢେଙ୍କାନାଳ କଥା କହିବା’ ର ଅର୍ଥ ନିଜ ଅଞ୍ଚଳ ବିଷୟରେ ଅଜ୍ଞ ରହି ଦୂରଦେଶ ସମ୍ବନ୍ଧରେ ବଖାଣିବା। Answer: ନିଜ ଅଞ୍ଚଳ ବିଷୟରେ ଅଜ୍ଞ ରହି ଦୂରଦେଶ ସମ୍ବନ୍ଧରେ ବଖାଣିବା"}, {"q": "&#34; ଚିନିବୁହା ବଳଦ &#34; - ଏହି ରୂଢିର ଠିକ୍ ଅଥ କଣ ?", "o": ["ଫଳ ଆଶା କରି କାମ କରିବା ।", "ଅଳସ ହୋଇ ରହିବା ।", "ଫଳ ଭୋଗର ଆଶା ନରଖ କେବଳ କାମ କରିବା ।", "ଅନ କୁ କୌଣସି କାମରେ ଠକିବା ।"], "a": 2, "e": "PYQ: OSSC CRE 2025 • RankMitra\nଚିନି ବୁହା ବଳଦ ଫଳ ନ ଭୋଗି କେବଳ କାମ କରେ। Answer: ଫଳ ଭୋଗର ଆଶା ନରଖ କେବଳ କାମ କରିବା ।"}, {"q": "‘ଏକା ହାତରେ ତାଳି ବାଜେ ନାହିଁ’ ଲୋକବାଣୀର ଅର୍ଥ କେଉଁଟି?", "o": ["ଜଣକଦ୍ଵାରା କଳି ସମ୍ଭବ ନୁହେଁ", "ସବୁ କାମକୁ ଅର୍ଥ ଦରକାର", "ସମସ୍ତଙ୍କୁ ଅବଜ୍ଞା କରିବା ପ୍ରାଣୀହିତ ନିହିତ", "ଏକତା ବଳରେ ଅସାଧ୍ ସାଧନ କରିହୁଏ"], "a": 0, "e": "‘ଏକା ହାତରେ ତାଳି ବାଜେ ନାହିଁ’ ର ଅର୍ଥ ଜଣକଦ୍ଵାରା କଳି ସମ୍ଭବ ନୁହେଁ। Answer: ଜଣକଦ୍ଵାରା କଳି ସମ୍ଭବ ନୁହେଁ"}];
-let cur=0,ans=Array(QS.length).fill(-1),left=25*60,tick=null;
-function startQuiz(){document.getElementById('start').style.display='none';document.getElementById('quiz').style.display='block';render();tick=setInterval(()=>{left--;let m=String(Math.floor(left/60)).padStart(2,'0'),s=String(left%60).padStart(2,'0');document.getElementById('timer').textContent=m+':'+s;if(left<=0)submitQuiz()},1000)}
-function render(){let q=QS[cur];document.getElementById('qno').textContent='Question '+(cur+1)+' / '+QS.length;document.getElementById('qtext').textContent=q.q;
-let o=document.getElementById('opts');o.innerHTML='';q.o.forEach((t,i)=>{let b=document.createElement('button');b.className='opt'+(ans[cur]===i?' sel':'');b.textContent='ABCD'[i]+'. '+t;b.onclick=()=>{ans[cur]=i;render()};o.appendChild(b)});
-let p=document.getElementById('pal');p.innerHTML='';QS.forEach((_,i)=>{let b=document.createElement('button');b.textContent=i+1;if(ans[i]>=0)b.className='done';b.onclick=()=>{cur=i;render()};p.appendChild(b)})}
-function move(d){cur=Math.min(QS.length-1,Math.max(0,cur+d));render()}
-function submitQuiz(){clearInterval(tick);let score=0,ok=0,bad=0,skip=0,h='';
-QS.forEach((q,i)=>{if(ans[i]===-1)skip++;else if(ans[i]===q.a){score+=1;ok++}else{score-=0.25;bad++}
-h+='<div class="card"><b>Q'+(i+1)+'.</b> '+q.q+'<br>';q.o.forEach((t,j)=>{let c=j===q.a?'correct':(j===ans[i]?'wrong':'');h+='<button class="opt '+c+'" disabled>'+'ABCD'[j]+'. '+t+'</button>'});h+='<div class="exp"><b>Explanation:</b> '+q.e+'</div></div>'});
-document.getElementById('quiz').style.display='none';let r=document.getElementById('result');r.style.display='block';
-r.innerHTML='<h2>Result</h2><p><b>Score: '+score.toFixed(2)+' / 25</b></p><p>Correct: '+ok+' &bull; Wrong: '+bad+' &bull; Skipped: '+skip+'</p><button onclick="location.reload()">Restart</button>'+h;window.scrollTo(0,0)}
-</script></body></html>
+OVL_BATCH_PLAYER({"batchId": "peo-batch", "combos": ["combo-all"], "bind": "OVL-PEO-BATCH-DEVICE-BIND-v1", "asset": "../assets/peo-batch-enc.js?v=20261219", "global": "OVL_ENC_PEO_BATCH", "demoAsset": "../assets/peo-batch-demo.js?v=20261219", "demoGlobal": "OVL_DEMO_PEO_BATCH", "file": "peo-odia-set10.html", "title": "OSSSC PEO/JA PEO/JA Odia Set 10", "label": "OSSSC PEO/JA Paid Batch (100 sets)"});
+</script>
+</body></html>

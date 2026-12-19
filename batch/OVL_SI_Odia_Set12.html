@@ -1,44 +1,37 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
 <title>SI Odia Set 12 | Odisha Virtual Library</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#fdf6e9;color:#2b2118;font-size:16px;line-height:1.55}
-header{background:#6d1020;color:#fff8ec;padding:18px 16px;text-align:center}header h1{margin:0;font-size:26px;letter-spacing:.5px}header p{margin:4px 0 0;font-style:italic;color:#f3d9a4}
-.wrap{max-width:760px;margin:0 auto;padding:16px;position:relative}
-.wrap:before{content:"Odisha Virtual Library";position:fixed;inset:45% 0 auto;text-align:center;font-size:42px;color:rgba(109,16,32,.06);transform:rotate(-18deg);pointer-events:none;font-weight:bold}
-.card{background:#fffdf7;border:1px solid #e6d3ae;border-radius:14px;padding:18px;margin:14px 0;box-shadow:0 2px 10px rgba(0,0,0,.06);position:relative}
-button{background:#6d1020;color:#fff;border:0;border-radius:10px;padding:12px 20px;font-family:inherit;font-size:16px;cursor:pointer;margin:6px 6px 6px 0}
-button.alt{background:#fff;color:#6d1020;border:2px solid #6d1020}
-.opt{display:block;width:100%;text-align:left;background:#fff8ec;color:#2b2118;border:1.5px solid #d9bd8a;margin:8px 0;padding:12px}
-.opt.sel{background:#6d1020;color:#fff}.opt.correct{background:#1e6b34;color:#fff}.opt.wrong{background:#a11;color:#fff}
-#timer{font-weight:bold;color:#6d1020}.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-.palette{display:flex;flex-wrap:wrap;gap:6px}.palette button{padding:6px 10px;font-size:13px;background:#efe0c3;color:#6d1020}.palette button.done{background:#6d1020;color:#fff}
-.exp{background:#fdf1d7;border-left:4px solid #6d1020;padding:10px 12px;margin-top:10px;white-space:pre-wrap;word-wrap:break-word}
-footer{text-align:center;padding:20px 12px;color:#6d1020;font-size:14px}footer a{color:#6d1020}
-@media(max-width:412px){body{font-size:15px}header h1{font-size:22px}.wrap{padding:10px}}
-</style></head><body>
-<header><h1>Odisha Virtual Library</h1><p>Explore. Learn. Grow.</p></header>
-<div class="wrap">
-<div class="card" id="start"><h2>SI Odia Set 12</h2><p>Odia Language — Grammar, Vocabulary and Usage</p><p>25 Questions &bull; 25 Minutes &bull; +1 for correct, &minus;0.25 for wrong</p><button onclick="startQuiz()">Start Test</button></div>
-<div class="card" id="quiz" style="display:none">
-<div class="meta"><span id="qno"></span><span id="timer">25:00</span></div>
-<div class="palette" id="pal"></div>
-<h3 id="qtext"></h3><div id="opts"></div>
-<button class="alt" onclick="move(-1)">Previous</button><button class="alt" onclick="move(1)">Next</button>
-<button onclick="submitQuiz()">Submit</button></div>
-<div class="card" id="result" style="display:none"></div>
-</div>
-<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> &bull; <a href="https://t.me/GovernmentJob_Odisha">t.me/GovernmentJob_Odisha</a> &bull; <a href="https://t.me/CURRENT_AFFAIRS_REGULARLY">t.me/CURRENT_AFFAIRS_REGULARLY</a><br>Contact: @bunnytapas</footer>
+body{font-family:system-ui,Arial,sans-serif;margin:0;background:#fff8ec;color:#3a2a1a}
+header{background:#7b1e1e;color:#fff8ec;padding:16px;text-align:center}
+header h1{margin:0;font-size:20px}header p{margin:4px 0 0;font-size:13px;color:#f2cf6b}
+main{max-width:820px;margin:0 auto;padding:14px}
+.ovlb-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:10px 0}
+.ovlb-submit{background:#7b1e1e;color:#fff;border:0;border-radius:10px;padding:10px 18px;font-weight:700;cursor:pointer}
+.ovlb-result{background:#14532d;color:#fff;border-radius:12px;padding:14px;margin:10px 0;font-weight:700}
+.ovlb-q{background:#fff;border:1px solid #e8d9b8;border-radius:14px;padding:14px;margin:12px 0}
+.ovlb-qt{font-weight:700;white-space:pre-wrap;margin-bottom:10px}
+.ovlb-img{max-width:100%;border-radius:8px;margin:6px 0}
+.ovlb-opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border:1px solid #c9a86a;border-radius:10px;background:#fffdf6;cursor:pointer;font-size:15px}
+.ovlb-opt.ok{background:#dcfce7;border-color:#16a34a}
+.ovlb-opt.no{background:#fee2e2;border-color:#dc2626}
+.ovlb-exp{background:#fff8ec;border-left:4px solid #b8860b;border-radius:8px;padding:10px 12px;margin-top:10px;white-space:pre-wrap}
+.ovlb-demohead{background:linear-gradient(90deg,#b8860b,#e0a526);color:#fff;font-weight:700;text-align:center;padding:10px;border-radius:12px;margin:10px 0}
+.ovlb-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.ovlb-tab{border:1px solid #b8860b;background:#fff;border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:600}
+.ovlb-tab.on{background:#7b1e1e;color:#fff}
+footer{text-align:center;padding:18px;font-size:13px}
+</style>
+<script src="../assets/ovl-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-enc-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-batch-player.js?v=20261219"></script>
+</head><body>
+<header><h1 id="ovlbTitle">SI Odia Set 12</h1><p>Odisha Virtual Library · 🔒 Paid Batch</p></header>
+<main><div id="ovlbApp"><p>Loading…</p></div></main>
+<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> · Contact: @bunnytapas</footer>
 <script>
-const QS=[{"q": "ଶିବଙ୍କୁ ବୁଝାଉଥିବା ‘ମହେଶ୍ୱର’ ଶବ୍ଦଟି କେଉଁ ଦୁଇଟି ଶବ୍ଦ ମିଶି ଗଠିତ ହୋଇଛି, ତାହା ବାଛନ୍ତୁ।", "o": ["ମହା + ଈଶ୍ୱର", "ମହେ + ଶ୍ୱର", "ମହା + ଏଶ୍ୱର", "ମହ + ଈଶ୍ୱର"], "a": 0, "e": "ମହା ଶବ୍ଦର ‘ଆ’ ସହ ଈଶ୍ୱରର ‘ଈ’ ମିଶି ‘ଏ’ ହୋଇ ମହେଶ୍ୱର ହୋଇଛି। ଅନ୍ୟ ବିଚ୍ଛେଦଗୁଡ଼ିକରେ ମୂଳ ଶବ୍ଦ ବଦଳିଯାଇଛି।"}, {"q": "‘ନିର୍ଦ୍ଦୋଷ’ ଶବ୍ଦରେ କେଉଁ ପ୍ରକାର ସନ୍ଧି ହୋଇଛି?", "o": ["ବ୍ୟଞ୍ଜନ ସନ୍ଧି", "ବିସର୍ଗ ସନ୍ଧି", "କୌଣସି ସନ୍ଧି ନୁହେଁ", "ସ୍ୱର ସନ୍ଧି"], "a": 1, "e": "ନିଃ + ଦୋଷ = ନିର୍ଦ୍ଦୋଷ; ଏଠାରେ ବିସର୍ଗ ‘ର୍’ରେ ପରିଣତ ହେବାରୁ ଏହା ବିସର୍ଗ ସନ୍ଧି। ସ୍ୱର କିମ୍ବା ବ୍ୟଞ୍ଜନର ମିଶ୍ରଣ ଏଠାରେ ମୁଖ୍ୟ ନୁହେଁ।"}, {"q": "‘ପଞ୍ଚବଟୀ’ ଶବ୍ଦଟି କେଉଁ ସମାସର ଉଦାହରଣ?", "o": ["ଅବ୍ୟୟୀଭାବ ସମାସ", "ଦ୍ୱନ୍ଦ୍ୱ ସମାସ", "ଦ୍ୱିଗୁ ସମାସ", "ବହୁବ୍ରୀହି ସମାସ"], "a": 2, "e": "ପାଞ୍ଚ ବଟଗଛର ସମାହାର ବୁଝାଉଥିବାରୁ ପୂର୍ବପଦ ସଂଖ୍ୟାବାଚକ ଥିବା ଏହି ଶବ୍ଦ ଦ୍ୱିଗୁ ସମାସ। ଦ୍ୱନ୍ଦ୍ୱରେ ଉଭୟ ପଦ ପ୍ରଧାନ ଥାଏ, ଯାହା ଏଠାରେ ନାହିଁ।"}, {"q": "‘ସେ ବଜାରରୁ ଘରକୁ ଆସିଲା’ — ଏହି ବାକ୍ୟରେ ‘ବଜାରରୁ’ କେଉଁ କାରକ?", "o": ["କରଣ କାରକ", "ସମ୍ପ୍ରଦାନ କାରକ", "ଅଧିକରଣ କାରକ", "ଅପାଦାନ କାରକ"], "a": 3, "e": "ବଜାରରୁ ବିଚ୍ଛେଦ ହୋଇ ଆସିବା ବୁଝାଉଥିବାରୁ ‘ବଜାରରୁ’ ଅପାଦାନ କାରକ। ଏଠାରେ ଉପକରଣ, ଦାନର ପାତ୍ର କିମ୍ବା ଆଧାର ବୁଝାଉନାହିଁ।"}, {"q": "‘ପୁସ୍ତକର ପୃଷ୍ଠା’ରେ ‘ର’ କେଉଁ ବିଭକ୍ତିର ଚିହ୍ନ?", "o": ["ଷଷ୍ଠୀ ବିଭକ୍ତି", "ଦ୍ୱିତୀୟା ବିଭକ୍ତି", "ସପ୍ତମୀ ବିଭକ୍ତି", "ପ୍ରଥମା ବିଭକ୍ତି"], "a": 0, "e": "ସମ୍ବନ୍ଧ ବୁଝାଉଥିବା ‘ର’ ହେଉଛି ଷଷ୍ଠୀ ବିଭକ୍ତିର ଚିହ୍ନ। ପ୍ରଥମାରେ ଚିହ୍ନ ରହେ ନାହିଁ, ଦ୍ୱିତୀୟାରେ ‘କୁ’ ଏବଂ ସପ୍ତମୀରେ ‘ରେ’ ବ୍ୟବହୃତ ହୁଏ।"}, {"q": "‘ଅଧ୍ୟାପକ’ ଶବ୍ଦର ସ୍ତ୍ରୀଲିଙ୍ଗ ରୂପ କେଉଁଟି?", "o": ["ଅଧ୍ୟାପକାଣୀ", "ଅଧ୍ୟାପିକା", "ଅଧ୍ୟାପକୀ", "ଅଧ୍ୟାପିନୀ"], "a": 1, "e": "ମହିଳା ଅଧ୍ୟାପକଙ୍କୁ ଅଧ୍ୟାପିକା କୁହାଯାଏ। ଅନ୍ୟ ରୂପଗୁଡ଼ିକ ପ୍ରଚଳିତ ଶୁଦ୍ଧ ରୂପ ନୁହେଁ।"}, {"q": "‘ଅଭିଜ୍ଞ’ ଶବ୍ଦର ବିପରୀତ ଶବ୍ଦ କେଉଁଟି?", "o": ["ବିଜ୍ଞ", "ପ୍ରବୀଣ", "ଅନଭିଜ୍ଞ", "ଦକ୍ଷ"], "a": 2, "e": "ଅଭିଜ୍ଞ ଅର୍ଥାତ୍ ଅଭିଜ୍ଞତା ଥିବା ବ୍ୟକ୍ତି; ତା’ର ବିପରୀତ ହେଉଛି ଅନଭିଜ୍ଞ। ବିଜ୍ଞ, ପ୍ରବୀଣ ଓ ଦକ୍ଷ ସମାନାର୍ଥକ ଭାବ ଦିଅନ୍ତି।"}, {"q": "‘ସମୁଦ୍ର କୂଳରେ ଢେଉ ଆସେ’ ବାକ୍ୟରେ ଥିବା ‘ସମୁଦ୍ର’ ଶବ୍ଦ ବଦଳରେ ବ୍ୟବହାର ହୋଇପାରୁଥିବା ସମାନାର୍ଥକ ଶବ୍ଦଟି ବାଛନ୍ତୁ।", "o": ["ହ୍ରଦ", "ପୋଖରୀ", "ନଦୀ", "ସାଗର"], "a": 3, "e": "ସାଗର ହେଉଛି ସମୁଦ୍ରର ପର୍ଯ୍ୟାୟବାଚୀ। ନଦୀ, ହ୍ରଦ ଓ ପୋଖରୀ ଅଲଗା ଅଲଗା ଜଳାଶୟକୁ ବୁଝାଏ।"}, {"q": "‘ଚକ୍ଷୁଦାନ କରିବା’ ରୂଢ଼ିର ଅର୍ଥ କ’ଣ?", "o": ["ଉପକାର କରିବା", "ଚୋରି କରିବା", "ଆଖି ଦାନ କରିବା", "ଦେଖିବା"], "a": 1, "e": "ଏହି ରୂଢ଼ିର ଲାକ୍ଷଣିକ ଅର୍ଥ ହେଉଛି ଚୋରି କରିବା। ଶାବ୍ଦିକ ଅର୍ଥ ‘ଆଖି ଦାନ କରିବା’ ଏଠାରେ ଖାପ ଖାଏ ନାହିଁ।"}, {"q": "‘ଯିଏ ଅତ୍ୟଧିକ କଥା କହେ’ — ଏହା ପାଇଁ ଏକାପଦ କେଉଁଟି?", "o": ["ମୌନୀ", "ବକ୍ତା", "ବାଚାଳ", "ଶ୍ରୋତା"], "a": 2, "e": "ଅତ୍ୟଧିକ କଥା କହୁଥିବା ବ୍ୟକ୍ତିକୁ ବାଚାଳ କୁହାଯାଏ। ମୌନୀ ଅର୍ଥ କମ୍ କହୁଥିବା, ବକ୍ତା ଅର୍ଥ ଭାଷଣ ଦେଉଥିବା ଏବଂ ଶ୍ରୋତା ଅର୍ଥ ଶୁଣୁଥିବା ବ୍ୟକ୍ତି।"}, {"q": "‘ଗାଁ’ ଶବ୍ଦଟି କେଉଁ ଶ୍ରେଣୀର ଶବ୍ଦ?", "o": ["ଦେଶଜ", "ବିଦେଶୀ", "ତତ୍ସମ", "ତଦ୍ଭବ"], "a": 3, "e": "ସଂସ୍କୃତ ‘ଗ୍ରାମ’ ପରିବର୍ତ୍ତିତ ହୋଇ ‘ଗାଁ’ ହେବାରୁ ଏହା ତଦ୍ଭବ ଶବ୍ଦ। ଅପରିବର୍ତ୍ତିତ ‘ଗ୍ରାମ’ ହେଉଛି ତତ୍ସମ ରୂପ।"}, {"q": "‘ପ୍ରହାର’ ଶବ୍ଦରେ ‘ପ୍ର’ କ’ଣ?", "o": ["ଉପସର୍ଗ", "ସନ୍ଧି", "ପ୍ରତ୍ୟୟ", "ବିଭକ୍ତି"], "a": 0, "e": "ଶବ୍ଦର ଆଦିରେ ଯୋଡ଼ି ହୋଇ ଅର୍ଥ ବଦଳାଉଥିବା ‘ପ୍ର’ ହେଉଛି ଉପସର୍ଗ। ପ୍ରତ୍ୟୟ ଶବ୍ଦର ଶେଷରେ ଯୋଡ଼ି ହୁଏ।"}, {"q": "‘ମନୁଷ୍ୟତ୍ୱ’ ଶବ୍ଦରେ ‘ତ୍ୱ’ କେଉଁ ପ୍ରତ୍ୟୟ?", "o": ["କୃତ୍ ପ୍ରତ୍ୟୟ", "ଭାବବାଚକ ତଦ୍ଧିତ ପ୍ରତ୍ୟୟ", "ସ୍ତ୍ରୀ ପ୍ରତ୍ୟୟ", "ବହୁବଚନ ପ୍ରତ୍ୟୟ"], "a": 1, "e": "‘ତ୍ୱ’ ଯୋଡ଼ି ହୋଇ ମନୁଷ୍ୟର ଭାବ ବୁଝାଉଥିବାରୁ ଏହା ଭାବବାଚକ ତଦ୍ଧିତ ପ୍ରତ୍ୟୟ। ଏହା କ୍ରିୟାମୂଳରୁ କୃତ୍ ଭାବେ ଆସିନାହିଁ।"}, {"q": "‘ମାଟିର ମଣିଷ’ ଉପନ୍ୟାସର ରଚୟିତା କିଏ?", "o": ["କାହ୍ନୁଚରଣ ମହାନ୍ତି", "ସୁରେନ୍ଦ୍ର ମହାନ୍ତି", "କାଳିନ୍ଦୀ ଚରଣ ପାଣିଗ୍ରାହୀ", "ଗୋପୀନାଥ ମହାନ୍ତି"], "a": 2, "e": "‘ମାଟିର ମଣିଷ’ କାଳିନ୍ଦୀ ଚରଣ ପାଣିଗ୍ରାହୀଙ୍କ ପ୍ରସିଦ୍ଧ ଉପନ୍ୟାସ। ଗୋପୀନାଥ ମହାନ୍ତି ‘ପରଜା’ ଓ ‘ଅମୃତର ସନ୍ତାନ’ ପାଇଁ ପରିଚିତ।"}, {"q": "‘ପାଣ୍ଡୁଲିପି’ କାବ୍ୟ ସଂକଳନ ପାଇଁ ସାହିତ୍ୟ ଅକାଡେମୀ ପୁରସ୍କାର ପାଇଥିବା କବି କିଏ?", "o": ["କୁଞ୍ଜବିହାରୀ ଦାସ", "ରାଧାମୋହନ ଗଡ଼ନାୟକ", "ମାୟାଧର ମାନସିଂହ", "ସଚ୍ଚିଦାନନ୍ଦ ରାଉତରାୟ"], "a": 3, "e": "ସଚ୍ଚିଦାନନ୍ଦ ରାଉତରାୟ ‘ପାଣ୍ଡୁଲିପି’ ପାଇଁ ସାହିତ୍ୟ ଅକାଡେମୀ ପୁରସ୍କାର ପାଇଥିଲେ। ଅନ୍ୟମାନେ ମଧ୍ୟ ପ୍ରସିଦ୍ଧ କବି ହେଲେ ମଧ୍ୟ ଏହି କୃତି ତାଙ୍କର ନୁହେଁ।"}, {"q": "ଓଡ଼ିଆ ‘ମହାଭାରତ’ର ରଚୟିତା କିଏ?", "o": ["ସରଳା ଦାସ", "ଜଗନ୍ନାଥ ଦାସ", "ବଳରାମ ଦାସ", "ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ"], "a": 0, "e": "ଆଦିକବି ସରଳା ଦାସ ଓଡ଼ିଆ ମହାଭାରତ ରଚନା କରିଥିଲେ। ଜଗନ୍ନାଥ ଦାସ ଭାଗବତ ପାଇଁ ଏବଂ ବଳରାମ ଦାସ ରାମାୟଣ ପାଇଁ ପରିଚିତ।"}, {"q": "‘ବନ୍ଦୀର ଆତ୍ମକଥା’ କାହାର ରଚନା?", "o": ["ଗୋଦାବରୀଶ ମିଶ୍ର", "ଗୋପବନ୍ଧୁ ଦାସ", "କୁଞ୍ଜବିହାରୀ ଦାସ", "ନୀଳକଣ୍ଠ ଦାସ"], "a": 1, "e": "କାରାଗାରରେ ଥିବା ସମୟରେ ଗୋପବନ୍ଧୁ ଦାସ ‘ବନ୍ଦୀର ଆତ୍ମକଥା’ ଲେଖିଥିଲେ। ଅନ୍ୟମାନେ ସତ୍ୟବାଦୀ ଯୁଗର ସାହିତ୍ୟିକ ହେଲେ ମଧ୍ୟ ଏହି କୃତି ତାଙ୍କର ନୁହେଁ।"}, {"q": "ବାକ୍ୟରେ ଶୁଦ୍ଧ ବନାନଟି ବାଛନ୍ତୁ: ‘ସେ ___ ଦେବା ପାଇଁ ପ୍ରସ୍ତୁତି କରୁଛି।’", "o": ["ପରିକ୍ଷ୍ୟା", "ପରିକ୍ଷା", "ପରୀକ୍ଷ୍ୟା", "ପରୀକ୍ଷା"], "a": 3, "e": "ଶୁଦ୍ଧ ରୂପ ହେଉଛି ‘ପରୀକ୍ଷା’, ଯେଉଁଥିରେ ‘ରୀ’ ଦୀର୍ଘ ଏବଂ ‘କ୍ଷ’ ଯୁକ୍ତାକ୍ଷର ରହିଛି। ଅନ୍ୟ ରୂପଗୁଡ଼ିକରେ ମାତ୍ରାର ଭୁଲ ଅଛି।"}, {"q": "‘ସେ ବହୁତ ସୁନ୍ଦର ଗୀତ ଗାଏ’ — ‘ସୁନ୍ଦର’ କେଉଁ ପଦ?", "o": ["ବିଶେଷଣ", "ବିଶେଷ୍ୟ", "ସର୍ବନାମ", "ଅବ୍ୟୟ"], "a": 0, "e": "‘ସୁନ୍ଦର’ ଗୀତର ଗୁଣ ବୁଝାଉଥିବାରୁ ଏହା ବିଶେଷଣ। ଗୀତ ହେଉଛି ବିଶେଷ୍ୟ ଏବଂ ସେ ହେଉଛି ସର୍ବନାମ।"}, {"q": "‘ଆମେ ସ୍କୁଲକୁ ଯାଉଛୁ’ — ଏହି ବାକ୍ୟର କାଳ କେଉଁଟି?", "o": ["ଭବିଷ୍ୟତ କାଳ", "ବର୍ତ୍ତମାନ କାଳ", "ଅନୁଜ୍ଞା କାଳ", "ଅତୀତ କାଳ"], "a": 1, "e": "‘ଯାଉଛୁ’ କ୍ରିୟା ଏବେ ଚାଲିଥିବା କାମ ବୁଝାଉଥିବାରୁ ଏହା ବର୍ତ୍ତମାନ କାଳ। ଅତୀତରେ ‘ଯାଉଥିଲୁ’ ଏବଂ ଭବିଷ୍ୟତରେ ‘ଯିବୁ’ ହେବ।"}, {"q": "‘ଯାଜ୍ଞସେନୀ’ ଉପନ୍ୟାସର ରଚୟିତା କିଏ?", "o": ["ମନୋଜ ଦାସ", "ବିଭୂତି ପଟ୍ଟନାୟକ", "ପ୍ରତିଭା ରାୟ", "ଶାନ୍ତନୁ ଆଚାର୍ଯ୍ୟ"], "a": 2, "e": "ଦ୍ରୌପଦୀଙ୍କ ଦୃଷ୍ଟିକୋଣରୁ ଲେଖାଯାଇଥିବା ‘ଯାଜ୍ଞସେନୀ’ ପ୍ରତିଭା ରାୟଙ୍କ କୃତି। ଅନ୍ୟମାନେ ପ୍ରସିଦ୍ଧ କଥାସାହିତ୍ୟିକ ହେଲେ ମଧ୍ୟ ଏହି ଉପନ୍ୟାସ ତାଙ୍କର ନୁହେଁ।"}, {"q": "‘ଲୋକମାନେ ସଭାକୁ ଆସିଲେ’ — ‘ଲୋକମାନେ’ କେଉଁ ବଚନ?", "o": ["ଏକବଚନ", "ଦ୍ୱିବଚନ", "କୌଣସିଟି ନୁହେଁ", "ବହୁବଚନ"], "a": 3, "e": "‘ମାନେ’ ପ୍ରତ୍ୟୟ ଯୋଡ଼ି ହୋଇ ଏକାଧିକ ଲୋକ ବୁଝାଉଥିବାରୁ ‘ଲୋକମାନେ’ ବହୁବଚନ। ଏକବଚନ ରୂପ ହେଉଛି ‘ଲୋକ’।"}, {"q": "‘ମୁଁ ତୁମକୁ କହିଥିଲି’ — ‘ମୁଁ’ କେଉଁ ପୁରୁଷ?", "o": ["ଉତ୍ତମ ପୁରୁଷ", "ପ୍ରଥମ ପୁରୁଷ", "କୌଣସିଟି ନୁହେଁ", "ମଧ୍ୟମ ପୁରୁଷ"], "a": 0, "e": "ବକ୍ତା ନିଜକୁ ବୁଝାଉଥିବା ‘ମୁଁ’ ହେଉଛି ଉତ୍ତମ ପୁରୁଷ। ‘ତୁମେ’ ମଧ୍ୟମ ଏବଂ ‘ସେ’ ପ୍ରଥମ ପୁରୁଷ।"}, {"q": "କେଉଁ ବାକ୍ୟରେ କର୍ତ୍ତା ଓ କ୍ରିୟାର ବଚନ ଠିକ୍ ଭାବେ ମିଶିଛି?", "o": ["ମୁଁ ମଇଦାନରେ ଖେଳୁଛନ୍ତି।", "ପିଲାମାନେ ମଇଦାନରେ ଖେଳୁଛନ୍ତି।", "ପିଲାମାନେ ମଇଦାନରେ ଖେଳୁଛି।", "ପିଲାଟି ମଇଦାନରେ ଖେଳୁଛନ୍ତି।"], "a": 1, "e": "‘ପିଲାମାନେ’ ବହୁବଚନ ହେତୁ କ୍ରିୟା ‘ଖେଳୁଛନ୍ତି’ ଶୁଦ୍ଧ। ଅନ୍ୟ ବାକ୍ୟଗୁଡ଼ିକରେ କର୍ତ୍ତା ଓ କ୍ରିୟାର ବଚନ ମିଶୁନାହିଁ।"}, {"q": "‘ବୈଦେହୀଶ ବିଳାସ’ କାବ୍ୟର କବି କିଏ?", "o": ["ଦୀନକୃଷ୍ଣ ଦାସ", "ଅଭିମନ୍ୟୁ ସାମନ୍ତସିଂହାର", "ଉପେନ୍ଦ୍ର ଭଞ୍ଜ", "ଭିମ ଭୋଇ"], "a": 2, "e": "ରୀତିଯୁଗର ଶ୍ରେଷ୍ଠ କବି ଉପେନ୍ଦ୍ର ଭଞ୍ଜ ‘ବୈଦେହୀଶ ବିଳାସ’ ରଚନା କରିଥିଲେ। ଦୀନକୃଷ୍ଣ ‘ରସକଲ୍ଲୋଳ’ ପାଇଁ ପରିଚିତ।"}];
-let cur=0,ans=Array(QS.length).fill(-1),left=25*60,tick=null;
-function startQuiz(){document.getElementById('start').style.display='none';document.getElementById('quiz').style.display='block';render();tick=setInterval(()=>{left--;let m=String(Math.floor(left/60)).padStart(2,'0'),s=String(left%60).padStart(2,'0');document.getElementById('timer').textContent=m+':'+s;if(left<=0)submitQuiz()},1000)}
-function render(){let q=QS[cur];document.getElementById('qno').textContent='Question '+(cur+1)+' / '+QS.length;document.getElementById('qtext').textContent=q.q;
-let o=document.getElementById('opts');o.innerHTML='';q.o.forEach((t,i)=>{let b=document.createElement('button');b.className='opt'+(ans[cur]===i?' sel':'');b.textContent='ABCD'[i]+'. '+t;b.onclick=()=>{ans[cur]=i;render()};o.appendChild(b)});
-let p=document.getElementById('pal');p.innerHTML='';QS.forEach((_,i)=>{let b=document.createElement('button');b.textContent=i+1;if(ans[i]>=0)b.className='done';b.onclick=()=>{cur=i;render()};p.appendChild(b)})}
-function move(d){cur=Math.min(QS.length-1,Math.max(0,cur+d));render()}
-function submitQuiz(){clearInterval(tick);let score=0,ok=0,bad=0,skip=0,h='';
-QS.forEach((q,i)=>{if(ans[i]===-1)skip++;else if(ans[i]===q.a){score+=1;ok++}else{score-=0.25;bad++}
-h+='<div class="card"><b>Q'+(i+1)+'.</b> '+q.q+'<br>';q.o.forEach((t,j)=>{let c=j===q.a?'correct':(j===ans[i]?'wrong':'');h+='<button class="opt '+c+'" disabled>'+'ABCD'[j]+'. '+t+'</button>'});h+='<div class="exp"><b>Explanation:</b> '+q.e+'</div></div>'});
-document.getElementById('quiz').style.display='none';let r=document.getElementById('result');r.style.display='block';
-r.innerHTML='<h2>Result</h2><p><b>Score: '+score.toFixed(2)+' / 25</b></p><p>Correct: '+ok+' &bull; Wrong: '+bad+' &bull; Skipped: '+skip+'</p><button onclick="location.reload()">Restart</button>'+h;window.scrollTo(0,0)}
-</script></body></html>
+OVL_BATCH_PLAYER({"batchId": "si-batch", "combos": ["combo-all"], "bind": "OVL-SI-BATCH-DEVICE-BIND-v1", "asset": "../assets/set100-si-odia-enc.js?v=20261219", "global": "OVL_ENC_SET100_SI_ODIA", "demoAsset": "../assets/si-batch-demo.js?v=20261219", "demoGlobal": "OVL_DEMO_SI_BATCH", "file": "OVL_SI_Odia_Set12.html", "title": "SI Odia Set 12", "label": "Odisha Police SI Set100"});
+</script>
+</body></html>

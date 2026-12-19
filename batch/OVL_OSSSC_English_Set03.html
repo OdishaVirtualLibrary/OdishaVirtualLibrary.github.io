@@ -1,44 +1,37 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
 <title>OSSSC English Set 03 | Odisha Virtual Library</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#fdf6e9;color:#2b2118;font-size:16px;line-height:1.55}
-header{background:#6d1020;color:#fff8ec;padding:18px 16px;text-align:center}header h1{margin:0;font-size:26px;letter-spacing:.5px}header p{margin:4px 0 0;font-style:italic;color:#f3d9a4}
-.wrap{max-width:760px;margin:0 auto;padding:16px;position:relative}
-.wrap:before{content:"Odisha Virtual Library";position:fixed;inset:45% 0 auto;text-align:center;font-size:42px;color:rgba(109,16,32,.06);transform:rotate(-18deg);pointer-events:none;font-weight:bold}
-.card{background:#fffdf7;border:1px solid #e6d3ae;border-radius:14px;padding:18px;margin:14px 0;box-shadow:0 2px 10px rgba(0,0,0,.06);position:relative}
-button{background:#6d1020;color:#fff;border:0;border-radius:10px;padding:12px 20px;font-family:inherit;font-size:16px;cursor:pointer;margin:6px 6px 6px 0}
-button.alt{background:#fff;color:#6d1020;border:2px solid #6d1020}
-.opt{display:block;width:100%;text-align:left;background:#fff8ec;color:#2b2118;border:1.5px solid #d9bd8a;margin:8px 0;padding:12px}
-.opt.sel{background:#6d1020;color:#fff}.opt.correct{background:#1e6b34;color:#fff}.opt.wrong{background:#a11;color:#fff}
-#timer{font-weight:bold;color:#6d1020}.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-.palette{display:flex;flex-wrap:wrap;gap:6px}.palette button{padding:6px 10px;font-size:13px;background:#efe0c3;color:#6d1020}.palette button.done{background:#6d1020;color:#fff}
-.exp{background:#fdf1d7;border-left:4px solid #6d1020;padding:10px 12px;margin-top:10px;white-space:pre-wrap;word-wrap:break-word}
-footer{text-align:center;padding:20px 12px;color:#6d1020;font-size:14px}footer a{color:#6d1020}
-@media(max-width:412px){body{font-size:15px}header h1{font-size:22px}.wrap{padding:10px}}
-</style></head><body>
-<header><h1>Odisha Virtual Library</h1><p>Explore. Learn. Grow.</p></header>
-<div class="wrap">
-<div class="card" id="start"><h2>OSSSC English Set 03</h2><p>Grammar, Vocabulary, Idioms and Comprehension Skills</p><p>25 Questions &bull; 25 Minutes &bull; +1 for correct, &minus;0.25 for wrong</p><button onclick="startQuiz()">Start Test</button></div>
-<div class="card" id="quiz" style="display:none">
-<div class="meta"><span id="qno"></span><span id="timer">25:00</span></div>
-<div class="palette" id="pal"></div>
-<h3 id="qtext"></h3><div id="opts"></div>
-<button class="alt" onclick="move(-1)">Previous</button><button class="alt" onclick="move(1)">Next</button>
-<button onclick="submitQuiz()">Submit</button></div>
-<div class="card" id="result" style="display:none"></div>
-</div>
-<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> &bull; <a href="https://t.me/GovernmentJob_Odisha">t.me/GovernmentJob_Odisha</a> &bull; <a href="https://t.me/CURRENT_AFFAIRS_REGULARLY">t.me/CURRENT_AFFAIRS_REGULARLY</a><br>Contact: @bunnytapas</footer>
+body{font-family:system-ui,Arial,sans-serif;margin:0;background:#fff8ec;color:#3a2a1a}
+header{background:#7b1e1e;color:#fff8ec;padding:16px;text-align:center}
+header h1{margin:0;font-size:20px}header p{margin:4px 0 0;font-size:13px;color:#f2cf6b}
+main{max-width:820px;margin:0 auto;padding:14px}
+.ovlb-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:10px 0}
+.ovlb-submit{background:#7b1e1e;color:#fff;border:0;border-radius:10px;padding:10px 18px;font-weight:700;cursor:pointer}
+.ovlb-result{background:#14532d;color:#fff;border-radius:12px;padding:14px;margin:10px 0;font-weight:700}
+.ovlb-q{background:#fff;border:1px solid #e8d9b8;border-radius:14px;padding:14px;margin:12px 0}
+.ovlb-qt{font-weight:700;white-space:pre-wrap;margin-bottom:10px}
+.ovlb-img{max-width:100%;border-radius:8px;margin:6px 0}
+.ovlb-opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border:1px solid #c9a86a;border-radius:10px;background:#fffdf6;cursor:pointer;font-size:15px}
+.ovlb-opt.ok{background:#dcfce7;border-color:#16a34a}
+.ovlb-opt.no{background:#fee2e2;border-color:#dc2626}
+.ovlb-exp{background:#fff8ec;border-left:4px solid #b8860b;border-radius:8px;padding:10px 12px;margin-top:10px;white-space:pre-wrap}
+.ovlb-demohead{background:linear-gradient(90deg,#b8860b,#e0a526);color:#fff;font-weight:700;text-align:center;padding:10px;border-radius:12px;margin:10px 0}
+.ovlb-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.ovlb-tab{border:1px solid #b8860b;background:#fff;border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:600}
+.ovlb-tab.on{background:#7b1e1e;color:#fff}
+footer{text-align:center;padding:18px;font-size:13px}
+</style>
+<script src="../assets/ovl-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-enc-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-batch-player.js?v=20261219"></script>
+</head><body>
+<header><h1 id="ovlbTitle">OSSSC English Set 03</h1><p>Odisha Virtual Library · 🔒 Paid Batch</p></header>
+<main><div id="ovlbApp"><p>Loading…</p></div></main>
+<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> · Contact: @bunnytapas</footer>
 <script>
-const QS=[{"q": "Choose the synonym of 'STURDY':", "o": ["Robust", "Fragile", "Slender", "Hollow"], "a": 0, "e": "Correct: 'Sturdy' means strongly built, so 'robust' is its synonym. 'Fragile' means easily broken, the opposite; 'slender' means thin; 'hollow' means empty inside."}, {"q": "Choose the antonym of 'STINGY':", "o": ["Mean", "Miserly", "Generous", "Selfish"], "a": 2, "e": "Correct: 'Stingy' means unwilling to spend or give, so its antonym is 'generous'. 'Mean', 'miserly' and 'selfish' are close in meaning to stingy, not opposite."}, {"q": "The idiom 'to go the extra mile' means:", "o": ["To travel a long distance only", "To make more effort than expected", "To waste time", "To avoid work"], "a": 1, "e": "Correct: The idiom means to make extra effort beyond what is required. It is not merely about travel, wasting time, or avoiding work."}, {"q": "One word for 'an animal or person that eats both plants and meat' is:", "o": ["Herbivore", "Carnivore", "Insectivore", "Omnivore"], "a": 3, "e": "Correct: An omnivore eats both plant and animal food. A herbivore eats only plants, a carnivore mainly meat, and an insectivore mainly insects."}, {"q": "Choose the correctly spelt word meaning 'a strong desire to achieve something':", "o": ["Ambtion", "Ambition", "Ambision", "Ammbition"], "a": 1, "e": "Correct: The spelling is A-M-B-I-T-I-O-N, 'ambition'. The other forms drop a letter, change t to s, or double the m incorrectly."}, {"q": "Fill in the blank: The new bridge has been open ___ last Monday.", "o": ["for", "from", "by", "since"], "a": 3, "e": "Correct: 'Since' is used with a point of time such as 'last Monday' in the present perfect. 'For' needs a duration; 'from' does not fit this perfect-tense structure; 'by' would suggest a deadline."}, {"q": "Fill in the blank: Hardly had the train left ___ it began to rain heavily.", "o": ["when", "than", "then", "while"], "a": 0, "e": "Correct: The correlative pair is 'hardly ... when'. 'Than' pairs with 'no sooner'; 'then' and 'while' do not complete this inverted structure."}, {"q": "Choose the correct passive form: 'The gardener has planted the saplings.'", "o": ["The saplings has been planted by the gardener.", "The saplings are plant by the gardener.", "The saplings have been planted by the gardener.", "The saplings had plant by the gardener."], "a": 2, "e": "Correct: Present perfect active 'has planted' becomes 'have been planted' with the plural subject 'saplings'. The other options use wrong agreement or verb forms."}, {"q": "Report in indirect speech: Ravi said, 'I will submit the form tomorrow.'", "o": ["Ravi said that he will submit the form tomorrow.", "Ravi said that he would submit the form tomorrow.", "Ravi told that he submits the form the next day.", "Ravi said that he would submit the form the next day."], "a": 3, "e": "Correct: In reported speech, 'will' changes to 'would' and 'tomorrow' to 'the next day'. Keeping 'will' or 'tomorrow' is wrong in indirect speech, and 'Ravi told that he submits' uses the wrong verb pattern and tense."}, {"q": "Fill in the blank: She is the ___ of the two sisters.", "o": ["eldest", "elder", "older than", "most elder"], "a": 1, "e": "Correct: For comparing two members of a family, 'elder' is used without 'than': 'the elder of the two sisters'. 'Eldest' is for more than two; 'older than' needs a following noun; 'most elder' is not a form."}, {"q": "The plural of 'thesis' is:", "o": ["Thesises", "Thesis", "Theses", "Thesae"], "a": 2, "e": "Correct: Words ending in '-sis' form the plural with '-ses': thesis → theses. 'Thesises' and 'thesae' are not standard, and 'thesis' is singular."}, {"q": "Choose the synonym of 'CAUTIOUS':", "o": ["Wary", "Careless", "Bold", "Hasty"], "a": 0, "e": "Correct: 'Cautious' means careful to avoid danger, like 'wary'. 'Careless', 'bold' and 'hasty' suggest the opposite attitude."}, {"q": "Choose the antonym of 'VICTORY':", "o": ["Triumph", "Success", "Defeat", "Glory"], "a": 2, "e": "Correct: 'Defeat' is the opposite of victory. 'Triumph', 'success' and 'glory' are associated with winning, not losing."}, {"q": "The idiom 'to face the music' means:", "o": ["To accept the unpleasant consequences", "To listen to a song", "To dance in public", "To avoid responsibility"], "a": 0, "e": "Correct: 'To face the music' means to accept criticism or punishment for one's actions. It is the opposite of avoiding responsibility, and the literal music/dance readings are wrong."}, {"q": "One word for 'a place where money is coined' is:", "o": ["Vault", "Treasury", "Bank", "Mint"], "a": 3, "e": "Correct: Coins are made at a 'mint'. A vault is a strong storage room, a treasury holds government funds, and a bank handles deposits and loans; none specifically means the coin-making place."}, {"q": "Fill in the blank: The child was hiding ___ the curtain.", "o": ["between", "behind", "among", "through"], "a": 1, "e": "Correct: 'Behind the curtain' means on the far side of it, hidden from view. 'Between' needs two objects, 'among' needs a group, and 'through' would mean passing across it."}, {"q": "Which sentence correctly uses 'each' with a singular verb?", "o": ["Each of the students have a notebook.", "Each of the student have a notebook.", "Each students has a notebook.", "Each of the students has a notebook."], "a": 3, "e": "Correct: 'Each' is singular, so it takes 'has', and 'of the students' is the correct plural after 'of'. The other sentences mismatch subject and verb or misuse 'each'."}, {"q": "Fill in the blank: If you heat ice, it ___ into water.", "o": ["will melts", "melt", "melts", "would melted"], "a": 2, "e": "Correct: This is a general truth (zero conditional), so both clauses use the present simple: 'If you heat ice, it melts.' 'Will melts' and 'would melted' are wrong verb forms, and 'melt' does not agree with 'it'."}, {"q": "The phrasal verb 'to break down' (for a machine) means:", "o": ["To stop working", "To repair", "To speed up", "To switch on"], "a": 0, "e": "Correct: A machine that breaks down stops working due to a fault. Repairing is the opposite action; speeding up and switching on are different meanings."}, {"q": "Fill in the blank: He was punished ___ his negligence.", "o": ["from", "for", "with", "by"], "a": 1, "e": "Correct: One is punished 'for' an offence or fault. 'Punished from' and 'punished with his negligence' are unidiomatic, and 'by' would introduce the person punishing, not the fault."}, {"q": "Choose the correct question tag: 'Let us go for a walk, ___?'", "o": ["shall we", "will we", "do we", "are we"], "a": 0, "e": "Correct: Sentences beginning 'Let us' take the tag 'shall we?' The other tags do not match this suggestion form."}, {"q": "Choose the synonym of 'PRECISE':", "o": ["Vague", "Exact", "Rough", "General"], "a": 1, "e": "Correct: 'Precise' means exact and accurate. 'Vague', 'rough' and 'general' all suggest lack of exactness."}, {"q": "Choose the antonym of 'SHRINK':", "o": ["Contract", "Reduce", "Decrease", "Expand"], "a": 3, "e": "Correct: 'Shrink' means become smaller, so its antonym is 'expand' (become larger). 'Contract', 'reduce' and 'decrease' are synonyms of shrink."}, {"q": "Which word is correctly spelt?", "o": ["Occassion", "Ocasion", "Occasion", "Occassionn"], "a": 2, "e": "Correct: The spelling is O-C-C-A-S-I-O-N, 'occasion', with double c and single s. The other forms double the s, drop a c, or add an extra n."}, {"q": "Fill in the blank: The committee members disagreed ___ themselves on the proposal.", "o": ["between", "among", "with", "from"], "a": 1, "e": "Correct: 'Among themselves' is used for disagreement within a group of more than two. 'Between' is mainly for two parties, and 'with/from themselves' do not express internal disagreement."}];
-let cur=0,ans=Array(QS.length).fill(-1),left=25*60,tick=null;
-function startQuiz(){document.getElementById('start').style.display='none';document.getElementById('quiz').style.display='block';render();tick=setInterval(()=>{left--;let m=String(Math.floor(left/60)).padStart(2,'0'),s=String(left%60).padStart(2,'0');document.getElementById('timer').textContent=m+':'+s;if(left<=0)submitQuiz()},1000)}
-function render(){let q=QS[cur];document.getElementById('qno').textContent='Question '+(cur+1)+' / '+QS.length;document.getElementById('qtext').textContent=q.q;
-let o=document.getElementById('opts');o.innerHTML='';q.o.forEach((t,i)=>{let b=document.createElement('button');b.className='opt'+(ans[cur]===i?' sel':'');b.textContent='ABCD'[i]+'. '+t;b.onclick=()=>{ans[cur]=i;render()};o.appendChild(b)});
-let p=document.getElementById('pal');p.innerHTML='';QS.forEach((_,i)=>{let b=document.createElement('button');b.textContent=i+1;if(ans[i]>=0)b.className='done';b.onclick=()=>{cur=i;render()};p.appendChild(b)})}
-function move(d){cur=Math.min(QS.length-1,Math.max(0,cur+d));render()}
-function submitQuiz(){clearInterval(tick);let score=0,ok=0,bad=0,skip=0,h='';
-QS.forEach((q,i)=>{if(ans[i]===-1)skip++;else if(ans[i]===q.a){score+=1;ok++}else{score-=0.25;bad++}
-h+='<div class="card"><b>Q'+(i+1)+'.</b> '+q.q+'<br>';q.o.forEach((t,j)=>{let c=j===q.a?'correct':(j===ans[i]?'wrong':'');h+='<button class="opt '+c+'" disabled>'+'ABCD'[j]+'. '+t+'</button>'});h+='<div class="exp"><b>Explanation:</b> '+q.e+'</div></div>'});
-document.getElementById('quiz').style.display='none';let r=document.getElementById('result');r.style.display='block';
-r.innerHTML='<h2>Result</h2><p><b>Score: '+score.toFixed(2)+' / 25</b></p><p>Correct: '+ok+' &bull; Wrong: '+bad+' &bull; Skipped: '+skip+'</p><button onclick="location.reload()">Restart</button>'+h;window.scrollTo(0,0)}
-</script></body></html>
+OVL_BATCH_PLAYER({"batchId": "osssc-batch", "combos": ["combo-all"], "bind": "OVL-OSSSC-BATCH-DEVICE-BIND-v1", "asset": "../assets/set100-osssc-english-enc.js?v=20261219", "global": "OVL_ENC_SET100_OSSSC_ENGLISH", "demoAsset": "../assets/osssc-batch-demo.js?v=20261219", "demoGlobal": "OVL_DEMO_OSSSC_BATCH", "file": "OVL_OSSSC_English_Set03.html", "title": "OSSSC English Set 03", "label": "OSSSC Set100"});
+</script>
+</body></html>

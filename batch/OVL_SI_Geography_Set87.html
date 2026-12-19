@@ -1,44 +1,37 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
 <title>SI Geography Set 87 | Odisha Virtual Library</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#fdf6e9;color:#2b2118;font-size:16px;line-height:1.55}
-header{background:#6d1020;color:#fff8ec;padding:18px 16px;text-align:center}header h1{margin:0;font-size:26px;letter-spacing:.5px}header p{margin:4px 0 0;font-style:italic;color:#f3d9a4}
-.wrap{max-width:760px;margin:0 auto;padding:16px;position:relative}
-.wrap:before{content:"Odisha Virtual Library";position:fixed;inset:45% 0 auto;text-align:center;font-size:42px;color:rgba(109,16,32,.06);transform:rotate(-18deg);pointer-events:none;font-weight:bold}
-.card{background:#fffdf7;border:1px solid #e6d3ae;border-radius:14px;padding:18px;margin:14px 0;box-shadow:0 2px 10px rgba(0,0,0,.06);position:relative}
-button{background:#6d1020;color:#fff;border:0;border-radius:10px;padding:12px 20px;font-family:inherit;font-size:16px;cursor:pointer;margin:6px 6px 6px 0}
-button.alt{background:#fff;color:#6d1020;border:2px solid #6d1020}
-.opt{display:block;width:100%;text-align:left;background:#fff8ec;color:#2b2118;border:1.5px solid #d9bd8a;margin:8px 0;padding:12px}
-.opt.sel{background:#6d1020;color:#fff}.opt.correct{background:#1e6b34;color:#fff}.opt.wrong{background:#a11;color:#fff}
-#timer{font-weight:bold;color:#6d1020}.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-.palette{display:flex;flex-wrap:wrap;gap:6px}.palette button{padding:6px 10px;font-size:13px;background:#efe0c3;color:#6d1020}.palette button.done{background:#6d1020;color:#fff}
-.exp{background:#fdf1d7;border-left:4px solid #6d1020;padding:10px 12px;margin-top:10px;white-space:pre-wrap;word-wrap:break-word}
-footer{text-align:center;padding:20px 12px;color:#6d1020;font-size:14px}footer a{color:#6d1020}
-@media(max-width:412px){body{font-size:15px}header h1{font-size:22px}.wrap{padding:10px}}
-</style></head><body>
-<header><h1>Odisha Virtual Library</h1><p>Explore. Learn. Grow.</p></header>
-<div class="wrap">
-<div class="card" id="start"><h2>SI Geography Set 87</h2><p>Geography — India and the World</p><p>25 Questions &bull; 25 Minutes &bull; +1 for correct, &minus;0.25 for wrong</p><button onclick="startQuiz()">Start Test</button></div>
-<div class="card" id="quiz" style="display:none">
-<div class="meta"><span id="qno"></span><span id="timer">25:00</span></div>
-<div class="palette" id="pal"></div>
-<h3 id="qtext"></h3><div id="opts"></div>
-<button class="alt" onclick="move(-1)">Previous</button><button class="alt" onclick="move(1)">Next</button>
-<button onclick="submitQuiz()">Submit</button></div>
-<div class="card" id="result" style="display:none"></div>
-</div>
-<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> &bull; <a href="https://t.me/GovernmentJob_Odisha">t.me/GovernmentJob_Odisha</a> &bull; <a href="https://t.me/CURRENT_AFFAIRS_REGULARLY">t.me/CURRENT_AFFAIRS_REGULARLY</a><br>Contact: @bunnytapas</footer>
+body{font-family:system-ui,Arial,sans-serif;margin:0;background:#fff8ec;color:#3a2a1a}
+header{background:#7b1e1e;color:#fff8ec;padding:16px;text-align:center}
+header h1{margin:0;font-size:20px}header p{margin:4px 0 0;font-size:13px;color:#f2cf6b}
+main{max-width:820px;margin:0 auto;padding:14px}
+.ovlb-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:10px 0}
+.ovlb-submit{background:#7b1e1e;color:#fff;border:0;border-radius:10px;padding:10px 18px;font-weight:700;cursor:pointer}
+.ovlb-result{background:#14532d;color:#fff;border-radius:12px;padding:14px;margin:10px 0;font-weight:700}
+.ovlb-q{background:#fff;border:1px solid #e8d9b8;border-radius:14px;padding:14px;margin:12px 0}
+.ovlb-qt{font-weight:700;white-space:pre-wrap;margin-bottom:10px}
+.ovlb-img{max-width:100%;border-radius:8px;margin:6px 0}
+.ovlb-opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border:1px solid #c9a86a;border-radius:10px;background:#fffdf6;cursor:pointer;font-size:15px}
+.ovlb-opt.ok{background:#dcfce7;border-color:#16a34a}
+.ovlb-opt.no{background:#fee2e2;border-color:#dc2626}
+.ovlb-exp{background:#fff8ec;border-left:4px solid #b8860b;border-radius:8px;padding:10px 12px;margin-top:10px;white-space:pre-wrap}
+.ovlb-demohead{background:linear-gradient(90deg,#b8860b,#e0a526);color:#fff;font-weight:700;text-align:center;padding:10px;border-radius:12px;margin:10px 0}
+.ovlb-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.ovlb-tab{border:1px solid #b8860b;background:#fff;border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:600}
+.ovlb-tab.on{background:#7b1e1e;color:#fff}
+footer{text-align:center;padding:18px;font-size:13px}
+</style>
+<script src="../assets/ovl-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-enc-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-batch-player.js?v=20261219"></script>
+</head><body>
+<header><h1 id="ovlbTitle">SI Geography Set 87</h1><p>Odisha Virtual Library · 🔒 Paid Batch</p></header>
+<main><div id="ovlbApp"><p>Loading…</p></div></main>
+<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> · Contact: @bunnytapas</footer>
 <script>
-const QS=[{"q": "A pilot crossing the equator over the Atlantic explained that the line of zero latitude is called the:", "o": ["equator", "prime meridian", "tropic of cancer", "international date line"], "a": 0, "e": "The equator is the line of zero latitude dividing Earth into northern and southern hemispheres."}, {"q": "At a weather station in the hills, trainees learnt that the layer of atmosphere where weather phenomena occur is the:", "o": ["mesosphere", "troposphere", "thermosphere", "stratosphere"], "a": 1, "e": "Almost all weather occurs in the troposphere, the lowest layer of the atmosphere, where temperature generally falls with height."}, {"q": "A geography teacher traced the river that flows through the Grand Canyon in the United States. That river is the:", "o": ["Rio Grande", "Mississippi River", "Colorado River", "Columbia River"], "a": 2, "e": "The Colorado River carved the Grand Canyon in Arizona over millions of years of erosion."}, {"q": "During a map exercise, students located the desert that covers much of northern Africa. That desert is the:", "o": ["Kalahari", "Namib", "Atacama", "Sahara"], "a": 3, "e": "The Sahara is the vast hot desert covering most of northern Africa, the largest hot desert in the world."}, {"q": "A sailor explained that the strait between Spain and Morocco connecting the Atlantic to the Mediterranean is the:", "o": ["Strait of Gibraltar", "Bosphorus", "Strait of Messina", "Strait of Dover"], "a": 0, "e": "The Strait of Gibraltar separates Spain from Morocco and connects the Atlantic Ocean with the Mediterranean Sea."}, {"q": "In a class on Indian rivers, the longest river flowing entirely within India was identified as the:", "o": ["Narmada", "Godavari", "Ganga", "Yamuna"], "a": 1, "e": "The Godavari, about 1,465 kilometres long, is the longest river flowing entirely within India; the Ganga flows into Bangladesh."}, {"q": "A mountaineer in Nepal described the range that includes Everest and forms the highest part of the Himalayas. That range is the:", "o": ["Lesser Himalayas", "Shiwaliks", "Great Himalayas", "Karakoram only"], "a": 2, "e": "The Great Himalayas or Himadri is the highest range, containing Everest and other peaks above eight thousand metres."}, {"q": "At a coastal observatory, the regular rise and fall of sea level caused mainly by the Moon's gravity was called:", "o": ["waves", "tsunami", "currents", "tides"], "a": 3, "e": "Tides are the periodic rise and fall of sea level caused chiefly by the gravitational pull of the Moon."}, {"q": "A student marking ocean currents noted the warm current flowing along the eastern coast of North America. That current is the:", "o": ["Benguela Current", "Gulf Stream", "Labrador Current", "Canary Current"], "a": 1, "e": "The Gulf Stream is a warm ocean current flowing northward along the eastern coast of North America."}, {"q": "During a lesson on soils, the black cotton soil of the Deccan, suited to cotton cultivation, was named:", "o": ["laterite soil", "alluvial soil", "regur soil", "red soil"], "a": 2, "e": "Regur or black cotton soil, formed from Deccan basalt, retains moisture and is well suited to cotton."}, {"q": "While preparing a rainfall atlas for farmers in a drought-prone district, a cartographer drew curved lines across the map joining villages that receive the same amount of annual precipitation. Such lines are known as:", "o": ["isotherms", "contours", "isobars", "isohyets"], "a": 3, "e": "Isohyets join places receiving equal rainfall; isobars join equal pressure, isotherms join equal temperature and contours join equal height."}, {"q": "In a seminar on climate, the region receiving rainfall from the retreating north-east monsoon in India is chiefly the:", "o": ["Coromandel coast of Tamil Nadu", "Gujarat coast", "Malabar coast of Kerala", "Konkan coast"], "a": 0, "e": "The Coromandel coast receives much of its rain from the north-east monsoon in October and November."}, {"q": "A trekker crossing a pass between Kashmir and Ladakh asked about the Zoji La, which connects Srinagar with which town?", "o": ["Kargil only as terminus", "Leh", "Gilgit", "Skardu"], "a": 1, "e": "The Zoji La pass on the Srinagar-Leh highway connects the Kashmir valley with Ladakh via Drass and Kargil."}, {"q": "At a river delta study camp, students learnt that the world's largest delta is formed by which pair of rivers?", "o": ["Amazon and Orinoco", "Mekong and Red River", "Ganga and Brahmaputra", "Nile and Niger"], "a": 2, "e": "The Ganga-Brahmaputra delta in India and Bangladesh is the largest river delta in the world."}, {"q": "A geography quiz asked which Indian state has the longest coastline along the Arabian Sea and Bay of Bengal combined. That state is:", "o": ["Maharashtra", "Andhra Pradesh", "Tamil Nadu", "Gujarat"], "a": 3, "e": "Gujarat has the longest coastline among Indian states, about 1,600 kilometres including the Gulf of Kutch and Khambhat."}, {"q": "During a lesson on volcanoes, the molten rock beneath Earth's surface was distinguished from lava by the name:", "o": ["magma", "ash", "pumice", "obsidian"], "a": 0, "e": "Magma is molten rock below the surface; once it erupts and flows on the surface it is called lava."}, {"q": "A farmer in Punjab explained that the alluvial plains there are drained by tributaries of which river system?", "o": ["Brahmaputra", "Godavari", "Indus", "Ganga"], "a": 2, "e": "Punjab's plains are drained by the Sutlej, Beas, Ravi, Chenab and Jhelum, tributaries of the Indus system."}, {"q": "In an atlas exercise, the landlocked country between India and China in the Himalayas was identified as:", "o": ["Bangladesh", "Bhutan only", "Myanmar", "Nepal"], "a": 3, "e": "Nepal is a landlocked Himalayan country situated between India to the south and China to the north."}, {"q": "A teacher describing shifting cultivation in north-eastern India used the local term:", "o": ["jhum", "podu only", "kumri only", "bewar only"], "a": 0, "e": "Jhum is the term for shifting cultivation practised in the hill regions of north-eastern India."}, {"q": "At a dam site on the Narmada, engineers noted the river flows westward through a rift valley between which ranges?", "o": ["Satpura and Ajanta", "Vindhya and Satpura", "Western and Eastern Ghats", "Aravalli and Vindhya"], "a": 1, "e": "The Narmada flows west in a rift valley between the Vindhya range to the north and the Satpura range to the south."}, {"q": "A student studying time zones calculated that India follows a standard meridian of which longitude?", "o": ["68.5 degrees east", "75 degrees east", "82.5 degrees east", "90 degrees east"], "a": 2, "e": "Indian Standard Time is based on the 82.5 degrees east meridian passing near Mirzapur in Uttar Pradesh."}, {"q": "During a coastal geomorphology class, a narrow strip of land connecting an island to the mainland was called a:", "o": ["spit", "lagoon", "estuary", "tombolo"], "a": 3, "e": "A tombolo is a sand or shingle bar connecting an island to the mainland or to another island."}, {"q": "A meteorologist explained that a cyclone in the north-west Pacific Ocean is regionally called a:", "o": ["typhoon", "willy-willy", "tornado", "hurricane"], "a": 0, "e": "Tropical cyclones in the north-west Pacific are called typhoons; in the Atlantic they are called hurricanes."}, {"q": "In a lesson on Indian agriculture, the crop that requires standing water and is the staple of the eastern delta plains is:", "o": ["mustard", "rice", "wheat", "bajra"], "a": 1, "e": "Rice thrives in standing water and is the staple crop of the wet eastern plains and deltas of India."}, {"q": "A surveyor in Rajasthan marked the Aravalli range's highest peak, Guru Shikhar, near which hill station?", "o": ["Udaipur", "Jaipur", "Mount Abu", "Ajmer"], "a": 2, "e": "Guru Shikhar, the highest peak of the Aravalli range, rises near Mount Abu in Rajasthan."}];
-let cur=0,ans=Array(QS.length).fill(-1),left=25*60,tick=null;
-function startQuiz(){document.getElementById('start').style.display='none';document.getElementById('quiz').style.display='block';render();tick=setInterval(()=>{left--;let m=String(Math.floor(left/60)).padStart(2,'0'),s=String(left%60).padStart(2,'0');document.getElementById('timer').textContent=m+':'+s;if(left<=0)submitQuiz()},1000)}
-function render(){let q=QS[cur];document.getElementById('qno').textContent='Question '+(cur+1)+' / '+QS.length;document.getElementById('qtext').textContent=q.q;
-let o=document.getElementById('opts');o.innerHTML='';q.o.forEach((t,i)=>{let b=document.createElement('button');b.className='opt'+(ans[cur]===i?' sel':'');b.textContent='ABCD'[i]+'. '+t;b.onclick=()=>{ans[cur]=i;render()};o.appendChild(b)});
-let p=document.getElementById('pal');p.innerHTML='';QS.forEach((_,i)=>{let b=document.createElement('button');b.textContent=i+1;if(ans[i]>=0)b.className='done';b.onclick=()=>{cur=i;render()};p.appendChild(b)})}
-function move(d){cur=Math.min(QS.length-1,Math.max(0,cur+d));render()}
-function submitQuiz(){clearInterval(tick);let score=0,ok=0,bad=0,skip=0,h='';
-QS.forEach((q,i)=>{if(ans[i]===-1)skip++;else if(ans[i]===q.a){score+=1;ok++}else{score-=0.25;bad++}
-h+='<div class="card"><b>Q'+(i+1)+'.</b> '+q.q+'<br>';q.o.forEach((t,j)=>{let c=j===q.a?'correct':(j===ans[i]?'wrong':'');h+='<button class="opt '+c+'" disabled>'+'ABCD'[j]+'. '+t+'</button>'});h+='<div class="exp"><b>Explanation:</b> '+q.e+'</div></div>'});
-document.getElementById('quiz').style.display='none';let r=document.getElementById('result');r.style.display='block';
-r.innerHTML='<h2>Result</h2><p><b>Score: '+score.toFixed(2)+' / 25</b></p><p>Correct: '+ok+' &bull; Wrong: '+bad+' &bull; Skipped: '+skip+'</p><button onclick="location.reload()">Restart</button>'+h;window.scrollTo(0,0)}
-</script></body></html>
+OVL_BATCH_PLAYER({"batchId": "si-batch", "combos": ["combo-all"], "bind": "OVL-SI-BATCH-DEVICE-BIND-v1", "asset": "../assets/set100-si-geography-enc.js?v=20261219", "global": "OVL_ENC_SET100_SI_GEOGRAPHY", "demoAsset": "../assets/si-batch-demo.js?v=20261219", "demoGlobal": "OVL_DEMO_SI_BATCH", "file": "OVL_SI_Geography_Set87.html", "title": "SI Geography Set 87", "label": "Odisha Police SI Set100"});
+</script>
+</body></html>

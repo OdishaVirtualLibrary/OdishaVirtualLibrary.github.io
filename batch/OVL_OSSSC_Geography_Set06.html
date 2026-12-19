@@ -1,44 +1,37 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
 <title>OSSSC Geography Set 06 | Odisha Virtual Library</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#fdf6e9;color:#2b2118;font-size:16px;line-height:1.55}
-header{background:#6d1020;color:#fff8ec;padding:18px 16px;text-align:center}header h1{margin:0;font-size:26px;letter-spacing:.5px}header p{margin:4px 0 0;font-style:italic;color:#f3d9a4}
-.wrap{max-width:760px;margin:0 auto;padding:16px;position:relative}
-.wrap:before{content:"Odisha Virtual Library";position:fixed;inset:45% 0 auto;text-align:center;font-size:42px;color:rgba(109,16,32,.06);transform:rotate(-18deg);pointer-events:none;font-weight:bold}
-.card{background:#fffdf7;border:1px solid #e6d3ae;border-radius:14px;padding:18px;margin:14px 0;box-shadow:0 2px 10px rgba(0,0,0,.06);position:relative}
-button{background:#6d1020;color:#fff;border:0;border-radius:10px;padding:12px 20px;font-family:inherit;font-size:16px;cursor:pointer;margin:6px 6px 6px 0}
-button.alt{background:#fff;color:#6d1020;border:2px solid #6d1020}
-.opt{display:block;width:100%;text-align:left;background:#fff8ec;color:#2b2118;border:1.5px solid #d9bd8a;margin:8px 0;padding:12px}
-.opt.sel{background:#6d1020;color:#fff}.opt.correct{background:#1e6b34;color:#fff}.opt.wrong{background:#a11;color:#fff}
-#timer{font-weight:bold;color:#6d1020}.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-.palette{display:flex;flex-wrap:wrap;gap:6px}.palette button{padding:6px 10px;font-size:13px;background:#efe0c3;color:#6d1020}.palette button.done{background:#6d1020;color:#fff}
-.exp{background:#fdf1d7;border-left:4px solid #6d1020;padding:10px 12px;margin-top:10px;white-space:pre-wrap;word-wrap:break-word}
-footer{text-align:center;padding:20px 12px;color:#6d1020;font-size:14px}footer a{color:#6d1020}
-@media(max-width:412px){body{font-size:15px}header h1{font-size:22px}.wrap{padding:10px}}
-</style></head><body>
-<header><h1>Odisha Virtual Library</h1><p>Explore. Learn. Grow.</p></header>
-<div class="wrap">
-<div class="card" id="start"><h2>OSSSC Geography Set 06</h2><p>India and the World — Land, Rivers, Climate and Resources</p><p>25 Questions &bull; 25 Minutes &bull; +1 for correct, &minus;0.25 for wrong</p><button onclick="startQuiz()">Start Test</button></div>
-<div class="card" id="quiz" style="display:none">
-<div class="meta"><span id="qno"></span><span id="timer">25:00</span></div>
-<div class="palette" id="pal"></div>
-<h3 id="qtext"></h3><div id="opts"></div>
-<button class="alt" onclick="move(-1)">Previous</button><button class="alt" onclick="move(1)">Next</button>
-<button onclick="submitQuiz()">Submit</button></div>
-<div class="card" id="result" style="display:none"></div>
-</div>
-<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> &bull; <a href="https://t.me/GovernmentJob_Odisha">t.me/GovernmentJob_Odisha</a> &bull; <a href="https://t.me/CURRENT_AFFAIRS_REGULARLY">t.me/CURRENT_AFFAIRS_REGULARLY</a><br>Contact: @bunnytapas</footer>
+body{font-family:system-ui,Arial,sans-serif;margin:0;background:#fff8ec;color:#3a2a1a}
+header{background:#7b1e1e;color:#fff8ec;padding:16px;text-align:center}
+header h1{margin:0;font-size:20px}header p{margin:4px 0 0;font-size:13px;color:#f2cf6b}
+main{max-width:820px;margin:0 auto;padding:14px}
+.ovlb-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:10px 0}
+.ovlb-submit{background:#7b1e1e;color:#fff;border:0;border-radius:10px;padding:10px 18px;font-weight:700;cursor:pointer}
+.ovlb-result{background:#14532d;color:#fff;border-radius:12px;padding:14px;margin:10px 0;font-weight:700}
+.ovlb-q{background:#fff;border:1px solid #e8d9b8;border-radius:14px;padding:14px;margin:12px 0}
+.ovlb-qt{font-weight:700;white-space:pre-wrap;margin-bottom:10px}
+.ovlb-img{max-width:100%;border-radius:8px;margin:6px 0}
+.ovlb-opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border:1px solid #c9a86a;border-radius:10px;background:#fffdf6;cursor:pointer;font-size:15px}
+.ovlb-opt.ok{background:#dcfce7;border-color:#16a34a}
+.ovlb-opt.no{background:#fee2e2;border-color:#dc2626}
+.ovlb-exp{background:#fff8ec;border-left:4px solid #b8860b;border-radius:8px;padding:10px 12px;margin-top:10px;white-space:pre-wrap}
+.ovlb-demohead{background:linear-gradient(90deg,#b8860b,#e0a526);color:#fff;font-weight:700;text-align:center;padding:10px;border-radius:12px;margin:10px 0}
+.ovlb-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.ovlb-tab{border:1px solid #b8860b;background:#fff;border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:600}
+.ovlb-tab.on{background:#7b1e1e;color:#fff}
+footer{text-align:center;padding:18px;font-size:13px}
+</style>
+<script src="../assets/ovl-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-enc-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-batch-player.js?v=20261219"></script>
+</head><body>
+<header><h1 id="ovlbTitle">OSSSC Geography Set 06</h1><p>Odisha Virtual Library · 🔒 Paid Batch</p></header>
+<main><div id="ovlbApp"><p>Loading…</p></div></main>
+<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> · Contact: @bunnytapas</footer>
 <script>
-const QS=[{"q": "Counting from Gujarat to Mizoram, the Tropic of Cancer crosses how many Indian states?", "o": ["Eight", "Six", "Seven", "Nine"], "a": 0, "e": "Correct: The Tropic of Cancer passes through eight states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram."}, {"q": "Which is the longest river in India?", "o": ["Godavari", "Ganga", "Yamuna", "Brahmaputra"], "a": 1, "e": "Correct: The Ganga, about 2,525 km long, is India's longest river. The Godavari is the longest peninsular river."}, {"q": "In Maharashtra and Karnataka, the Western Ghats range is popularly called:", "o": ["Nilgiri", "Satpura", "Sahyadri", "Aravalli"], "a": 2, "e": "Correct: The Western Ghats are called the Sahyadri range. The Nilgiris join the Western and Eastern Ghats, while Satpura and Aravalli are separate ranges."}, {"q": "Which Indian state shares its border with the maximum number of other states?", "o": ["Madhya Pradesh", "Maharashtra", "Chhattisgarh", "Uttar Pradesh"], "a": 3, "e": "Correct: Uttar Pradesh borders eight states plus Delhi, the most in India. Madhya Pradesh borders five states."}, {"q": "The Bhakra Nangal Dam is built on which river?", "o": ["Beas", "Ravi", "Sutlej", "Chenab"], "a": 2, "e": "Correct: Bhakra Nangal Dam stands on the Sutlej in Himachal Pradesh and creates the Gobind Sagar reservoir. It serves Punjab, Haryana and Rajasthan."}, {"q": "Which soil is most suitable for growing cotton?", "o": ["Black soil", "Red soil", "Laterite soil", "Alluvial soil"], "a": 0, "e": "Correct: Black soil, also called regur, retains moisture and suits cotton, hence the name black cotton soil. It is widespread in the Deccan plateau."}, {"q": "The Sundarbans delta is formed by the rivers:", "o": ["Mahanadi and Godavari", "Krishna and Kaveri", "Indus and Sutlej", "Ganga and Brahmaputra"], "a": 3, "e": "Correct: The Ganga and Brahmaputra form the Sundarbans, the world's largest delta, famous for mangroves and Bengal tigers."}, {"q": "India's largest freshwater lake, located in Jammu and Kashmir, is:", "o": ["Chilika Lake", "Wular Lake", "Dal Lake", "Loktak Lake"], "a": 1, "e": "Correct: Wular Lake in Jammu and Kashmir is India's largest freshwater lake. Chilika is a brackish lagoon, and Loktak is famous for floating islands."}, {"q": "The Indian Standard Time is based on which longitude?", "o": ["75° East", "82.5° East", "90° East", "68° East"], "a": 1, "e": "Correct: Indian Standard Time follows 82.5° East longitude passing near Mirzapur, giving IST as UTC+5:30. It is used uniformly across India."}, {"q": "The Sikkim pass reopened for India-China border trade in 2006 is:", "o": ["Shipki La", "Lipulekh", "Jelep La", "Nathu La"], "a": 3, "e": "Correct: Nathu La in Sikkim was reopened for border trade in 2006 after being closed since 1962. Shipki La is in Himachal Pradesh and Lipulekh in Uttarakhand."}, {"q": "The highest peak in India, including territory claimed by India, is:", "o": ["K2 (Godwin Austen)", "Kanchenjunga", "Nanda Devi", "Mount Everest"], "a": 0, "e": "Correct: K2, at 8,611 metres, is the highest peak in territory claimed by India, though it lies in Pakistan-administered Kashmir. Kanchenjunga is the highest peak within India's administered territory."}, {"q": "Which Indian city is known as the 'Manchester of India' for its textile industry?", "o": ["Surat", "Mumbai", "Ahmedabad", "Coimbatore"], "a": 2, "e": "Correct: Ahmedabad earned the title Manchester of India for its cotton textile mills. Coimbatore is called the Manchester of South India."}, {"q": "The Thar Desert lies mainly in which state?", "o": ["Gujarat", "Haryana", "Punjab", "Rajasthan"], "a": 3, "e": "Correct: Most of the Thar Desert lies in western Rajasthan, extending into Gujarat, Haryana and Punjab. It is one of the most densely populated deserts."}, {"q": "Which river is known as the 'Dakshin Ganga' or Ganga of the South?", "o": ["Krishna", "Kaveri", "Godavari", "Mahanadi"], "a": 2, "e": "Correct: The Godavari, the longest peninsular river, is called Dakshin Ganga. It rises at Trimbakeshwar in Maharashtra."}, {"q": "Ships passing through the Strait of Malacca sail between Malaysia and which Indonesian island?", "o": ["Java", "Sumatra", "Borneo", "Sulawesi"], "a": 1, "e": "Correct: The Strait of Malacca lies between the Malay Peninsula and Sumatra. It is one of the world's busiest shipping routes."}, {"q": "By land area, the smallest of the world's continents is:", "o": ["Australia", "Europe", "Antarctica", "South America"], "a": 0, "e": "Correct: Australia is the smallest continent by area. Antarctica is larger, though it has no permanent population."}, {"q": "A ship using the Panama Canal travels between which two oceans?", "o": ["Atlantic and Pacific", "Atlantic and Indian", "Pacific and Indian", "Arctic and Atlantic"], "a": 0, "e": "Correct: The Panama Canal joins the Atlantic and Pacific oceans through Panama, saving ships the long route around South America."}, {"q": "Africa's highest mountain, Kilimanjaro, rises in which country?", "o": ["Kenya", "Ethiopia", "Tanzania", "Uganda"], "a": 2, "e": "Correct: Kilimanjaro stands in northeastern Tanzania near the Kenyan border. It is a dormant volcano and the world's highest free-standing mountain."}, {"q": "Which country has the largest population in the world at present?", "o": ["China", "India", "USA", "Indonesia"], "a": 1, "e": "Correct: India overtook China in population in 2023 and is now the world's most populous country. Indonesia ranks fourth."}, {"q": "Which of these African countries is crossed by the Equator?", "o": ["Egypt", "South Africa", "Morocco", "Kenya"], "a": 3, "e": "Correct: The Equator passes through Kenya in East Africa. Egypt and Morocco lie north of it, and South Africa lies well to the south."}, {"q": "Which is the longest river in the world?", "o": ["Amazon", "Nile", "Yangtze", "Mississippi"], "a": 1, "e": "Correct: The Nile, about 6,650 km, is generally regarded as the world's longest river. The Amazon carries the largest volume of water."}, {"q": "The world's largest coral reef system, the Great Barrier Reef, lies off the coast of:", "o": ["Australia", "Brazil", "South Africa", "Japan"], "a": 0, "e": "Correct: The Great Barrier Reef lies in the Coral Sea off Queensland, Australia. It is the world's largest coral reef system."}, {"q": "The Brahmaputra valley makes which state India's largest tea producer?", "o": ["West Bengal", "Kerala", "Tamil Nadu", "Assam"], "a": 3, "e": "Correct: Assam produces the largest share of India's tea, grown in the Brahmaputra valley. West Bengal's Darjeeling tea is famous for flavour."}, {"q": "The Jog Falls are formed by which river?", "o": ["Kaveri", "Krishna", "Sharavati", "Tungabhadra"], "a": 2, "e": "Correct: Jog Falls in Karnataka are formed by the Sharavati river plunging about 253 metres. They are among India's highest plunge waterfalls."}, {"q": "Which latitude is known as the Arctic Circle?", "o": ["23.5° North", "66.5° South", "66.5° North", "90° North"], "a": 2, "e": "Correct: The Arctic Circle lies at about 66.5° North latitude. The Antarctic Circle is at 66.5° South, and 23.5° North is the Tropic of Cancer."}];
-let cur=0,ans=Array(QS.length).fill(-1),left=25*60,tick=null;
-function startQuiz(){document.getElementById('start').style.display='none';document.getElementById('quiz').style.display='block';render();tick=setInterval(()=>{left--;let m=String(Math.floor(left/60)).padStart(2,'0'),s=String(left%60).padStart(2,'0');document.getElementById('timer').textContent=m+':'+s;if(left<=0)submitQuiz()},1000)}
-function render(){let q=QS[cur];document.getElementById('qno').textContent='Question '+(cur+1)+' / '+QS.length;document.getElementById('qtext').textContent=q.q;
-let o=document.getElementById('opts');o.innerHTML='';q.o.forEach((t,i)=>{let b=document.createElement('button');b.className='opt'+(ans[cur]===i?' sel':'');b.textContent='ABCD'[i]+'. '+t;b.onclick=()=>{ans[cur]=i;render()};o.appendChild(b)});
-let p=document.getElementById('pal');p.innerHTML='';QS.forEach((_,i)=>{let b=document.createElement('button');b.textContent=i+1;if(ans[i]>=0)b.className='done';b.onclick=()=>{cur=i;render()};p.appendChild(b)})}
-function move(d){cur=Math.min(QS.length-1,Math.max(0,cur+d));render()}
-function submitQuiz(){clearInterval(tick);let score=0,ok=0,bad=0,skip=0,h='';
-QS.forEach((q,i)=>{if(ans[i]===-1)skip++;else if(ans[i]===q.a){score+=1;ok++}else{score-=0.25;bad++}
-h+='<div class="card"><b>Q'+(i+1)+'.</b> '+q.q+'<br>';q.o.forEach((t,j)=>{let c=j===q.a?'correct':(j===ans[i]?'wrong':'');h+='<button class="opt '+c+'" disabled>'+'ABCD'[j]+'. '+t+'</button>'});h+='<div class="exp"><b>Explanation:</b> '+q.e+'</div></div>'});
-document.getElementById('quiz').style.display='none';let r=document.getElementById('result');r.style.display='block';
-r.innerHTML='<h2>Result</h2><p><b>Score: '+score.toFixed(2)+' / 25</b></p><p>Correct: '+ok+' &bull; Wrong: '+bad+' &bull; Skipped: '+skip+'</p><button onclick="location.reload()">Restart</button>'+h;window.scrollTo(0,0)}
-</script></body></html>
+OVL_BATCH_PLAYER({"batchId": "osssc-batch", "combos": ["combo-all"], "bind": "OVL-OSSSC-BATCH-DEVICE-BIND-v1", "asset": "../assets/set100-osssc-geography-enc.js?v=20261219", "global": "OVL_ENC_SET100_OSSSC_GEOGRAPHY", "demoAsset": "../assets/osssc-batch-demo.js?v=20261219", "demoGlobal": "OVL_DEMO_OSSSC_BATCH", "file": "OVL_OSSSC_Geography_Set06.html", "title": "OSSSC Geography Set 06", "label": "OSSSC Set100"});
+</script>
+</body></html>

@@ -1,44 +1,37 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
 <title>SI History Set 98 | Odisha Virtual Library</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#fdf6e9;color:#2b2118;font-size:16px;line-height:1.55}
-header{background:#6d1020;color:#fff8ec;padding:18px 16px;text-align:center}header h1{margin:0;font-size:26px;letter-spacing:.5px}header p{margin:4px 0 0;font-style:italic;color:#f3d9a4}
-.wrap{max-width:760px;margin:0 auto;padding:16px;position:relative}
-.wrap:before{content:"Odisha Virtual Library";position:fixed;inset:45% 0 auto;text-align:center;font-size:42px;color:rgba(109,16,32,.06);transform:rotate(-18deg);pointer-events:none;font-weight:bold}
-.card{background:#fffdf7;border:1px solid #e6d3ae;border-radius:14px;padding:18px;margin:14px 0;box-shadow:0 2px 10px rgba(0,0,0,.06);position:relative}
-button{background:#6d1020;color:#fff;border:0;border-radius:10px;padding:12px 20px;font-family:inherit;font-size:16px;cursor:pointer;margin:6px 6px 6px 0}
-button.alt{background:#fff;color:#6d1020;border:2px solid #6d1020}
-.opt{display:block;width:100%;text-align:left;background:#fff8ec;color:#2b2118;border:1.5px solid #d9bd8a;margin:8px 0;padding:12px}
-.opt.sel{background:#6d1020;color:#fff}.opt.correct{background:#1e6b34;color:#fff}.opt.wrong{background:#a11;color:#fff}
-#timer{font-weight:bold;color:#6d1020}.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-.palette{display:flex;flex-wrap:wrap;gap:6px}.palette button{padding:6px 10px;font-size:13px;background:#efe0c3;color:#6d1020}.palette button.done{background:#6d1020;color:#fff}
-.exp{background:#fdf1d7;border-left:4px solid #6d1020;padding:10px 12px;margin-top:10px;white-space:pre-wrap;word-wrap:break-word}
-footer{text-align:center;padding:20px 12px;color:#6d1020;font-size:14px}footer a{color:#6d1020}
-@media(max-width:412px){body{font-size:15px}header h1{font-size:22px}.wrap{padding:10px}}
-</style></head><body>
-<header><h1>Odisha Virtual Library</h1><p>Explore. Learn. Grow.</p></header>
-<div class="wrap">
-<div class="card" id="start"><h2>SI History Set 98</h2><p>Indian History — Ancient to Modern</p><p>25 Questions &bull; 25 Minutes &bull; +1 for correct, &minus;0.25 for wrong</p><button onclick="startQuiz()">Start Test</button></div>
-<div class="card" id="quiz" style="display:none">
-<div class="meta"><span id="qno"></span><span id="timer">25:00</span></div>
-<div class="palette" id="pal"></div>
-<h3 id="qtext"></h3><div id="opts"></div>
-<button class="alt" onclick="move(-1)">Previous</button><button class="alt" onclick="move(1)">Next</button>
-<button onclick="submitQuiz()">Submit</button></div>
-<div class="card" id="result" style="display:none"></div>
-</div>
-<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> &bull; <a href="https://t.me/GovernmentJob_Odisha">t.me/GovernmentJob_Odisha</a> &bull; <a href="https://t.me/CURRENT_AFFAIRS_REGULARLY">t.me/CURRENT_AFFAIRS_REGULARLY</a><br>Contact: @bunnytapas</footer>
+body{font-family:system-ui,Arial,sans-serif;margin:0;background:#fff8ec;color:#3a2a1a}
+header{background:#7b1e1e;color:#fff8ec;padding:16px;text-align:center}
+header h1{margin:0;font-size:20px}header p{margin:4px 0 0;font-size:13px;color:#f2cf6b}
+main{max-width:820px;margin:0 auto;padding:14px}
+.ovlb-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:10px 0}
+.ovlb-submit{background:#7b1e1e;color:#fff;border:0;border-radius:10px;padding:10px 18px;font-weight:700;cursor:pointer}
+.ovlb-result{background:#14532d;color:#fff;border-radius:12px;padding:14px;margin:10px 0;font-weight:700}
+.ovlb-q{background:#fff;border:1px solid #e8d9b8;border-radius:14px;padding:14px;margin:12px 0}
+.ovlb-qt{font-weight:700;white-space:pre-wrap;margin-bottom:10px}
+.ovlb-img{max-width:100%;border-radius:8px;margin:6px 0}
+.ovlb-opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border:1px solid #c9a86a;border-radius:10px;background:#fffdf6;cursor:pointer;font-size:15px}
+.ovlb-opt.ok{background:#dcfce7;border-color:#16a34a}
+.ovlb-opt.no{background:#fee2e2;border-color:#dc2626}
+.ovlb-exp{background:#fff8ec;border-left:4px solid #b8860b;border-radius:8px;padding:10px 12px;margin-top:10px;white-space:pre-wrap}
+.ovlb-demohead{background:linear-gradient(90deg,#b8860b,#e0a526);color:#fff;font-weight:700;text-align:center;padding:10px;border-radius:12px;margin:10px 0}
+.ovlb-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.ovlb-tab{border:1px solid #b8860b;background:#fff;border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:600}
+.ovlb-tab.on{background:#7b1e1e;color:#fff}
+footer{text-align:center;padding:18px;font-size:13px}
+</style>
+<script src="../assets/ovl-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-enc-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-batch-player.js?v=20261219"></script>
+</head><body>
+<header><h1 id="ovlbTitle">SI History Set 98</h1><p>Odisha Virtual Library · 🔒 Paid Batch</p></header>
+<main><div id="ovlbApp"><p>Loading…</p></div></main>
+<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> · Contact: @bunnytapas</footer>
 <script>
-const QS=[{"q": "During a heritage lecture in Cuttack, the speaker recalled the battle in 1757 that marked the beginning of British political power in Bengal. That battle was:", "o": ["Battle of Plassey", "Battle of Buxar", "Battle of Panipat", "Battle of Wandiwash"], "a": 0, "e": "The Battle of Plassey in 1757, where Clive defeated Siraj-ud-Daulah, began British political power in Bengal."}, {"q": "A museum guide in Bhubaneswar described the edicts of Ashoka and asked in which script most of them in India were inscribed. The script was:", "o": ["Devanagari", "Brahmi", "Grantha", "Kharoshthi"], "a": 1, "e": "Most Ashokan edicts in India were inscribed in the Brahmi script."}, {"q": "In a history class at Sambalpur, students discussed the founder of the Maurya Empire who overthrew the Nanda dynasty. He was:", "o": ["Bimbisara", "Bindusara", "Chandragupta Maurya", "Ashoka"], "a": 2, "e": "Chandragupta Maurya founded the Maurya Empire after overthrowing the Nanda dynasty."}, {"q": "On a road-history display at a museum in Puri, students followed a centuries-old highway from Bengal towards Peshawar, improved with sarais and milestones by a 16th-century Afghan ruler of Delhi. That ruler, who also introduced the rupiya coin, was:", "o": ["Ibrahim Lodi", "Babur", "Humayun", "Sher Shah Suri"], "a": 3, "e": "Sher Shah Suri improved the Grand Trunk Road and introduced the silver rupiya coin during his rule."}, {"q": "During a quiz in Angul, students were asked in which year the Quit India Movement was launched by Mahatma Gandhi. The year was:", "o": ["1942", "1920", "1947", "1930"], "a": 0, "e": "The Quit India Movement was launched in August 1942 with the call of Do or Die."}, {"q": "A school chart in Balangir lists the Indus Valley sites, and the teacher asked which site is famous for its Great Bath. That site is:", "o": ["Kalibangan", "Mohenjo-daro", "Harappa", "Lothal"], "a": 1, "e": "The Great Bath was excavated at Mohenjo-daro in the Indus Valley."}, {"q": "In a lecture at Berhampur, the speaker recalled the ruler of the Gupta dynasty known as the Napoleon of India for his conquests. He was:", "o": ["Chandragupta I", "Kumaragupta", "Samudragupta", "Skandagupta"], "a": 2, "e": "Samudragupta was called the Napoleon of India by historian V. A. Smith for his extensive conquests."}, {"q": "A history quiz in Keonjhar asked who was the first Governor-General of independent India. He was:", "o": ["Lord Wavell", "Rajendra Prasad", "C. Rajagopalachari", "Lord Mountbatten"], "a": 3, "e": "Lord Mountbatten was the first Governor-General of independent India."}, {"q": "During a classroom discussion in Mayurbhanj, students asked which movement Gandhi launched after the Jallianwala Bagh massacre. It was the:", "o": ["Khilafat Movement only", "Non-Cooperation Movement", "Civil Disobedience Movement", "Quit India Movement"], "a": 1, "e": "Gandhi launched the Non-Cooperation Movement in 1920 after the Jallianwala Bagh massacre."}, {"q": "A guide at a fort in Dhenkanal recalled the Maratha ruler who established a kingdom in the Deccan and was crowned in 1674. He was:", "o": ["Baji Rao I", "Balaji Vishwanath", "Shivaji", "Sambhaji"], "a": 2, "e": "Shivaji was crowned as Chhatrapati in 1674 at Raigad fort."}, {"q": "In a quiz at Jajpur, students were asked which ancient text is a treatise on statecraft attributed to Kautilya. That text is the:", "o": ["Kamasutra", "Mudrarakshasa", "Manusmriti", "Arthashastra"], "a": 3, "e": "The Arthashastra, attributed to Kautilya, is a treatise on statecraft and economics."}, {"q": "A teacher in Khordha discussed the Battle of Buxar in 1764, after which the British obtained Diwani rights of Bengal. The Mughal emperor then was:", "o": ["Shah Alam II", "Muhammad Shah", "Akbar II", "Bahadur Shah II"], "a": 0, "e": "After Buxar, Shah Alam II granted the Diwani of Bengal, Bihar and Odisha to the East India Company in 1765."}, {"q": "During a history talk in Koraput, the speaker named the tribal leader of the Munda uprising in Chotanagpur in the late 19th century. He was:", "o": ["Sidhu Murmu", "Birsa Munda", "Tilka Manjhi", "Alluri Sitarama Raju"], "a": 1, "e": "Birsa Munda led the Munda uprising, called Ulgulan, in Chotanagpur."}, {"q": "A museum label in Sundargarh described coins of the Kushana king who convened the fourth Buddhist council. That king was:", "o": ["Vasudeva", "Huvishka", "Kanishka", "Kadphises"], "a": 2, "e": "Kanishka convened the fourth Buddhist council in Kashmir."}, {"q": "In a class at Rayagada, students asked which Delhi Sultan shifted the capital from Delhi to Daulatabad. He was:", "o": ["Balban", "Alauddin Khalji", "Iltutmish", "Muhammad bin Tughlaq"], "a": 3, "e": "Muhammad bin Tughlaq shifted the capital from Delhi to Daulatabad in the Deccan."}, {"q": "A quiz master in Nayagarh asked in which year the Indian National Army was revived under Subhas Chandra Bose in Singapore. The year was:", "o": ["1943", "1941", "1945", "1939"], "a": 0, "e": "Subhas Chandra Bose revived the Indian National Army in Singapore in 1943."}, {"q": "During a lecture in Bhadrak, the speaker recalled the saint-poet of the Bhakti movement who composed the Ramcharitmanas. He was:", "o": ["Surdas", "Tulsidas", "Mirabai", "Kabir"], "a": 1, "e": "Tulsidas composed the Ramcharitmanas in Awadhi."}, {"q": "A school exhibition in Kalahandi displayed a model of the iron pillar at Delhi, famous for not rusting. It belongs to which period?", "o": ["Sultanate period", "Maurya period", "Mughal period", "Gupta period"], "a": 3, "e": "The iron pillar at Delhi dates to the Gupta period, around the 4th-5th century CE."}, {"q": "In a history test at Ganjam, pupils were asked who founded the Vijayanagara Empire with his brother Harihara. He was:", "o": ["Bukka Raya", "Krishnadevaraya", "Deva Raya II", "Saluva Narasimha"], "a": 0, "e": "Harihara and Bukka founded the Vijayanagara Empire in 1336."}, {"q": "During an archive visit arranged for students in Nuapada, a curator displayed a 1905 proclamation that split a large eastern province into two parts, sparking the Swadeshi protests across Bengal. The Viceroy who ordered that partition of Bengal was:", "o": ["Lord Hardinge", "Lord Curzon", "Lord Chelmsford", "Lord Minto"], "a": 1, "e": "Lord Curzon partitioned Bengal in 1905, a decision that triggered the Swadeshi Movement."}, {"q": "During a quiz in Boudh, students asked which Chinese traveller visited India during the reign of Harshavardhana. He was:", "o": ["Marco Polo", "Fa-Hien", "Xuanzang", "I-Tsing"], "a": 2, "e": "Xuanzang visited India during Harsha's reign and wrote an account of his travels."}, {"q": "A lecture in Subarnapur recalled the doctrine of lapse used by a Governor-General to annex states like Satara and Jhansi. He was:", "o": ["Lord Canning", "Lord Lytton", "Lord Ripon", "Lord Dalhousie"], "a": 3, "e": "Lord Dalhousie applied the doctrine of lapse to annex several princely states."}, {"q": "In a classroom at Jharsuguda, students asked which revolt of 1857 began at Meerut and spread to Delhi. It is known as the:", "o": ["Revolt of 1857", "Santhal Hul", "Moplah Rebellion", "Paika Rebellion"], "a": 0, "e": "The Revolt of 1857 began at Meerut on 10 May 1857 and spread to Delhi."}, {"q": "A guide in Malkangiri described the rock edicts and asked which Mauryan emperor embraced Buddhism after the Kalinga war. He was:", "o": ["Dasharatha", "Ashoka", "Bindusara", "Chandragupta"], "a": 1, "e": "Ashoka embraced Buddhism after the bloodshed of the Kalinga war."}, {"q": "During a history quiz in Deogarh, students were asked who was the first woman ruler of Delhi Sultanate. She was:", "o": ["Nur Jahan", "Chand Bibi", "Razia Sultan", "Ahilyabai Holkar"], "a": 2, "e": "Razia Sultan, daughter of Iltutmish, was the first woman ruler of the Delhi Sultanate."}];
-let cur=0,ans=Array(QS.length).fill(-1),left=25*60,tick=null;
-function startQuiz(){document.getElementById('start').style.display='none';document.getElementById('quiz').style.display='block';render();tick=setInterval(()=>{left--;let m=String(Math.floor(left/60)).padStart(2,'0'),s=String(left%60).padStart(2,'0');document.getElementById('timer').textContent=m+':'+s;if(left<=0)submitQuiz()},1000)}
-function render(){let q=QS[cur];document.getElementById('qno').textContent='Question '+(cur+1)+' / '+QS.length;document.getElementById('qtext').textContent=q.q;
-let o=document.getElementById('opts');o.innerHTML='';q.o.forEach((t,i)=>{let b=document.createElement('button');b.className='opt'+(ans[cur]===i?' sel':'');b.textContent='ABCD'[i]+'. '+t;b.onclick=()=>{ans[cur]=i;render()};o.appendChild(b)});
-let p=document.getElementById('pal');p.innerHTML='';QS.forEach((_,i)=>{let b=document.createElement('button');b.textContent=i+1;if(ans[i]>=0)b.className='done';b.onclick=()=>{cur=i;render()};p.appendChild(b)})}
-function move(d){cur=Math.min(QS.length-1,Math.max(0,cur+d));render()}
-function submitQuiz(){clearInterval(tick);let score=0,ok=0,bad=0,skip=0,h='';
-QS.forEach((q,i)=>{if(ans[i]===-1)skip++;else if(ans[i]===q.a){score+=1;ok++}else{score-=0.25;bad++}
-h+='<div class="card"><b>Q'+(i+1)+'.</b> '+q.q+'<br>';q.o.forEach((t,j)=>{let c=j===q.a?'correct':(j===ans[i]?'wrong':'');h+='<button class="opt '+c+'" disabled>'+'ABCD'[j]+'. '+t+'</button>'});h+='<div class="exp"><b>Explanation:</b> '+q.e+'</div></div>'});
-document.getElementById('quiz').style.display='none';let r=document.getElementById('result');r.style.display='block';
-r.innerHTML='<h2>Result</h2><p><b>Score: '+score.toFixed(2)+' / 25</b></p><p>Correct: '+ok+' &bull; Wrong: '+bad+' &bull; Skipped: '+skip+'</p><button onclick="location.reload()">Restart</button>'+h;window.scrollTo(0,0)}
-</script></body></html>
+OVL_BATCH_PLAYER({"batchId": "si-batch", "combos": ["combo-all"], "bind": "OVL-SI-BATCH-DEVICE-BIND-v1", "asset": "../assets/set100-si-history-enc.js?v=20261219", "global": "OVL_ENC_SET100_SI_HISTORY", "demoAsset": "../assets/si-batch-demo.js?v=20261219", "demoGlobal": "OVL_DEMO_SI_BATCH", "file": "OVL_SI_History_Set98.html", "title": "SI History Set 98", "label": "Odisha Police SI Set100"});
+</script>
+</body></html>

@@ -1,44 +1,37 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
 <title>SI Geography Set 99 | Odisha Virtual Library</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#fdf6e9;color:#2b2118;font-size:16px;line-height:1.55}
-header{background:#6d1020;color:#fff8ec;padding:18px 16px;text-align:center}header h1{margin:0;font-size:26px;letter-spacing:.5px}header p{margin:4px 0 0;font-style:italic;color:#f3d9a4}
-.wrap{max-width:760px;margin:0 auto;padding:16px;position:relative}
-.wrap:before{content:"Odisha Virtual Library";position:fixed;inset:45% 0 auto;text-align:center;font-size:42px;color:rgba(109,16,32,.06);transform:rotate(-18deg);pointer-events:none;font-weight:bold}
-.card{background:#fffdf7;border:1px solid #e6d3ae;border-radius:14px;padding:18px;margin:14px 0;box-shadow:0 2px 10px rgba(0,0,0,.06);position:relative}
-button{background:#6d1020;color:#fff;border:0;border-radius:10px;padding:12px 20px;font-family:inherit;font-size:16px;cursor:pointer;margin:6px 6px 6px 0}
-button.alt{background:#fff;color:#6d1020;border:2px solid #6d1020}
-.opt{display:block;width:100%;text-align:left;background:#fff8ec;color:#2b2118;border:1.5px solid #d9bd8a;margin:8px 0;padding:12px}
-.opt.sel{background:#6d1020;color:#fff}.opt.correct{background:#1e6b34;color:#fff}.opt.wrong{background:#a11;color:#fff}
-#timer{font-weight:bold;color:#6d1020}.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-.palette{display:flex;flex-wrap:wrap;gap:6px}.palette button{padding:6px 10px;font-size:13px;background:#efe0c3;color:#6d1020}.palette button.done{background:#6d1020;color:#fff}
-.exp{background:#fdf1d7;border-left:4px solid #6d1020;padding:10px 12px;margin-top:10px;white-space:pre-wrap;word-wrap:break-word}
-footer{text-align:center;padding:20px 12px;color:#6d1020;font-size:14px}footer a{color:#6d1020}
-@media(max-width:412px){body{font-size:15px}header h1{font-size:22px}.wrap{padding:10px}}
-</style></head><body>
-<header><h1>Odisha Virtual Library</h1><p>Explore. Learn. Grow.</p></header>
-<div class="wrap">
-<div class="card" id="start"><h2>SI Geography Set 99</h2><p>Geography — India and the World</p><p>25 Questions &bull; 25 Minutes &bull; +1 for correct, &minus;0.25 for wrong</p><button onclick="startQuiz()">Start Test</button></div>
-<div class="card" id="quiz" style="display:none">
-<div class="meta"><span id="qno"></span><span id="timer">25:00</span></div>
-<div class="palette" id="pal"></div>
-<h3 id="qtext"></h3><div id="opts"></div>
-<button class="alt" onclick="move(-1)">Previous</button><button class="alt" onclick="move(1)">Next</button>
-<button onclick="submitQuiz()">Submit</button></div>
-<div class="card" id="result" style="display:none"></div>
-</div>
-<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> &bull; <a href="https://t.me/GovernmentJob_Odisha">t.me/GovernmentJob_Odisha</a> &bull; <a href="https://t.me/CURRENT_AFFAIRS_REGULARLY">t.me/CURRENT_AFFAIRS_REGULARLY</a><br>Contact: @bunnytapas</footer>
+body{font-family:system-ui,Arial,sans-serif;margin:0;background:#fff8ec;color:#3a2a1a}
+header{background:#7b1e1e;color:#fff8ec;padding:16px;text-align:center}
+header h1{margin:0;font-size:20px}header p{margin:4px 0 0;font-size:13px;color:#f2cf6b}
+main{max-width:820px;margin:0 auto;padding:14px}
+.ovlb-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:10px 0}
+.ovlb-submit{background:#7b1e1e;color:#fff;border:0;border-radius:10px;padding:10px 18px;font-weight:700;cursor:pointer}
+.ovlb-result{background:#14532d;color:#fff;border-radius:12px;padding:14px;margin:10px 0;font-weight:700}
+.ovlb-q{background:#fff;border:1px solid #e8d9b8;border-radius:14px;padding:14px;margin:12px 0}
+.ovlb-qt{font-weight:700;white-space:pre-wrap;margin-bottom:10px}
+.ovlb-img{max-width:100%;border-radius:8px;margin:6px 0}
+.ovlb-opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border:1px solid #c9a86a;border-radius:10px;background:#fffdf6;cursor:pointer;font-size:15px}
+.ovlb-opt.ok{background:#dcfce7;border-color:#16a34a}
+.ovlb-opt.no{background:#fee2e2;border-color:#dc2626}
+.ovlb-exp{background:#fff8ec;border-left:4px solid #b8860b;border-radius:8px;padding:10px 12px;margin-top:10px;white-space:pre-wrap}
+.ovlb-demohead{background:linear-gradient(90deg,#b8860b,#e0a526);color:#fff;font-weight:700;text-align:center;padding:10px;border-radius:12px;margin:10px 0}
+.ovlb-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.ovlb-tab{border:1px solid #b8860b;background:#fff;border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:600}
+.ovlb-tab.on{background:#7b1e1e;color:#fff}
+footer{text-align:center;padding:18px;font-size:13px}
+</style>
+<script src="../assets/ovl-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-enc-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-batch-player.js?v=20261219"></script>
+</head><body>
+<header><h1 id="ovlbTitle">SI Geography Set 99</h1><p>Odisha Virtual Library · 🔒 Paid Batch</p></header>
+<main><div id="ovlbApp"><p>Loading…</p></div></main>
+<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> · Contact: @bunnytapas</footer>
 <script>
-const QS=[{"q": "At a weather station training in Bhubaneswar, trainees noted that the Tropic of Cancer passes through how many Indian states. The number is:", "o": ["8", "7", "9", "6"], "a": 0, "e": "The Tropic of Cancer passes through eight Indian states, from Gujarat to Mizoram."}, {"q": "During a map practical at Cuttack, students traced the river that forms the Sundarbans delta with the Ganga. That river is the:", "o": ["Hooghly", "Brahmaputra", "Damodar", "Meghna"], "a": 1, "e": "The Ganga and Brahmaputra together form the Sundarbans, the world's largest delta."}, {"q": "A geography teacher in Balangir asked which soil is best suited for cotton cultivation in the Deccan. It is:", "o": ["Alluvial soil", "Red soil", "Black soil", "Laterite soil"], "a": 2, "e": "Black cotton soil of the Deccan retains moisture and suits cotton cultivation."}, {"q": "At a port-study tour in Paradip, officials said the busiest container port of India by volume is located at:", "o": ["Chennai", "Kolkata", "Kochi", "Nhava Sheva (JNPA)"], "a": 3, "e": "Jawaharlal Nehru Port at Nhava Sheva handles the largest container volume in India."}, {"q": "During a climate lesson at Rourkela, students learned that the retreating monsoon brings most rainfall to which coast. It is the:", "o": ["Tamil Nadu coast", "Gujarat coast", "Odisha coast", "Konkan coast"], "a": 0, "e": "The north-east retreating monsoon brings the bulk of Tamil Nadu's annual rainfall."}, {"q": "A quiz host at a college in Sambalpur asked which pass connects India with China in Sikkim and reopened for trade in 2006. It is:", "o": ["Lipulekh", "Nathu La", "Jelep La", "Shipki La"], "a": 1, "e": "Nathu La in Sikkim reopened for India-China border trade in 2006."}, {"q": "At an irrigation seminar in Bargarh, engineers discussed the Indira Gandhi Canal, which draws water mainly from which river system. It draws from the:", "o": ["Ganga system", "Yamuna system", "Sutlej-Beas system", "Narmada system"], "a": 2, "e": "The Indira Gandhi Canal carries Sutlej-Beas waters into the Thar desert of Rajasthan."}, {"q": "During a physical geography class at Puri, students identified the layer of the atmosphere where weather phenomena occur. It is the:", "o": ["Mesosphere", "Thermosphere", "Stratosphere", "Troposphere"], "a": 3, "e": "Almost all weather occurs in the troposphere, the lowest layer of the atmosphere."}, {"q": "A teacher in Berhampur asked which Indian state is the largest producer of coffee. It is:", "o": ["Assam", "Karnataka", "Kerala", "Tamil Nadu"], "a": 1, "e": "Karnataka produces the majority of India's coffee, mainly in Kodagu and Chikmagalur."}, {"q": "At a disaster-management workshop in Balasore, officers explained that cyclones in the Bay of Bengal are most frequent in which months. They peak in:", "o": ["January-February", "March-April", "October-November", "June-July"], "a": 2, "e": "Bay of Bengal cyclones peak in the post-monsoon months of October and November."}, {"q": "During a map quiz at Jajpur, contestants named the largest island of India by area. It is:", "o": ["Majuli", "Salsette", "Great Nicobar", "Middle Andaman"], "a": 3, "e": "Middle Andaman is India's largest island; Majuli is the largest river island."}, {"q": "A lecturer in Angul explained that the Western Ghats are also known in Maharashtra as the:", "o": ["Sahyadri range", "Aravalli range", "Satpura range", "Vindhya range"], "a": 0, "e": "The Western Ghats are called the Sahyadri range in Maharashtra."}, {"q": "At a mining-awareness camp in Keonjhar, geologists said the Bailadila iron ore mines are located in which state. They are in:", "o": ["Odisha", "Chhattisgarh", "Jharkhand", "Karnataka"], "a": 1, "e": "Bailadila iron ore mines are in Dantewada district of Chhattisgarh."}, {"q": "During a lesson on ocean currents at a college in Ganjam, students learned the warm current flowing along Japan's east coast is the:", "o": ["California current", "Canary current", "Kuroshio current", "Oyashio current"], "a": 2, "e": "The warm Kuroshio current flows northward along the east coast of Japan."}, {"q": "A geography practical at Dhenkanal asked students to identify the type of rainfall caused by rising warm air in equatorial regions. It is:", "o": ["Frontal rainfall", "Orographic rainfall", "Cyclonic rainfall", "Convectional rainfall"], "a": 3, "e": "Convectional rainfall results from heated air rising, cooling and condensing, common near the equator."}, {"q": "At a seminar on rivers in Cuttack, a speaker said the Godavari is often called the Dakshin Ganga because it is:", "o": ["The longest peninsular river", "The holiest river", "The widest river", "The fastest river"], "a": 0, "e": "The Godavari, the longest peninsular river, is called Dakshin Ganga or Vriddha Ganga."}, {"q": "During a quiz at a school in Bhadrak, students named the channel that separates the Andaman Islands from the Nicobar Islands. It is the:", "o": ["Eight Degree Channel", "Duncan Passage", "Ten Degree Channel", "Nine Degree Channel"], "a": 2, "e": "The Ten Degree Channel separates the Andaman group from the Nicobar group of islands."}, {"q": "A teacher in Nayagarh asked which latitude is known as the 'horse latitudes' of calm winds. It is around:", "o": ["45 degrees south", "0 degrees", "60 degrees north", "30 degrees north and south"], "a": 3, "e": "The horse latitudes near 30 degrees in both hemispheres are zones of calm, sinking air."}, {"q": "At an agriculture workshop in Koraput, officers said shifting cultivation in the north-east is locally called:", "o": ["Jhum", "Podu", "Bewar", "Kumri"], "a": 0, "e": "Shifting cultivation is called Jhum in the north-east and Podu in Odisha and Andhra Pradesh."}, {"q": "During a transport geography talk at Jharsuguda, students learned the longest National Highway of India by the new numbering is:", "o": ["NH 48", "NH 44", "NH 16", "NH 27"], "a": 1, "e": "NH 44, from Srinagar to Kanyakumari, is India's longest national highway."}, {"q": "A map-reading exercise at Baripada asked which Indian state shares a border with the maximum number of other states. It is:", "o": ["Rajasthan", "Madhya Pradesh", "Uttar Pradesh", "Maharashtra"], "a": 2, "e": "Uttar Pradesh borders eight states and one union territory, the most in India."}, {"q": "At a climate-change seminar in Bhubaneswar, scientists said the El Nino phenomenon involves warming of surface waters in which ocean. It is the:", "o": ["Atlantic Ocean", "Indian Ocean", "Arctic Ocean", "Pacific Ocean"], "a": 3, "e": "El Nino is the periodic warming of the central and eastern equatorial Pacific Ocean."}, {"q": "During a lesson at a school in Sundargarh, students identified the mineral-rich plateau region spanning Jharkhand and Odisha. It is the:", "o": ["Chota Nagpur Plateau", "Deccan Plateau", "Bundelkhand Plateau", "Malwa Plateau"], "a": 0, "e": "The Chota Nagpur Plateau across Jharkhand, Odisha and West Bengal is rich in minerals."}, {"q": "A quizmaster at a fair in Malkangiri asked which country has the largest number of time zones including overseas territories. It is:", "o": ["United Kingdom", "France", "Russia", "United States"], "a": 1, "e": "France has the most time zones when its overseas territories are included."}, {"q": "At a field study near Chilika, students measured that the lagoon is separated from the Bay of Bengal by a narrow strip called a:", "o": ["Isthmus", "Delta", "Spit", "Atoll"], "a": 2, "e": "A spit is a narrow coastal landform; Chilika is separated from the sea by a long spit."}];
-let cur=0,ans=Array(QS.length).fill(-1),left=25*60,tick=null;
-function startQuiz(){document.getElementById('start').style.display='none';document.getElementById('quiz').style.display='block';render();tick=setInterval(()=>{left--;let m=String(Math.floor(left/60)).padStart(2,'0'),s=String(left%60).padStart(2,'0');document.getElementById('timer').textContent=m+':'+s;if(left<=0)submitQuiz()},1000)}
-function render(){let q=QS[cur];document.getElementById('qno').textContent='Question '+(cur+1)+' / '+QS.length;document.getElementById('qtext').textContent=q.q;
-let o=document.getElementById('opts');o.innerHTML='';q.o.forEach((t,i)=>{let b=document.createElement('button');b.className='opt'+(ans[cur]===i?' sel':'');b.textContent='ABCD'[i]+'. '+t;b.onclick=()=>{ans[cur]=i;render()};o.appendChild(b)});
-let p=document.getElementById('pal');p.innerHTML='';QS.forEach((_,i)=>{let b=document.createElement('button');b.textContent=i+1;if(ans[i]>=0)b.className='done';b.onclick=()=>{cur=i;render()};p.appendChild(b)})}
-function move(d){cur=Math.min(QS.length-1,Math.max(0,cur+d));render()}
-function submitQuiz(){clearInterval(tick);let score=0,ok=0,bad=0,skip=0,h='';
-QS.forEach((q,i)=>{if(ans[i]===-1)skip++;else if(ans[i]===q.a){score+=1;ok++}else{score-=0.25;bad++}
-h+='<div class="card"><b>Q'+(i+1)+'.</b> '+q.q+'<br>';q.o.forEach((t,j)=>{let c=j===q.a?'correct':(j===ans[i]?'wrong':'');h+='<button class="opt '+c+'" disabled>'+'ABCD'[j]+'. '+t+'</button>'});h+='<div class="exp"><b>Explanation:</b> '+q.e+'</div></div>'});
-document.getElementById('quiz').style.display='none';let r=document.getElementById('result');r.style.display='block';
-r.innerHTML='<h2>Result</h2><p><b>Score: '+score.toFixed(2)+' / 25</b></p><p>Correct: '+ok+' &bull; Wrong: '+bad+' &bull; Skipped: '+skip+'</p><button onclick="location.reload()">Restart</button>'+h;window.scrollTo(0,0)}
-</script></body></html>
+OVL_BATCH_PLAYER({"batchId": "si-batch", "combos": ["combo-all"], "bind": "OVL-SI-BATCH-DEVICE-BIND-v1", "asset": "../assets/set100-si-geography-enc.js?v=20261219", "global": "OVL_ENC_SET100_SI_GEOGRAPHY", "demoAsset": "../assets/si-batch-demo.js?v=20261219", "demoGlobal": "OVL_DEMO_SI_BATCH", "file": "OVL_SI_Geography_Set99.html", "title": "SI Geography Set 99", "label": "Odisha Police SI Set100"});
+</script>
+</body></html>

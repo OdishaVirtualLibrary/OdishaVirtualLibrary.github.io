@@ -1,44 +1,37 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
 <title>SI Science Set 89 | Odisha Virtual Library</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#fdf6e9;color:#2b2118;font-size:16px;line-height:1.55}
-header{background:#6d1020;color:#fff8ec;padding:18px 16px;text-align:center}header h1{margin:0;font-size:26px;letter-spacing:.5px}header p{margin:4px 0 0;font-style:italic;color:#f3d9a4}
-.wrap{max-width:760px;margin:0 auto;padding:16px;position:relative}
-.wrap:before{content:"Odisha Virtual Library";position:fixed;inset:45% 0 auto;text-align:center;font-size:42px;color:rgba(109,16,32,.06);transform:rotate(-18deg);pointer-events:none;font-weight:bold}
-.card{background:#fffdf7;border:1px solid #e6d3ae;border-radius:14px;padding:18px;margin:14px 0;box-shadow:0 2px 10px rgba(0,0,0,.06);position:relative}
-button{background:#6d1020;color:#fff;border:0;border-radius:10px;padding:12px 20px;font-family:inherit;font-size:16px;cursor:pointer;margin:6px 6px 6px 0}
-button.alt{background:#fff;color:#6d1020;border:2px solid #6d1020}
-.opt{display:block;width:100%;text-align:left;background:#fff8ec;color:#2b2118;border:1.5px solid #d9bd8a;margin:8px 0;padding:12px}
-.opt.sel{background:#6d1020;color:#fff}.opt.correct{background:#1e6b34;color:#fff}.opt.wrong{background:#a11;color:#fff}
-#timer{font-weight:bold;color:#6d1020}.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-.palette{display:flex;flex-wrap:wrap;gap:6px}.palette button{padding:6px 10px;font-size:13px;background:#efe0c3;color:#6d1020}.palette button.done{background:#6d1020;color:#fff}
-.exp{background:#fdf1d7;border-left:4px solid #6d1020;padding:10px 12px;margin-top:10px;white-space:pre-wrap;word-wrap:break-word}
-footer{text-align:center;padding:20px 12px;color:#6d1020;font-size:14px}footer a{color:#6d1020}
-@media(max-width:412px){body{font-size:15px}header h1{font-size:22px}.wrap{padding:10px}}
-</style></head><body>
-<header><h1>Odisha Virtual Library</h1><p>Explore. Learn. Grow.</p></header>
-<div class="wrap">
-<div class="card" id="start"><h2>SI Science Set 89</h2><p>General Science — Physics, Chemistry and Biology</p><p>25 Questions &bull; 25 Minutes &bull; +1 for correct, &minus;0.25 for wrong</p><button onclick="startQuiz()">Start Test</button></div>
-<div class="card" id="quiz" style="display:none">
-<div class="meta"><span id="qno"></span><span id="timer">25:00</span></div>
-<div class="palette" id="pal"></div>
-<h3 id="qtext"></h3><div id="opts"></div>
-<button class="alt" onclick="move(-1)">Previous</button><button class="alt" onclick="move(1)">Next</button>
-<button onclick="submitQuiz()">Submit</button></div>
-<div class="card" id="result" style="display:none"></div>
-</div>
-<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> &bull; <a href="https://t.me/GovernmentJob_Odisha">t.me/GovernmentJob_Odisha</a> &bull; <a href="https://t.me/CURRENT_AFFAIRS_REGULARLY">t.me/CURRENT_AFFAIRS_REGULARLY</a><br>Contact: @bunnytapas</footer>
+body{font-family:system-ui,Arial,sans-serif;margin:0;background:#fff8ec;color:#3a2a1a}
+header{background:#7b1e1e;color:#fff8ec;padding:16px;text-align:center}
+header h1{margin:0;font-size:20px}header p{margin:4px 0 0;font-size:13px;color:#f2cf6b}
+main{max-width:820px;margin:0 auto;padding:14px}
+.ovlb-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:10px 0}
+.ovlb-submit{background:#7b1e1e;color:#fff;border:0;border-radius:10px;padding:10px 18px;font-weight:700;cursor:pointer}
+.ovlb-result{background:#14532d;color:#fff;border-radius:12px;padding:14px;margin:10px 0;font-weight:700}
+.ovlb-q{background:#fff;border:1px solid #e8d9b8;border-radius:14px;padding:14px;margin:12px 0}
+.ovlb-qt{font-weight:700;white-space:pre-wrap;margin-bottom:10px}
+.ovlb-img{max-width:100%;border-radius:8px;margin:6px 0}
+.ovlb-opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border:1px solid #c9a86a;border-radius:10px;background:#fffdf6;cursor:pointer;font-size:15px}
+.ovlb-opt.ok{background:#dcfce7;border-color:#16a34a}
+.ovlb-opt.no{background:#fee2e2;border-color:#dc2626}
+.ovlb-exp{background:#fff8ec;border-left:4px solid #b8860b;border-radius:8px;padding:10px 12px;margin-top:10px;white-space:pre-wrap}
+.ovlb-demohead{background:linear-gradient(90deg,#b8860b,#e0a526);color:#fff;font-weight:700;text-align:center;padding:10px;border-radius:12px;margin:10px 0}
+.ovlb-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.ovlb-tab{border:1px solid #b8860b;background:#fff;border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:600}
+.ovlb-tab.on{background:#7b1e1e;color:#fff}
+footer{text-align:center;padding:18px;font-size:13px}
+</style>
+<script src="../assets/ovl-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-enc-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-batch-player.js?v=20261219"></script>
+</head><body>
+<header><h1 id="ovlbTitle">SI Science Set 89</h1><p>Odisha Virtual Library · 🔒 Paid Batch</p></header>
+<main><div id="ovlbApp"><p>Loading…</p></div></main>
+<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> · Contact: @bunnytapas</footer>
 <script>
-const QS=[{"q": "In a physics laboratory, students measured that the SI unit of electric current, the ampere, is symbolised by which letter?", "o": ["A", "C", "V", "W"], "a": 0, "e": "The ampere, SI unit of electric current, has the symbol A; C is coulomb and V is volt."}, {"q": "A chemistry demonstration showed that when dilute hydrochloric acid reacts with zinc, the gas evolved that burns with a pop is:", "o": ["Carbon dioxide", "Hydrogen", "Chlorine", "Oxygen"], "a": 1, "e": "Zinc reacts with dilute hydrochloric acid to release hydrogen gas, which burns with a characteristic pop."}, {"q": "During a biology class on cell organelles, the mitochondria were described as the site of which process?", "o": ["DNA replication only", "Photosynthesis", "Aerobic respiration producing ATP", "Protein packaging in Golgi bodies"], "a": 2, "e": "Mitochondria carry out aerobic respiration, generating most of the cell's ATP energy currency."}, {"q": "A health-awareness poster explained that deficiency of vitamin D in children can lead to which bone disorder?", "o": ["Scurvy", "Beriberi", "Night blindness", "Rickets"], "a": 3, "e": "Vitamin D deficiency impairs calcium absorption and causes rickets, softening bones in children."}, {"q": "In an optics experiment, a convex lens was used to correct which vision defect by converging light rays?", "o": ["Hypermetropia (long sight)", "Astigmatism only", "Colour blindness", "Myopia (short sight)"], "a": 0, "e": "Convex lenses correct hypermetropia by converging rays so the image focuses on the retina."}, {"q": "A periodic-table quiz asked which element has atomic number 6 and forms the basis of organic compounds:", "o": ["Silicon", "Carbon", "Nitrogen", "Oxygen"], "a": 1, "e": "Carbon, atomic number 6, forms four covalent bonds and underlies organic chemistry."}, {"q": "During a sound-wave activity, students noted that sound cannot travel through which medium?", "o": ["Water", "Steel rail", "Vacuum", "Air"], "a": 2, "e": "Sound needs a material medium; it cannot propagate through a vacuum unlike light."}, {"q": "A plant-physiology lecture explained that transpiration mainly occurs through which structures on leaves?", "o": ["Xylem vessels", "Lenticels only", "Root hairs", "Stomata"], "a": 3, "e": "Most transpiration water vapour escapes through stomata, the adjustable pores on leaf surfaces."}, {"q": "In an electricity-safety session, a fuse wire was said to protect circuits because it has which property?", "o": ["Insulating coating", "Low melting point", "High resistance heating only", "Magnetic attraction"], "a": 1, "e": "A fuse wire melts at a low temperature when excess current flows, breaking the circuit and preventing damage."}, {"q": "A food-chemistry label listed baking soda used to make cakes rise as which compound?", "o": ["Sodium carbonate", "Calcium carbonate", "Sodium bicarbonate", "Potassium nitrate"], "a": 2, "e": "Baking soda is sodium bicarbonate, which releases carbon dioxide on heating or with acid, leavening the batter."}, {"q": "During a human-body quiz, contestants identified the largest internal organ of the human body as:", "o": ["Lung", "Spleen", "Kidney", "Liver"], "a": 3, "e": "The liver is the largest internal organ, performing metabolic, detoxifying and bile-producing functions."}, {"q": "A magnetism demonstration showed that a freely suspended bar magnet aligns itself approximately along which direction?", "o": ["North-south", "Random direction", "East-west", "Vertical"], "a": 0, "e": "Earth's magnetic field aligns a free magnet roughly north-south, the principle behind the compass."}, {"q": "In an acids-and-bases practical, blue litmus paper turns red in which type of solution?", "o": ["Basic solution", "Acidic solution", "Neutral salt solution", "Distilled water"], "a": 1, "e": "Blue litmus turns red in acid; red litmus turns blue in a base."}, {"q": "A space-science talk explained that the Moon shines at night mainly because it:", "o": ["Reflects Earth's city lights", "Burns gases on its surface", "Reflects sunlight", "Produces its own light"], "a": 2, "e": "The Moon has no light of its own and shines by reflecting sunlight from its surface."}, {"q": "During a genetics class, students learned that DNA is stored mainly in which cell structure in eukaryotes?", "o": ["Cell wall", "Ribosome", "Vacuole", "Nucleus"], "a": 3, "e": "In eukaryotic cells most DNA is contained in chromosomes within the nucleus."}, {"q": "A materials-science exhibit noted that stainless steel resists rusting mainly due to addition of which element?", "o": ["Chromium", "Copper", "Zinc", "Lead"], "a": 0, "e": "Chromium forms a passive oxide layer on stainless steel, protecting it from rusting."}, {"q": "In a heat-transfer experiment, a blackened surface absorbed radiant heat faster than a polished one because black surfaces are good:", "o": ["Insulators only", "Conductors of electricity", "Absorbers and emitters of radiation", "Reflectors of radiation"], "a": 2, "e": "Dark, rough surfaces absorb and emit thermal radiation more effectively than shiny polished surfaces."}, {"q": "A microbiology poster identified the organism causing tuberculosis as which type of microbe?", "o": ["Protozoan", "Virus", "Fungus", "Bacterium"], "a": 3, "e": "Tuberculosis is caused by the bacterium Mycobacterium tuberculosis, spread through airborne droplets."}, {"q": "During a water-purification visit, chlorination was explained as a step that mainly:", "o": ["Kills disease-causing microbes", "Removes dissolved salts", "Softens hard water", "Adds minerals"], "a": 0, "e": "Chlorination disinfects water by killing bacteria and other pathogens, not by desalination."}, {"q": "A mechanics problem set defined work done as force multiplied by displacement in the direction of force, measured in:", "o": ["Watts", "Joules", "Pascals", "Newtons"], "a": 1, "e": "Work is measured in joules; newtons measure force, watts power and pascals pressure."}, {"q": "In a botany field trip, students observed that the green pigment chlorophyll is located in which organelle?", "o": ["Endoplasmic reticulum", "Mitochondrion", "Chloroplast", "Nucleolus"], "a": 2, "e": "Chlorophyll is housed in chloroplasts, where photosynthesis converts light energy into chemical energy."}, {"q": "A chemical-safety chart warned that concentrated sulphuric acid should be diluted by adding:", "o": ["Water quickly to acid", "Ice directly to acid", "Alkali to acid", "Acid slowly to water"], "a": 3, "e": "Acid is added slowly to water with stirring because dilution is highly exothermic and adding water to acid can cause splashing."}, {"q": "During an astronomy club session, the planet known as the Morning Star due to its brightness near sunrise is:", "o": ["Venus", "Jupiter", "Mercury", "Mars"], "a": 0, "e": "Venus appears as the brilliant Morning or Evening Star depending on its position relative to the Sun."}, {"q": "A nutrition workshop explained that proteins are made up of building blocks called:", "o": ["Nucleotides", "Amino acids", "Fatty acids", "Glucose units"], "a": 1, "e": "Proteins are polymers of amino acids linked by peptide bonds in specific sequences."}, {"q": "In a simple-machines demo, a lever was used to lift a load with less effort by increasing which distance?", "o": ["Load arm distance from fulcrum", "Height of fulcrum only", "Length of load", "Effort arm distance from fulcrum"], "a": 3, "e": "Increasing the effort arm relative to the load arm increases mechanical advantage, reducing effort needed."}];
-let cur=0,ans=Array(QS.length).fill(-1),left=25*60,tick=null;
-function startQuiz(){document.getElementById('start').style.display='none';document.getElementById('quiz').style.display='block';render();tick=setInterval(()=>{left--;let m=String(Math.floor(left/60)).padStart(2,'0'),s=String(left%60).padStart(2,'0');document.getElementById('timer').textContent=m+':'+s;if(left<=0)submitQuiz()},1000)}
-function render(){let q=QS[cur];document.getElementById('qno').textContent='Question '+(cur+1)+' / '+QS.length;document.getElementById('qtext').textContent=q.q;
-let o=document.getElementById('opts');o.innerHTML='';q.o.forEach((t,i)=>{let b=document.createElement('button');b.className='opt'+(ans[cur]===i?' sel':'');b.textContent='ABCD'[i]+'. '+t;b.onclick=()=>{ans[cur]=i;render()};o.appendChild(b)});
-let p=document.getElementById('pal');p.innerHTML='';QS.forEach((_,i)=>{let b=document.createElement('button');b.textContent=i+1;if(ans[i]>=0)b.className='done';b.onclick=()=>{cur=i;render()};p.appendChild(b)})}
-function move(d){cur=Math.min(QS.length-1,Math.max(0,cur+d));render()}
-function submitQuiz(){clearInterval(tick);let score=0,ok=0,bad=0,skip=0,h='';
-QS.forEach((q,i)=>{if(ans[i]===-1)skip++;else if(ans[i]===q.a){score+=1;ok++}else{score-=0.25;bad++}
-h+='<div class="card"><b>Q'+(i+1)+'.</b> '+q.q+'<br>';q.o.forEach((t,j)=>{let c=j===q.a?'correct':(j===ans[i]?'wrong':'');h+='<button class="opt '+c+'" disabled>'+'ABCD'[j]+'. '+t+'</button>'});h+='<div class="exp"><b>Explanation:</b> '+q.e+'</div></div>'});
-document.getElementById('quiz').style.display='none';let r=document.getElementById('result');r.style.display='block';
-r.innerHTML='<h2>Result</h2><p><b>Score: '+score.toFixed(2)+' / 25</b></p><p>Correct: '+ok+' &bull; Wrong: '+bad+' &bull; Skipped: '+skip+'</p><button onclick="location.reload()">Restart</button>'+h;window.scrollTo(0,0)}
-</script></body></html>
+OVL_BATCH_PLAYER({"batchId": "si-batch", "combos": ["combo-all"], "bind": "OVL-SI-BATCH-DEVICE-BIND-v1", "asset": "../assets/set100-si-science-enc.js?v=20261219", "global": "OVL_ENC_SET100_SI_SCIENCE", "demoAsset": "../assets/si-batch-demo.js?v=20261219", "demoGlobal": "OVL_DEMO_SI_BATCH", "file": "OVL_SI_Science_Set89.html", "title": "SI Science Set 89", "label": "Odisha Police SI Set100"});
+</script>
+</body></html>

@@ -1,44 +1,37 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
 <title>SI Science Set 30 | Odisha Virtual Library</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#fdf6e9;color:#2b2118;font-size:16px;line-height:1.55}
-header{background:#6d1020;color:#fff8ec;padding:18px 16px;text-align:center}header h1{margin:0;font-size:26px;letter-spacing:.5px}header p{margin:4px 0 0;font-style:italic;color:#f3d9a4}
-.wrap{max-width:760px;margin:0 auto;padding:16px;position:relative}
-.wrap:before{content:"Odisha Virtual Library";position:fixed;inset:45% 0 auto;text-align:center;font-size:42px;color:rgba(109,16,32,.06);transform:rotate(-18deg);pointer-events:none;font-weight:bold}
-.card{background:#fffdf7;border:1px solid #e6d3ae;border-radius:14px;padding:18px;margin:14px 0;box-shadow:0 2px 10px rgba(0,0,0,.06);position:relative}
-button{background:#6d1020;color:#fff;border:0;border-radius:10px;padding:12px 20px;font-family:inherit;font-size:16px;cursor:pointer;margin:6px 6px 6px 0}
-button.alt{background:#fff;color:#6d1020;border:2px solid #6d1020}
-.opt{display:block;width:100%;text-align:left;background:#fff8ec;color:#2b2118;border:1.5px solid #d9bd8a;margin:8px 0;padding:12px}
-.opt.sel{background:#6d1020;color:#fff}.opt.correct{background:#1e6b34;color:#fff}.opt.wrong{background:#a11;color:#fff}
-#timer{font-weight:bold;color:#6d1020}.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-.palette{display:flex;flex-wrap:wrap;gap:6px}.palette button{padding:6px 10px;font-size:13px;background:#efe0c3;color:#6d1020}.palette button.done{background:#6d1020;color:#fff}
-.exp{background:#fdf1d7;border-left:4px solid #6d1020;padding:10px 12px;margin-top:10px;white-space:pre-wrap;word-wrap:break-word}
-footer{text-align:center;padding:20px 12px;color:#6d1020;font-size:14px}footer a{color:#6d1020}
-@media(max-width:412px){body{font-size:15px}header h1{font-size:22px}.wrap{padding:10px}}
-</style></head><body>
-<header><h1>Odisha Virtual Library</h1><p>Explore. Learn. Grow.</p></header>
-<div class="wrap">
-<div class="card" id="start"><h2>SI Science Set 30</h2><p>General Science — Physics, Chemistry and Biology</p><p>25 Questions &bull; 25 Minutes &bull; +1 for correct, &minus;0.25 for wrong</p><button onclick="startQuiz()">Start Test</button></div>
-<div class="card" id="quiz" style="display:none">
-<div class="meta"><span id="qno"></span><span id="timer">25:00</span></div>
-<div class="palette" id="pal"></div>
-<h3 id="qtext"></h3><div id="opts"></div>
-<button class="alt" onclick="move(-1)">Previous</button><button class="alt" onclick="move(1)">Next</button>
-<button onclick="submitQuiz()">Submit</button></div>
-<div class="card" id="result" style="display:none"></div>
-</div>
-<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> &bull; <a href="https://t.me/GovernmentJob_Odisha">t.me/GovernmentJob_Odisha</a> &bull; <a href="https://t.me/CURRENT_AFFAIRS_REGULARLY">t.me/CURRENT_AFFAIRS_REGULARLY</a><br>Contact: @bunnytapas</footer>
+body{font-family:system-ui,Arial,sans-serif;margin:0;background:#fff8ec;color:#3a2a1a}
+header{background:#7b1e1e;color:#fff8ec;padding:16px;text-align:center}
+header h1{margin:0;font-size:20px}header p{margin:4px 0 0;font-size:13px;color:#f2cf6b}
+main{max-width:820px;margin:0 auto;padding:14px}
+.ovlb-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:10px 0}
+.ovlb-submit{background:#7b1e1e;color:#fff;border:0;border-radius:10px;padding:10px 18px;font-weight:700;cursor:pointer}
+.ovlb-result{background:#14532d;color:#fff;border-radius:12px;padding:14px;margin:10px 0;font-weight:700}
+.ovlb-q{background:#fff;border:1px solid #e8d9b8;border-radius:14px;padding:14px;margin:12px 0}
+.ovlb-qt{font-weight:700;white-space:pre-wrap;margin-bottom:10px}
+.ovlb-img{max-width:100%;border-radius:8px;margin:6px 0}
+.ovlb-opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border:1px solid #c9a86a;border-radius:10px;background:#fffdf6;cursor:pointer;font-size:15px}
+.ovlb-opt.ok{background:#dcfce7;border-color:#16a34a}
+.ovlb-opt.no{background:#fee2e2;border-color:#dc2626}
+.ovlb-exp{background:#fff8ec;border-left:4px solid #b8860b;border-radius:8px;padding:10px 12px;margin-top:10px;white-space:pre-wrap}
+.ovlb-demohead{background:linear-gradient(90deg,#b8860b,#e0a526);color:#fff;font-weight:700;text-align:center;padding:10px;border-radius:12px;margin:10px 0}
+.ovlb-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.ovlb-tab{border:1px solid #b8860b;background:#fff;border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:600}
+.ovlb-tab.on{background:#7b1e1e;color:#fff}
+footer{text-align:center;padding:18px;font-size:13px}
+</style>
+<script src="../assets/ovl-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-enc-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-batch-player.js?v=20261219"></script>
+</head><body>
+<header><h1 id="ovlbTitle">SI Science Set 30</h1><p>Odisha Virtual Library · 🔒 Paid Batch</p></header>
+<main><div id="ovlbApp"><p>Loading…</p></div></main>
+<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> · Contact: @bunnytapas</footer>
 <script>
-const QS=[{"q": "A gymnast maintains balance on a beam using the part of the hindbrain that coordinates posture and fine movement, called what?", "o": ["Cerebellum", "Cerebrum", "Medulla oblongata", "Hypothalamus"], "a": 0, "e": "The cerebellum coordinates balance and movement. Cerebrum handles thought, medulla vital reflexes and hypothalamus body temperature."}, {"q": "The chemical formula of common salt used in food and preserved in salt pans is what?", "o": ["CaCl2", "NaCl", "Na2CO3", "KCl"], "a": 1, "e": "Sodium chloride is NaCl. KCl is potassium chloride, CaCl2 calcium chloride and Na2CO3 washing soda."}, {"q": "Which Newton's law explains why passengers lurch forward when a moving bus stops suddenly?", "o": ["Law of gravitation", "Second law of force", "First law of inertia", "Third law of action-reaction"], "a": 2, "e": "Inertia keeps bodies moving; the first law explains lurching. Second law relates force and acceleration, third action-reaction pairs."}, {"q": "The powerhouse of the cell, producing energy in the form of ATP through respiration, is which organelle?", "o": ["Ribosome", "Golgi apparatus", "Lysosome", "Mitochondria"], "a": 3, "e": "Mitochondria generate ATP by aerobic respiration. Ribosomes make proteins, Golgi packages materials and lysosomes digest waste."}, {"q": "In a school laboratory, zinc granules dropped into dilute sulphuric acid produce bubbles of which gas that burns with a pop sound?", "o": ["Hydrogen", "Carbon dioxide", "Sulphur dioxide", "Oxygen"], "a": 0, "e": "Zinc with dilute acid liberates hydrogen. Oxygen relights a splint; carbon dioxide turns limewater milky."}, {"q": "An electrician measures current flowing through a wire with an ammeter; the SI unit shown on the instrument is which unit?", "o": ["Watt", "Ampere", "Volt", "Ohm"], "a": 1, "e": "Current is measured in amperes. Volt measures potential difference, ohm resistance and watt electrical power."}, {"q": "Which vitamin deficiency causes night blindness, affecting vision in dim light?", "o": ["Vitamin B1", "Vitamin C", "Vitamin A", "Vitamin D"], "a": 2, "e": "Vitamin A deficiency impairs rhodopsin, causing night blindness. B1 deficiency causes beriberi, C scurvy and D rickets."}, {"q": "Leaves appear green because chlorophyll in chloroplasts absorbs sunlight for which process that releases oxygen as a by-product?", "o": ["Transpiration", "Fermentation", "Respiration", "Photosynthesis"], "a": 3, "e": "Photosynthesis produces glucose and releases oxygen. Respiration consumes oxygen; transpiration loses water vapour from leaves."}, {"q": "Electrical contacts in precision instruments use which precious metal because it conducts electricity better than copper or aluminium?", "o": ["Titanium", "Silver", "Gold", "Platinum"], "a": 1, "e": "Silver is the best electrical conductor among metals. Gold resists corrosion; copper is used widely because it is cheaper."}, {"q": "Radio signals from a satellite travel at light speed; in one second they cover approximately what distance in vacuum?", "o": ["150,000 km", "30,000 km", "300,000 km", "3,000 km"], "a": 2, "e": "Light and radio waves travel about 300,000 km per second in vacuum, far faster than sound in air."}, {"q": "During an emergency transfusion, doctors prefer which blood group for an unknown patient because it lacks A, B and Rh antigens?", "o": ["A positive", "B negative", "AB positive", "O negative"], "a": 3, "e": "O negative is the universal donor group. AB positive is universal recipient; other groups carry antigens."}, {"q": "A soil testing kit shows a reading of 7 for a sample extract, indicating the soil reaction is of which nature?", "o": ["Neutral", "Slightly acidic", "Strongly acidic", "Strongly alkaline"], "a": 0, "e": "pH 7 is neutral; below 7 acidic and above 7 alkaline. Pure water also has pH near 7."}, {"q": "The Moon stays in orbit around Earth and tides rise mainly because of which attractive force between masses?", "o": ["Magnetism", "Gravitation", "Friction", "Electrostatic force"], "a": 1, "e": "Gravitation attracts the Moon to Earth and causes tides. Magnetism and electrostatic forces act differently; friction opposes motion."}, {"q": "The main ore of aluminium, a reddish rock mined in Odisha and Jharkhand, is called what?", "o": ["Galena", "Cinnabar", "Bauxite", "Haematite"], "a": 2, "e": "Bauxite is aluminium ore. Haematite is iron ore, galena lead ore and cinnabar mercury ore."}, {"q": "Which part of a flower develops into the fruit after fertilisation in most plants?", "o": ["Sepal", "Petal", "Stamen", "Ovary"], "a": 3, "e": "The ovary wall becomes fruit pericarp and ovules become seeds. Petals attract pollinators; stamens produce pollen."}, {"q": "The phenomenon of splitting white light into seven colours through a prism is called what?", "o": ["Dispersion", "Reflection", "Refraction only", "Diffraction"], "a": 0, "e": "Dispersion separates colours because refractive index varies with wavelength. Refraction is bending; reflection is bouncing back."}, {"q": "Which organ in the human body filters blood to remove urea and excess water as urine?", "o": ["Lung", "Heart", "Kidney", "Liver"], "a": 2, "e": "Kidneys filter blood in nephrons, forming urine. Liver detoxifies and makes urea; lungs exchange gases."}, {"q": "The symbol Fe on a steel sample label derives from ferrum, the Latin name for which metal alloyed with carbon to make steel?", "o": ["Zinc", "Lead", "Tin", "Iron"], "a": 3, "e": "Steel is iron alloyed with carbon; Fe comes from Latin ferrum. Lead is Pb, tin Sn and zinc Zn."}, {"q": "Drivers see a wider area behind the vehicle because the side mirror bulges outward; such a mirror is classified as which type?", "o": ["Convex mirror", "Concave mirror", "Plane mirror", "Cylindrical mirror"], "a": 0, "e": "Convex mirrors give erect, diminished images with wide field of view. Concave mirrors magnify; plane mirrors give same-size images."}, {"q": "The unit used to measure the frequency of sound waves, cycles per second, is called what?", "o": ["Watt", "Hertz", "Joule", "Decibel"], "a": 1, "e": "Frequency is in hertz (Hz). Decibel measures loudness, watt power and joule energy."}, {"q": "In iodine-deficient hill regions, people develop visible neck swelling called goitre due to enlargement of which gland?", "o": ["Pancreas", "Pituitary gland", "Thyroid gland", "Adrenal gland"], "a": 2, "e": "Iodine deficiency enlarges the thyroid, causing goitre. Pituitary controls growth; adrenal makes adrenaline; pancreas insulin."}, {"q": "The hardest naturally occurring substance, a form of carbon used in cutting tools, is which material?", "o": ["Graphite", "Quartz", "Corundum", "Diamond"], "a": 3, "e": "Diamond's tetrahedral carbon lattice makes it hardest natural material. Graphite, also carbon, is soft and slippery."}, {"q": "Which law states that pressure and volume of a gas are inversely proportional at constant temperature?", "o": ["Boyle's law", "Avogadro's law", "Newton's law", "Charles's law"], "a": 0, "e": "Boyle's law: PV constant at fixed temperature. Charles's law relates volume and temperature; Avogadro volume and moles."}, {"q": "The tiny air sacs in lungs where oxygen and carbon dioxide exchange with blood capillaries are called what?", "o": ["Diaphragm", "Alveoli", "Bronchi", "Trachea"], "a": 1, "e": "Alveoli provide huge surface for gas exchange. Bronchi are air tubes, trachea windpipe and diaphragm breathing muscle."}, {"q": "Which element, atomic number 1 and lightest of all, is the main fuel of stars through fusion?", "o": ["Helium", "Oxygen", "Carbon", "Hydrogen"], "a": 3, "e": "Hydrogen fuses to helium in stars, releasing energy. Helium is the product; heavier elements form later in stellar life."}];
-let cur=0,ans=Array(QS.length).fill(-1),left=25*60,tick=null;
-function startQuiz(){document.getElementById('start').style.display='none';document.getElementById('quiz').style.display='block';render();tick=setInterval(()=>{left--;let m=String(Math.floor(left/60)).padStart(2,'0'),s=String(left%60).padStart(2,'0');document.getElementById('timer').textContent=m+':'+s;if(left<=0)submitQuiz()},1000)}
-function render(){let q=QS[cur];document.getElementById('qno').textContent='Question '+(cur+1)+' / '+QS.length;document.getElementById('qtext').textContent=q.q;
-let o=document.getElementById('opts');o.innerHTML='';q.o.forEach((t,i)=>{let b=document.createElement('button');b.className='opt'+(ans[cur]===i?' sel':'');b.textContent='ABCD'[i]+'. '+t;b.onclick=()=>{ans[cur]=i;render()};o.appendChild(b)});
-let p=document.getElementById('pal');p.innerHTML='';QS.forEach((_,i)=>{let b=document.createElement('button');b.textContent=i+1;if(ans[i]>=0)b.className='done';b.onclick=()=>{cur=i;render()};p.appendChild(b)})}
-function move(d){cur=Math.min(QS.length-1,Math.max(0,cur+d));render()}
-function submitQuiz(){clearInterval(tick);let score=0,ok=0,bad=0,skip=0,h='';
-QS.forEach((q,i)=>{if(ans[i]===-1)skip++;else if(ans[i]===q.a){score+=1;ok++}else{score-=0.25;bad++}
-h+='<div class="card"><b>Q'+(i+1)+'.</b> '+q.q+'<br>';q.o.forEach((t,j)=>{let c=j===q.a?'correct':(j===ans[i]?'wrong':'');h+='<button class="opt '+c+'" disabled>'+'ABCD'[j]+'. '+t+'</button>'});h+='<div class="exp"><b>Explanation:</b> '+q.e+'</div></div>'});
-document.getElementById('quiz').style.display='none';let r=document.getElementById('result');r.style.display='block';
-r.innerHTML='<h2>Result</h2><p><b>Score: '+score.toFixed(2)+' / 25</b></p><p>Correct: '+ok+' &bull; Wrong: '+bad+' &bull; Skipped: '+skip+'</p><button onclick="location.reload()">Restart</button>'+h;window.scrollTo(0,0)}
-</script></body></html>
+OVL_BATCH_PLAYER({"batchId": "si-batch", "combos": ["combo-all"], "bind": "OVL-SI-BATCH-DEVICE-BIND-v1", "asset": "../assets/set100-si-science-enc.js?v=20261219", "global": "OVL_ENC_SET100_SI_SCIENCE", "demoAsset": "../assets/si-batch-demo.js?v=20261219", "demoGlobal": "OVL_DEMO_SI_BATCH", "file": "OVL_SI_Science_Set30.html", "title": "SI Science Set 30", "label": "Odisha Police SI Set100"});
+</script>
+</body></html>

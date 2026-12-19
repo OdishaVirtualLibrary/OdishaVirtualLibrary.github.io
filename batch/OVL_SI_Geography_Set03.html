@@ -1,44 +1,37 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
 <title>SI Geography Set 03 | Odisha Virtual Library</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#fdf6e9;color:#2b2118;font-size:16px;line-height:1.55}
-header{background:#6d1020;color:#fff8ec;padding:18px 16px;text-align:center}header h1{margin:0;font-size:26px;letter-spacing:.5px}header p{margin:4px 0 0;font-style:italic;color:#f3d9a4}
-.wrap{max-width:760px;margin:0 auto;padding:16px;position:relative}
-.wrap:before{content:"Odisha Virtual Library";position:fixed;inset:45% 0 auto;text-align:center;font-size:42px;color:rgba(109,16,32,.06);transform:rotate(-18deg);pointer-events:none;font-weight:bold}
-.card{background:#fffdf7;border:1px solid #e6d3ae;border-radius:14px;padding:18px;margin:14px 0;box-shadow:0 2px 10px rgba(0,0,0,.06);position:relative}
-button{background:#6d1020;color:#fff;border:0;border-radius:10px;padding:12px 20px;font-family:inherit;font-size:16px;cursor:pointer;margin:6px 6px 6px 0}
-button.alt{background:#fff;color:#6d1020;border:2px solid #6d1020}
-.opt{display:block;width:100%;text-align:left;background:#fff8ec;color:#2b2118;border:1.5px solid #d9bd8a;margin:8px 0;padding:12px}
-.opt.sel{background:#6d1020;color:#fff}.opt.correct{background:#1e6b34;color:#fff}.opt.wrong{background:#a11;color:#fff}
-#timer{font-weight:bold;color:#6d1020}.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-.palette{display:flex;flex-wrap:wrap;gap:6px}.palette button{padding:6px 10px;font-size:13px;background:#efe0c3;color:#6d1020}.palette button.done{background:#6d1020;color:#fff}
-.exp{background:#fdf1d7;border-left:4px solid #6d1020;padding:10px 12px;margin-top:10px;white-space:pre-wrap;word-wrap:break-word}
-footer{text-align:center;padding:20px 12px;color:#6d1020;font-size:14px}footer a{color:#6d1020}
-@media(max-width:412px){body{font-size:15px}header h1{font-size:22px}.wrap{padding:10px}}
-</style></head><body>
-<header><h1>Odisha Virtual Library</h1><p>Explore. Learn. Grow.</p></header>
-<div class="wrap">
-<div class="card" id="start"><h2>SI Geography Set 03</h2><p>Geography</p><p>25 Questions &bull; 25 Minutes &bull; +1 for correct, &minus;0.25 for wrong</p><button onclick="startQuiz()">Start Test</button></div>
-<div class="card" id="quiz" style="display:none">
-<div class="meta"><span id="qno"></span><span id="timer">25:00</span></div>
-<div class="palette" id="pal"></div>
-<h3 id="qtext"></h3><div id="opts"></div>
-<button class="alt" onclick="move(-1)">Previous</button><button class="alt" onclick="move(1)">Next</button>
-<button onclick="submitQuiz()">Submit</button></div>
-<div class="card" id="result" style="display:none"></div>
-</div>
-<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> &bull; <a href="https://t.me/GovernmentJob_Odisha">t.me/GovernmentJob_Odisha</a> &bull; <a href="https://t.me/CURRENT_AFFAIRS_REGULARLY">t.me/CURRENT_AFFAIRS_REGULARLY</a><br>Contact: @bunnytapas</footer>
+body{font-family:system-ui,Arial,sans-serif;margin:0;background:#fff8ec;color:#3a2a1a}
+header{background:#7b1e1e;color:#fff8ec;padding:16px;text-align:center}
+header h1{margin:0;font-size:20px}header p{margin:4px 0 0;font-size:13px;color:#f2cf6b}
+main{max-width:820px;margin:0 auto;padding:14px}
+.ovlb-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:10px 0}
+.ovlb-submit{background:#7b1e1e;color:#fff;border:0;border-radius:10px;padding:10px 18px;font-weight:700;cursor:pointer}
+.ovlb-result{background:#14532d;color:#fff;border-radius:12px;padding:14px;margin:10px 0;font-weight:700}
+.ovlb-q{background:#fff;border:1px solid #e8d9b8;border-radius:14px;padding:14px;margin:12px 0}
+.ovlb-qt{font-weight:700;white-space:pre-wrap;margin-bottom:10px}
+.ovlb-img{max-width:100%;border-radius:8px;margin:6px 0}
+.ovlb-opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border:1px solid #c9a86a;border-radius:10px;background:#fffdf6;cursor:pointer;font-size:15px}
+.ovlb-opt.ok{background:#dcfce7;border-color:#16a34a}
+.ovlb-opt.no{background:#fee2e2;border-color:#dc2626}
+.ovlb-exp{background:#fff8ec;border-left:4px solid #b8860b;border-radius:8px;padding:10px 12px;margin-top:10px;white-space:pre-wrap}
+.ovlb-demohead{background:linear-gradient(90deg,#b8860b,#e0a526);color:#fff;font-weight:700;text-align:center;padding:10px;border-radius:12px;margin:10px 0}
+.ovlb-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.ovlb-tab{border:1px solid #b8860b;background:#fff;border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:600}
+.ovlb-tab.on{background:#7b1e1e;color:#fff}
+footer{text-align:center;padding:18px;font-size:13px}
+</style>
+<script src="../assets/ovl-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-enc-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-batch-player.js?v=20261219"></script>
+</head><body>
+<header><h1 id="ovlbTitle">SI Geography Set 03</h1><p>Odisha Virtual Library · 🔒 Paid Batch</p></header>
+<main><div id="ovlbApp"><p>Loading…</p></div></main>
+<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> · Contact: @bunnytapas</footer>
 <script>
-const QS=[{"q": "Which Indian river is known as 'Vriddha Ganga' (Old Ganga) in the Deccan?", "o": ["Krishna", "Kaveri", "Godavari", "Mahanadi"], "a": 2, "e": "Correct: Godavari, longest peninsular river, is Dakshin/Vriddha Ganga. Krishna/Kaveri/Mahanadi are other peninsular rivers with different epithets."}, {"q": "The 'Duncan Passage' separates which two island groups?", "o": ["Andaman and Nicobar", "Lakshadweep and Maldives", "Sri Lanka and India", "Indonesia and Malaysia"], "a": 0, "e": "Correct: Duncan Passage lies between South Andaman and Little Andaman/Nicobar side. Palk Strait separates India-Sri Lanka; others are different seas."}, {"q": "Which soil is formed by deposition of silt by rivers and is most fertile for paddy/wheat in northern plains?", "o": ["Black soil", "Red soil", "Laterite soil", "Alluvial soil"], "a": 3, "e": "Correct: Alluvial soil of Indo-Gangetic plains is river-deposited and fertile. Black is cotton soil, red is iron-rich upland, laterite leached in heavy rainfall."}, {"q": "The 'Sundarbans' mangrove forest is formed at the delta of:", "o": ["Mahanadi-Brahmani", "Ganga-Brahmaputra-Meghna", "Godavari-Krishna", "Narmada-Tapti"], "a": 1, "e": "Correct: Ganga-Brahmaputra-Meghna delta hosts Sundarbans. Other deltas host smaller mangroves, not Sundarbans."}, {"q": "Which pass in Arunachal Pradesh connects India with Tibet (China) near Tawang?", "o": ["Nathu La", "Bum La", "Lipulekh", "Shipki La"], "a": 1, "e": "Correct: Bum La near Tawang. Nathu La is Sikkim, Lipulekh Uttarakhand, Shipki La Himachal."}, {"q": "The 'Chota Nagpur Plateau' is rich in which resources?", "o": ["Petroleum only", "Tea gardens", "Coral reefs", "Minerals like coal, iron, mica"], "a": 3, "e": "Correct: Chota Nagpur is India's mineral heartland. Petroleum is Assam/Gujarat/offshore, tea Assam hills, coral Lakshadweep/Andaman."}, {"q": "Which ocean current flows along the east coast of Japan and warms it?", "o": ["Kuroshio Current", "Oyashio Current", "California Current", "Peru Current"], "a": 0, "e": "Correct: Warm Kuroshio flows north along Japan. Oyashio is cold from north, California/Peru are cold currents of Pacific Americas."}, {"q": "The 'Great Indian Bustard' habitat is mainly in which ecosystem?", "o": ["Mangroves of Sundarbans", "Rainforests of Kerala", "Grasslands of Rajasthan/Gujarat", "Alpine Himalayas"], "a": 2, "e": "Correct: Bustard inhabits arid grasslands of Rajasthan/Gujarat. Mangrove/rainforest/alpine species are different birds."}, {"q": "Which state is the largest producer of bauxite in India?", "o": ["Jharkhand", "Chhattisgarh", "Maharashtra", "Odisha"], "a": 3, "e": "Correct: Odisha leads bauxite production (Koraput/Rayagada). Jharkhand/Chhattisgarh/Maharashtra produce less."}, {"q": "The 'Tropic of Capricorn' passes through which country?", "o": ["India", "Canada", "Australia", "Egypt"], "a": 2, "e": "Correct: 23.5°S crosses Australia. India/Egypt are crossed by Tropic of Cancer (north), Canada is far north."}, {"q": "Which river originates from the Brahmagiri hills in Karnataka and flows to Bay of Bengal through Tamil Nadu?", "o": ["Krishna", "Kaveri", "Godavari", "Pennar"], "a": 1, "e": "Correct: Kaveri rises at Talakaveri, Brahmagiri. Krishna/Godavari rise in Maharashtra, Pennar in Karnataka Nandi hills."}, {"q": "The 'Western Disturbances' bring winter rainfall mainly to:", "o": ["North-western India", "Tamil Nadu coast", "North-east India", "Kerala coast"], "a": 0, "e": "Correct: Western disturbances from Mediterranean give winter rain/snow to NW India. Tamil Nadu gets NE monsoon, NE/Kerala get SW monsoon."}, {"q": "Which is the deepest oceanic trench in the world?", "o": ["Mariana Trench", "Java Trench", "Puerto Rico Trench", "Tonga Trench"], "a": 0, "e": "Correct: Mariana Trench (Challenger Deep ~11 km) is deepest. Java/Puerto Rico/Tonga are deep but shallower."}, {"q": "The 'Palk Bay' lies between India and:", "o": ["Maldives", "Sri Lanka", "Myanmar", "Bangladesh"], "a": 1, "e": "Correct: Palk Bay/Strait separates Tamil Nadu from Sri Lanka. Maldives is SW, Myanmar east, Bangladesh NE bay."}, {"q": "Which Indian state shares borders with maximum number of other states?", "o": ["Madhya Pradesh", "Maharashtra", "Uttar Pradesh", "Rajasthan"], "a": 2, "e": "Correct: UP borders 8 states plus Nepal. MP borders 5, Maharashtra 6, Rajasthan 5."}, {"q": "The 'Atacama Desert', one of driest places, is in:", "o": ["Peru only", "Argentina", "Brazil", "Chile"], "a": 3, "e": "Correct: Atacama is in northern Chile. Peru has Sechura desert, Argentina Patagonia, Brazil is largely humid."}, {"q": "Which crop is known as 'white gold' in Maharashtra's Vidarbha region?", "o": ["Sugarcane", "Soybean", "Cotton", "Turmeric"], "a": 2, "e": "Correct: Cotton is called white gold. Sugarcane/soybean/turmeric have other epithets/regions."}, {"q": "The 'Narmada Bachao Andolan' was primarily against which dam project?", "o": ["Hirakud Dam", "Bhakra Dam", "Tehri Dam", "Sardar Sarovar Dam"], "a": 3, "e": "Correct: NBA opposed Sardar Sarovar on Narmada. Hirakud is Mahanadi, Bhakra Sutlej, Tehri Bhagirathi."}, {"q": "Which of these countries is crossed by the Equator?", "o": ["Egypt", "Kenya", "South Africa", "Morocco"], "a": 1, "e": "Correct: Equator crosses Kenya in East Africa. Egypt/Morocco are north of equator, South Africa is south of it (Tropic of Capricorn crosses it)."}, {"q": "The 'Lake Baikal', world's deepest freshwater lake, is in:", "o": ["Russia (Siberia)", "Canada", "USA", "China"], "a": 0, "e": "Correct: Baikal is in Siberia, Russia. Canada/USA have Great Lakes, China has Qinghai Lake."}, {"q": "Which Indian port is a riverine port on the Hooghly?", "o": ["Paradip", "Kolkata Port", "Visakhapatnam", "Chennai"], "a": 1, "e": "Correct: Kolkata is India's major riverine port. Paradip/Vizag/Chennai are seaports on coast."}, {"q": "The 'Rohtang Pass' connects Kullu valley with:", "o": ["Lahaul-Spiti", "Kashmir valley", "Kinnaur only", "Garhwal"], "a": 0, "e": "Correct: Rohtang links Manali-Kullu to Lahaul-Spiti. Kashmir passes are Zoji La etc., Kinnaur/Garhwal are other Himalayan sectors."}, {"q": "The 'Roaring Forties' are strong westerly winds found in:", "o": ["Equatorial Pacific", "Arctic Ocean", "Mediterranean Sea", "Southern Hemisphere oceans around 40°S"], "a": 3, "e": "Correct: Roaring Forties blow over southern oceans near 40°S with little land obstruction. Equatorial winds are trades/doldrums, Arctic/Mediterranean have different wind regimes."}, {"q": "The 'Sargasso Sea' in Atlantic is known for:", "o": ["Icebergs", "Coral atolls", "Floating sargassum seaweed and calm waters", "Whirlpools"], "a": 2, "e": "Correct: Sargasso Sea is defined by sargassum seaweed, bounded by currents. Icebergs are polar, atolls Pacific/Indian, whirlpools elsewhere."}, {"q": "Which Indian state has the largest forest cover by area?", "o": ["Arunachal Pradesh", "Chhattisgarh", "Odisha", "Madhya Pradesh"], "a": 3, "e": "Correct: MP has largest forest area in India. Arunachal has high percentage but smaller absolute area than MP."}];
-let cur=0,ans=Array(QS.length).fill(-1),left=25*60,tick=null;
-function startQuiz(){document.getElementById('start').style.display='none';document.getElementById('quiz').style.display='block';render();tick=setInterval(()=>{left--;let m=String(Math.floor(left/60)).padStart(2,'0'),s=String(left%60).padStart(2,'0');document.getElementById('timer').textContent=m+':'+s;if(left<=0)submitQuiz()},1000)}
-function render(){let q=QS[cur];document.getElementById('qno').textContent='Question '+(cur+1)+' / '+QS.length;document.getElementById('qtext').textContent=q.q;
-let o=document.getElementById('opts');o.innerHTML='';q.o.forEach((t,i)=>{let b=document.createElement('button');b.className='opt'+(ans[cur]===i?' sel':'');b.textContent='ABCD'[i]+'. '+t;b.onclick=()=>{ans[cur]=i;render()};o.appendChild(b)});
-let p=document.getElementById('pal');p.innerHTML='';QS.forEach((_,i)=>{let b=document.createElement('button');b.textContent=i+1;if(ans[i]>=0)b.className='done';b.onclick=()=>{cur=i;render()};p.appendChild(b)})}
-function move(d){cur=Math.min(QS.length-1,Math.max(0,cur+d));render()}
-function submitQuiz(){clearInterval(tick);let score=0,ok=0,bad=0,skip=0,h='';
-QS.forEach((q,i)=>{if(ans[i]===-1)skip++;else if(ans[i]===q.a){score+=1;ok++}else{score-=0.25;bad++}
-h+='<div class="card"><b>Q'+(i+1)+'.</b> '+q.q+'<br>';q.o.forEach((t,j)=>{let c=j===q.a?'correct':(j===ans[i]?'wrong':'');h+='<button class="opt '+c+'" disabled>'+'ABCD'[j]+'. '+t+'</button>'});h+='<div class="exp"><b>Explanation:</b> '+q.e+'</div></div>'});
-document.getElementById('quiz').style.display='none';let r=document.getElementById('result');r.style.display='block';
-r.innerHTML='<h2>Result</h2><p><b>Score: '+score.toFixed(2)+' / 25</b></p><p>Correct: '+ok+' &bull; Wrong: '+bad+' &bull; Skipped: '+skip+'</p><button onclick="location.reload()">Restart</button>'+h;window.scrollTo(0,0)}
-</script></body></html>
+OVL_BATCH_PLAYER({"batchId": "si-batch", "combos": ["combo-all"], "bind": "OVL-SI-BATCH-DEVICE-BIND-v1", "asset": "../assets/set100-si-geography-enc.js?v=20261219", "global": "OVL_ENC_SET100_SI_GEOGRAPHY", "demoAsset": "../assets/si-batch-demo.js?v=20261219", "demoGlobal": "OVL_DEMO_SI_BATCH", "file": "OVL_SI_Geography_Set03.html", "title": "SI Geography Set 03", "label": "Odisha Police SI Set100"});
+</script>
+</body></html>

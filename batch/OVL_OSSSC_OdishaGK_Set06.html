@@ -1,44 +1,37 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
 <title>OSSSC OdishaGK Set 06 | Odisha Virtual Library</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#fdf6e9;color:#2b2118;font-size:16px;line-height:1.55}
-header{background:#6d1020;color:#fff8ec;padding:18px 16px;text-align:center}header h1{margin:0;font-size:26px;letter-spacing:.5px}header p{margin:4px 0 0;font-style:italic;color:#f3d9a4}
-.wrap{max-width:760px;margin:0 auto;padding:16px;position:relative}
-.wrap:before{content:"Odisha Virtual Library";position:fixed;inset:45% 0 auto;text-align:center;font-size:42px;color:rgba(109,16,32,.06);transform:rotate(-18deg);pointer-events:none;font-weight:bold}
-.card{background:#fffdf7;border:1px solid #e6d3ae;border-radius:14px;padding:18px;margin:14px 0;box-shadow:0 2px 10px rgba(0,0,0,.06);position:relative}
-button{background:#6d1020;color:#fff;border:0;border-radius:10px;padding:12px 20px;font-family:inherit;font-size:16px;cursor:pointer;margin:6px 6px 6px 0}
-button.alt{background:#fff;color:#6d1020;border:2px solid #6d1020}
-.opt{display:block;width:100%;text-align:left;background:#fff8ec;color:#2b2118;border:1.5px solid #d9bd8a;margin:8px 0;padding:12px}
-.opt.sel{background:#6d1020;color:#fff}.opt.correct{background:#1e6b34;color:#fff}.opt.wrong{background:#a11;color:#fff}
-#timer{font-weight:bold;color:#6d1020}.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-.palette{display:flex;flex-wrap:wrap;gap:6px}.palette button{padding:6px 10px;font-size:13px;background:#efe0c3;color:#6d1020}.palette button.done{background:#6d1020;color:#fff}
-.exp{background:#fdf1d7;border-left:4px solid #6d1020;padding:10px 12px;margin-top:10px;white-space:pre-wrap;word-wrap:break-word}
-footer{text-align:center;padding:20px 12px;color:#6d1020;font-size:14px}footer a{color:#6d1020}
-@media(max-width:412px){body{font-size:15px}header h1{font-size:22px}.wrap{padding:10px}}
-</style></head><body>
-<header><h1>Odisha Virtual Library</h1><p>Explore. Learn. Grow.</p></header>
-<div class="wrap">
-<div class="card" id="start"><h2>OSSSC OdishaGK Set 06</h2><p>Odisha — History, Culture, Geography and Institutions</p><p>25 Questions &bull; 25 Minutes &bull; +1 for correct, &minus;0.25 for wrong</p><button onclick="startQuiz()">Start Test</button></div>
-<div class="card" id="quiz" style="display:none">
-<div class="meta"><span id="qno"></span><span id="timer">25:00</span></div>
-<div class="palette" id="pal"></div>
-<h3 id="qtext"></h3><div id="opts"></div>
-<button class="alt" onclick="move(-1)">Previous</button><button class="alt" onclick="move(1)">Next</button>
-<button onclick="submitQuiz()">Submit</button></div>
-<div class="card" id="result" style="display:none"></div>
-</div>
-<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> &bull; <a href="https://t.me/GovernmentJob_Odisha">t.me/GovernmentJob_Odisha</a> &bull; <a href="https://t.me/CURRENT_AFFAIRS_REGULARLY">t.me/CURRENT_AFFAIRS_REGULARLY</a><br>Contact: @bunnytapas</footer>
+body{font-family:system-ui,Arial,sans-serif;margin:0;background:#fff8ec;color:#3a2a1a}
+header{background:#7b1e1e;color:#fff8ec;padding:16px;text-align:center}
+header h1{margin:0;font-size:20px}header p{margin:4px 0 0;font-size:13px;color:#f2cf6b}
+main{max-width:820px;margin:0 auto;padding:14px}
+.ovlb-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:10px 0}
+.ovlb-submit{background:#7b1e1e;color:#fff;border:0;border-radius:10px;padding:10px 18px;font-weight:700;cursor:pointer}
+.ovlb-result{background:#14532d;color:#fff;border-radius:12px;padding:14px;margin:10px 0;font-weight:700}
+.ovlb-q{background:#fff;border:1px solid #e8d9b8;border-radius:14px;padding:14px;margin:12px 0}
+.ovlb-qt{font-weight:700;white-space:pre-wrap;margin-bottom:10px}
+.ovlb-img{max-width:100%;border-radius:8px;margin:6px 0}
+.ovlb-opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border:1px solid #c9a86a;border-radius:10px;background:#fffdf6;cursor:pointer;font-size:15px}
+.ovlb-opt.ok{background:#dcfce7;border-color:#16a34a}
+.ovlb-opt.no{background:#fee2e2;border-color:#dc2626}
+.ovlb-exp{background:#fff8ec;border-left:4px solid #b8860b;border-radius:8px;padding:10px 12px;margin-top:10px;white-space:pre-wrap}
+.ovlb-demohead{background:linear-gradient(90deg,#b8860b,#e0a526);color:#fff;font-weight:700;text-align:center;padding:10px;border-radius:12px;margin:10px 0}
+.ovlb-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.ovlb-tab{border:1px solid #b8860b;background:#fff;border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:600}
+.ovlb-tab.on{background:#7b1e1e;color:#fff}
+footer{text-align:center;padding:18px;font-size:13px}
+</style>
+<script src="../assets/ovl-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-enc-unlock.js?v=20261219"></script>
+<script src="../assets/ovl-batch-player.js?v=20261219"></script>
+</head><body>
+<header><h1 id="ovlbTitle">OSSSC OdishaGK Set 06</h1><p>Odisha Virtual Library · 🔒 Paid Batch</p></header>
+<main><div id="ovlbApp"><p>Loading…</p></div></main>
+<footer>Odisha Virtual Library<br><a href="https://t.me/Target_ASO">t.me/Target_ASO</a> · Contact: @bunnytapas</footer>
 <script>
-const QS=[{"q": "The thirteenth-century Sun Temple at Konark was commissioned by which Eastern Ganga king?", "o": ["Anantavarman Chodaganga", "Narasimhadeva I", "Kapilendra Deva", "Purushottama Deva"], "a": 1, "e": "Correct: The Konark Sun Temple was built in the thirteenth century under Eastern Ganga king Narasimhadeva I. Chodaganga is associated with the Jagannath Temple at Puri."}, {"q": "Which river is known as the 'Sorrow of Odisha'?", "o": ["Brahmani", "Baitarani", "Mahanadi", "Rushikulya"], "a": 2, "e": "Correct: The Mahanadi was historically called the Sorrow of Odisha because of its destructive floods before dams were built. The other rivers are important but do not carry this title."}, {"q": "The Hirakud Dam is built across which river?", "o": ["Godavari", "Krishna", "Subarnarekha", "Mahanadi"], "a": 3, "e": "Correct: Hirakud Dam stands across the Mahanadi near Sambalpur. It provides irrigation, flood control and hydroelectric power."}, {"q": "Odisha was separated from Bihar and Orissa province and became a separate province in:", "o": ["1936", "1912", "1947", "1956"], "a": 0, "e": "Correct: Odisha became a separate province on 1 April 1936, which is observed as Utkal Divas. The year 1912 marks separation from Bengal, not state formation."}, {"q": "The famous Chilika Lake is best known as a:", "o": ["Freshwater reservoir", "Artificial canal", "Salt pan", "Brackish water lagoon"], "a": 3, "e": "Correct: Chilika is a brackish water lagoon connected to the Bay of Bengal. It is famous for migratory birds and the Irrawaddy dolphin."}, {"q": "Which district of Odisha is famous for the Similipal National Park?", "o": ["Keonjhar", "Mayurbhanj", "Sundargarh", "Kalahandi"], "a": 1, "e": "Correct: Similipal National Park and Tiger Reserve lies in Mayurbhanj district. It is known for sal forests, waterfalls and tigers."}, {"q": "The Rath Yatra of Puri is dedicated to which deities?", "o": ["Jagannath, Balabhadra and Subhadra", "Shiva, Parvati and Kartikeya", "Rama, Lakshmana and Sita", "Krishna, Rukmini and Balarama"], "a": 0, "e": "Correct: During Rath Yatra, Jagannath, Balabhadra and Subhadra travel in separate chariots to the Gundicha Temple. The other triads are not the Puri deities."}, {"q": "Who is regarded as the first Odia novelist?", "o": ["Radhanath Ray", "Madhusudan Rao", "Fakir Mohan Senapati", "Gopabandhu Das"], "a": 2, "e": "Correct: Fakir Mohan Senapati is regarded as the father of Odia fiction and wrote Chha Mana Atha Guntha. Radhanath Ray and Madhusudan Rao were primarily poets."}, {"q": "The Dhauli Shanti Stupa near Bhubaneswar commemorates:", "o": ["The coronation of Kharavela", "The building of Lingaraj Temple", "Ashoka's change of heart after the Kalinga War", "The arrival of Hiuen Tsang"], "a": 2, "e": "Correct: Dhauli is associated with the Kalinga War, after which Ashoka embraced Buddhism and non-violence. The Shanti Stupa marks that transformation."}, {"q": "Which Odisha town is famous for silver filigree work?", "o": ["Cuttack", "Puri", "Sambalpur", "Berhampur"], "a": 0, "e": "Correct: Cuttack is renowned for its delicate silver filigree, called tarakasi. Sambalpur is known for handloom, and Berhampur for silk sarees."}, {"q": "Bhubaneswar's Lingaraj Temple is principally a shrine of:", "o": ["Lord Vishnu", "Lord Shiva", "Lord Jagannath", "Goddess Durga"], "a": 1, "e": "Correct: Lingaraj Temple is dedicated to Shiva in his Harihara form. Bhubaneswar is called the Temple City of India because of its many ancient temples."}, {"q": "Standing in Koraput district, which peak is the highest point of Odisha?", "o": ["Mahendragiri", "Malayagiri", "Singaraju", "Deomali"], "a": 3, "e": "Correct: Deomali in Koraput district is the highest peak of Odisha, rising about 1,672 metres. Mahendragiri and Malayagiri are lower."}, {"q": "The Odia language was given classical language status in the year:", "o": ["2014", "2004", "2008", "2018"], "a": 0, "e": "Correct: Odia received classical language status in 2014, recognising its long literary tradition. Tamil, Sanskrit, Telugu and Kannada had received the status earlier."}, {"q": "Which freedom fighter from Odisha is known as 'Utkalmani'?", "o": ["Madhusudan Das", "Harekrushna Mahatab", "Biju Patnaik", "Gopabandhu Das"], "a": 3, "e": "Correct: Gopabandhu Das is honoured as Utkalmani, the jewel of Utkal, for his social and freedom work. Madhusudan Das is known as Utkal Gourav."}, {"q": "Madhusudan Das is popularly known as:", "o": ["Utkalmani", "Lok Nayak", "Utkal Gourav", "Deshbandhu"], "a": 2, "e": "Correct: Madhusudan Das, who led the movement for a separate Odisha province, is called Utkal Gourav. Utkalmani refers to Gopabandhu Das."}, {"q": "The Paradip Port is located at the mouth of which river?", "o": ["Brahmani", "Mahanadi", "Baitarani", "Devi"], "a": 1, "e": "Correct: Paradip Port lies near the confluence of the Mahanadi with the Bay of Bengal in Jagatsinghpur district. It is a major port of India."}, {"q": "Which Odisha festival celebrates the first eating of newly harvested rice?", "o": ["Raja Parba", "Nuakhai", "Kumar Purnima", "Makar Sankranti"], "a": 1, "e": "Correct: Nuakhai, mainly in western Odisha, celebrates the new harvest and the first eating of new rice. Raja Parba celebrates womanhood and the earth."}, {"q": "The Satkosia Gorge is formed by which river?", "o": ["Brahmani", "Tel", "Indravati", "Mahanadi"], "a": 3, "e": "Correct: The Mahanadi cuts through the Eastern Ghats to form the Satkosia Gorge. The area is known for its tiger reserve and gharials."}, {"q": "Visitors to Bhitarkanika National Park mainly come to see:", "o": ["Snow leopards", "One-horned rhinoceros", "Saltwater crocodiles and mangroves", "Asiatic lions"], "a": 2, "e": "Correct: Bhitarkanika in Kendrapara district is known for mangrove forests and saltwater crocodiles. Snow leopards, rhinos and lions belong to other regions."}, {"q": "The first Chief Minister of Odisha after independence was:", "o": ["Harekrushna Mahatab", "Biju Patnaik", "Nabakrushna Choudhury", "Biswanath Das"], "a": 0, "e": "Correct: Harekrushna Mahatab became the first Chief Minister of Odisha in independent India in 1947. Biju Patnaik served later, in the 1960s and 1990s."}, {"q": "Which dance form originated in Odisha?", "o": ["Kathakali", "Bharatanatyam", "Odissi", "Kuchipudi"], "a": 2, "e": "Correct: Odissi is the classical dance of Odisha, rooted in temple traditions. Kathakali is from Kerala, Bharatanatyam from Tamil Nadu and Kuchipudi from Andhra Pradesh."}, {"q": "The 'Paika Bidroha' of 1817 was led by:", "o": ["Veer Surendra Sai", "Buxi Jagabandhu", "Chakhi Khuntia", "Dora Bisoi"], "a": 1, "e": "Correct: The Paika rebellion of 1817 against British rule was led by Buxi Jagabandhu. Surendra Sai led a later resistance in western Odisha."}, {"q": "Which Odisha district is known for the Nandankanan Zoological Park?", "o": ["Khordha", "Cuttack", "Puri", "Ganjam"], "a": 0, "e": "Correct: Nandankanan Zoological Park is near Bhubaneswar in Khordha district, beside the Kanjia lake. It is known for white tigers."}, {"q": "The Talcher coalfields are located in which district of Odisha?", "o": ["Jharsuguda", "Sambalpur", "Dhenkanal", "Angul"], "a": 3, "e": "Correct: Talcher, a major coalfield and industrial area, is in Angul district. Jharsuguda and Sambalpur are also industrial but Talcher belongs to Angul."}, {"q": "The Indravati river, flowing through the Kalahandi and Nabarangpur region, is a tributary of which river?", "o": ["Mahanadi", "Krishna", "Brahmani", "Godavari"], "a": 3, "e": "Correct: The Indravati flows westward and joins the Godavari. It does not join the Mahanadi system, which drains central and coastal Odisha."}];
-let cur=0,ans=Array(QS.length).fill(-1),left=25*60,tick=null;
-function startQuiz(){document.getElementById('start').style.display='none';document.getElementById('quiz').style.display='block';render();tick=setInterval(()=>{left--;let m=String(Math.floor(left/60)).padStart(2,'0'),s=String(left%60).padStart(2,'0');document.getElementById('timer').textContent=m+':'+s;if(left<=0)submitQuiz()},1000)}
-function render(){let q=QS[cur];document.getElementById('qno').textContent='Question '+(cur+1)+' / '+QS.length;document.getElementById('qtext').textContent=q.q;
-let o=document.getElementById('opts');o.innerHTML='';q.o.forEach((t,i)=>{let b=document.createElement('button');b.className='opt'+(ans[cur]===i?' sel':'');b.textContent='ABCD'[i]+'. '+t;b.onclick=()=>{ans[cur]=i;render()};o.appendChild(b)});
-let p=document.getElementById('pal');p.innerHTML='';QS.forEach((_,i)=>{let b=document.createElement('button');b.textContent=i+1;if(ans[i]>=0)b.className='done';b.onclick=()=>{cur=i;render()};p.appendChild(b)})}
-function move(d){cur=Math.min(QS.length-1,Math.max(0,cur+d));render()}
-function submitQuiz(){clearInterval(tick);let score=0,ok=0,bad=0,skip=0,h='';
-QS.forEach((q,i)=>{if(ans[i]===-1)skip++;else if(ans[i]===q.a){score+=1;ok++}else{score-=0.25;bad++}
-h+='<div class="card"><b>Q'+(i+1)+'.</b> '+q.q+'<br>';q.o.forEach((t,j)=>{let c=j===q.a?'correct':(j===ans[i]?'wrong':'');h+='<button class="opt '+c+'" disabled>'+'ABCD'[j]+'. '+t+'</button>'});h+='<div class="exp"><b>Explanation:</b> '+q.e+'</div></div>'});
-document.getElementById('quiz').style.display='none';let r=document.getElementById('result');r.style.display='block';
-r.innerHTML='<h2>Result</h2><p><b>Score: '+score.toFixed(2)+' / 25</b></p><p>Correct: '+ok+' &bull; Wrong: '+bad+' &bull; Skipped: '+skip+'</p><button onclick="location.reload()">Restart</button>'+h;window.scrollTo(0,0)}
-</script></body></html>
+OVL_BATCH_PLAYER({"batchId": "osssc-batch", "combos": ["combo-all"], "bind": "OVL-OSSSC-BATCH-DEVICE-BIND-v1", "asset": "../assets/set100-osssc-odishagk-enc.js?v=20261219", "global": "OVL_ENC_SET100_OSSSC_ODISHAGK", "demoAsset": "../assets/osssc-batch-demo.js?v=20261219", "demoGlobal": "OVL_DEMO_OSSSC_BATCH", "file": "OVL_OSSSC_OdishaGK_Set06.html", "title": "OSSSC OdishaGK Set 06", "label": "OSSSC Set100"});
+</script>
+</body></html>
