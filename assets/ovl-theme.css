@@ -115,3 +115,37 @@ html[data-theme=dark] #view .today h3,html[data-theme=dark] #view .today p,html[
 main .card p,main .card small,main .card li{color:#47536e!important}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) main .card p,:root:not([data-theme=light]) main .card small,:root:not([data-theme=light]) main .card li{color:#b3c1de!important}}
 html[data-theme=dark] main .card p,html[data-theme=dark] main .card small,html[data-theme=dark] main .card li{color:#b3c1de!important}
+
+/* fix3 2026-12-19: payment modal dark-on-dark (Tapas screenshot 10:30).
+   Root cause: modal shell inline background:var(--surf) flips dark navy in dark
+   mode, but a later inline phase style redefines --ink:#1d2433 unconditionally,
+   so title/instructions/Device ID/coupon render dark on dark; QR inline fix
+   width:100%/max-280 pushed to bottom under invisible text blocks.
+   Fix: modal is ALWAYS light solid with explicit colours (vars untrusted),
+   compact spacing, full-width Pay Online, OR divider, QR ~240px.
+   Payment logic/prices/ids untouched — presentation only. */
+#ovlGateModal{align-items:flex-start!important;padding:12px!important}
+#ovlGateModal>div{background:#fff!important;color:#14213d!important;border-radius:22px!important;padding:16px 16px 14px!important;width:min(440px,100%)!important;max-height:calc(100dvh - 24px)!important;box-shadow:0 24px 60px rgba(5,10,30,.45)!important}
+#ovlGateClose{background:#eef2ff!important;color:#14213d!important}
+#ovlGatePanel .card{background:#fff!important;color:#14213d!important;border:0!important;box-shadow:none!important;border-radius:0!important;padding:0!important;margin:0!important;min-height:0!important}
+#ovlGatePanel h2{color:#14213d!important;font-size:20px!important;line-height:1.25!important;margin:0 40px 2px 0!important}
+#ovlGatePanel p{color:#33415e!important;font-size:14px!important;line-height:1.45!important;margin:6px 0!important}
+#ovlGatePanel p b,#ovlGatePanel b{color:#14213d!important}
+#ovlGatePanel .ovl-combo-badge{display:inline-block!important;background:#fff7e6!important;color:#7c2d12!important;border:1px solid #f5c26b!important;border-radius:999px!important;padding:5px 12px!important;font-size:13px!important;font-weight:700!important;margin:4px 0!important}
+#ovlGatePanel .ovl-combo-badge b{color:#7c2d12!important}
+#ovlCoupon,#ovlCodeIn{display:block!important;width:100%!important;box-sizing:border-box!important;padding:12px 14px!important;margin:8px 0!important;border:1.5px solid #c3d0ee!important;border-radius:14px!important;background:#fff!important;color:#14213d!important;font:inherit!important;font-size:15px!important}
+#ovlCoupon::placeholder,#ovlCodeIn::placeholder{color:#7a87a3!important;opacity:1!important}
+#ovlGatePanel .actions{display:flex!important;gap:8px!important;flex-wrap:wrap!important;margin:8px 0!important}
+#ovlGatePanel .actions .btn{flex:1 1 140px!important;min-height:48px!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;border-radius:14px!important;font-weight:800!important;text-decoration:none!important}
+#ovlPayBtn{flex:1 1 100%!important;width:100%!important;min-height:54px!important;background:linear-gradient(180deg,#2f63e7,#2454d6)!important;color:#fff!important;font-size:15px!important;border:0!important;box-shadow:0 8px 22px rgba(36,84,214,.35)!important}
+#ovlGatePanel .btn.ghost{background:#eef2ff!important;color:#0e2a78!important;border:1.5px solid #c3d0ee!important}
+#ovlGatePanel a.btn.gold{background:linear-gradient(180deg,#ff9a3c,#ff7a1a)!important;color:#fff!important;border:0!important}
+#ovlUnlockBtn{background:linear-gradient(180deg,#2f63e7,#2454d6)!important;color:#fff!important;border:0!important}
+#ovlGatePanel p.ovl-or{display:flex!important;align-items:center!important;gap:12px!important;color:#7a87a3!important;font-weight:800!important;font-size:12px!important;letter-spacing:.14em!important;margin:10px 0 2px!important}
+#ovlGatePanel p.ovl-or:before,#ovlGatePanel p.ovl-or:after{content:""!important;flex:1!important;height:1px!important;background:#dbe4f5!important}
+#ovlGatePanel img.qr{display:block!important;width:min(240px,68vw)!important;max-width:240px!important;height:auto!important;margin:6px auto!important;border-radius:12px!important}
+#ovlGatePanel .device-id{background:#eaf0ff!important;color:#0e2a78!important;border:1px dashed #8fb0ff!important;border-radius:12px!important;padding:10px 12px!important;margin:4px 0!important;font-weight:800!important;font-size:15px!important;text-align:center!important;word-break:break-all!important;user-select:all!important}
+#ovlMsg{color:#b91c1c!important;font-weight:700!important;min-height:0!important}
+#ovlMsg:empty{display:none!important}
+#ovlGateModal>div>p{color:#47536e!important;margin:10px 0 0!important}
+#ovlGateModal>div>p b{color:#14213d!important}

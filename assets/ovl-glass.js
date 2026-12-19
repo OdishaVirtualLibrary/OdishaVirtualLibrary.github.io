@@ -44,4 +44,7 @@ if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduc
 setTimeout(function(){document.querySelectorAll('.cnt,.pr').forEach(function(e){io.observe(e)})},800)}
 new MutationObserver(function(){addChips()}).observe(document.body,{childList:true,subtree:false});
 addChips();setTimeout(addChips,600);setTimeout(addChips,1800);
+/* fix3: tag the payment modal OR line for divider styling (presentation only) */
+function tagOr(){var ps=document.querySelectorAll('#ovlGatePanel p');for(var i=0;i<ps.length;i++){if(/^\s*[—-]\s*OR\s*[—-]\s*$/.test(ps[i].textContent||''))ps[i].classList.add('ovl-or')}}
+new MutationObserver(function(){tagOr()}).observe(document.body,{childList:true,subtree:true});tagOr();
 })();
