@@ -15,4 +15,18 @@ Disallow: /gk-master-mock.html
 Disallow: /odisha-current-affairs-2026.html
 Disallow: /current-affairs-2026.html
 
+Disallow: /mre-english.html
+Disallow: /mre-maths.html
+Disallow: /mre-reasoning.html
+Disallow: /odisha-gk-ebook.html
+Disallow: /english-vocabulary-ebook.html
+Disallow: /oav-grammar-bank.html
+Disallow: /odia-english-grammar.html
+Disallow: /odia-grammar.html
+Disallow: /computer-knowledge.html
+Disallow: /computer-chapterwise.html
+Disallow: /mega-50000.html
+Disallow: /mega50000-data/
+Disallow: /assets/mega50000-enc/
+Disallow: /ssc-cgl-test-series.html
 Sitemap: https://odishavirtuallibrary.in/sitemap.xml

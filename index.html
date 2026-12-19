@@ -1456,7 +1456,7 @@ function sticky(){
  try{if(sessionStorage.getItem('ovl_p3_sticky_off'))return}catch(e){}
  var b=document.createElement('div');b.id='ovlP3Sticky';
  b.innerHTML=(Date.now()<Date.parse('2026-12-20T18:00:00+05:30')?'<a class="ovl-p3-sq" data-ovl-free href="live/aso-mock01.html" style="text-decoration:none;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:800;color:#3d0a10">🏆 Live Test FREE</a>':'<button type="button" class="ovl-p3-sq" data-go="quiz">▶ Daily Quiz FREE</button>')
-  +'<button type="button" class="ovl-p3-sc" id="ovlP3StickyCombo">4-Batch Combo ₹399</button>'
+  +'<button type="button" class="ovl-p3-sc" id="ovlP3StickyCombo">SI+CUSE+ASO+PEO Combo ₹399 (Coupon OVL)</button>'
   +'<button type="button" class="ovl-p3-sx" id="ovlP3StickyX" aria-label="Close">×</button>';
  document.body.appendChild(b);
  document.getElementById('ovlP3StickyX').onclick=function(){b.remove();try{sessionStorage.setItem('ovl_p3_sticky_off','1')}catch(e){}};
