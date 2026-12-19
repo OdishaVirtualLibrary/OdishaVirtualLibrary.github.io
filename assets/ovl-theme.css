@@ -210,3 +210,37 @@ html body.exam-on[data-ovl-quiz-theme="dark"] .exp{background:#17204a!important;
 html body.exam-on[data-ovl-quiz-theme="dark"] .xbot{background:#17204a!important;border-top-color:#2c3866!important}
 html body.exam-on[data-ovl-quiz-theme="dark"] .xbot .btn.o{background:#17204a!important;color:#eef1fa!important;border-color:#2c3866!important}
 html body.exam-on[data-ovl-quiz-theme="dark"] .dpanel,html body.exam-on[data-ovl-quiz-theme="dark"] .ovl-pal-panel{background:#17204a!important;color:#eef1fa!important}
+
+/* fix5 2026-12-19: titles STILL invisible live after fix4 + headers/chips.
+   Belt-and-braces: explicit colour AND -webkit-text-fill-color (gradient-text
+   rules override color), visibility/display/height/overflow/clip/filter reset,
+   card top/row layout reset. Glass.js also sets these inline !important on
+   every card h3 (inline beats any stylesheet) and re-injects this block last. */
+html body #view article.card:not(.today),html body main article.card:not(.today),html body #tbat .card,html body #tmy .card,html body #tg .card{background:#fff!important;color:#14213d!important;opacity:1!important;visibility:visible!important}
+html body #view article.card:not(.today) .top,html body #tbat .card .top,html body #tg .card .top{display:flex!important;visibility:visible!important;opacity:1!important;height:auto!important;max-height:none!important;overflow:visible!important;background:transparent!important;position:static!important;transform:none!important;filter:none!important;clip-path:none!important}
+html body #view article.card:not(.today) .row,html body #tbat .card .row,html body #tg .card .row{display:flex!important;visibility:visible!important;opacity:1!important;height:auto!important;max-height:none!important;overflow:visible!important}
+html body #view article.card:not(.today) h3,html body #tbat .card h3,html body #tmy .card h3,html body #tg .card h3,html body main article.card:not(.today) h3,html body .mb-info b{color:#14213d!important;-webkit-text-fill-color:#14213d!important;background:none!important;background-clip:border-box!important;-webkit-background-clip:border-box!important;opacity:1!important;visibility:visible!important;display:block!important;height:auto!important;max-height:none!important;overflow:visible!important;font-size:16px!important;line-height:1.35!important;text-shadow:none!important;filter:none!important;clip-path:none!important;transform:none!important;position:static!important}
+html body #view article.card:not(.today) .meta,html body #view article.card:not(.today) .od,html body #tbat .card .meta,html body #tbat .card .od,html body #tg .card .meta,html body #tg .card .od{color:#47536e!important;-webkit-text-fill-color:#47536e!important;opacity:1!important;visibility:visible!important}
+@media(prefers-color-scheme:dark){
+ html:not([data-theme=light]) body #view article.card:not(.today),html:not([data-theme=light]) body main article.card:not(.today),html:not([data-theme=light]) body #tbat .card,html:not([data-theme=light]) body #tmy .card,html:not([data-theme=light]) body #tg .card{background:#131b30!important;color:#e8eefc!important}
+ html:not([data-theme=light]) body #view article.card:not(.today) h3,html:not([data-theme=light]) body #tbat .card h3,html:not([data-theme=light]) body #tmy .card h3,html:not([data-theme=light]) body #tg .card h3,html:not([data-theme=light]) body main article.card:not(.today) h3,html:not([data-theme=light]) body .mb-info b{color:#e8eefc!important;-webkit-text-fill-color:#e8eefc!important}
+ html:not([data-theme=light]) body #view article.card:not(.today) .meta,html:not([data-theme=light]) body #view article.card:not(.today) .od,html:not([data-theme=light]) body #tbat .card .meta,html:not([data-theme=light]) body #tbat .card .od,html:not([data-theme=light]) body #tg .card .meta,html:not([data-theme=light]) body #tg .card .od{color:#b3c1de!important;-webkit-text-fill-color:#b3c1de!important}
+}
+html[data-theme=dark] body #view article.card:not(.today),html[data-theme=dark] body main article.card:not(.today),html[data-theme=dark] body #tbat .card,html[data-theme=dark] body #tmy .card,html[data-theme=dark] body #tg .card,body.dark #view article.card:not(.today){background:#131b30!important;color:#e8eefc!important}
+html[data-theme=dark] body #view article.card:not(.today) h3,html[data-theme=dark] body #tbat .card h3,html[data-theme=dark] body #tmy .card h3,html[data-theme=dark] body #tg .card h3,html[data-theme=dark] body main article.card:not(.today) h3,html[data-theme=dark] body .mb-info b,body.dark #view article.card:not(.today) h3{color:#e8eefc!important;-webkit-text-fill-color:#e8eefc!important}
+html[data-theme=dark] body #view article.card:not(.today) .meta,html[data-theme=dark] body #view article.card:not(.today) .od,html[data-theme=dark] body #tbat .card .meta,html[data-theme=dark] body #tbat .card .od,html[data-theme=dark] body #tg .card .meta,html[data-theme=dark] body #tg .card .od{color:#b3c1de!important;-webkit-text-fill-color:#b3c1de!important}
+/* blue headers: batch detail (.bhead), jobs <header>, page/hero heads — white.
+   Root cause: theme fix2 `main h3{color:#14213d!important}` + `h1{color:var(--ink)}`
+   override inherited white on blue. */
+html body .bhead,html body .bhead h3,html body .bhead p,html body .bhead .lk,html body header h1,html body header p,html body .phd h1,html body .phd h2,html body .phd h3,html body .phd p,html body .hero h1,html body .hero h2,html body .hero h3,html body .hero p,html body #view .today h3,html body #view .today p{color:#fff!important;-webkit-text-fill-color:#fff!important;opacity:1!important;visibility:visible!important}
+html body .bhead{background:linear-gradient(135deg,#0e2a78,#2454d6 70%,#3b6cf0)!important}
+/* CA + jobs filter chips: pale --soft bg with inherited pale text -> explicit */
+html body .chip,html body .chips .chip,html body .chips>button{background:#eaf0ff!important;color:#14213d!important;-webkit-text-fill-color:#14213d!important;border:1px solid #b9cdf5!important;opacity:1!important;visibility:visible!important;font-weight:700!important}
+html body .chip.on,html body .chip.active,html body .chips .chip.on{background:#2454d6!important;color:#fff!important;-webkit-text-fill-color:#fff!important;border-color:#2454d6!important}
+@media(prefers-color-scheme:dark){html:not([data-theme=light]) body .chip,html:not([data-theme=light]) body .chips .chip{background:#1b2745!important;color:#e8eefc!important;-webkit-text-fill-color:#e8eefc!important;border-color:#33477a!important}html:not([data-theme=light]) body .chip.on{background:#2454d6!important;color:#fff!important;-webkit-text-fill-color:#fff!important}}
+html[data-theme=dark] body .chip,html[data-theme=dark] body .chips .chip{background:#1b2745!important;color:#e8eefc!important;-webkit-text-fill-color:#e8eefc!important;border-color:#33477a!important}
+html[data-theme=dark] body .chip.on{background:#2454d6!important;color:#fff!important;-webkit-text-fill-color:#fff!important}
+/* exam chips tappable, never covered */
+html body #ovlGlassExams{position:relative!important;z-index:5!important;pointer-events:auto!important}
+html body #ovlGlassExams button{pointer-events:auto!important;touch-action:manipulation!important;cursor:pointer!important;min-height:44px!important}
+html body #ovlGlassExams button.on{background:#2454d6!important;color:#fff!important;-webkit-text-fill-color:#fff!important}
