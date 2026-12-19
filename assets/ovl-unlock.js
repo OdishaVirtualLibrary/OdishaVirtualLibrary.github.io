@@ -80,7 +80,22 @@ async function ovlVerify(deviceId,batchId,code){code=(code||"").trim().replace(/
  else if((batchId==="math-reasoning-english-set"||batchId==="computer-4007")&&await ovlCheck(deviceId,"mre-computer-combo",code))okBatch="mre-computer-combo"; else if(["aso-batch","si-batch","osssc-batch","peo-batch"].includes(batchId)&&await ovlCheck(deviceId,"combo-all",code))okBatch="combo-all"; else if(batchId!=="all-batch-combo"&&await ovlCheck(deviceId,"all-batch-combo",code))okBatch="all-batch-combo";
  if(okBatch){const t=JSON.parse(localStorage.getItem("ovl_unlocked")||"{}");t[okBatch]=code;if(okBatch==="combo-all"||okBatch==="all-batch-combo"||okBatch==="mre-computer-combo")t[batchId]=code;localStorage.setItem("ovl_unlocked",JSON.stringify(t));if(window.ovlBackupUnlocks)ovlBackupUnlocks();return true}
  return false}
-function ovlIsUnlocked(batchId){try{const t=JSON.parse(localStorage.getItem("ovl_unlocked")||"{}");return !!(t[batchId]||t["all-batch-combo"]||(["aso-batch","si-batch","osssc-batch","peo-batch"].includes(batchId)&&t["combo-all"])||((batchId==="math-reasoning-english-set"||batchId==="computer-4007")&&t["mre-computer-combo"]))}catch(e){return false}}
+/* TASK2 loophole fix 2026-12-19: stored codes are verified by ECDSA signature
+   on load; fake localStorage values are purged and never unlock anything. */
+window.OVL_VERIFIED={};
+async function ovlVerifyStored(){try{const deviceId=await ovlDeviceId();const t=JSON.parse(localStorage.getItem("ovl_unlocked")||"{}");const keep={};const verified={};
+ for(const k in t){const code=String(t[k]||"").trim().replace(/\s+/g,"");if(!code)continue;let credited=null;
+  for(const cand of [k,"combo-all","all-batch-combo","mre-computer-combo"]){if(await ovlCheck(deviceId,cand,code)){credited=cand;break}}
+  if(credited){verified[credited]=true;if(credited===k||credited==="combo-all"||credited==="all-batch-combo"||credited==="mre-computer-combo")keep[k]=code;if(!keep[credited])keep[credited]=code}}
+ window.OVL_VERIFIED=verified;
+ try{localStorage.setItem("ovl_unlocked",JSON.stringify(keep))}catch(e){}
+ if(window.ovlBackupUnlocks)ovlBackupUnlocks();
+ if(window.ovlSyncBatchFlags)ovlSyncBatchFlags();
+ try{document.dispatchEvent(new CustomEvent("ovl-verified",{detail:Object.keys(verified)}))}catch(e){}
+ return verified}catch(e){window.OVL_VERIFIED={};return{}}}
+window.ovlVerifyStored=ovlVerifyStored;
+window.OVL_VERIFIED_READY=ovlVerifyStored();
+function ovlIsUnlocked(batchId){try{const v=window.OVL_VERIFIED||{};return !!(v[batchId]||v["all-batch-combo"]||(["aso-batch","si-batch","osssc-batch","peo-batch"].includes(batchId)&&v["combo-all"])||((batchId==="math-reasoning-english-set"||batchId==="computer-4007")&&v["mre-computer-combo"]))}catch(e){return false}}
 async function ovlUnlockPanel(el,batch){const id=await ovlDeviceId();
  const dispPrice=OVL_PRICES[batch.batchId]||batch.price;const couponPrice={"combo-all":399,"all-batch-combo":599,"combined-fresher":199,"mre-computer-combo":159}[batch.batchId];const couponCode={"combo-all":"OVL","all-batch-combo":"OVL","combined-fresher":"OVL","mre-computer-combo":"COMBO"}[batch.batchId];const price=dispPrice>0?("₹"+dispPrice+(couponPrice?" (Coupon "+couponCode+" = ₹"+couponPrice+")":"")):"Price: Contact @bunnytapas";
  el.innerHTML=`<div class="card"><h2>🔒 ${batch.name}</h2>
@@ -109,7 +124,7 @@ async function ovlUnlockPanel(el,batch){const id=await ovlDeviceId();
    test - no second password. Runs on load (already-unlocked students) and after
    a fresh ovlVerify. Locked guests get nothing seeded. */
 function ovlSyncBatchFlags(){try{
-const t=JSON.parse(localStorage.getItem("ovl_unlocked")||"{}");
+const t=window.OVL_VERIFIED||{};
 const combo=!!t["combo-all"]||!!t["all-batch-combo"];const allCombo=!!t["all-batch-combo"];
 const has=(...ids)=>ids.some(id=>!!t[id]);
 const mainHash="7756c616a31c4bf49bce190cb403f931abb32f8eeadb7d13980dce41c4278d6e";
@@ -125,5 +140,5 @@ if(allCombo||has("combined-fresher")){localStorage.setItem("ovl_batch_si",mainHa
 window.ovlSyncBatchFlags=ovlSyncBatchFlags;
 ovlSyncBatchFlags();
 const _ovlVerifyOrig=ovlVerify;
-window.ovlVerify=async function(deviceId,batchId,code){const ok=await _ovlVerifyOrig(deviceId,batchId,code);if(ok)ovlSyncBatchFlags();return ok};
+window.ovlVerify=async function(deviceId,batchId,code){const ok=await _ovlVerifyOrig(deviceId,batchId,code);if(ok){await ovlVerifyStored();ovlSyncBatchFlags()}return ok};
 setTimeout(async()=>{const back=await ovlRestoreFromIdb();const out=await ovlSyncUnlocks();if((back>0||(out.ok&&out.added>0))&&!sessionStorage.getItem("ovl_synced_reload")){try{sessionStorage.setItem("ovl_synced_reload","1")}catch(e){}location.reload()}},1200);
