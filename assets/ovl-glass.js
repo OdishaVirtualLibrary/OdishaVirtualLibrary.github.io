@@ -3,12 +3,17 @@
 try{if((navigator.deviceMemory&&navigator.deviceMemory<=2)||matchMedia('(prefers-reduced-transparency: reduce)').matches)document.body.classList.add('ovl-no-glass')}catch(e){}
 function el(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h)e.innerHTML=h;return e}
 var mesh=el('div','ovl-mesh','<i></i><b></b>');mesh.setAttribute('aria-hidden','true');document.body.prepend(mesh);
-var tabs=[['Home','#home','M3 11 12 3l9 8v10h-6v-6H9v6H3z'],['Tests','#tests','M5 4h14v16H5z M9 8h6M9 12h6M9 16h4'],['PYQ','pyq-papers.html','M6 3h9l4 4v14H6z M15 3v4h4'],['Jobs','jobs.html','M4 8h16v11H4z M9 8V5h6v3'],['Me','#profile','M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8z M4 21c1-4 4-6 8-6s7 2 8 6']];
+document.body.classList.add('ovl-glass-on');
+/* fix2: Me route is #me (not #profile); hash tabs need index.html base off-app */
+var base=document.getElementById('view')?'':'index.html';
+var tabs=[['Home',base+'#home','M3 11 12 3l9 8v10h-6v-6H9v6H3z'],['Tests',base+'#tests','M5 4h14v16H5z M9 8h6M9 12h6M9 16h4'],['PYQ','pyq-papers.html','M6 3h9l4 4v14H6z M15 3v4h4'],['Jobs','jobs.html','M4 8h16v11H4z M9 8V5h6v3'],['Me',base+'#me','M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8z M4 21c1-4 4-6 8-6s7 2 8 6']];
 var bar=el('nav','ovl-glass-tabbar');bar.setAttribute('aria-label','Main');
-tabs.forEach(function(t,i){var a=el('a',i===0?'on':'','<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="'+t[2]+'"/></svg><span>'+t[0]+'</span>');a.href=t[1];a.setAttribute('aria-label',t[0]);bar.appendChild(a)});
+var here=(location.pathname.split('/').pop()||'index.html'),hash=location.hash||'#home';
+function isOn(href){if(href.indexOf('.html')>-1&&href.indexOf('#')<0)return here===href;if(here!=='index.html'&&here!=='')return false;return hash===href.slice(href.indexOf('#'))}
+tabs.forEach(function(t,i){var a=el('a',isOn(t[1])?'on':'','<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="'+t[2]+'"/></svg><span>'+t[0]+'</span>');a.href=t[1];a.setAttribute('aria-label',t[0]);bar.appendChild(a)});
 document.body.appendChild(bar);
 var side=el('nav','ovl-glass-side','<b>Odisha Virtual Library</b>');side.setAttribute('aria-label','Main');
-tabs.concat([['Daily Quiz','#daily-quiz'],['Current Affairs','current-affairs.html'],['Live Test','live/aso-mock01.html']]).forEach(function(t,i){var a=el('a',i===0?'on':'',t[0]);a.href=t[1];side.appendChild(a)});
+tabs.concat([['Daily Quiz',base+'#quiz'],['Current Affairs','current-affairs.html'],['Live Test','live/aso-mock01.html']]).forEach(function(t,i){var a=el('a',isOn(t[1])?'on':'',t[0]);a.href=t[1];side.appendChild(a)});
 document.body.appendChild(side);
 /* search across real page links */
 var search=el('div','ovl-search','<div class="box" role="dialog" aria-label="Search"><input type="search" placeholder="Search tests, PYQ, jobs, current affairs" aria-label="Search"><div class="res"></div></div>');

@@ -83,3 +83,35 @@ html[data-theme=dark] .card .tag,body.dark .card .tag{background:rgba(22,163,74,
 html[data-theme=dark] .ovl-glass-tabbar,body.dark .ovl-glass-tabbar{background:rgba(19,27,48,.94)!important}
 html[data-theme=dark] .ovl-glass-tabbar a,body.dark .ovl-glass-tabbar a{color:#b3c1de!important}
 html[data-theme=dark] .ovl-glass-tabbar a.on,body.dark .ovl-glass-tabbar a.on{color:#9db8ff!important}
+
+/* fix2 2026-12-19: pastel-card dark text on dark solid cards (blank batch/home cards),
+   PYQ/CA section headings + Last updated, tab touch. Explicit colours: inline page
+   styles after this sheet redefine --ink/--muted per scheme, so vars cannot be trusted. */
+/* light (default): headings ink, meta muted — beats page h2 #0e2a78 / .meta brown */
+main h2,main h3,.sec h2,h3.sec{color:#14213d!important}
+main .meta,#info.meta,footer,.empty{color:#47536e!important}
+#view .card h3,#view .card b{color:#14213d!important}
+#view .card .meta,#view .card .od,#view .card p,#view .card small,#view .card li{color:#47536e!important}
+#view .today h3,#view .today p,#view .today .tt,.phd h1,.phd h2,.phd h3,.phd p,.hero h1,.hero h2,.hero h3,.hero p{color:#fff!important}
+.ovl-glass-tabbar{z-index:999!important;pointer-events:auto!important}
+.ovl-glass-tabbar a{pointer-events:auto!important;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+body.ovl-glass-on #tabbar{display:none!important}
+/* dark: OS dark (unless user forced light) */
+@media(prefers-color-scheme:dark){
+ :root:not([data-theme=light]) main h2,:root:not([data-theme=light]) main h3,:root:not([data-theme=light]) .sec h2,:root:not([data-theme=light]) h3.sec{color:#e8eefc!important}
+ :root:not([data-theme=light]) main .meta,:root:not([data-theme=light]) #info.meta,:root:not([data-theme=light]) footer,:root:not([data-theme=light]) .empty{color:#b3c1de!important}
+ :root:not([data-theme=light]) #view .card,:root:not([data-theme=light]) main .card{background:#131b30!important;color:#e8eefc!important}
+ :root:not([data-theme=light]) #view .card h3,:root:not([data-theme=light]) #view .card b,:root:not([data-theme=light]) main .card h2,:root:not([data-theme=light]) main .card b{color:#e8eefc!important}
+ :root:not([data-theme=light]) #view .card .meta,:root:not([data-theme=light]) #view .card .od,:root:not([data-theme=light]) #view .card p,:root:not([data-theme=light]) #view .card small,:root:not([data-theme=light]) #view .card li{color:#b3c1de!important}
+ :root:not([data-theme=light]) #view .today h3,:root:not([data-theme=light]) #view .today p,:root:not([data-theme=light]) #view .today .tt,:root:not([data-theme=light]) .phd h2,:root:not([data-theme=light]) .phd p{color:#fff!important}
+}
+/* dark: user toggled dark (any OS scheme) */
+html[data-theme=dark] main h2,html[data-theme=dark] main h3,html[data-theme=dark] .sec h2,html[data-theme=dark] h3.sec,body.dark main h2,body.dark main h3{color:#e8eefc!important}
+html[data-theme=dark] main .meta,html[data-theme=dark] #info.meta,html[data-theme=dark] footer,html[data-theme=dark] .empty,body.dark main .meta{color:#b3c1de!important}
+html[data-theme=dark] #view .card,html[data-theme=dark] main .card,body.dark #view .card{background:#131b30!important;color:#e8eefc!important}
+html[data-theme=dark] #view .card h3,html[data-theme=dark] #view .card b,html[data-theme=dark] main .card h2,html[data-theme=dark] main .card b,body.dark #view .card h3{color:#e8eefc!important}
+html[data-theme=dark] #view .card .meta,html[data-theme=dark] #view .card .od,html[data-theme=dark] #view .card p,html[data-theme=dark] #view .card small,html[data-theme=dark] #view .card li,body.dark #view .card .meta,body.dark #view .card p{color:#b3c1de!important}
+html[data-theme=dark] #view .today h3,html[data-theme=dark] #view .today p,html[data-theme=dark] #view .today .tt,html[data-theme=dark] .phd h2,html[data-theme=dark] .phd p{color:#fff!important}
+main .card p,main .card small,main .card li{color:#47536e!important}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) main .card p,:root:not([data-theme=light]) main .card small,:root:not([data-theme=light]) main .card li{color:#b3c1de!important}}
+html[data-theme=dark] main .card p,html[data-theme=dark] main .card small,html[data-theme=dark] main .card li{color:#b3c1de!important}
