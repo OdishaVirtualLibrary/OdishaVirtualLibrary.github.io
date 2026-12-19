@@ -71,4 +71,63 @@ ovlFixTitles();setTimeout(ovlFixTitles,400);setTimeout(ovlFixTitles,1500);
 new MutationObserver(function(){ovlFixTitles()}).observe(document.body,{childList:true,subtree:true});
 document.addEventListener('click',function(){setTimeout(ovlFixTitles,120);setTimeout(ovlFixTitles,600)},true);
 window.addEventListener('hashchange',function(){setTimeout(ovlFixTitles,150);setTimeout(ovlFixTitles,700)});
+
+/* fix6: Quick access 12 tiles, real destinations, no demo toast.
+   Audit fix5: nav.qa had 9 real tiles (Today/ASO/PYQ/Quiz/CA/Jobs/GK/Computer/Odia);
+   screenshot 12-tile Quick access was demo-only (toast demo wording).
+   Replace nav.qa contents in DOM; index data/payment untouched. */
+try{
+var QA=[['Daily Quiz','#quiz','?','#e8efff','#2454d6'],['Mock Tests','#tests','▤','#f3e8ff','#7c3aed'],['PYQ Papers','pyq-papers.html','▦','#e6f7ef','#16a34a'],['Current Affairs','daily-current-affairs.html','▧','#e0f2fe','#0284c7'],['Job Alert','jobs.html','▣','#fdecea','#dc2626'],['Live Test','live/aso-mock01.html','◎','#fff1e3','#ea580c'],['My Batch','@mybatch','▭','#e8efff','#2454d6'],['Results','@results','▥','#e6f7ef','#16a34a'],['Odia Grammar','odia-grammar.html','ଅ','#fce7f3','#be185d'],['Computer','computer-knowledge.html','▭','#ecfeff','#0e7490'],['GK eBooks','odisha-gk-ebook.html','◎','#f3e8ff','#7c3aed'],['Skill Test','osssc-skill-test-mock.html','⌨','#fef3c7','#b45309']];
+function qaGo(dest){
+ if(dest==='@mybatch'){var b=document.querySelector('#tabbar [data-t="mybatch"],.tabbar [data-t="mybatch"]');if(b){b.click();return}location.hash='#me';return}
+ if(dest==='@results'){location.hash='#me';var n=0;(function sc(){var els=document.querySelectorAll('#view *');for(var i=0;i<els.length;i++){if(/Test History|My Results|Results/.test(els[i].textContent||'')&&els[i].children.length<3){els[i].scrollIntoView({block:'start'});return}}if(++n<15)setTimeout(sc,200)})();return}
+ if(dest.charAt(0)==='#'){location.hash=dest;return}
+ location.href=dest;
+}
+function buildQA(){
+ var nav=document.querySelector('#view nav.qa');if(!nav||nav.getAttribute('data-ovl-qa6'))return;
+ nav.setAttribute('data-ovl-qa6','1');nav.setAttribute('aria-label','Quick access');
+ nav.innerHTML='';
+ var head=el('div','ovl-qa-head','Quick access');nav.appendChild(head);
+ QA.forEach(function(t){
+  var a=el('a','ovl-qa-tile','<i style="background:'+t[3]+'!important;color:'+t[4]+'!important;-webkit-text-fill-color:'+t[4]+'!important">'+t[2]+'</i><span>'+t[0]+'</span>');
+  a.href=t[1].charAt(0)==='@'?'#me':t[1];a.setAttribute('data-qa',t[0]);
+  a.addEventListener('click',function(e){e.preventDefault();qaGo(t[1])});
+  nav.appendChild(a);
+ });
+}
+var qaCss=document.createElement('style');qaCss.id='ovl-fix6-qa';
+qaCss.textContent='html body #view nav.qa{display:grid!important;grid-template-columns:repeat(4,1fr)!important;gap:14px 6px!important;background:rgba(255,255,255,.72)!important;border:1px solid #dbe4f5!important;border-radius:24px!important;padding:18px 12px!important}'
++'html body #view nav.qa .ovl-qa-head{grid-column:1/-1;background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important;font-weight:800;font-size:20px;color:#14213d!important;-webkit-text-fill-color:#14213d!important}'
++'html body #view nav.qa .ovl-qa-tile{display:flex!important;flex-direction:column;align-items:center;gap:7px;text-align:center;text-decoration:none!important;color:#14213d!important;-webkit-text-fill-color:#14213d!important;font-size:13px;font-weight:700;line-height:1.25;min-height:76px;touch-action:manipulation;cursor:pointer;background:transparent!important;border:0!important;box-shadow:none!important;padding:2px!important}'
++'html body #view nav.qa .ovl-qa-tile i{display:flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:16px;font-style:normal;font-size:24px;font-weight:800}'
++'@media(prefers-color-scheme:dark){html:not([data-theme=light]) body #view nav.qa{background:rgba(19,27,48,.85)!important;border-color:#33477a!important}html:not([data-theme=light]) body #view nav.qa .ovl-qa-head,html:not([data-theme=light]) body #view nav.qa .ovl-qa-tile{color:#e8eefc!important;-webkit-text-fill-color:#e8eefc!important}}'
++'html[data-theme=dark] body #view nav.qa{background:rgba(19,27,48,.85)!important;border-color:#33477a!important}html[data-theme=dark] body #view nav.qa .ovl-qa-head,html[data-theme=dark] body #view nav.qa .ovl-qa-tile{color:#e8eefc!important;-webkit-text-fill-color:#e8eefc!important}';
+document.body.appendChild(qaCss);
+buildQA();setTimeout(buildQA,500);setTimeout(buildQA,1600);
+new MutationObserver(function(){buildQA()}).observe(document.body,{childList:true,subtree:true});
+window.addEventListener('hashchange',function(){setTimeout(buildQA,250);setTimeout(buildQA,900)});
+}catch(e){}
+
+/* fix6 header logo: real existing asset logo.png (fallback icon-512.png),
+   replace any OVL text box in header brand. No invented logo. */
+try{
+function fixLogo(){
+ document.querySelectorAll('.bar .brand,header .brand,.brand').forEach(function(b){
+  var img=b.querySelector('img');
+  if(!img){img=document.createElement('img');b.insertBefore(img,b.firstChild)}
+  if(!img.getAttribute('data-ovl-logo')){img.setAttribute('data-ovl-logo','1');
+   img.onerror=function(){if(img.src.indexOf('icon-512')<0)img.src='icon-512.png'};
+   img.src='logo.png';img.alt='OVL logo';}
+  img.style.setProperty('display','block','important');img.style.setProperty('width','38px','important');
+  img.style.setProperty('height','38px','important');img.style.setProperty('border-radius','50%','important');
+  img.style.setProperty('object-fit','cover','important');img.style.setProperty('flex','none','important');
+  img.style.setProperty('opacity','1','important');img.style.setProperty('visibility','visible','important');
+  b.querySelectorAll('span,b,small,div').forEach(function(e){
+   if((e.textContent||'').trim()==='OVL'&&e.children.length===0)e.style.setProperty('display','none','important')});
+ });
+}
+fixLogo();setTimeout(fixLogo,500);setTimeout(fixLogo,1600);
+new MutationObserver(function(){fixLogo()}).observe(document.body,{childList:true,subtree:true});
+}catch(e){}
 })();
