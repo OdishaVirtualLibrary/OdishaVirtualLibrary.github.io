@@ -1,5 +1,534 @@
 [
  {
+  "posts": [
+   {
+    "name": "Constable (Civil)",
+    "vacancies": 4219,
+    "payLevel": "",
+    "payScale": ""
+   },
+   {
+    "name": "Constable (Communication)",
+    "vacancies": 300,
+    "payLevel": "",
+    "payScale": ""
+   },
+   {
+    "name": "Constable OISF",
+    "vacancies": 2212,
+    "payLevel": "",
+    "payScale": ""
+   },
+   {
+    "name": "Firefighter",
+    "vacancies": 317,
+    "payLevel": "",
+    "payScale": ""
+   },
+   {
+    "name": "Firefighting Driver",
+    "vacancies": 62,
+    "payLevel": "",
+    "payScale": ""
+   },
+   {
+    "name": "Driver PMT",
+    "vacancies": 154,
+    "payLevel": "",
+    "payScale": ""
+   },
+   {
+    "name": "Traffic Constable",
+    "vacancies": 4,
+    "payLevel": "",
+    "payScale": ""
+   }
+  ],
+  "totalVacancies": 7268,
+  "vacancyBreakup": "Category-wise: UR 4,437 · SC 1,042 · ST 1,430 · SEBC 359 (women vacancies included in category totals as per advertisement).",
+  "dates": {
+   "notification": "2026-10-23",
+   "applyStart": "2026-12-10",
+   "applyEnd": "2026-12-19",
+   "feeLastDate": "2026-12-19",
+   "correction": "",
+   "admitCard": "",
+   "exam": "",
+   "answerKey": "",
+   "result": ""
+  },
+  "fee": [],
+  "feeMode": "",
+  "age": {
+   "min": "",
+   "max": "",
+   "asOn": "",
+   "relaxation": "As per official notification"
+  },
+  "qualification": "Post-wise educational qualification as per Advertisement No. 01-CRE-2026/OUSSSC (Below Graduate Level). Special window is only for candidates granted relief by the Hon'ble High Court of Orissa.",
+  "qualificationShort": "Below Graduate (post-wise)",
+  "salary": "As per official notification — not announced yet",
+  "selectionProcess": [
+   "Written Examination",
+   "Physical Measurement / Physical Efficiency Test",
+   "Driving Test (driver posts)",
+   "Medical Examination",
+   "Document Verification"
+  ],
+  "examPattern": [],
+  "syllabus": [],
+  "howToApply": [
+   "This special window is ONLY for candidates granted relief by the Hon'ble High Court of Orissa — fresh application for age-relaxation candidates, and additional post preference for existing applicants who became eligible after the High Court orders.",
+   "Open the official OUSSSC application portal linked on this page before 19 Dec 2026, 5:00 PM.",
+   "Submit your details and supporting documents (petitioner/court order details) through the designated facility in the portal.",
+   "After verification/validation, follow the Commission's email intimation to submit the fresh online application / additional post preference.",
+   "Complete all formalities including examination fee payment, wherever applicable, within the window. No request will be entertained after closure."
+  ],
+  "documents": [
+   "Court order / petitioner details (WPC/WA)",
+   "Supporting documents for age relaxation",
+   "Photo",
+   "Signature",
+   "Educational certificates",
+   "Category certificate (if applicable)",
+   "Photo ID proof"
+  ],
+  "links": {
+   "officialNotificationPdf": "",
+   "applyOnline": "https://ousssceabedana.odisha.gov.in/",
+   "officialWebsite": "https://ousssc.odisha.gov.in/",
+   "syllabusPdf": "",
+   "admitCard": "",
+   "answerKey": "",
+   "result": ""
+  },
+  "ovlPractice": [
+   {
+    "label": "Odisha Police SI Mock Test",
+    "url": "/si-mock-test.html"
+   },
+   {
+    "label": "Free Daily Quiz",
+    "url": "/daily-quiz.html"
+   }
+  ],
+  "importantNotes": [
+   "Updated 19 Dec: Special Application Window (Notice No. 1160 dated 10.12.2026) closes TODAY 19 Dec 2026 at 5:00 PM.",
+   "Window opened 10 Dec 2026 (5:00 PM) under interim orders of the Hon'ble High Court of Orissa for Combined Uniformed Services (Below Graduate Level) Examination-2026.",
+   "Fresh application: candidates granted age relaxation by the High Court. Additional post preference: existing applicants who became eligible for a post after the High Court orders.",
+   "Main application window of Advt. 01-CRE-2026/OUSSSC is already closed; this is not a general reopening for all candidates."
+  ],
+  "faq": [
+   {
+    "q": "What is the last date of the special window?",
+    "a": "19 December 2026, 5:00 PM. No request will be entertained after closure."
+   },
+   {
+    "q": "Who can apply in this special window?",
+    "a": "Only candidates granted relief by the Hon'ble High Court of Orissa — age-relaxation candidates for fresh application, and existing applicants for additional post preference."
+   },
+   {
+    "q": "How many posts are there?",
+    "a": "7,268 posts: Constable (Civil) 4,219, Constable OISF 2,212, Constable (Communication) 300, Firefighter 317, Driver PMT 154, Firefighting Driver 62, Traffic Constable 4."
+   },
+   {
+    "q": "Where to apply?",
+    "a": "Only on the official OUSSSC portal linked on this page."
+   }
+  ],
+  "id": "ousssc-cuse-special-window-2026",
+  "title": "OUSSSC Constable (CUSE) Special Application Window — Last Date Today 19 Dec 2026, 5:00 PM",
+  "org": "Odisha Uniformed Services Staff Selection Commission (OUSSSC)",
+  "category": "Police/Defence",
+  "status": "Closing Soon",
+  "advtNo": "01-CRE-2026/OUSSSC dated 23.10.2026 · Notice No. OUSSSC-EXAM-MISC-0039-2026-1160/OUSSSC dated 10.12.2026",
+  "postedOn": "2026-12-19",
+  "lastChecked": "2026-12-19"
+ },
+ {
+  "posts": [
+   {
+    "name": "Chief Academic Officer (Regular)",
+    "vacancies": 1,
+    "payLevel": "Level-12",
+    "payScale": ""
+   },
+   {
+    "name": "Chief Corporate Relation Officer (Contract)",
+    "vacancies": 1,
+    "payLevel": "Level-12",
+    "payScale": ""
+   },
+   {
+    "name": "Chief Procurement Officer (Regular)",
+    "vacancies": 1,
+    "payLevel": "Level-12",
+    "payScale": ""
+   },
+   {
+    "name": "Deputy Chief Finance & Accounts Officer (Regular)",
+    "vacancies": 1,
+    "payLevel": "Level-11",
+    "payScale": ""
+   },
+   {
+    "name": "Deputy Librarian (Regular)",
+    "vacancies": 1,
+    "payLevel": "Level-10",
+    "payScale": ""
+   },
+   {
+    "name": "Administrative Officer – General Admin (Regular)",
+    "vacancies": 1,
+    "payLevel": "Level-10",
+    "payScale": ""
+   },
+   {
+    "name": "Administrative Officer – Executive Program (Regular)",
+    "vacancies": 1,
+    "payLevel": "Level-10",
+    "payScale": ""
+   },
+   {
+    "name": "Administrative Officer – Corporate Communication (Contract)",
+    "vacancies": 1,
+    "payLevel": "Level-10",
+    "payScale": ""
+   },
+   {
+    "name": "Administrative Officer – B.S Program (Contract)",
+    "vacancies": 1,
+    "payLevel": "Level-10",
+    "payScale": ""
+   },
+   {
+    "name": "Assistant Librarian (Regular)",
+    "vacancies": 1,
+    "payLevel": "Level-8",
+    "payScale": ""
+   },
+   {
+    "name": "Assistant Administrative Officer – Accounts (Regular)",
+    "vacancies": 1,
+    "payLevel": "Level-8",
+    "payScale": ""
+   },
+   {
+    "name": "Assistant Administrative Officer – MDP (Regular)",
+    "vacancies": 1,
+    "payLevel": "Level-8",
+    "payScale": ""
+   },
+   {
+    "name": "Assistant Administrative Officer – Program (Regular)",
+    "vacancies": 5,
+    "payLevel": "Level-8",
+    "payScale": ""
+   },
+   {
+    "name": "Assistant Administrative Officer – HR (Regular)",
+    "vacancies": 1,
+    "payLevel": "Level-8",
+    "payScale": ""
+   },
+   {
+    "name": "Assistant Administrative Officer – Estate & Procurement (Regular)",
+    "vacancies": 1,
+    "payLevel": "Level-8",
+    "payScale": ""
+   },
+   {
+    "name": "Assistant Administrative Officer – Ranking and Accreditation (Regular)",
+    "vacancies": 1,
+    "payLevel": "Level-8",
+    "payScale": ""
+   },
+   {
+    "name": "Assistant Administrative Officer – Placement (Regular/Contract)",
+    "vacancies": 1,
+    "payLevel": "Level-8",
+    "payScale": ""
+   },
+   {
+    "name": "Assistant Engineer – Civil (Regular)",
+    "vacancies": 1,
+    "payLevel": "Level-8",
+    "payScale": ""
+   },
+   {
+    "name": "Assistant Engineer – Mechanical (Regular)",
+    "vacancies": 1,
+    "payLevel": "Level-8",
+    "payScale": ""
+   },
+   {
+    "name": "System Admin – IT (Regular)",
+    "vacancies": 1,
+    "payLevel": "Level-8",
+    "payScale": ""
+   },
+   {
+    "name": "Hindi Translator (Regular)",
+    "vacancies": 1,
+    "payLevel": "Level-6",
+    "payScale": ""
+   },
+   {
+    "name": "Accountant (Contract)",
+    "vacancies": 1,
+    "payLevel": "Level-6",
+    "payScale": ""
+   },
+   {
+    "name": "Office Assistant – IT (Regular)",
+    "vacancies": 2,
+    "payLevel": "Level-6",
+    "payScale": ""
+   },
+   {
+    "name": "Store & Purchase Assistant (Regular)",
+    "vacancies": 1,
+    "payLevel": "Level-6",
+    "payScale": ""
+   },
+   {
+    "name": "Jr. Office Assistant – Store & Purchase (Regular)",
+    "vacancies": 1,
+    "payLevel": "Level-4",
+    "payScale": ""
+   },
+   {
+    "name": "Jr. Engineer – Electrical (Contract)",
+    "vacancies": 1,
+    "payLevel": "Consolidated Pay",
+    "payScale": ""
+   },
+   {
+    "name": "Office Assistant (Contract)",
+    "vacancies": 5,
+    "payLevel": "Consolidated Pay",
+    "payScale": ""
+   },
+   {
+    "name": "Administrative Officer – MDP (Contract)",
+    "vacancies": 1,
+    "payLevel": "Consolidated Pay",
+    "payScale": ""
+   },
+   {
+    "name": "Sports Officer (Contract)",
+    "vacancies": 1,
+    "payLevel": "Consolidated Pay",
+    "payScale": ""
+   },
+   {
+    "name": "Security Officer (Contract)",
+    "vacancies": 2,
+    "payLevel": "Consolidated Pay",
+    "payScale": ""
+   },
+   {
+    "name": "Legal Officer (Contract)",
+    "vacancies": 1,
+    "payLevel": "Consolidated Pay",
+    "payScale": ""
+   },
+   {
+    "name": "Internal Auditor (Contract)",
+    "vacancies": 1,
+    "payLevel": "Consolidated Pay",
+    "payScale": ""
+   }
+  ],
+  "totalVacancies": 42,
+  "vacancyBreakup": "42 posts in 32 positions, regular and contract basis. Reservation post-wise as per official advertisement (UR / SC / ST / NC-OBC / EWS).",
+  "dates": {
+   "notification": "2026-12-18",
+   "applyStart": "2026-12-18",
+   "applyEnd": "2027-01-11",
+   "feeLastDate": "2027-01-11",
+   "correction": "",
+   "admitCard": "",
+   "exam": "",
+   "answerKey": "",
+   "result": ""
+  },
+  "fee": [
+   {
+    "category": "UR",
+    "amount": "Rs. 2,000/-"
+   },
+   {
+    "category": "NC-OBC",
+    "amount": "Rs. 1,000/-"
+   },
+   {
+    "category": "SC / ST / EWS",
+    "amount": "Exempted (no fee)"
+   }
+  ],
+  "feeMode": "Online (separate fee for each post applied)",
+  "age": {
+   "min": "",
+   "max": "",
+   "asOn": "",
+   "relaxation": "As per official notification"
+  },
+  "qualification": "Post-wise qualification and experience as per official advertisement. A candidate can apply for a maximum of two posts, with separate application and separate fee for each post.",
+  "qualificationShort": "Post-wise (see notice)",
+  "salary": "Pay Level-4 to Level-12 for regular posts; consolidated pay for contract posts (as per official advertisement).",
+  "selectionProcess": [
+   "Shortlisting by Screening Committee",
+   "Written Test / Skill Test (level-wise)",
+   "Interview"
+  ],
+  "examPattern": [],
+  "syllabus": [],
+  "howToApply": [
+   "Read Advertisement No. ADVT/IIMSBP/2026/Dec/17 carefully on the official IIM Sambalpur website.",
+   "Apply online only through the official recruitment portal linked on this page.",
+   "You may apply for a maximum of two posts — separate application and separate fee for each post.",
+   "Submit before 11 January 2027 (official page shows 5:30 PM; submit early) and keep a copy of the confirmation."
+  ],
+  "documents": [
+   "Photo",
+   "Signature",
+   "Educational certificates",
+   "Category certificate (if applicable)",
+   "Photo ID proof"
+  ],
+  "links": {
+   "officialNotificationPdf": "https://bi.iimsambalpur.ac.in/uploads/documents/20261218105948_263c6e95a19d9003.pdf",
+   "applyOnline": "https://ntrecruit.iimsambalpur.ac.in/",
+   "officialWebsite": "https://bi.iimsambalpur.ac.in/careers/non-teaching-staff-recruitment-2026",
+   "syllabusPdf": "",
+   "admitCard": "",
+   "answerKey": "",
+   "result": ""
+  },
+  "ovlPractice": [
+   {
+    "label": "Free Daily Quiz",
+    "url": "/daily-quiz.html"
+   }
+  ],
+  "importantNotes": [
+   "Updated 19 Dec: last date 11 Jan 2027; fee UR Rs. 2,000, NC-OBC Rs. 1,000, SC/ST/EWS exempted.",
+   "Selection: Level-10 and above — Interview (shortlisting by Screening Committee); Level-6 to 9 — Written Test 70% + Interview 30%; Level-5 and below — Written Test 70% + Skill Test 30% (qualifying)."
+  ],
+  "faq": [
+   {
+    "q": "What is the last date?",
+    "a": "11 January 2027 (official page shows 5:30 PM — submit early)."
+   },
+   {
+    "q": "How many posts?",
+    "a": "42 posts in 32 non-teaching positions, regular and contract basis."
+   },
+   {
+    "q": "What is the application fee?",
+    "a": "UR Rs. 2,000/-; NC-OBC Rs. 1,000/-; SC/ST/EWS exempted."
+   },
+   {
+    "q": "How many posts can I apply for?",
+    "a": "Maximum two posts, with separate application and separate fee for each."
+   }
+  ],
+  "id": "iim-sambalpur-non-teaching-2026",
+  "title": "IIM Sambalpur Non-Teaching Staff Recruitment 2026 — 42 Posts",
+  "org": "Indian Institute of Management Sambalpur (IIM Sambalpur)",
+  "category": "Odisha Govt",
+  "status": "Apply Now",
+  "advtNo": "ADVT/IIMSBP/2026/Dec/17 dated 18/12/2026",
+  "postedOn": "2026-12-19",
+  "lastChecked": "2026-12-19"
+ },
+ {
+  "posts": [],
+  "totalVacancies": 0,
+  "vacancyBreakup": "",
+  "dates": {
+   "notification": "",
+   "applyStart": "",
+   "applyEnd": "",
+   "feeLastDate": "",
+   "correction": "",
+   "admitCard": "",
+   "exam": "",
+   "answerKey": "",
+   "result": "2026-12-18"
+  },
+  "fee": [],
+  "feeMode": "",
+  "age": {
+   "min": "",
+   "max": "",
+   "asOn": "",
+   "relaxation": "As per official notification"
+  },
+  "qualification": "As per CRP RRBs-XV official notification.",
+  "qualificationShort": "See official notice",
+  "salary": "As per official notification — not announced yet",
+  "selectionProcess": [
+   "Preliminary Examination",
+   "Main Examination",
+   "Interview",
+   "Provisional Allotment"
+  ],
+  "examPattern": [],
+  "syllabus": [],
+  "howToApply": [
+   "Open the official IBPS score link on this page.",
+   "Login with your registration/roll number and password/date of birth to view your prelims score.",
+   "Scores are available from 18 Dec 2026 to 25 Dec 2026 — check before closure.",
+   "Officer Scale-I, II and III candidates should also give Aadhaar consent for identity verification during the interview process through the official IBPS link."
+  ],
+  "documents": [
+   "Photo",
+   "Signature",
+   "Educational certificates",
+   "Category certificate (if applicable)",
+   "Photo ID proof"
+  ],
+  "links": {
+   "officialNotificationPdf": "https://www.ibps.in/index.php/rural-bank-xv/",
+   "applyOnline": "",
+   "officialWebsite": "https://www.ibps.in/index.php/rural-bank-xv/",
+   "syllabusPdf": "",
+   "admitCard": "",
+   "answerKey": "",
+   "result": "https://ibpsreg.ibps.in/rrbxvaug26/scyda_dec26/login.php?appid=33ca7b5e851aabe33f1814964cc1d5de"
+  },
+  "ovlPractice": [
+   {
+    "label": "Free Daily Quiz",
+    "url": "/daily-quiz.html"
+   }
+  ],
+  "importantNotes": [
+   "Updated 19 Dec: Officer Scale-I prelims scores live on ibps.in; result display 18–25 Dec 2026.",
+   "Aadhaar consent link for Officer Scale-I, II, III interview identity verification is on the official CRP RRBs-XV page."
+  ],
+  "faq": [
+   {
+    "q": "Where can I check my score?",
+    "a": "Through the official IBPS score login link on this page."
+   },
+   {
+    "q": "Till when are scores available?",
+    "a": "25 December 2026 (result display closure)."
+   }
+  ],
+  "id": "ibps-rrb-xv-scale1-prelim-scores-2026",
+  "title": "IBPS RRB XV Officer Scale-I Prelims Scores Out",
+  "org": "Institute of Banking Personnel Selection (IBPS)",
+  "category": "Bank",
+  "status": "Result",
+  "advtNo": "CRP RRBs-XV",
+  "postedOn": "2026-12-19",
+  "lastChecked": "2026-12-19"
+ },
+ {
   "id": "rrb-level1-group-d-2026",
   "title": "Railway Level-1 (Group D) Recruitment 2026 — 35,600 Approved Vacancies, Notification Awaited",
   "org": "Ministry of Railways, Railway Board",
