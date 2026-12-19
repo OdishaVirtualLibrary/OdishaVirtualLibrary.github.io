@@ -1,32 +1,67 @@
-/* OVL Student Theme — inner pages */
-:root{--t-pri:#2454d6;--t-deep:#0e2a78;--t-or:#ff7a1a;--t-bg:#f3f6fc;--t-ink:#141b2d;--t-soft:#5b6478;--t-line:#e2e8f3;--t-chip:#eef3ff;--t-ok:#16a34a;--t-no:#dc2626;--t-rv:#7c3aed;--t-r:14px;--t-sh:0 6px 18px -14px rgba(20,40,100,.45)}
-body:not(.dark){background:var(--t-bg)!important;color:var(--t-ink)}
-body,button,input,select,textarea{font-family:"Inter","Noto Sans Oriya",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif!important}
-h1,h2,h3,h4,.brand b{font-family:"Inter","Noto Sans Oriya",system-ui,sans-serif!important;letter-spacing:-.2px}
-body:not(.dark) #wm,body:not(.dark) .wm{opacity:.03!important}
-body:not(.dark) header.top,body:not(.dark) .top-bar,body:not(.dark) .hdr,body:not(.dark) .top{background:linear-gradient(90deg,var(--t-deep),var(--t-pri))!important}
-body:not(.dark) .hero{background:#fff!important;border:1px solid var(--t-line)!important;border-top:4px solid var(--t-pri)!important;box-shadow:0 8px 22px -16px rgba(20,40,100,.4)!important}
-body:not(.dark) .hero h1,body:not(.dark) .sec h2,body:not(.dark) .panel h2{color:var(--t-deep)!important}
-body:not(.dark) .chip{background:var(--t-chip)!important;color:var(--t-pri)!important;border-color:#d5e0fb!important}
-body:not(.dark) .mcard{background:#fff!important;border:1px solid var(--t-line)!important;border-top:4px solid var(--t-pri)!important;border-radius:14px!important;box-shadow:0 6px 18px -14px rgba(20,40,100,.45)!important}
-body:not(.dark) .mcard .mn{color:var(--t-ink)!important}
-body:not(.dark) .startq,body:not(.dark) .seg button.on,body:not(.dark) .btn.p{background:linear-gradient(135deg,#1d44bf,#3b6cf0)!important;color:#fff!important;border-color:var(--t-pri)!important}
-body:not(.dark) .btn.b{background:var(--t-deep)!important;color:#fff!important}
-@media(max-width:420px){.grid{grid-template-columns:1fr!important}}
-/* components + quiz screen (CSS only) */
-img{max-width:100%;height:auto}*{box-sizing:border-box}
-body:not(.dark) .panel,body:not(.dark) .qcard,body:not(.dark) .card{background:#fff!important;border:1px solid var(--t-line)!important;border-radius:var(--t-r)!important;box-shadow:var(--t-sh)!important}
-body:not(.dark) .btn{border-radius:10px!important}
-body:not(.dark) .btn.g,body:not(.dark) a.btn.green{background:var(--t-ok)!important;color:#fff!important}
-body:not(.dark) .opt,body:not(.dark) .option{border:1.5px solid var(--t-line)!important;border-radius:10px!important;background:#fff!important;color:var(--t-ink)!important;text-align:left}
-body:not(.dark) .opt.sel,body:not(.dark) .opt.selected,body:not(.dark) .option.sel,body:not(.dark) .option.selected{border-color:var(--t-pri)!important;background:#eef3ff!important}
-body:not(.dark) .opt.ok,body:not(.dark) .option.ok,body:not(.dark) .opt.correct{background:#dcfce7!important;border-color:var(--t-ok)!important;color:#14532d!important}
-body:not(.dark) .opt.no,body:not(.dark) .option.no,body:not(.dark) .opt.wrong{background:#fee2e2!important;border-color:var(--t-no)!important;color:#7f1d1d!important}
-body:not(.dark) .palette button{border:1px solid var(--t-line)!important;background:#fff!important;color:var(--t-ink)!important;border-radius:8px!important}
-body:not(.dark) .palette .a,body:not(.dark) .palette .ok{background:var(--t-ok)!important;border-color:var(--t-ok)!important;color:#fff!important}
-body:not(.dark) .palette .no{background:var(--t-no)!important;border-color:var(--t-no)!important;color:#fff!important}
-body:not(.dark) .palette .rv,body:not(.dark) .palette .marked{background:var(--t-rv)!important;border-color:var(--t-rv)!important;color:#fff!important}
-body:not(.dark) .palette .cur{outline:2px solid var(--t-pri)!important}
-body:not(.dark) .timer,body:not(.dark) .qno{color:var(--t-deep)!important}
-body:not(.dark) a[href*="?pay="],body:not(.dark) .buy,body:not(.dark) .pay-btn{background:var(--t-or)!important;color:#fff!important;border-color:var(--t-or)!important}
-@media(max-width:420px){body{overflow-x:hidden}.hero,.panel,.qcard{max-width:100%!important}}
+/* OVL Ultra Premium Glass v2 — tokens, glass, motion. Design only. */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+Oriya:wght@400;600;700&display=swap');
+:root{--pri:#2454d6;--pri-deep:#0e2a78;--pri-2:#5b8cff;--pri-soft:#eaf0ff;--cta:#ff7a1a;--cta-2:#ff9a3c;--ok:#16a34a;--warn:#f59e0b;--bad:#dc2626;--free:#059669;--ink:#14213d;--muted:#47536e;--line:#dbe4f5;--base:#f6f8ff;--solid:#fff;--glass:rgba(255,255,255,.68);--edge:rgba(255,255,255,.6);--sh1:0 1px 2px rgba(10,20,60,.06),0 8px 24px rgba(10,20,60,.08);--sh2:0 2px 6px rgba(10,20,60,.08),0 14px 34px rgba(10,20,60,.14);--e-in:cubic-bezier(.2,.8,.2,1);--e-out:cubic-bezier(.4,0,1,1)}
+@media(prefers-color-scheme:dark){:root{--ink:#e8eefc;--muted:#b3c1de;--line:rgba(255,255,255,.12);--base:#0a1020;--solid:#131b30;--glass:rgba(20,26,44,.62);--edge:rgba(255,255,255,.1);--pri-soft:rgba(91,140,255,.16)}}
+html[data-theme=dark],body.dark{--ink:#e8eefc;--muted:#b3c1de;--line:rgba(255,255,255,.12);--base:#0a1020;--solid:#131b30;--glass:rgba(20,26,44,.62);--edge:rgba(255,255,255,.1);--pri-soft:rgba(91,140,255,.16)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:Inter,"Noto Sans Oriya",-apple-system,"Segoe UI",Roboto,sans-serif!important;background:var(--base)!important;color:var(--ink);font-size:15px;line-height:1.5;padding-bottom:calc(92px + env(safe-area-inset-bottom))}
+h1,h2,h3,.sec,.brand{font-family:Inter,"Noto Sans Oriya",sans-serif!important;letter-spacing:-.02em}
+.ovl-mesh{position:fixed;inset:0;z-index:-1;overflow:hidden;background:var(--base);pointer-events:none}
+.ovl-mesh:before,.ovl-mesh:after,.ovl-mesh i{content:"";position:absolute;border-radius:50%;filter:blur(70px)}
+.ovl-mesh:before{width:520px;height:520px;background:#2454d6;opacity:.38;top:-180px;left:-160px}
+.ovl-mesh:after{width:420px;height:420px;background:#7c3aed;opacity:.26;top:140px;right:-200px}
+.ovl-mesh i{width:380px;height:380px;background:#ff7a1a;opacity:.16;bottom:-160px;left:20%}
+.ovl-mesh b{position:absolute;inset:0;opacity:.04;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.glass,.top,header.top,.ovl-glass-tabbar{background:var(--glass)!important;-webkit-backdrop-filter:blur(22px) saturate(170%);backdrop-filter:blur(22px) saturate(170%);border:1px solid var(--edge);box-shadow:var(--sh1),inset 0 1px 0 rgba(255,255,255,.55)}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.glass,.top,header.top,.ovl-glass-tabbar{background:var(--solid)!important}}
+body.ovl-no-glass .glass,body.ovl-no-glass .top,body.ovl-no-glass .ovl-glass-tabbar{backdrop-filter:none;-webkit-backdrop-filter:none;background:var(--solid)!important}
+@media(prefers-reduced-transparency:reduce){.glass,.top,.ovl-glass-tabbar{backdrop-filter:none;-webkit-backdrop-filter:none;background:var(--solid)!important}}
+.top,header.top{position:sticky;top:0;z-index:60;border-radius:0 0 22px 22px}
+.card,.tc,.ovl-p3-card,.promo,.qa,.jobs,.live,#ovl-live-test,#ovl-my-batch,#ovl-daily-ca,#ovl-latest-jobs{border-radius:22px!important;border:1px solid var(--line);box-shadow:var(--sh1);background:var(--solid);color:var(--ink)}
+.hero,#ovlAnimHero{border-radius:24px!important;background:linear-gradient(135deg,#0e2a78,#2454d6 62%,#5b8cff)!important;color:#fff!important;box-shadow:var(--sh2)}
+.btn,button.btn,a.btn{border-radius:14px!important;min-height:44px;transition:transform .12s var(--e-in),box-shadow .2s}
+.btn:active,button:active,a.chip:active{transform:scale(.97)}
+.btn.cta,.cta,.ovl-pay-btn{background:linear-gradient(180deg,var(--cta-2),var(--cta))!important;color:#fff!important;box-shadow:0 6px 18px rgba(255,122,26,.35),inset 0 1px 0 rgba(255,255,255,.35)}
+.chip,.chips>*{border-radius:999px!important;min-height:40px}
+.chip.on,.chip.active{background:var(--pri)!important;color:#fff!important}
+.sec h2,.sec{font-size:18px;font-weight:800}
+:focus-visible{outline:3px solid var(--pri-2);outline-offset:2px}
+.num,.pr,.cnt,time{font-variant-numeric:tabular-nums}
+/* exam: solid, no blur */
+body.exam-on .xwrap,body.exam-on .xwrap *{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+body.exam-on .xwrap{background:var(--solid)!important;color:var(--ink)}
+body.exam-on .xtop{background:#0e2a78!important;color:#fff!important}
+body.exam-on .o,body.exam-on .op{min-height:52px;border-radius:16px!important;background:var(--solid)!important;color:var(--ink)!important;border:1.5px solid var(--line)!important}
+body.exam-on .ovl-glass-tabbar,body.exam-on .ovl-glass-side{display:none!important}
+/* floating tab bar + sidebar */
+.ovl-glass-tabbar{position:fixed;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:70;border-radius:24px;display:grid;grid-template-columns:repeat(5,1fr);padding:6px;max-width:560px;margin:0 auto}
+.ovl-glass-tabbar a{display:flex;flex-direction:column;align-items:center;gap:2px;font-size:11px;font-weight:700;color:var(--muted);text-decoration:none;padding:7px 0;border-radius:18px;min-height:48px;justify-content:center}
+.ovl-glass-tabbar a.on{color:var(--pri);background:var(--pri-soft)}
+.ovl-glass-tabbar svg{width:22px;height:22px}
+.ovl-glass-side{display:none}
+@media(min-width:1100px){.ovl-glass-tabbar{display:none}body{padding-bottom:24px;padding-left:232px}.ovl-glass-side{display:flex;flex-direction:column;gap:6px;position:fixed;left:16px;top:16px;bottom:16px;width:200px;z-index:70;border-radius:24px;padding:18px 12px;background:var(--glass);-webkit-backdrop-filter:blur(22px) saturate(170%);backdrop-filter:blur(22px) saturate(170%);border:1px solid var(--edge);box-shadow:var(--sh1)}.ovl-glass-side b{font-size:16px;padding:4px 10px 14px}.ovl-glass-side a{padding:11px 12px;border-radius:14px;color:var(--ink);text-decoration:none;font-weight:600}.ovl-glass-side a.on{background:var(--pri-soft);color:var(--pri)}}
+/* components/states */
+.ovl-skel{border-radius:22px;min-height:110px;background:linear-gradient(100deg,var(--line) 40%,var(--solid) 50%,var(--line) 60%);background-size:200% 100%;animation:ovlsh 1.2s infinite}
+@keyframes ovlsh{to{background-position:-200% 0}}
+.ovl-empty,.ovl-error{border-radius:22px;padding:24px;text-align:center;background:var(--solid);border:1px solid var(--line);color:var(--muted)}
+.ovl-toast{position:fixed;left:50%;bottom:104px;transform:translate(-50%,16px);opacity:0;z-index:90;background:#14213d;color:#fff;border-radius:14px;padding:11px 16px;font-weight:600;transition:all .3s var(--e-in);pointer-events:none}
+.ovl-toast.on{opacity:1;transform:translate(-50%,0)}
+.ovl-search{position:fixed;inset:0;z-index:95;background:rgba(8,15,35,.45);display:none;padding:72px 16px 16px}
+.ovl-search.on{display:block}
+.ovl-search .box{max-width:620px;margin:0 auto;background:var(--solid);color:var(--ink);border-radius:24px;padding:16px;box-shadow:var(--sh2);max-height:80vh;overflow:auto}
+.ovl-search input{width:100%;padding:13px 14px;border-radius:14px;border:1.5px solid var(--line);font:inherit;background:var(--solid);color:var(--ink)}
+.ovl-search a{display:block;padding:11px 8px;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line);font-weight:600}
+.ovl-exam-chips{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 8px;scrollbar-width:none}
+.ovl-exam-chips button{flex:none;border-radius:999px;padding:9px 14px;font-weight:700;border:1px solid var(--line);background:var(--solid);color:var(--ink);cursor:pointer;min-height:42px}
+.ovl-exam-chips button.on{background:var(--pri);color:#fff;border-color:var(--pri)}
+/* no load popups / duplicate offer strips (gate/profile untouched) */
+#ovl-oavs-admit .ovl-oavs-pop,.ovl-load-popup{display:none!important}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:opacity .15s linear!important}html{scroll-behavior:auto}}
+/* maroon/serif removal + modal glass */
+#ovlProfileModal>div{background:var(--solid)!important;color:var(--ink)!important;border-radius:28px!important;border:1px solid var(--edge)!important;box-shadow:var(--sh2)!important;font-family:Inter,"Noto Sans Oriya",sans-serif!important}
+#ovlProfileModal h1,#ovlProfileModal h2{color:var(--pri-deep)!important}
+@media(prefers-color-scheme:dark){#ovlProfileModal h1,#ovlProfileModal h2{color:#9db8ff!important}}
+#ovlProfileModal button{background:linear-gradient(180deg,var(--cta-2),var(--cta))!important;color:#fff!important;border-radius:14px!important}
+#ovl-oavs-admit{display:none!important}
+h1,h2,h3{color:var(--ink)}
+.sec{color:var(--ink)!important}
