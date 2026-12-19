@@ -244,3 +244,40 @@ html[data-theme=dark] body .chip.on{background:#2454d6!important;color:#fff!impo
 html body #ovlGlassExams{position:relative!important;z-index:5!important;pointer-events:auto!important}
 html body #ovlGlassExams button{pointer-events:auto!important;touch-action:manipulation!important;cursor:pointer!important;min-height:44px!important}
 html body #ovlGlassExams button.on{background:#2454d6!important;color:#fff!important;-webkit-text-fill-color:#fff!important}
+
+/* fix7 2026-12-19: (a) CA top bar white-on-white in light: CA header.top inline
+   style is maroon gradient + color:#fff inherited by .brand b/small/.ibtn, but
+   glass header.top background is light glass (rgba(255,255,255,.68)) and fix5
+   white rule only covered header h1/p (CA title is .brand b). Explicit colours
+   for header.top only; jobs/PYQ plain <header> stays white-on-blue.
+   (b) #tests first combo card title missing both themes live (tags
+   ASO/Police/CUSE/PEO/OSSSC, price differs live): title must survive any
+   live-only rule/overlay/flex squeeze — explicit colour+fill, flex layout,
+   stacking above price badge, tag width cap. Glass.js also enforces inline. */
+html body header.top{background:rgba(255,255,255,.88)!important;color:#14213d!important}
+html body header.top .brand b,html body header.top .brand,html body header.top b{color:#14213d!important;-webkit-text-fill-color:#14213d!important;opacity:1!important;visibility:visible!important}
+html body header.top .brand small,html body header.top small{color:#47536e!important;-webkit-text-fill-color:#47536e!important;opacity:1!important;visibility:visible!important}
+html body header.top .ibtn,html body header.top button{background:#eaf0ff!important;color:#14213d!important;-webkit-text-fill-color:#14213d!important;border:1px solid #b9cdf5!important;opacity:1!important;visibility:visible!important}
+html body header:not(.top) h1,html body header:not(.top) p,html body header:not(.top) .sub{color:#fff!important;-webkit-text-fill-color:#fff!important;opacity:1!important;visibility:visible!important}
+@media(prefers-color-scheme:dark){
+ html:not([data-theme=light]) body header.top{background:rgba(20,26,44,.92)!important;color:#e8eefc!important}
+ html:not([data-theme=light]) body header.top .brand b,html:not([data-theme=light]) body header.top .brand,html:not([data-theme=light]) body header.top b{color:#e8eefc!important;-webkit-text-fill-color:#e8eefc!important}
+ html:not([data-theme=light]) body header.top .brand small,html:not([data-theme=light]) body header.top small{color:#b3c1de!important;-webkit-text-fill-color:#b3c1de!important}
+ html:not([data-theme=light]) body header.top .ibtn,html:not([data-theme=light]) body header.top button{background:#1b2745!important;color:#e8eefc!important;-webkit-text-fill-color:#e8eefc!important;border-color:#33477a!important}
+}
+html[data-theme=dark] body header.top,body.dark header.top{background:rgba(20,26,44,.92)!important;color:#e8eefc!important}
+html[data-theme=dark] body header.top .brand b,html[data-theme=dark] body header.top .brand,body.dark header.top .brand b{color:#e8eefc!important;-webkit-text-fill-color:#e8eefc!important}
+html[data-theme=dark] body header.top .brand small,body.dark header.top .brand small{color:#b3c1de!important;-webkit-text-fill-color:#b3c1de!important}
+html[data-theme=dark] body header.top .ibtn,html[data-theme=dark] body header.top button,body.dark header.top .ibtn{background:#1b2745!important;color:#e8eefc!important;-webkit-text-fill-color:#e8eefc!important;border-color:#33477a!important}
+/* first/all test-series card titles: layout + stacking, never squeezed/covered */
+html body #tg article.card .top>div,html body #view article.card .top>div{flex:1 1 auto!important;min-width:0!important}
+html body #tg article.card .row,html body #view article.card .row{display:flex!important;align-items:flex-start!important;gap:10px!important;overflow:visible!important;height:auto!important;max-height:none!important}
+html body #tg article.card .row h3,html body #tg article.card .row h2,html body #tg article.card .top h3,html body #view article.card .row h3,html body #view article.card .row .tt,html body #view article.card .row .title{flex:1 1 auto!important;min-width:0!important;width:auto!important;position:relative!important;z-index:4!important;color:#14213d!important;-webkit-text-fill-color:#14213d!important;background:transparent!important;opacity:1!important;visibility:visible!important;display:block!important;height:auto!important;max-height:none!important;overflow:visible!important;white-space:normal!important;text-indent:0!important;font-size:16px!important;line-height:1.35!important}
+html body #tg article.card .row .tag,html body #view article.card .row .tag{flex:0 1 auto!important;max-width:46%!important;white-space:normal!important;overflow-wrap:anywhere!important;position:relative!important;z-index:4!important}
+html body #tg article.card .ovl-price-badge,html body #view article.card .ovl-price-badge{z-index:1!important;pointer-events:none!important}
+@media(prefers-color-scheme:dark){
+ html:not([data-theme=light]) body #tg article.card .row h3,html:not([data-theme=light]) body #tg article.card .top h3,html:not([data-theme=light]) body #view article.card .row h3{color:#e8eefc!important;-webkit-text-fill-color:#e8eefc!important}
+}
+html[data-theme=dark] body #tg article.card .row h3,html[data-theme=dark] body #tg article.card .top h3,html[data-theme=dark] body #view article.card .row h3,body.dark #tg article.card .row h3{color:#e8eefc!important;-webkit-text-fill-color:#e8eefc!important}
+html body header.top .brand img{display:none!important}
+html body header.top .brand b{font-size:14px!important;letter-spacing:.2px!important;white-space:nowrap!important}
