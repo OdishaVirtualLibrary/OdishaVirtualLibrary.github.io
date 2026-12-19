@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-18T06:00:00+05:30",
+ "updated": "2026-12-19T06:00:00+05:30",
  "papers": [
+  {
+   "id": "osssc-mphw-female-2023-written-test-revised-answer-key",
+   "exam": "OSSSC Multipurpose Health Worker (Female)",
+   "slug": "osssc-mphw-female",
+   "body": "OSSSC",
+   "year": 2023,
+   "paper": "Written Test - Revised Answer Key",
+   "pdf": "https://osssc.gov.in/Docs/MPHW-F-Revised_Answerkey.pdf",
+   "src": "osssc.gov.in",
+   "official": true,
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "iconic-oav-entrance-2026-class-ix-scoring-key",
+   "exam": "Iconic OAV Entrance Test",
+   "slug": "other-odisha-exams",
+   "body": "BSE",
+   "year": 2026,
+   "paper": "Class IX - Scoring Key (Sets A-D)",
+   "pdf": "https://bseodisha.ac.in/images12/ICONIC-OAV-2026%20filled-scoring-key.pdf",
+   "src": "bseodisha.ac.in",
+   "official": true,
+   "checked": "2026-12-19"
+  },
   {
    "id": "upsc-cse-2024-prelims-gs-paper-1",
    "exam": "UPSC Civil Services",
