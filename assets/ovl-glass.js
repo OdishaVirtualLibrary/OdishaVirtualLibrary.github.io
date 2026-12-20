@@ -287,3 +287,43 @@ window.addEventListener('resize',fix11);window.addEventListener('hashchange',fun
 
 /* fix12 cumulative ticker dedupe (see theme fix12) */
 (function(){try{var s=document.createElement('style');s.id='ovl-fix12';s.textContent='html body .ovl-tick-group[aria-hidden="true"]{display:none!important}';document.body.appendChild(s);}catch(e){}})();
+
+/* fix13: All Batch Combo title — robust exact-title enforcement.
+   Why fix8/12 missed live: detector only filled an EMPTY h3 and required all
+   five badges + Mastery/Computer/Vocabulary/SI in one article.card; real card
+   h3 already carries "All Batch Combo (All Quizzes + Batch)" (so never
+   renamed to the exact title) and live first-card shape/tags differ
+   (ALL EXAMS/LIVE). Now: match by gate link OR combo bullet OR badge set,
+   any card shape, rename/insert exact title, dedupe, keep FREE Demo. */
+(function(){try{
+var TITLE='All Batch Combo \u2014 SI \u00b7 CUSE \u00b7 ASO \u00b7 PEO';
+var s=document.createElement('style');s.id='ovl-fix13';
+s.textContent='html body .card h3[data-ovl-fix13-title]{display:block!important;visibility:visible!important;opacity:1!important;flex:1 1 100%!important;white-space:normal!important;overflow:visible!important;position:relative!important;z-index:5!important}';
+document.body.appendChild(s);
+function dark(){return document.documentElement.getAttribute('data-theme')==='dark'||document.body.classList.contains('dark')||(matchMedia('(prefers-color-scheme: dark)').matches&&document.documentElement.getAttribute('data-theme')!=='light')}
+function isCombo(c){
+ var t=(c.textContent||'').replace(/\s+/g,' ');
+ if(c.querySelector('[data-gate-batch="all-batch-combo"]'))return true;
+ if(/Mastery/.test(t)&&/Vocabulary/.test(t)&&(/All Batch Combo/.test(t)||(/ASO/.test(t)&&/CUSE/.test(t)&&/PEO/.test(t))))return true;
+ if(/ALL EXAMS/i.test(t)&&/Mastery/.test(t)&&/Computer/.test(t))return true;
+ return false;
+}
+function fix13(){try{
+ var tc=dark()?'#e8eefc':'#14213d',seen=[];
+ document.querySelectorAll('#tg article.card,#tg .card,#view article.card,#view .card,main article.card').forEach(function(c){
+  if(seen.indexOf(c)>-1||!isCombo(c))return;seen.push(c);
+  var heads=[].slice.call(c.querySelectorAll('h3,h2,.tt,.title'));
+  var h=heads.filter(function(x){return /All Batch Combo/.test(x.textContent||'')||!(x.textContent||'').trim()})[0]||heads[0];
+  if(!h){h=document.createElement('h3');var row=c.querySelector('.row');var top=c.querySelector('.top>div,.top');if(row)row.insertBefore(h,row.firstChild);else if(top)top.insertBefore(h,top.firstChild);else c.insertBefore(h,c.firstChild)}
+  heads.forEach(function(x){if(x!==h&&/All Batch Combo/.test(x.textContent||''))x.remove()});
+  if((h.textContent||'').trim()!==TITLE)h.textContent=TITLE;
+  h.setAttribute('data-ovl-fix13-title','1');h.setAttribute('data-ovl-fix8-title','1');
+  var row=h.closest?h.closest('.row'):null;if(row){row.style.setProperty('display','flex','important');row.style.setProperty('flex-wrap','wrap','important');row.style.setProperty('row-gap','8px','important');row.style.setProperty('overflow','visible','important')}
+  [['color',tc],['-webkit-text-fill-color',tc],['background','transparent'],['opacity','1'],['visibility','visible'],['display','block'],['flex','1 1 100%'],['min-width','0'],['width','auto'],['max-width','100%'],['height','auto'],['max-height','none'],['overflow','visible'],['white-space','normal'],['text-overflow','clip'],['position','relative'],['z-index','5'],['font-size','16px'],['line-height','1.35'],['text-indent','0'],['clip-path','none'],['filter','none'],['transform','none']].forEach(function(kv){h.style.setProperty(kv[0],kv[1],'important')});
+ });
+}catch(e){}}
+fix13();setTimeout(fix13,300);setTimeout(fix13,900);setTimeout(fix13,1800);setTimeout(fix13,3000);
+if(window.MutationObserver){var tm=null;new MutationObserver(function(){if(tm)return;tm=setTimeout(function(){tm=null;fix13()},200)}).observe(document.body,{childList:true,subtree:true})}
+window.addEventListener('hashchange',function(){setTimeout(fix13,150);setTimeout(fix13,700)});
+document.addEventListener('click',function(){setTimeout(fix13,150);setTimeout(fix13,700)},true);
+}catch(e){}})();

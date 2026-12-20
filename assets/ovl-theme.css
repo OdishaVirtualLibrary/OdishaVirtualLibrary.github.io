@@ -352,3 +352,13 @@ html body .ovl-tick,html body .ticker a,html body .ticker span{white-space:norma
 /* fix12 cumulative: wrapped ticker shows each item once (duplicate marquee
    group is aria-hidden; hiding it halves the wrapped height, text stays full) */
 html body .ovl-tick-group[aria-hidden="true"]{display:none!important}
+
+/* fix13 2026-12-20: (a) All Batch Combo title exact/visible (glass.js sets text;
+   CSS keeps it unsqueezed above badges/price). (b) Daily CA brand truncation:
+   fix9 header .brand{display:flex;max-width:340px} + b/small nowrap ellipsis
+   squeezes Daily CA's .top>.brand (direct b+small children, no span/img) into
+   "Odisha Virtual Li…". Scope restore to that shape only. */
+html body article.card h3[data-ovl-fix13-title],html body .card h3[data-ovl-fix13-title]{display:block!important;visibility:visible!important;opacity:1!important;flex:1 1 100%!important;width:auto!important;max-width:100%!important;height:auto!important;max-height:none!important;overflow:visible!important;white-space:normal!important;text-overflow:clip!important;position:relative!important;z-index:5!important;font-size:16px!important;line-height:1.35!important}
+html body header .top>.brand,html body header .brand:not(:has(>span)):not(:has(>img)){display:block!important;flex:0 1 auto!important;max-width:none!important;min-width:max-content!important;margin-right:0!important;overflow:visible!important}
+html body header .top>.brand b,html body header .top>.brand small,html body header .brand:not(:has(>span)):not(:has(>img)) b,html body header .brand:not(:has(>span)):not(:has(>img)) small{display:block!important;white-space:normal!important;overflow:visible!important;text-overflow:clip!important;max-width:none!important}
+@media(max-width:640px){html body header .top>.brand,html body header .brand:not(:has(>span)):not(:has(>img)){min-width:0!important;max-width:calc(100vw - 110px)!important}}
