@@ -1,12 +1,57 @@
 {
- "updated": "2026-12-19T08:15:00+05:30",
+ "updated": "2026-12-20T08:15:00+05:30",
  "items": [
+  {
+   "id": "osssc-nursing-officer-2026-dv-additional-list",
+   "type": "job",
+   "title": "OSSSC Nursing Officer 2026 — Provisional Additional List for Document Verification Out",
+   "org": "Odisha Sub-ordinate Staff Selection Commission (OSSSC)",
+   "last": null,
+   "added": "2026-12-20",
+   "important": true
+  },
+  {
+   "id": "ibps-csa-xvi-mains-call-letter-2026",
+   "type": "job",
+   "title": "IBPS Customer Service Associate CRP CSA-XVI — Online Main Exam Call Letter Out",
+   "org": "Institute of Banking Personnel Selection (IBPS)",
+   "last": null,
+   "added": "2026-12-20",
+   "important": true
+  },
+  {
+   "id": "rrb-cen-06-2026-ecall-letter",
+   "type": "job",
+   "title": "RRB CEN 06/2026 — E-Call Letters Out (19 Dec 2026)",
+   "org": "Railway Recruitment Boards (RRBs)",
+   "last": null,
+   "added": "2026-12-20",
+   "important": true
+  },
+  {
+   "id": "ssc-mts-havaldar-2025-frta-result",
+   "type": "job",
+   "title": "SSC MTS & Havaldar 2025 — First Round of Tentative Allocation (FRTA) Declared",
+   "org": "Staff Selection Commission (SSC)",
+   "last": null,
+   "added": "2026-12-20",
+   "important": true
+  },
+  {
+   "id": "bse-otet-2027",
+   "type": "job",
+   "title": "OTET 2027 — Odisha Teacher Eligibility Test Application Form Open (BSE Odisha)",
+   "org": "Board of Secondary Education, Odisha (BSE Odisha)",
+   "last": null,
+   "added": "2026-12-20",
+   "important": true
+  },
   {
    "id": "ousssc-cuse-special-window-2026",
    "type": "job",
-   "title": "OUSSSC Constable (CUSE) Special Application Window — Last Date TODAY 19 Dec 2026, 5:00 PM (7,268 Posts)",
+   "title": "OUSSSC Constable (CUSE) Special Window Extended — Validation by 23 Dec, Apply by 27 Dec 2026 (7,268 Posts)",
    "org": "Odisha Uniformed Services Staff Selection Commission (OUSSSC)",
-   "last": "2026-12-19",
+   "last": "2026-12-27",
    "added": "2026-12-19",
    "important": true
   },
