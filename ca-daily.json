@@ -1,144 +1,225 @@
 {
-  "date": "2026-12-19",
-  "label": "19 Dec 2026",
+  "date": "2026-12-20",
+  "label": "20 Dec 2026",
   "items": [
     {
       "category": "Odisha",
-      "examPoint": "Odisha Urban Drinking Water Policy 2026: replaces 2013 policy; 2026-2036, three phases; coverage 80% to 100%; NRW below 15%.",
-      "headline": "Odisha Cabinet approves Urban Drinking Water Supply Policy 2026",
-      "icon": "💧",
-      "source": "Sambad English",
-      "sourceUrl": "https://sambadenglish.com/latest-news/odisha-cabinet-approves-five-key-proposals-12923787",
-      "summary": "The Odisha Cabinet on 18 December approved the Odisha State Urban Drinking Water Supply Policy 2026, replacing the 2013 policy. The ten-year framework for 2026-2036 will be rolled out in three phases to provide safe, reliable and quality-assured drinking water in urban areas. Household coverage is targeted to rise from 80 per cent to 90 per cent by the second phase and to 100 per cent by the final phase. The policy also aims at 24x7 metered supply under the Drink From Tap concept and reducing non-revenue water to below 15 per cent."
+      "icon": "🌊",
+      "headline": "Mahanadi dispute: opposition seeks all-party meeting, CM assures Odisha's interest will be protected",
+      "summary": "The BJD and the Congress on 19 December urged the Odisha government to convene an all-party meeting before any agreement with Chhattisgarh on Mahanadi water sharing. The opposition sought clarity on whether Odisha will receive 1.74 million acre-feet of water in the non-monsoon period from November to March and whether upstream barrage construction will be halted. Chief Minister Mohan Charan Majhi, replying to Leader of Opposition Naveen Patnaik, assured that Odisha's interests would be protected in the tribunal process. The issue also concerns Rabi crops, drinking water, Hirakud power generation and Chilika's ecology.",
+      "examPoint": "Mahanadi: Odisha seeks 1.74 million acre-feet non-monsoon water (Nov-Mar); CWC report before tribunal; next hearing 21 Dec 2026."
     },
     {
       "category": "Odisha",
-      "examPoint": "Virtual classrooms: 5,370 Odisha schools; Rs 6.4 lakh one-time capex per school; approved 18 Dec 2026.",
-      "headline": "Virtual classrooms to be introduced in 5,370 Odisha schools",
-      "icon": "🏫",
-      "source": "Sambad English",
-      "sourceUrl": "https://sambadenglish.com/latest-news/odisha-cabinet-approves-five-key-proposals-12923787",
-      "summary": "The Odisha Cabinet has approved the introduction of virtual classrooms in 5,370 schools across the state. The School and Mass Education Department proposal is meant to connect students with subject experts through digital communication and multimedia tools. Each selected school will receive one-time capital support of Rs 6.4 lakh to create digital infrastructure, with yearly expenditure support for five years. The move is aimed at improving learning outcomes and reducing school dropouts."
+      "icon": "🏠",
+      "headline": "800-bed Integrated Urban Hostel inaugurated in Bhubaneswar for ST, SC and OBC students",
+      "summary": "Minister Nityananda Gond inaugurated the Integrated Urban Modern Hostel at the Adivasi Exhibition Ground premises in Bhubaneswar on 19 December. Built at an estimated cost of Rs 24 crore under the ST and SC Development, Minorities and Backward Classes Welfare Department, it has 800 beds, with 400 earmarked for girl students. The facility will serve ST, SC and OBC/SEBC students coming to the capital for higher education from the Plus Two level onwards. Applications for admission can be submitted through the DWO portal.",
+      "examPoint": "Integrated Urban Hostel, Bhubaneswar: Rs 24 crore, 800 beds, 400 for girls; ST/SC/OBC-SEBC students from +2 level; DWO portal."
     },
     {
       "category": "Odisha",
-      "examPoint": "Odisha: 1 Jan 2027 regular working day in govt offices; circular by GA and PG Department, 18 Dec 2026.",
-      "headline": "1 January 2027 to be a regular working day in Odisha government offices",
-      "icon": "🗓️",
-      "source": "Sambad English",
-      "sourceUrl": "https://sambadenglish.com/latest-news/no-new-year-celebrations-in-odisha-government-offices-state-issues-strict-directive-12920996",
-      "summary": "The Odisha government has declared 1 January 2027 a regular working day for all state government offices and subordinate organisations. The General Administration and Public Grievance Department issued the circular on 18 December following instructions from Chief Minister Mohan Charan Majhi. New Year celebrations in government offices are prohibited, and outsiders will not be allowed to visit offices to exchange greetings on that day or in the following days. Department secretaries, heads of departments and district collectors have been asked to pass the direction to subordinate offices."
+      "icon": "📚",
+      "headline": "Odisha Cabinet clears paper procurement for free textbooks for 2027-28",
+      "summary": "The Odisha Cabinet has approved procurement of 26,450 metric tonnes of 70 GSM watermarked maplitho paper for printing free textbooks. The purchase, estimated at Rs 290.14 crore including GST, is for the 2027-28 academic session. The paper will be used for nationalised textbooks from Shishu Vatika to Class 10 in government, aided and unaided schools. The decision was among five proposals cleared at the Cabinet's 51st meeting of 2026, taking the year's tally to 200 approved proposals.",
+      "examPoint": "Free textbooks 2027-28: 26,450 MT 70 GSM paper, Rs 290.14 crore; Shishu Vatika to Class 10; Cabinet 200 proposals in 51 meetings in 2026."
     },
     {
       "category": "National",
-      "examPoint": "Siddha Day: 21 December every year, Gazette notification; 10th edition Chennai, theme Siddha for One Health.",
-      "headline": "21 December declared Siddha Day, 10th celebrations in Chennai",
-      "icon": "🌿",
-      "source": "PIB",
-      "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351584&reg=48&lang=2",
-      "summary": "The Ministry of Ayush has declared 21 December as Siddha Day, to be observed every year across the country to promote the Siddha system of medicine. The declaration has been formalised through a notification in the Gazette of India. The 10th Siddha Day will be celebrated in Chennai on 21 December 2026 by the Central Council for Research in Siddha with the National Institute of Siddha. The theme for this year is Siddha for One Health, linking human, animal, plant and environmental health."
-    },
-    {
-      "category": "National",
-      "examPoint": "UIDAI: over 3 crore deceased persons' Aadhaar numbers deactivated; numbers never reassigned; report on myAadhaar.",
-      "headline": "UIDAI deactivates over 3 crore Aadhaar numbers of deceased persons",
-      "icon": "🪪",
-      "source": "PTI",
-      "sourceUrl": "https://thesamaja.com/en/jobs/uidai-deactivates-over-3-cr-aadhaar-numbers-of-deceased-persons",
-      "summary": "The Unique Identification Authority of India has deactivated more than 3 crore Aadhaar numbers belonging to deceased individuals. The exercise uses death data from the Registrar General of India, state governments and Union Territories, the Public Distribution System, major banks and the National Social Assistance Programme. Deactivated numbers will never be assigned to another person, to prevent identity fraud and misuse for welfare benefits. Families can report a death through the Reporting of Death of a Family Member facility on the myAadhaar portal after obtaining the death certificate."
-    },
-    {
-      "category": "National",
-      "examPoint": "CSIC 2.0: MeitY, ISEA Project, DSCI and C-DAC Hyderabad; 10 domains; Rs 51 lakh prize pool and support.",
-      "headline": "MeitY launches Cyber Security Innovation Challenge 2.0",
-      "icon": "🛡️",
-      "source": "PIB",
-      "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2351326&lang=1&reg=3",
-      "summary": "The Ministry of Electronics and Information Technology has launched the Cyber Security Innovation Challenge 2.0 for students and researchers under its Information Security Education and Awareness Project. The challenge, run with the Data Security Council of India and C-DAC Hyderabad, covers problem statements across ten domains including network security, cryptography, cyber forensics and fintech security. It follows three stages from ideation to minimum viable product and beta version development. Winners will share a prize pool and support worth Rs 51 lakh, along with intellectual property and patent facilitation."
-    },
-    {
-      "category": "National",
-      "examPoint": "Semicon 2.0 Pillar 1 Design: DLI 9% of net sales for 5 years; cap Rs 30 crore per application, Rs 120 crore per company.",
-      "headline": "Semicon 2.0 design pillar launched with support up to Rs 120 crore per firm",
-      "icon": "💾",
-      "source": "The Hindu BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/info-tech/govt-announces-up-to-120-cr-fiscal-support-per-indian-chip-design-firm/article71830746.ece",
-      "summary": "Union Minister Ashwini Vaishnaw on 18 December launched Pillar 1 (Design) guidelines under the second phase of the Semicon India Programme. Indian chip design companies can receive deployment-linked support of 9 per cent of net sales for five years, capped at Rs 30 crore per application and Rs 120 crore per company including group entities. The guidelines also provide seed funding, equity co-investment alongside venture capital and private equity, and royalty-based support for larger firms. Semicon 2.0 has six pillars covering design, machines and materials, fabs, ATMP/OSAT, research and development, and talent."
-    },
-    {
-      "category": "International",
-      "examPoint": "India-US submarine rescue MoA: 10 years, signed at Pentagon; fit-checks, annual table-top exercise; home nation pays.",
-      "headline": "India and US navies sign 10-year submarine rescue arrangement",
       "icon": "⚓",
-      "source": "United States Navy",
-      "sourceUrl": "https://www.navy.mil/Press-Office/Press-Releases/display-pressreleases/Article/4680966/united-states-and-india-sign-landmark-submarine-rescue-agreement-to-enhance-und/",
-      "summary": "The Indian Navy and the United States Navy have signed a ten-year Memorandum of Arrangement on mutual submarine rescue support and cooperation at the Pentagon. Either navy can request the other's rescue assets for a distressed submarine, subject to asset availability and geographic conditions. The arrangement allows exchange of technical documentation, physical fit-checks between rescue systems and submarines, and mutual acceptance of rescue seat certifications. It also provides for familiarisation exchanges and an annual table-top exercise, with the home nation bearing the cost of rescuing its own personnel."
+      "headline": "Indian Navy commissions INS Amini and diving support craft DSC A22 at Visakhapatnam",
+      "summary": "The Indian Navy commissioned INS Amini, an Anti-Submarine Warfare Shallow Water Craft, and DSC A22, a Diving Support Craft, at Naval Dockyard, Visakhapatnam on 18 December. Vice Admiral Sanjay Bhalla, Flag Officer Commanding-in-Chief, Eastern Naval Command, presided over the ceremony. INS Amini was built by Garden Reach Shipbuilders and Engineers, Kolkata, with indigenous content above 80 per cent and is among the largest Indian warships propelled by waterjets. DSC A22, built by Titagarh Rail Systems with over 70 per cent indigenous content, has a catamaran hull for diving, underwater inspection, repair and salvage support.",
+      "examPoint": "INS Amini (ASW SWC, GRSE, >80% indigenous) + DSC A22 (Titagarh, >70%); commissioned 18 Dec 2026, Visakhapatnam, Eastern Naval Command."
+    },
+    {
+      "category": "National",
+      "icon": "🧒",
+      "headline": "NCPCR invites public comments on draft child-safety guidelines for social media and gaming",
+      "summary": "The National Commission for Protection of Child Rights has invited public comments on its draft guidelines for the responsible, safe and age-appropriate use of social media and gaming platforms by children. The draft was placed in the public domain on 18 December and comments can be sent up to 20 January 2027. NCPCR Chairperson Valeti Premchand briefed the media in New Delhi on 19 December. The framework proposes age verification, parental consent controls, default privacy settings and checks on harmful content and addictive design.",
+      "examPoint": "NCPCR draft child-safety guidelines: placed 18 Dec 2026, comments till 20 Jan 2027; NCPCR under CPCR Act, 2005."
+    },
+    {
+      "category": "National",
+      "icon": "🏛️",
+      "headline": "Winter Session of Parliament to run from 21 to 30 December with seven sittings",
+      "summary": "The Winter Session of Parliament will be held from 21 to 30 December 2026, with seven sittings scheduled. An all-party meeting was convened on 20 December ahead of the session to discuss its agenda. Six new Bills have been listed for consideration and passage during the session. The short session will also take up financial and policy matters before concluding on 30 December.",
+      "examPoint": "Winter Session 2026: 21-30 December, 7 sittings, 6 new Bills listed; all-party meeting 20 December."
+    },
+    {
+      "category": "National",
+      "icon": "🇮🇳",
+      "headline": "Goa Liberation Day marks 65 years since Operation Vijay ended Portuguese rule",
+      "summary": "Goa Liberation Day was observed on 19 December, marking 65 years since Goa was liberated from Portuguese rule in 1961. The day commemorates Operation Vijay, through which Indian forces freed Goa, Daman and Diu on 19 December 1961. Prime Minister Narendra Modi extended greetings on the occasion. Goa became a full state on 30 May 1987, a date observed separately as Goa Statehood Day.",
+      "examPoint": "Goa Liberation Day: 19 December; Operation Vijay, 1961; 65th anniversary in 2026; Goa statehood 30 May 1987."
     },
     {
       "category": "International",
-      "examPoint": "UNIFIL: UNSC Resolution 2844, vote 13-0, China and Russia abstained; mandate ends 31 Dec 2026, withdrawal through 2027.",
-      "headline": "UN Security Council adopts resolution on phased UNIFIL withdrawal from Lebanon",
-      "icon": "🕊️",
-      "source": "Reuters",
-      "sourceUrl": "https://cpanel.mwcradio.com/news/articles/2026/dec/18/un-security-council-backs-phased-unifil-exit-from-lebanon/1563587/?refer-section=world",
-      "summary": "The UN Security Council on 18 December adopted a French-drafted resolution setting out the phased withdrawal of UNIFIL peacekeepers from Lebanon during 2027. The vote was 13-0, with China and Russia abstaining. UNIFIL, created in 1978 after Israel invaded southern Lebanon, will see its mandate end on 31 December 2026, after which the drawdown begins. During withdrawal, peacekeepers may escort humanitarian convoys and assist the Lebanese armed forces with demining, engineering and ordnance disposal south of the Litani River."
+      "icon": "🌏",
+      "headline": "Japan issues week-long megaquake advisory after magnitude 7.4 quake off Hokkaido",
+      "summary": "Japan's Meteorological Agency issued a megaquake advisory after a magnitude 7.4 earthquake struck off the eastern coast of Hokkaido on the night of 18 December. The magnitude was revised up from a preliminary 7.2, with no tsunami danger and no reports of major damage or injuries. The advisory covers 182 municipalities across seven prefectures from Hokkaido to Chiba, urging vigilance for about a week. Officials said the chance of a magnitude 8 quake in that period rose from about 0.1 per cent to 1 per cent, stressing it is not a prediction.",
+      "examPoint": "Hokkaido quake: magnitude 7.4 (revised from 7.2), 18 Dec 2026; megaquake advisory, 182 municipalities, 7 prefectures, about one week."
+    },
+    {
+      "category": "International",
+      "icon": "🚢",
+      "headline": "Indian Navy helps Mauritius coast guard seize about 360 kg crystal meth off Mauritius",
+      "summary": "In a coordinated anti-narcotics operation off Mauritius, INS Ikshak with embarked commandos of the Mauritius National Coast Guard recovered about 360 kg of crystal methamphetamine from a suspicious dhow. The seized consignment is valued at over Rs 500 crore. The operation highlights India's maritime security partnership with Mauritius in the Indian Ocean region. It also underlines the Navy's role in countering drug trafficking on sea routes towards the region.",
+      "examPoint": "INS Ikshak + Mauritius National Coast Guard: about 360 kg crystal meth, over Rs 500 crore, seized off Mauritius, Dec 2026."
     },
     {
       "category": "Economy",
-      "examPoint": "Delhi Metro Phase 5A: JICA loan JPY 111,949 million, about Rs 6,624.22 crore; 16.076 km, 13 stations, 3 corridors.",
-      "headline": "Japan commits Rs 6,624 crore loan for Delhi Metro Phase 5A",
-      "icon": "🚇",
-      "source": "DMRC",
-      "sourceUrl": "https://delhimetrorail.com/pages/en/pressrelease_details/dmrc-achieves-financial-closure-for-phase-va-metro",
-      "summary": "Japan has committed an Official Development Assistance loan of 111,949 million Japanese yen, about Rs 6,624.22 crore, for the Delhi Mass Rapid Transport System Project Phase 5A (I). The notes were exchanged between the Department of Economic Affairs and the Ambassador of Japan, and a loan agreement was signed with the Japan International Cooperation Agency. Phase 5A covers three corridors spanning 16.076 km with 13 stations at an estimated cost of Rs 12,014.91 crore. The corridors are R.K. Ashram Marg to Indraprastha via Central Vista, Tughlakabad to Kalindi Kunj, and Aerocity to Indira Gandhi Domestic Terminal-1."
-    },
-    {
-      "category": "Economy",
-      "examPoint": "Bank of Japan: policy rate around 1.5%, vote 7-2, effective 21 Dec 2026; highest since 1995; inflation target 2%.",
-      "headline": "Bank of Japan raises policy rate to around 1.5 per cent",
       "icon": "🏦",
-      "source": "Bank of Japan",
-      "sourceUrl": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
-      "summary": "The Bank of Japan on 18 December decided by a 7-2 majority vote to encourage the uncollateralised overnight call rate to remain at around 1.5 per cent. The new guideline takes effect from 21 December 2026, with the complementary deposit facility rate at 1.5 per cent and the basic loan rate at 1.75 per cent. Reports put the level as the highest since 1995, as the bank moves to prevent inflation overshooting its 2 per cent target. The bank said it will continue raising the policy rate in response to economic activity, prices and financial conditions."
+      "headline": "Public sector banks advised to grow export financing by at least 20 per cent by March 2027",
+      "summary": "The Finance Ministry has advised public sector banks to pursue at least 20 per cent growth in export financing by March 2027, with special focus on MSMEs. India's total exports reached US$ 863.1 billion in FY 2025-26, the fifth consecutive year of growth, while export credit outstanding was estimated at Rs 2.33 lakh crore in FY 2026, up 7.9 per cent. Banks have been asked to hold outreach programmes at export clusters and engage trade bodies and Export Promotion Councils. Exporters seeking credit for expansion will get time-bound processing of requests.",
+      "examPoint": "Export credit: PSBs at least 20% growth by March 2027; total exports US$ 863.1 billion in FY 2025-26; CGSE = Credit Guarantee Scheme for Exporters."
+    },
+    {
+      "category": "Economy",
+      "icon": "💳",
+      "headline": "Financial Inclusion Saturation Campaign covers 1.98 lakh panchayats and urban bodies",
+      "summary": "The Department of Financial Services' nationwide Financial Inclusion Saturation Campaign, running from 21 October 2026 to 15 January 2027, has covered 1.98 lakh Gram Panchayats and Urban Local Bodies against a target of nearly 2.70 lakh. The camps have led to opening of 52.50 lakh PMJDY accounts. Enrolments include 80.22 lakh under PMJJBY, 1.37 crore under PMSBY and 23.80 lakh subscriptions under Atal Pension Yojana. The campaign aims at last-mile saturation of flagship financial inclusion schemes.",
+      "examPoint": "Financial Inclusion Saturation Campaign: 21 Oct 2026-15 Jan 2027, DFS; 1.98 lakh GPs/ULBs covered; 52.50 lakh PMJDY accounts."
     },
     {
       "category": "Sports",
-      "examPoint": "World Squash Team Championships, Cheongju: India men maiden bronze, lost semifinal 1-2 to France; squad Abhay, Velavan, Ramit, Veer.",
-      "headline": "India men win first-ever bronze at World Squash Team Championships",
-      "icon": "🏆",
-      "source": "ANI",
-      "sourceUrl": "https://www.fact.net.in/amp/story/sports/india-clinch-maiden-bronze-at-world-squash-team-championships-despite-semifinal-loss-to-france",
-      "summary": "The Indian men's squash team secured a historic bronze medal at the 2026 World Squash Team Championships in Cheongju, South Korea. India lost the semifinal 1-2 to second-seeded France on 18 December, but both losing semifinalists receive bronze medals. Velavan Senthilkumar beat Baptiste Masotti to give India the lead, before Victor Crouin beat Abhay Singh and Melvil Scianimanico beat Ramit Tandon in the decider. It is India's first medal in the tournament's 59-year history, improving on fifth place in 2024."
+      "icon": "🏏",
+      "headline": "Gill and Kohli centuries seal India's 2-1 ODI series win over Sri Lanka",
+      "summary": "India beat Sri Lanka by nine wickets in the third ODI at Ahmedabad on 19 December to win the three-match series 2-1. Chasing 312, captain Shubman Gill scored an unbeaten 172 and Virat Kohli remained not out on 107, the pair adding an unbroken 273-run stand. Sri Lanka had posted 311 for 5, led by Kusal Mendis's 108. Rohit Sharma finished as the series' highest run-scorer with 320 runs and was named Player of the Series.",
+      "examPoint": "India vs Sri Lanka ODI 2026: India won series 2-1, Ahmedabad; Gill 172 not out, Kohli 107 not out; Rohit 320 runs, Player of Series."
     },
     {
       "category": "Sports",
-      "examPoint": "Track Asia Cup 2026, New Delhi: India 40 medals (8 gold, 14 silver, 18 bronze), second overall; Malaysia topped with 11 golds.",
-      "headline": "India finish Track Asia Cup 2026 with 40 medals",
-      "icon": "🚴",
-      "source": "ANI",
-      "sourceUrl": "https://gradientebusiness.com/news/india-end-track-asia-cup-ii-2026-with-40-medals-as-ronaldo-harshita-swasti-shine-on-final-day",
-      "summary": "India closed the Track Asia Cup 2026 in New Delhi with 40 medals, the highest total by any nation at the championships. The final tally comprised eight gold, 14 silver and 18 bronze medals, while Malaysia topped the table on gold count with 11 golds. On the final day, L. Ronaldo Singh won silver in the men's elite sprint, and Harshita Jakhar and Swasti Singh took silver and bronze in the women's elite omnium. Siddhesh Ghorpade won the men's junior 3 km individual pursuit for his third title of the meet."
+      "icon": "🥊",
+      "headline": "Minakshi and Jaismine Lamboria end 2026 as world number one boxers",
+      "summary": "Indian world champions Minakshi and Jaismine Lamboria finished 2026 at the top of their weight categories in the final World Boxing Rankings of the year. Minakshi leads the women's 48 kg list with 2,225 points, 962.5 points ahead of Kazakhstan's Nazym Kyzaibay. Jaismine tops the women's 57 kg category with 1,962.5 points, 487.5 points clear of Poland's Julia Szeremeta. Among men, Ankush Panghal is the highest-ranked Indian at joint second in the 80 kg division with 1,100 points.",
+      "examPoint": "World Boxing Rankings 2026: Minakshi No.1 in 48 kg (2,225 pts), Jaismine Lamboria No.1 in 57 kg (1,962.5 pts); Ankush Panghal joint 2nd, 80 kg."
     },
     {
       "category": "Awards",
-      "examPoint": "31st IFFK: Suvarna Chakoram Gugu's World (Brazil, Allan Deberton), Rs 20 lakh; Best Director Sailesh Rathnakumar for Selvi.",
-      "headline": "Brazilian film Gugu's World wins top prize at 31st IFFK",
-      "icon": "🎬",
-      "source": "PTI",
-      "sourceUrl": "https://thesamaja.com/en/jobs/brazilian-film-gugus-world-wins-top-iffk-honour-chevittorma-selvi-bag-three-awards-each",
-      "summary": "Brazilian film Gugu's World, directed by Allan Deberton, won the Golden Crow Pheasant (Suvarna Chakoram) for Best Film at the 31st International Film Festival of Kerala in Thiruvananthapuram. The award carries a cash prize of Rs 20 lakh, shared equally between the director and producer. Tamil filmmaker Sailesh Rathnakumar won the Silver Crow Pheasant for Best Director for Selvi, while Sharon Kleinberg won Best Debut Director for the Mexican film I Am Mario. Malayalam film Chevittorma won the audience poll award along with FIPRESCI and NETPAC honours."
+      "icon": "🏆",
+      "headline": "India wins 2026 UN SIDS Partnerships Award for climate insurance project in Fiji",
+      "summary": "India has received the 2026 United Nations Small Island Developing States Partnerships Award in the Social Category for its climate and disaster insurance project in Fiji. UN General Assembly President Kalilur Rahman presented the award to India's Permanent Representative P. Harish in New York on 15 December. The project, Scaling Climate and Disaster Risk Financing Framework and Parametric Insurance in Fiji, is supported through the India-UN Development Partnership Fund with a US$ 1.5 million commitment. Parametric insurance pays out automatically when a disaster measure crosses a set level, helping vulnerable communities recover faster.",
+      "examPoint": "UN SIDS Partnerships Award 2026: India, Social Category, Fiji parametric insurance project; US$ 1.5 million via India-UN Development Partnership Fund."
     },
     {
       "category": "Science",
-      "examPoint": "First international commercial flight on indigenous SAF: Air India Delhi-London, IndianOil Panipat, used cooking oil; targets 1% 2027, 2% 2028, 5% 2030.",
-      "headline": "Air India flies Delhi-London on indigenously produced sustainable aviation fuel",
-      "icon": "✈️",
-      "source": "PIB",
-      "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2351442&reg=48&lang=2",
-      "summary": "Air India on 18 December operated India's first international commercial flight using indigenously produced Sustainable Aviation Fuel, from New Delhi to London. The fuel was produced by IndianOil at its Panipat Refinery using used cooking oil as feedstock through the co-processing pathway. The ceremonial fuelling at Indira Gandhi International Airport was inaugurated in the presence of Civil Aviation Minister Kinjarapu Ram Mohan Naidu and Petroleum Minister Hardeep Singh Puri. India has announced SAF blending targets for international flights of 1 per cent by 2027, 2 per cent by 2028 and 5 per cent by 2030."
+      "icon": "🚗",
+      "headline": "New CAFE fuel-efficiency norms for cars to apply from April 2027 to March 2032",
+      "summary": "Revised Corporate Average Fuel Economy norms for new passenger vehicles will apply from 1 April 2027 to 31 March 2032, according to a PIB backgrounder. The norms, issued under the Energy Conservation Act, 2001, cap the average fuel consumption of a manufacturer's whole fleet rather than single models. At a reference weight of 1,229 kg, the benchmark tightens from 3.996 litres per 100 km in 2027-28 to 3.3273 litres per 100 km in 2031-32, a cut of about 16.7 per cent. The norms cover petrol, diesel, CNG, flex-fuel, hybrid and battery electric M1 vehicles.",
+      "examPoint": "CAFE norms 2027-2032: Energy Conservation Act, 2001; 1 Apr 2027-31 Mar 2032; benchmark 3.996 to 3.3273 litres/100 km at 1,229 kg."
     }
   ],
   "archive": [
+    {
+      "date": "2026-12-19",
+      "label": "19 Dec 2026",
+      "items": [
+        {
+          "category": "Odisha",
+          "examPoint": "Odisha Urban Drinking Water Policy 2026: replaces 2013 policy; 2026-2036, three phases; coverage 80% to 100%; NRW below 15%.",
+          "headline": "Odisha Cabinet approves Urban Drinking Water Supply Policy 2026",
+          "icon": "💧",
+          "summary": "The Odisha Cabinet on 18 December approved the Odisha State Urban Drinking Water Supply Policy 2026, replacing the 2013 policy. The ten-year framework for 2026-2036 will be rolled out in three phases to provide safe, reliable and quality-assured drinking water in urban areas. Household coverage is targeted to rise from 80 per cent to 90 per cent by the second phase and to 100 per cent by the final phase. The policy also aims at 24x7 metered supply under the Drink From Tap concept and reducing non-revenue water to below 15 per cent."
+        },
+        {
+          "category": "Odisha",
+          "examPoint": "Virtual classrooms: 5,370 Odisha schools; Rs 6.4 lakh one-time capex per school; approved 18 Dec 2026.",
+          "headline": "Virtual classrooms to be introduced in 5,370 Odisha schools",
+          "icon": "🏫",
+          "summary": "The Odisha Cabinet has approved the introduction of virtual classrooms in 5,370 schools across the state. The School and Mass Education Department proposal is meant to connect students with subject experts through digital communication and multimedia tools. Each selected school will receive one-time capital support of Rs 6.4 lakh to create digital infrastructure, with yearly expenditure support for five years. The move is aimed at improving learning outcomes and reducing school dropouts."
+        },
+        {
+          "category": "Odisha",
+          "examPoint": "Odisha: 1 Jan 2027 regular working day in govt offices; circular by GA and PG Department, 18 Dec 2026.",
+          "headline": "1 January 2027 to be a regular working day in Odisha government offices",
+          "icon": "🗓️",
+          "summary": "The Odisha government has declared 1 January 2027 a regular working day for all state government offices and subordinate organisations. The General Administration and Public Grievance Department issued the circular on 18 December following instructions from Chief Minister Mohan Charan Majhi. New Year celebrations in government offices are prohibited, and outsiders will not be allowed to visit offices to exchange greetings on that day or in the following days. Department secretaries, heads of departments and district collectors have been asked to pass the direction to subordinate offices."
+        },
+        {
+          "category": "National",
+          "examPoint": "Siddha Day: 21 December every year, Gazette notification; 10th edition Chennai, theme Siddha for One Health.",
+          "headline": "21 December declared Siddha Day, 10th celebrations in Chennai",
+          "icon": "🌿",
+          "summary": "The Ministry of Ayush has declared 21 December as Siddha Day, to be observed every year across the country to promote the Siddha system of medicine. The declaration has been formalised through a notification in the Gazette of India. The 10th Siddha Day will be celebrated in Chennai on 21 December 2026 by the Central Council for Research in Siddha with the National Institute of Siddha. The theme for this year is Siddha for One Health, linking human, animal, plant and environmental health."
+        },
+        {
+          "category": "National",
+          "examPoint": "UIDAI: over 3 crore deceased persons' Aadhaar numbers deactivated; numbers never reassigned; report on myAadhaar.",
+          "headline": "UIDAI deactivates over 3 crore Aadhaar numbers of deceased persons",
+          "icon": "🪪",
+          "summary": "The Unique Identification Authority of India has deactivated more than 3 crore Aadhaar numbers belonging to deceased individuals. The exercise uses death data from the Registrar General of India, state governments and Union Territories, the Public Distribution System, major banks and the National Social Assistance Programme. Deactivated numbers will never be assigned to another person, to prevent identity fraud and misuse for welfare benefits. Families can report a death through the Reporting of Death of a Family Member facility on the myAadhaar portal after obtaining the death certificate."
+        },
+        {
+          "category": "National",
+          "examPoint": "CSIC 2.0: MeitY, ISEA Project, DSCI and C-DAC Hyderabad; 10 domains; Rs 51 lakh prize pool and support.",
+          "headline": "MeitY launches Cyber Security Innovation Challenge 2.0",
+          "icon": "🛡️",
+          "summary": "The Ministry of Electronics and Information Technology has launched the Cyber Security Innovation Challenge 2.0 for students and researchers under its Information Security Education and Awareness Project. The challenge, run with the Data Security Council of India and C-DAC Hyderabad, covers problem statements across ten domains including network security, cryptography, cyber forensics and fintech security. It follows three stages from ideation to minimum viable product and beta version development. Winners will share a prize pool and support worth Rs 51 lakh, along with intellectual property and patent facilitation."
+        },
+        {
+          "category": "National",
+          "examPoint": "Semicon 2.0 Pillar 1 Design: DLI 9% of net sales for 5 years; cap Rs 30 crore per application, Rs 120 crore per company.",
+          "headline": "Semicon 2.0 design pillar launched with support up to Rs 120 crore per firm",
+          "icon": "💾",
+          "summary": "Union Minister Ashwini Vaishnaw on 18 December launched Pillar 1 (Design) guidelines under the second phase of the Semicon India Programme. Indian chip design companies can receive deployment-linked support of 9 per cent of net sales for five years, capped at Rs 30 crore per application and Rs 120 crore per company including group entities. The guidelines also provide seed funding, equity co-investment alongside venture capital and private equity, and royalty-based support for larger firms. Semicon 2.0 has six pillars covering design, machines and materials, fabs, ATMP/OSAT, research and development, and talent."
+        },
+        {
+          "category": "International",
+          "examPoint": "India-US submarine rescue MoA: 10 years, signed at Pentagon; fit-checks, annual table-top exercise; home nation pays.",
+          "headline": "India and US navies sign 10-year submarine rescue arrangement",
+          "icon": "⚓",
+          "summary": "The Indian Navy and the United States Navy have signed a ten-year Memorandum of Arrangement on mutual submarine rescue support and cooperation at the Pentagon. Either navy can request the other's rescue assets for a distressed submarine, subject to asset availability and geographic conditions. The arrangement allows exchange of technical documentation, physical fit-checks between rescue systems and submarines, and mutual acceptance of rescue seat certifications. It also provides for familiarisation exchanges and an annual table-top exercise, with the home nation bearing the cost of rescuing its own personnel."
+        },
+        {
+          "category": "International",
+          "examPoint": "UNIFIL: UNSC Resolution 2844, vote 13-0, China and Russia abstained; mandate ends 31 Dec 2026, withdrawal through 2027.",
+          "headline": "UN Security Council adopts resolution on phased UNIFIL withdrawal from Lebanon",
+          "icon": "🕊️",
+          "summary": "The UN Security Council on 18 December adopted a French-drafted resolution setting out the phased withdrawal of UNIFIL peacekeepers from Lebanon during 2027. The vote was 13-0, with China and Russia abstaining. UNIFIL, created in 1978 after Israel invaded southern Lebanon, will see its mandate end on 31 December 2026, after which the drawdown begins. During withdrawal, peacekeepers may escort humanitarian convoys and assist the Lebanese armed forces with demining, engineering and ordnance disposal south of the Litani River."
+        },
+        {
+          "category": "Economy",
+          "examPoint": "Delhi Metro Phase 5A: JICA loan JPY 111,949 million, about Rs 6,624.22 crore; 16.076 km, 13 stations, 3 corridors.",
+          "headline": "Japan commits Rs 6,624 crore loan for Delhi Metro Phase 5A",
+          "icon": "🚇",
+          "summary": "Japan has committed an Official Development Assistance loan of 111,949 million Japanese yen, about Rs 6,624.22 crore, for the Delhi Mass Rapid Transport System Project Phase 5A (I). The notes were exchanged between the Department of Economic Affairs and the Ambassador of Japan, and a loan agreement was signed with the Japan International Cooperation Agency. Phase 5A covers three corridors spanning 16.076 km with 13 stations at an estimated cost of Rs 12,014.91 crore. The corridors are R.K. Ashram Marg to Indraprastha via Central Vista, Tughlakabad to Kalindi Kunj, and Aerocity to Indira Gandhi Domestic Terminal-1."
+        },
+        {
+          "category": "Economy",
+          "examPoint": "Bank of Japan: policy rate around 1.5%, vote 7-2, effective 21 Dec 2026; highest since 1995; inflation target 2%.",
+          "headline": "Bank of Japan raises policy rate to around 1.5 per cent",
+          "icon": "🏦",
+          "summary": "The Bank of Japan on 18 December decided by a 7-2 majority vote to encourage the uncollateralised overnight call rate to remain at around 1.5 per cent. The new guideline takes effect from 21 December 2026, with the complementary deposit facility rate at 1.5 per cent and the basic loan rate at 1.75 per cent. Reports put the level as the highest since 1995, as the bank moves to prevent inflation overshooting its 2 per cent target. The bank said it will continue raising the policy rate in response to economic activity, prices and financial conditions."
+        },
+        {
+          "category": "Sports",
+          "examPoint": "World Squash Team Championships, Cheongju: India men maiden bronze, lost semifinal 1-2 to France; squad Abhay, Velavan, Ramit, Veer.",
+          "headline": "India men win first-ever bronze at World Squash Team Championships",
+          "icon": "🏆",
+          "summary": "The Indian men's squash team secured a historic bronze medal at the 2026 World Squash Team Championships in Cheongju, South Korea. India lost the semifinal 1-2 to second-seeded France on 18 December, but both losing semifinalists receive bronze medals. Velavan Senthilkumar beat Baptiste Masotti to give India the lead, before Victor Crouin beat Abhay Singh and Melvil Scianimanico beat Ramit Tandon in the decider. It is India's first medal in the tournament's 59-year history, improving on fifth place in 2024."
+        },
+        {
+          "category": "Sports",
+          "examPoint": "Track Asia Cup 2026, New Delhi: India 40 medals (8 gold, 14 silver, 18 bronze), second overall; Malaysia topped with 11 golds.",
+          "headline": "India finish Track Asia Cup 2026 with 40 medals",
+          "icon": "🚴",
+          "summary": "India closed the Track Asia Cup 2026 in New Delhi with 40 medals, the highest total by any nation at the championships. The final tally comprised eight gold, 14 silver and 18 bronze medals, while Malaysia topped the table on gold count with 11 golds. On the final day, L. Ronaldo Singh won silver in the men's elite sprint, and Harshita Jakhar and Swasti Singh took silver and bronze in the women's elite omnium. Siddhesh Ghorpade won the men's junior 3 km individual pursuit for his third title of the meet."
+        },
+        {
+          "category": "Awards",
+          "examPoint": "31st IFFK: Suvarna Chakoram Gugu's World (Brazil, Allan Deberton), Rs 20 lakh; Best Director Sailesh Rathnakumar for Selvi.",
+          "headline": "Brazilian film Gugu's World wins top prize at 31st IFFK",
+          "icon": "🎬",
+          "summary": "Brazilian film Gugu's World, directed by Allan Deberton, won the Golden Crow Pheasant (Suvarna Chakoram) for Best Film at the 31st International Film Festival of Kerala in Thiruvananthapuram. The award carries a cash prize of Rs 20 lakh, shared equally between the director and producer. Tamil filmmaker Sailesh Rathnakumar won the Silver Crow Pheasant for Best Director for Selvi, while Sharon Kleinberg won Best Debut Director for the Mexican film I Am Mario. Malayalam film Chevittorma won the audience poll award along with FIPRESCI and NETPAC honours."
+        },
+        {
+          "category": "Science",
+          "examPoint": "First international commercial flight on indigenous SAF: Air India Delhi-London, IndianOil Panipat, used cooking oil; targets 1% 2027, 2% 2028, 5% 2030.",
+          "headline": "Air India flies Delhi-London on indigenously produced sustainable aviation fuel",
+          "icon": "✈️",
+          "summary": "Air India on 18 December operated India's first international commercial flight using indigenously produced Sustainable Aviation Fuel, from New Delhi to London. The fuel was produced by IndianOil at its Panipat Refinery using used cooking oil as feedstock through the co-processing pathway. The ceremonial fuelling at Indira Gandhi International Airport was inaugurated in the presence of Civil Aviation Minister Kinjarapu Ram Mohan Naidu and Petroleum Minister Hardeep Singh Puri. India has announced SAF blending targets for international flights of 1 per cent by 2027, 2 per cent by 2028 and 5 per cent by 2030."
+        }
+      ]
+    },
     {
       "date": "2026-12-18",
       "label": "18 Dec 2026",
@@ -148,8 +229,6 @@
           "examPoint": "Chilika restoration: Rs 1,573.25 crore, 5 years, with IIT Madras; new 500 m sea mouth at Sipakuda; CDA meeting after 12 years.",
           "headline": "Odisha plans Rs 1,573 crore Chilika restoration, new sea mouth at Sipakuda",
           "icon": "🌊",
-          "source": "Sambad English",
-          "sourceUrl": "https://sambadenglish.com/latest-news/dpr-of-rs-1573-cr-eco-restoration-plan-of-chilika-lake-presented-to-odisha-cm-12919081/amp",
           "summary": "The Odisha government has drawn up a Rs 1,573.25 crore plan to restore Chilika Lake, Asia's largest brackish-water lagoon and India's first Ramsar site. Chief Minister Mohan Charan Majhi chaired the Chilika Development Authority general body meeting at Lok Seva Bhawan on 17 December, held after a gap of nearly 12 years. The five-year project report, prepared with IIT Madras, earmarks Rs 372 crore for dredging, Rs 500 crore for fish production and landing centres, and Rs 300 crore for tourism. A new 500-metre sea mouth will be opened at Sipakuda to improve seawater inflow and salinity."
         },
         {
@@ -157,8 +236,6 @@
           "examPoint": "BKPPER: Rs 80,000-90,000 crore needed; share of Odisha economy 19% to 33% target; about 200 projects; Odisha among 4 pilot states.",
           "headline": "Bhubaneswar-Kataka-Puri-Paradip region needs Rs 80,000-90,000 crore investment: Odisha",
           "icon": "🏙️",
-          "source": "ANI",
-          "sourceUrl": "https://economics.industriesnews.net/news/279510134/odisha-plans-rs-80000-90000-crore-investment-for-bhubaneswar-kataka-puri-paradip-economic-region",
           "summary": "Odisha has estimated an investment requirement of Rs 80,000-90,000 crore for the Bhubaneswar-Kataka-Puri-Paradip Economic Region (BKPPER). A high-level visioning workshop was held in Bhubaneswar on 17 December to set development priorities under the Viksit Odisha 2036 vision. Chief Secretary Anu Garg said the region contributes about 19 per cent of the state's economy and the aim is to raise it to about 33 per cent, with around 200 projects identified with NITI Aayog's framework. Central assistance of Rs 5,000 crore for City Economic Regions over five years, announced in Union Budget 2026, is expected to give the initial push."
         },
         {
@@ -166,8 +243,6 @@
           "examPoint": "CM PRAGATI launched Dec 2026, monthly meetings; Jayadev Vihar-Nandankanan road target Nov 2028; 15 model primary schools by Apr 2027.",
           "headline": "Odisha launches CM PRAGATI to fast-track major projects",
           "icon": "📋",
-          "source": "Equipment India / PTI reports",
-          "sourceUrl": "https://equipmentindia.com/construction-machinery-news/top-equipment-news/webexclusive/Majhi-Launches-CM-PRAGATI-to-Speed-Up-Odisha-Projects/131676",
           "summary": "The Odisha government has launched CM PRAGATI, a centralised monitoring mechanism modelled on the Centre's PRAGATI, for time-bound execution of major projects. Chief Minister Mohan Charan Majhi chaired the first meeting at Lok Seva Bhawan, reviewing Works and School and Mass Education department projects. The review covered the Maa Tarini temple redevelopment at Ghatagaon, Jayadev Vihar-Nandankanan road expansion, the second Kathajodi bridge in Cuttack, Barbil Ring Road and Godabarish Mishra Model Primary Schools. CM PRAGATI meetings will be held every month."
         },
         {
@@ -175,8 +250,6 @@
           "examPoint": "Good Governance Week: 18-25 Dec 2026 (6th edition); Prashasan Gaon Ki Ore in about 800 districts; ends on Vajpayee birth anniversary, 25 Dec.",
           "headline": "Good Governance Week begins today, Prashasan Gaon Ki Ore in 800 districts",
           "icon": "🏛️",
-          "source": "PIB",
-          "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2350967&reg=3&lang=1",
           "summary": "The sixth Good Governance Week runs from 18 to 25 December 2026, concluding on the birth anniversary of former Prime Minister Atal Bihari Vajpayee. Union Minister Dr Jitendra Singh inaugurates the week and launches the nationwide Prashasan Gaon Ki Ore campaign in New Delhi on 18 December. The campaign will be held in around 800 districts, with District Collectors leading grievance redressal and service delivery drives. Guidelines for the 2026 campaign are also being released."
         },
         {
@@ -184,8 +257,6 @@
           "examPoint": "B.E.T.I. = Building Employability Through Inclusion; MSDE, 17 Dec 2026; tagline Kushal, Kaabil, Kaamyaab; women about 14% of ITI enrolment.",
           "headline": "MSDE launches B.E.T.I. campaign for women's skilling and employment",
           "icon": "👩‍🏭",
-          "source": "PIB",
-          "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2350922&reg=3&lang=1",
           "summary": "The Ministry of Skill Development and Entrepreneurship on 17 December launched B.E.T.I. (Building Employability Through Inclusion), a national campaign to expand women's access to skills training, employment and entrepreneurship. With the tagline 'Kushal, Kaabil, Kaamyaab', states and UTs must submit time-bound action plans within one month. A Compendium of Best Practices, a POSH Handbook for ITIs developed by UN Women, and the B.E.T.I. anthem were released, and MSDE exchanged an MoU with Amazon on the Saheli platform. Women are only about 14 per cent of ITI enrolment at present."
         },
         {
@@ -193,8 +264,6 @@
           "examPoint": "Amini (P75): ASW shallow water craft, GRSE; DSC A22: Titagarh Rail Systems; both commissioned 18 Dec 2026, Visakhapatnam.",
           "headline": "Navy to commission Amini and DSC A22 at Visakhapatnam today",
           "icon": "⚓",
-          "source": "PIB",
-          "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2351051&reg=3&lang=1",
           "summary": "The Indian Navy commissions two indigenously built platforms, Anti-Submarine Warfare Shallow Water Craft Amini (P75) and Diving Support Craft DSC A22, at Visakhapatnam on 18 December 2026. Vice Admiral Sanjay Bhalla, Flag Officer Commanding-in-Chief, Eastern Naval Command, presides over the ceremony. Amini, built by Garden Reach Shipbuilders and Engineers at L&T Shipbuilding, Kattupalli, was delivered on 5 November 2026 and is named after Amini Island in Lakshadweep. DSC A22, built by Titagarh Rail Systems, Kolkata, was delivered on 15 December 2026."
         },
         {
@@ -202,8 +271,6 @@
           "examPoint": "First US export: Tulaipanji 5 MT + Gobindabhog 8 MT, to Tacoma Port; APEDA Chairman Abhishek Dev; both GI-tagged in 2017.",
           "headline": "APEDA facilitates first export of GI-tagged Tulaipanji, Gobindabhog rice to USA",
           "icon": "🌾",
-          "source": "PIB",
-          "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2351065&reg=3&lang=1",
           "summary": "APEDA has facilitated the first-ever export of 5 metric tonnes of GI-tagged Tulaipanji rice and 8 metric tonnes of Gobindabhog rice from West Bengal to the United States. The consignment, exported by Standard Traders to Tacoma Port in Washington, was virtually flagged off by APEDA Chairman Abhishek Dev. Both aromatic varieties received GI registration in 2017. APEDA works under the Ministry of Commerce and Industry."
         },
         {
@@ -211,8 +278,6 @@
           "examPoint": "Sara Duterte convicted 15-4, 17 Dec 2026; first Philippine VP removed by impeachment; 14 votes were needed for conviction.",
           "headline": "Philippines Senate removes Vice President Sara Duterte in impeachment vote",
           "icon": "🇵🇭",
-          "source": "Rappler / Philstar reports",
-          "sourceUrl": "https://mindanao.live/politics/articles/sara-duterte-convicted-senate-15-4-1-removed-disqualified-december-17-2026/",
           "summary": "The Philippine Senate, sitting as an impeachment court, voted 15-4 with one abstention on 17 December to convict Vice President Sara Duterte on the unexplained-wealth charge under Article II. Conviction removes her from office and disqualifies her from holding public office. She is the first Philippine vice president removed by an impeachment court and only the second official convicted, after Chief Justice Renato Corona in 2012. President Ferdinand Marcos Jr. must now nominate a replacement from among members of Congress."
         },
         {
@@ -220,8 +285,6 @@
           "examPoint": "UNDOF = UN Disengagement Observer Force (Syria); UNSC Resolution 2589 = accountability for crimes against peacekeepers.",
           "headline": "India condemns attack on UNDOF peacekeepers in Syria, four Nepali personnel killed",
           "icon": "🕊️",
-          "source": "ANI / MEA statement",
-          "sourceUrl": "https://www.dailyprabhat.com/india-condemns-attack-on-undof-peacekeepers-in-syria-calls-for-full-accountability/",
           "summary": "India has strongly condemned the 16 December attack on United Nations Disengagement Observer Force (UNDOF) peacekeepers in southern Syria, in which four Nepali peacekeepers were killed and 11 others injured. An Israeli artillery shell struck a UN post near Mount Hermon, which Israel described as accidental. India called for an immediate and thorough investigation and full accountability under UN Security Council Resolution 2589. UNDOF personnel come from Nepal, India, Fiji and Uruguay, and Indian peacekeepers were reported safe."
         },
         {
@@ -229,8 +292,6 @@
           "examPoint": "Climate Finance Taxonomy: DEA, 17 Dec 2026; voluntary; Tier 1, Tier 2 and transition-supportive classes; Budget 2024-25 announcement.",
           "headline": "India releases Climate Finance Taxonomy framework",
           "icon": "🌱",
-          "source": "PIB / Department of Economic Affairs",
-          "sourceUrl": "https://www.policyedge.in/p/india-releases-climate-finance-taxonomy-framework-putting-adaptation-alongside-emissions-cuts",
           "summary": "The Department of Economic Affairs, Ministry of Finance, on 17 December released the Framework of India's Climate Finance Taxonomy, announced in Union Budget 2024-25. The voluntary framework classifies activities as climate-supportive Tier 1, climate-supportive Tier 2 or transition-supportive, following an 'Adaptation First' approach. It is aligned with India's climate commitments and net-zero target of 2070, with sectoral annexes to follow through five technical committees. An inter-ministerial committee chaired by the Chief Economic Adviser will oversee its development and review."
         },
         {
@@ -238,8 +299,6 @@
           "examPoint": "Dec 2026 flash PMI: composite 58.2, manufacturing 56.5, services 57.6; compiled by S&P Global for HSBC; above 50 = expansion.",
           "headline": "HSBC flash India composite PMI rises to 58.2, seven-month high",
           "icon": "📈",
-          "source": "HSBC / S&P Global survey reports",
-          "sourceUrl": "https://www.thehindubusinessline.com/economy/indias-business-activity-hits-seven-month-high-in-december-as-demand-strengthens/article71821092.ece?utm_source=non-amp&utm_medium=quickdiscovery&utm_campaign=article",
           "summary": "India's private-sector activity expanded at its fastest pace in seven months in December, with the HSBC Flash India Composite PMI rising to 58.2 from 56.6 in November. The manufacturing PMI climbed to a 10-month high of 56.5, while the services activity index rose to 57.6. The survey, compiled by S&P Global, pointed to stronger new orders and export demand. A PMI reading above 50 indicates expansion in activity."
         },
         {
@@ -247,8 +306,6 @@
           "examPoint": "Track Asia Cup 2026, New Delhi: India 22 medals after Day 2 (7 gold, 8 silver, 7 bronze); Harshita Jakhar silver, Swasti Singh bronze.",
           "headline": "India reach 22 medals at Track Asia Cup 2026 in New Delhi",
           "icon": "🚴",
-          "source": "IANS",
-          "sourceUrl": "https://www.indiatribune.com/cycling-harshita-swasti-star-as-india-continue-medal-run-in-track-asia-cup-2026",
           "summary": "India added four medals on the second day of the Track Asia Cup 2026 at the Indoor Cycling Velodrome, IG Sports Complex, New Delhi, taking the tally to 22 medals: seven gold, eight silver and seven bronze. Harshita Jakhar won silver in the women's elite 20 km points race and Swasti Singh took bronze in the women's elite 10 km scratch race. Siddhesh Ghorpade won his second gold of the championship in the men's junior 7.5 km scratch race, with Lokesh Chaudhary second. The championship concludes on 18 December."
         },
         {
@@ -256,8 +313,6 @@
           "examPoint": "Harmanpreet Kaur 110 (103 balls), 9th ODI century; India 286 beat South Africa 206 by 80 runs, Paarl, 16 Dec 2026.",
           "headline": "Harmanpreet Kaur's 110 powers India women to 80-run win over South Africa",
           "icon": "🏏",
-          "source": "ESPNcricinfo",
-          "sourceUrl": "https://www.cricinfo.com/series/india-women-in-south-africa-2026-27-1543874/south-africa-women-vs-india-women-1st-odi-1543893/match-report",
           "summary": "Harmanpreet Kaur scored 110 off 103 balls as India women beat South Africa by 80 runs in the first ODI at Boland Park, Paarl, on 16 December. India posted 286, their second-highest ODI total against South Africa in South Africa, before bowling the hosts out for 206. It was Harmanpreet's ninth ODI century, and she was named Player of the Match. India lead the three-match series 1-0."
         },
         {
@@ -265,8 +320,6 @@
           "examPoint": "32nd KIFF: 16-23 Dec 2026, Victoria Memorial; first Satyajit Ray Lifetime Achievement Award to Victor Banerjee, Rs 10 lakh; focus country Ireland.",
           "headline": "Victor Banerjee receives first Satyajit Ray Lifetime Achievement Award at KIFF",
           "icon": "🎬",
-          "source": "Festival reports",
-          "sourceUrl": "https://internationalnewsexpress.com/entertainment/kolkata-international-film-festival-2026-rajinikanth-en",
           "summary": "Veteran actor Victor Banerjee received the inaugural Satyajit Ray Lifetime Achievement Award, carrying Rs 10 lakh, at the opening of the 32nd Kolkata International Film Festival at Victoria Memorial on 16 December. Rajinikanth inaugurated the festival, held in the open air at the monument for the first time. The festival runs till 23 December with 179 films from 31 countries and Ireland as the focus country. Banerjee won the National Film Award for Best Supporting Actor for Satyajit Ray's Ghare Baire."
         },
         {
@@ -274,8 +327,6 @@
           "examPoint": "QRAF: NITI Aayog with National Quantum Mission, DST and DSCI; QRA-S uses 18 parameters, score 0-100; first for finance and telecom.",
           "headline": "NITI Aayog releases Quantum Risk Assessment Framework",
           "icon": "🔐",
-          "source": "PIB",
-          "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2351031&reg=3&lang=1",
           "summary": "NITI Aayog has released the Quantum Risk Assessment Framework (QRAF) to help institutions assess cybersecurity risks from quantum computing. Developed with the National Quantum Mission, Department of Science and Technology and Data Security Council of India, it was released in New Delhi on 11 December and reported by PIB on 17 December. Its Simple Assessment model, QRA-S, scores digital applications on 18 risk parameters, giving a Quantum Risk Score from 0 to 100 across four priority categories. It is initially designed for the financial and telecommunications sectors."
         }
       ]
