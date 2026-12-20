@@ -187,3 +187,103 @@ document.addEventListener('click',function(){setTimeout(ovlFix8,120);setTimeout(
 window.addEventListener('hashchange',function(){setTimeout(ovlFix8,150);setTimeout(ovlFix8,800)});
 }catch(e){}
 })();
+
+/* fix9: reinject + inline enforcement (live header markup may differ) */
+(function(){try{
+var f9=document.createElement('style');f9.id='ovl-fix9';f9.textContent="\n/* fix9 2026-12-19: desktop header/search clipping (Tapas screenshot): top nav\n   pills sat right, logo/brand clipped at left, search/ticker pill below\n   clipped ('SC CGL...'). Cause class: full-width/fixed header+ticker ignore\n   the >=1100px sidebar body padding-left:232px, and brand flex-grow pushes\n   nav right. Constrain header/ticker to the content column, pin brand left. */\nhtml,body{overflow-x:clip!important}\nhtml body .bar,html body header.top,html body .topbar,html body .topnav,html body .ticker,html body .tick,html body .marquee,html body .searchbar,html body .search-pill{box-sizing:border-box!important;max-width:100%!important;margin-left:0!important}\nhtml body .bar{display:flex!important;align-items:center!important;gap:12px!important;padding-left:clamp(14px,2vw,28px)!important;padding-right:clamp(14px,2vw,28px)!important;overflow:visible!important}\nhtml body .bar .brand,html body header .brand{text-decoration:none!important;color:inherit!important;flex:0 1 auto!important;min-width:0!important;max-width:340px!important;margin-right:auto!important;display:flex!important;align-items:center!important;gap:10px!important;visibility:visible!important;opacity:1!important;overflow:visible!important}\nhtml body .bar .brand img,html body header .brand img{width:38px!important;height:38px!important;flex:none!important;display:block!important;visibility:visible!important;opacity:1!important;border-radius:10px!important;object-fit:cover!important}\nhtml body .bar .brand span,html body header .brand span{min-width:0!important;overflow:hidden!important}\nhtml body .bar .brand b,html body .bar .brand small,html body header .brand b,html body header .brand small{display:block!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important}\nhtml body .bar nav,html body .topnav,html body header nav{flex:0 1 auto!important;min-width:0!important;margin-left:auto!important;display:flex!important;flex-wrap:nowrap!important;overflow-x:auto!important;scrollbar-width:none!important}\nhtml body .ticker,html body .tick,html body .marquee,html body .searchbar,html body .search-pill{width:100%!important;padding-left:18px!important;padding-right:18px!important;overflow:hidden!important;text-indent:0!important}\nhtml body .ticker>*,html body .tick>*,html body .marquee>*{padding-left:4px!important}\n@media(min-width:1100px){\n html body .bar,html body header.top,html body .topbar{left:248px!important;right:16px!important;width:auto!important;max-width:calc(100vw - 264px)!important}\n html body .ticker,html body .tick,html body .marquee,html body .searchbar,html body .search-pill{width:min(100%,calc(100vw - 264px))!important;max-width:calc(100vw - 264px)!important}\n}\n@media(max-width:640px){\n html body .bar .brand,html body header .brand{max-width:62vw!important}\n html body .ticker,html body .tick,html body .marquee,html body .searchbar,html body .search-pill{width:calc(100% - 24px)!important;margin-left:12px!important;margin-right:12px!important}\n}\n";document.body.appendChild(f9);
+function set(el,k,v){if(el.style.getPropertyValue(k)!==v)el.style.setProperty(k,v,'important')}
+function ovlFix9(){try{
+ var desk=innerWidth>=1100, minX=desk?232:0;
+ document.querySelectorAll('.bar,header.top,.topbar,.topnav,.ticker,.tick,.marquee,.searchbar,.search-pill').forEach(function(el){
+  var r=el.getBoundingClientRect();if(!r.width)return;
+  set(el,'box-sizing','border-box');set(el,'max-width',desk?'calc(100vw - 264px)':'100%');
+  var pos=getComputedStyle(el).position;
+  if(desk&&(pos==='fixed'||pos==='absolute')){set(el,'left','248px');set(el,'right','16px');set(el,'width','auto')}
+  else if(pos==='fixed'||pos==='absolute'){set(el,'left','12px');set(el,'right','12px');set(el,'width','auto');set(el,'margin-left','0')}
+  else if(r.x<minX-2){set(el,'margin-left',(minX-r.x+16)+'px');set(el,'width','auto')}
+  if(r.right>innerWidth+2)set(el,'width','auto');
+ });
+ /* brand/logo pinned left, visible */
+ document.querySelectorAll('.bar .brand,header .brand').forEach(function(b){
+  if(b.closest&&b.closest('header.top'))return;
+  set(b,'flex','0 1 auto');set(b,'min-width','0');set(b,'max-width',innerWidth<=640?'62vw':'340px');
+  set(b,'margin-right','auto');set(b,'visibility','visible');set(b,'opacity','1');set(b,'overflow','visible');
+  var img=b.querySelector('img');
+  if(!img){img=document.createElement('img');img.src='logo.png';img.alt='OVL';b.insertBefore(img,b.firstChild)}
+  if(!img.getAttribute('src'))img.src='logo.png';
+  set(img,'width','38px');set(img,'height','38px');set(img,'display','block');set(img,'visibility','visible');set(img,'opacity','1');set(img,'flex','none');
+ });
+ /* header with nav pills but no brand: prepend logo+name */
+ document.querySelectorAll('.bar,header,.topbar').forEach(function(h){
+  var t=(h.textContent||'');if(!(/Home/.test(t)&&/Tests/.test(t)&&/PYQ/.test(t)))return;
+  if(h.querySelector('.brand'))return;
+  var a=document.createElement('a');a.className='brand';a.href='#home';a.setAttribute('data-ovl-fix9-brand','1');
+  a.innerHTML='<img src="logo.png" alt="OVL" width="38" height="38"><span><b>Odisha Virtual Library</b><small>Explore \u00b7 Learn \u00b7 Grow</small></span>';
+  h.insertBefore(a,h.firstChild);
+ });
+ /* ticker/search pill text not clipped at left */
+ document.querySelectorAll('.ticker,.tick,.marquee,.searchbar,.search-pill').forEach(function(el){
+  set(el,'padding-left','18px');set(el,'text-indent','0');set(el,'overflow','hidden');
+ });
+}catch(e){}}
+ovlFix9();setTimeout(ovlFix9,400);setTimeout(ovlFix9,1200);setTimeout(ovlFix9,2500);
+window.addEventListener('resize',ovlFix9);window.addEventListener('hashchange',function(){setTimeout(ovlFix9,200)});
+document.addEventListener('click',function(){setTimeout(ovlFix9,200)},true);
+}catch(e){}})();
+/* fix9b chips wrap enforcement */
+(function(){try{var s=document.createElement('style');s.id='ovl-fix9b';s.textContent="html body .ovl-exam-chips,html body #ovlGlassExams{display:flex!important;flex-wrap:wrap!important;overflow-x:visible!important;max-width:100%!important;box-sizing:border-box!important;row-gap:8px!important}html body .ovl-exam-chips button,html body #ovlGlassExams button{flex:0 1 auto!important;max-width:100%!important;white-space:normal!important}";document.body.appendChild(s);
+function fixChips(){document.querySelectorAll('.ovl-exam-chips,#ovlGlassExams').forEach(function(c){c.style.setProperty('flex-wrap','wrap','important');c.style.setProperty('overflow-x','visible','important');c.style.setProperty('max-width','100%','important')})}
+fixChips();setTimeout(fixChips,600);setTimeout(fixChips,1800);window.addEventListener('resize',fixChips)}catch(e){}})();
+
+/* fix10: remove DESIGN DEMO badge/pill anywhere (live-injected too) */
+(function(){try{
+function kill(){document.querySelectorAll('body *').forEach(function(el){
+ if(el.children.length>2)return;
+ var t=(el.textContent||'').trim().replace(/\s+/g,' ').toUpperCase();
+ if(t==='DESIGN DEMO'||t==='DESIGN  DEMO'){el.remove();}
+});}
+kill();setTimeout(kill,300);setTimeout(kill,1000);setTimeout(kill,2500);
+if(window.MutationObserver){var tm=null;new MutationObserver(function(){if(tm)return;tm=setTimeout(function(){tm=null;kill()},200)}).observe(document.body,{childList:true,subtree:true});}
+window.addEventListener('hashchange',function(){setTimeout(kill,200)});
+}catch(e){}})();
+
+/* fix11: force logo.png in every header (replace OVL text box, any markup)
+   + ticker full text no clip (.ovl-ticker was missed by fix9). */
+(function(){try{
+var s=document.createElement('style');s.id='ovl-fix11';s.textContent="html body .ovl-ticker,html body .ticker,html body .tick,html body .marquee{box-sizing:border-box!important;width:auto!important;max-width:calc(100% - 24px)!important;margin-left:12px!important;margin-right:12px!important;overflow:visible!important;padding-left:14px!important;padding-right:14px!important;text-indent:0!important}html body .ovl-ticker-track,html body .ticker-track,html body .marquee-track{display:flex!important;flex-wrap:wrap!important;width:auto!important;max-width:100%!important;animation:none!important;transform:none!important}html body .ovl-tick-group{display:flex!important;flex-wrap:wrap!important;max-width:100%!important}html body .ovl-tick{white-space:normal!important;overflow:visible!important;max-width:100%!important}html body img[data-ovl-fix11-logo]{display:block!important;width:38px!important;height:38px!important;flex:none!important;visibility:visible!important;opacity:1!important;border-radius:10px!important;object-fit:cover!important}@media(min-width:1100px){html body .ovl-ticker,html body .ticker{max-width:calc(100vw - 264px)!important}}";
+document.body.appendChild(s);
+function logoSrc(){return /\/live\//.test(location.pathname)?'../logo.png':'logo.png'}
+function mkImg(){var i=document.createElement('img');i.src=logoSrc();i.alt='Odisha Virtual Library logo';i.width=38;i.height=38;i.setAttribute('data-ovl-fix11-logo','1');i.onerror=function(){if(i.src.indexOf('icon-512')<0)i.src=i.src.replace('logo.png','icon-512.png')};return i}
+function fix11(){
+ /* 1) any small leaf 'OVL' box in header/topbar/brand area -> logo img */
+ document.querySelectorAll('header *, .bar *, .topbar *, .brand *, .logo-box, .ovl-box').forEach(function(e){
+  if(e.tagName==='IMG'||e.children.length)return;
+  if((e.textContent||'').trim()!=='OVL')return;
+  var r=e.getBoundingClientRect();if(r.width>90||r.height>90)return;
+  e.replaceWith(mkImg());
+ });
+ /* 2) every brand/header img forced to logo.png visible (incl header.top) */
+ document.querySelectorAll('.brand img,header img,.bar img').forEach(function(img){
+  var src=img.getAttribute('src')||'';
+  if(!/logo\.png|icon-512/.test(src)){img.src=logoSrc();img.setAttribute('data-ovl-fix11-logo','1')}
+  [['display','block'],['width','38px'],['height','38px'],['visibility','visible'],['opacity','1'],['flex','none'],['border-radius','10px'],['object-fit','cover']].forEach(function(kv){img.style.setProperty(kv[0],kv[1],'important')});
+ });
+ /* 3) brand with no img at all -> prepend logo */
+ document.querySelectorAll('.brand').forEach(function(b){var h=b.closest('header,.bar,.topbar');if(!b.querySelector('img')&&!(h&&h.querySelector('img[data-ovl-fix11-logo]')))b.insertBefore(mkImg(),b.firstChild)});
+ document.querySelectorAll('header,.bar,.topbar').forEach(function(h){var imgs=[].filter.call(h.querySelectorAll('img'),function(i){return /logo\.png|icon-512/.test(i.getAttribute('src')||'')||i.hasAttribute('data-ovl-logo')||i.hasAttribute('data-ovl-fix11-logo')});for(var i=0;i<imgs.length-1;i++)imgs[i].remove()});
+ /* 4) ticker: no marquee clip, full text wraps */
+ document.querySelectorAll('.ovl-ticker,.ticker,.tick,.marquee').forEach(function(el){
+  [['box-sizing','border-box'],['width','auto'],['max-width',innerWidth>=1100?'calc(100vw - 264px)':'calc(100% - 24px)'],['margin-left','12px'],['margin-right','12px'],['overflow','visible'],['padding-left','14px'],['padding-right','14px'],['text-indent','0'],['transform','none']].forEach(function(kv){el.style.setProperty(kv[0],kv[1],'important')});
+  el.querySelectorAll('.ovl-ticker-track,.ticker-track,.marquee-track,.ovl-tick-group').forEach(function(t){
+   [['display','flex'],['flex-wrap','wrap'],['width','auto'],['max-width','100%'],['animation','none'],['transform','none']].forEach(function(kv){t.style.setProperty(kv[0],kv[1],'important')});
+  });
+  el.querySelectorAll('.ovl-tick,a,span').forEach(function(t){t.style.setProperty('white-space','normal','important');t.style.setProperty('overflow','visible','important')});
+ });
+}
+fix11();setTimeout(fix11,300);setTimeout(fix11,900);setTimeout(fix11,2000);
+if(window.MutationObserver){var tm=null;new MutationObserver(function(){if(tm)return;tm=setTimeout(function(){tm=null;fix11()},250)}).observe(document.body,{childList:true,subtree:true});}
+window.addEventListener('resize',fix11);window.addEventListener('hashchange',function(){setTimeout(fix11,200)});
+}catch(e){}})();
+
+/* fix12 cumulative ticker dedupe (see theme fix12) */
+(function(){try{var s=document.createElement('style');s.id='ovl-fix12';s.textContent='html body .ovl-tick-group[aria-hidden="true"]{display:none!important}';document.body.appendChild(s);}catch(e){}})();

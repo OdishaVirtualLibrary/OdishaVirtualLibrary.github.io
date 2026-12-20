@@ -307,3 +307,48 @@ html[data-theme=dark] body.ovl-ca-page .chip.on{background:#2454d6!important;col
 html[data-theme=dark] body.ovl-ca-page input,html[data-theme=dark] body.ovl-ca-page select,html[data-theme=dark] body.ovl-ca-page textarea{background:#131b30!important;color:#e8eefc!important;border-color:#33477a!important}
 html[data-theme=dark] body.ovl-ca-page a{color:#8fb0ff!important}
 html body article.card h3[data-ovl-fix8-title]{display:block!important;visibility:visible!important;opacity:1!important;height:auto!important;max-height:none!important;overflow:visible!important;white-space:normal!important}
+
+/* fix9 2026-12-19: desktop header/search clipping (Tapas screenshot): top nav
+   pills sat right, logo/brand clipped at left, search/ticker pill below
+   clipped ('SC CGL...'). Cause class: full-width/fixed header+ticker ignore
+   the >=1100px sidebar body padding-left:232px, and brand flex-grow pushes
+   nav right. Constrain header/ticker to the content column, pin brand left. */
+html,body{overflow-x:clip!important}
+html body .bar,html body header.top,html body .topbar,html body .topnav,html body .ticker,html body .tick,html body .marquee,html body .searchbar,html body .search-pill{box-sizing:border-box!important;max-width:100%!important;margin-left:0!important}
+html body .bar{display:flex!important;align-items:center!important;gap:12px!important;padding-left:clamp(14px,2vw,28px)!important;padding-right:clamp(14px,2vw,28px)!important;overflow:visible!important}
+html body .bar .brand,html body header .brand{text-decoration:none!important;color:inherit!important;flex:0 1 auto!important;min-width:0!important;max-width:340px!important;margin-right:auto!important;display:flex!important;align-items:center!important;gap:10px!important;visibility:visible!important;opacity:1!important;overflow:visible!important}
+html body .bar .brand img,html body header .brand img{width:38px!important;height:38px!important;flex:none!important;display:block!important;visibility:visible!important;opacity:1!important;border-radius:10px!important;object-fit:cover!important}
+html body .bar .brand span,html body header .brand span{min-width:0!important;overflow:hidden!important}
+html body .bar .brand b,html body .bar .brand small,html body header .brand b,html body header .brand small{display:block!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important}
+html body .bar nav,html body .topnav,html body header nav{flex:0 1 auto!important;min-width:0!important;margin-left:auto!important;display:flex!important;flex-wrap:nowrap!important;overflow-x:auto!important;scrollbar-width:none!important}
+html body .ticker,html body .tick,html body .marquee,html body .searchbar,html body .search-pill{width:100%!important;padding-left:18px!important;padding-right:18px!important;overflow:hidden!important;text-indent:0!important}
+html body .ticker>*,html body .tick>*,html body .marquee>*{padding-left:4px!important}
+@media(min-width:1100px){
+ html body .bar,html body header.top,html body .topbar{left:248px!important;right:16px!important;width:auto!important;max-width:calc(100vw - 264px)!important}
+ html body .ticker,html body .tick,html body .marquee,html body .searchbar,html body .search-pill{width:min(100%,calc(100vw - 264px))!important;max-width:calc(100vw - 264px)!important}
+}
+@media(max-width:640px){
+ html body .bar .brand,html body header .brand{max-width:62vw!important}
+ html body .ticker,html body .tick,html body .marquee,html body .searchbar,html body .search-pill{width:calc(100% - 24px)!important;margin-left:12px!important;margin-right:12px!important}
+}
+/* fix9b: My Exam chips wrap fully, no right clip (SSC CGL cut) */
+html body .ovl-exam-chips,html body #ovlGlassExams{display:flex!important;flex-wrap:wrap!important;overflow-x:visible!important;overflow-y:visible!important;max-width:100%!important;box-sizing:border-box!important;row-gap:8px!important}
+html body .ovl-exam-chips button,html body #ovlGlassExams button{flex:0 1 auto!important;max-width:100%!important;white-space:normal!important}
+
+/* fix10: remove DESIGN DEMO badge/pill anywhere */
+html body .design-demo,html body .designDemo,html body #designDemo,html body [data-design-demo],html body .demo-badge,html body .demo-pill{display:none!important;visibility:hidden!important}
+
+/* fix11: header logo.png replaces OVL text box everywhere; ticker full text.
+   Screenshot: blue OVL box in header (live markup not .brand img) and
+   .ovl-ticker pill clipped ('ob Alert Daily') - fix9 selectors missed
+   .ovl-ticker and marquee track translate clipped left text. */
+html body .bar .brand img,html body header .brand img,html body header.top .brand img,html body .brand img[data-ovl-logo],html body img[data-ovl-fix11-logo]{display:block!important;width:38px!important;height:38px!important;flex:none!important;visibility:visible!important;opacity:1!important;border-radius:10px!important;object-fit:cover!important}
+html body .ovl-ticker,html body .ticker,html body .tick,html body .marquee{box-sizing:border-box!important;width:auto!important;max-width:calc(100% - 24px)!important;margin-left:12px!important;margin-right:12px!important;overflow:visible!important;padding-left:14px!important;padding-right:14px!important;text-indent:0!important}
+html body .ovl-ticker-track,html body .ticker-track,html body .marquee-track{display:flex!important;flex-wrap:wrap!important;width:auto!important;max-width:100%!important;animation:none!important;transform:none!important;will-change:auto!important}
+html body .ovl-tick-group{display:flex!important;flex-wrap:wrap!important;max-width:100%!important}
+html body .ovl-tick,html body .ticker a,html body .ticker span{white-space:normal!important;overflow:visible!important;text-overflow:clip!important;max-width:100%!important}
+@media(min-width:1100px){html body .ovl-ticker,html body .ticker{max-width:calc(100vw - 264px)!important}}
+
+/* fix12 cumulative: wrapped ticker shows each item once (duplicate marquee
+   group is aria-hidden; hiding it halves the wrapped height, text stays full) */
+html body .ovl-tick-group[aria-hidden="true"]{display:none!important}
