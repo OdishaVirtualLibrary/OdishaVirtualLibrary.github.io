@@ -6,7 +6,7 @@
 button{background:var(--maroon);color:#fff;border:0;border-radius:10px;padding:11px 16px;font-weight:700;cursor:pointer}
 @media print{button{display:none}body{background:#fff}}@media(prefers-color-scheme:dark){body{background:#171310;color:#f3e9d7}.card{background:#241d18}}
 </style></head><body><header><h1>🏆 ASO Mock 01 Result · All Odisha Rank</h1></header><div class="wrap">
-<div class="card" id="mine">Loading result… (opens 6:00 PM, Sun 20 Dec)</div>
+<div class="card" id="mine">Loading result…</div>
 <div class="card"><h2>Leaderboard · Top 50</h2><div id="board">Loading…</div></div>
 <div class="card"><h2>Answer Key &amp; Solutions</h2><button onclick="window.print()">Download / Print Answer Key (PDF)</button>
 <button id="share">Share Rank Card</button><div id="sol"></div></div>
@@ -28,7 +28,9 @@ async function load(){
     <p>Topper ${d.topper}/400 · Average ${d.average}/400</p>`+
     [1,2,3].map(p=>r.papers[p].absent?`<p>Paper ${p}: Absent</p>`:`<p>Paper ${p}: ${r.papers[p].score}/${r.papers[p].max} · Correct ${r.papers[p].correct} · Wrong ${r.papers[p].wrong} · Skipped ${r.papers[p].skipped}</p>`).join("");
    } else document.getElementById("mine").textContent=d.error||"No result found";
-  } else document.getElementById("mine").textContent="Open this page from your result email link to see your scorecard.";
+  } else {document.getElementById("mine").innerHTML="<h2>See my scorecard</h2><p>Enter your registered email. We will email a 6-digit code to verify you.</p><input id='recEmail' type='email' placeholder='Registered email' style='width:100%;padding:12px;margin:6px 0;box-sizing:border-box'><button id='recBtn' type='button'>Email me a 6-digit code</button><input id='recCode' inputmode='numeric' maxlength='6' placeholder='6-digit code' style='width:100%;padding:12px;margin:6px 0;box-sizing:border-box'><button id='recVerify' type='button'>Open my scorecard</button><p id='recMsg'></p>";
+   document.getElementById("recBtn").onclick=async()=>{const em=document.getElementById("recEmail").value.trim();if(!em)return document.getElementById("recMsg").textContent="Enter your email";try{await fetch(API+"/live/aso-mock01/recover",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email:em})});document.getElementById("recMsg").textContent="If this email is registered, a 6-digit code has been sent. Check Inbox / Spam."}catch(e){document.getElementById("recMsg").textContent=e.message}};
+   document.getElementById("recVerify").onclick=async()=>{try{const d=await (await fetch(API+"/live/aso-mock01/recover-verify",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email:document.getElementById("recEmail").value.trim(),code:document.getElementById("recCode").value.trim()})})).json();if(d.error)throw new Error(d.error);localStorage.setItem("ovl_live_reg",JSON.stringify(d));location.href="aso-mock01-result.html?r="+encodeURIComponent(d.regId||"")}catch(e){document.getElementById("recMsg").textContent=e.message}};}
   const s=await (await fetch(API+"/live/aso-mock01/solutions")).json();
   if(!s.solutions){document.getElementById("sol").textContent="Solutions not uploaded yet.";}
   else{
