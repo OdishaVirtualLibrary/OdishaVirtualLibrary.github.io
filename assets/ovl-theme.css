@@ -418,7 +418,7 @@ body.ovl-play-mode #view article.card .tag,body.ovl-play-mode #tg article.card .
 body.ovl-play-mode #view .promo>div{display:block!important;visibility:visible!important;opacity:1!important}
 body.ovl-play-mode #view .promo b{display:block!important;visibility:visible!important;opacity:1!important}
 /* fix17 popup: SI Marathon YouTube (home only, dismiss per day) */
-#ovlSiMarathonPop{position:fixed;left:12px;right:12px;bottom:calc(150px + env(safe-area-inset-bottom));z-index:55;max-width:520px;margin:0 auto;background:linear-gradient(135deg,#0e2a78,#2454d6 58%,#7c1d1d);color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:20px;padding:16px 44px 16px 16px;box-shadow:0 18px 44px rgba(10,20,60,.42);font-family:Inter,"Noto Sans Oriya",system-ui,sans-serif;animation:ovlSiPopIn .35s ease both}
+#ovlSiMarathonPop{position:fixed;left:12px;right:12px;bottom:calc(150px + env(safe-area-inset-bottom));z-index:55;max-width:360px;margin:0 auto;background:linear-gradient(135deg,#0e2a78,#2454d6 58%,#7c1d1d);color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:20px;padding:16px 44px 16px 16px;box-shadow:0 18px 44px rgba(10,20,60,.42);font-family:Inter,"Noto Sans Oriya",system-ui,sans-serif;animation:ovlSiPopIn .35s ease both}
 @keyframes ovlSiPopIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){#ovlSiMarathonPop{animation:none}}
 #ovlSiMarathonPop .ovl-si-kick{font-size:12px;font-weight:900;letter-spacing:.06em;color:#ffd76a;text-transform:uppercase}
@@ -426,5 +426,5 @@ body.ovl-play-mode #view .promo b{display:block!important;visibility:visible!imp
 #ovlSiMarathonPop p{margin:0 0 12px;font-size:13.5px;line-height:1.45;color:#e8eefc}
 #ovlSiMarathonPop .ovl-si-watch{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,#ffb03a,#ff7a1a);color:#14213d!important;font-weight:900;font-size:15px;text-decoration:none;padding:11px 18px;border-radius:999px;min-height:44px;box-sizing:border-box}
 #ovlSiMarathonPop .ovl-si-x{position:absolute;top:8px;right:8px;width:36px;height:36px;border:0;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;font-size:18px;line-height:1;cursor:pointer}
-@media(min-width:900px){#ovlSiMarathonPop{left:auto;right:24px;bottom:24px;width:400px}}
+@media(min-width:900px){#ovlSiMarathonPop{left:auto;right:24px;bottom:24px;width:360px}}
 html[data-theme=dark] #ovlSiMarathonPop,body.dark #ovlSiMarathonPop{background:linear-gradient(135deg,#081a4d,#173a8f 58%,#5c1414);border-color:rgba(255,255,255,.22)}

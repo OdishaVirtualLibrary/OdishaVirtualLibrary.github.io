@@ -474,13 +474,13 @@ document.addEventListener('click',function(e){
 },true);
 }catch(e){}})();
 
-/* fix17 popup: SI Marathon YouTube video — home only, close remembered per day (IST),
-   never over exam/payment/gate modals, no backdrop so page stays usable. */
+/* fix20 popup: data-driven from data/popup.json (title,lines,link,startDate,endDate);
+   home only, once per day per device (close or Watch), never over exam/payment/gate. */
 (function(){try{
- var KEY='ovl_si_marathon_popup_';
+ var KEY='ovl_popup_';
  function today(){try{return new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Kolkata'})}catch(e){return new Date().toISOString().slice(0,10)}}
- function dismissed(){try{return localStorage.getItem(KEY+today())==='1'}catch(e){return false}}
- function dismiss(){try{localStorage.setItem(KEY+today(),'1')}catch(e){}var p=document.getElementById('ovlSiMarathonPop');if(p)p.remove()}
+ function dismissed(id){try{return localStorage.getItem(KEY+id+'_'+today())==='1'}catch(e){return false}}
+ function dismiss(id){try{localStorage.setItem(KEY+id+'_'+today(),'1')}catch(e){}var p=document.getElementById('ovlSiMarathonPop');if(p)p.remove()}
  function isHome(){var f=(location.pathname.split('/').pop()||'index.html');var h=location.hash||'';return (f===''||f==='index.html')&&(h===''||h==='#home')}
  function blocked(){
   if(document.body.classList.contains('exam-on'))return true;
@@ -488,19 +488,23 @@ document.addEventListener('click',function(e){
   for(var i=0;i<sels.length;i++){var e=document.querySelector(sels[i]);if(!e)continue;var cs=getComputedStyle(e),r=e.getBoundingClientRect();if(cs.display!=='none'&&cs.visibility!=='hidden'&&cs.opacity!=='0'&&r.width>0&&r.height>0)return true}
   return false;
  }
+ var CFG=null;
+ function esc(v){return String(v==null?'':v).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
  function show(){
-  if(!isHome()||dismissed()||blocked()||document.getElementById('ovlSiMarathonPop'))return;
-  var p=document.createElement('div');p.id='ovlSiMarathonPop';p.setAttribute('role','complementary');p.setAttribute('aria-label','Odisha Police SI Marathon video');
+  if(!CFG||!isHome()||dismissed(CFG.id||'popup')||blocked()||document.getElementById('ovlSiMarathonPop'))return;
+  var t=today();if(CFG.startDate&&t<CFG.startDate)return;if(CFG.endDate&&t>CFG.endDate)return;
+  var p=document.createElement('div');p.id='ovlSiMarathonPop';p.setAttribute('role','complementary');p.setAttribute('aria-label',CFG.title||'OVL update');
   p.innerHTML='<button type="button" class="ovl-si-x" aria-label="Close">✕</button>'
-   +'<div class="ovl-si-kick">📢 ନୂଆ ଭିଡିଓ ଆସିଗଲା!</div>'
-   +'<h2>🔥 Odisha Police SI 2026 GK/GS Marathon Class</h2>'
-   +'<p>📝 100 Sure-Shot MCQ<br>📖 Odisha GK • History • Polity • Geography • Science</p>'
-   +'<a class="ovl-si-watch" href="https://youtu.be/88vhRpMfTpo" target="_blank" rel="noopener">▶ Watch Now</a>';
-  p.querySelector('.ovl-si-x').onclick=dismiss;
-  p.querySelector('.ovl-si-watch').addEventListener('click',function(){setTimeout(dismiss,300)});
+   +'<div class="ovl-si-kick">'+esc(CFG.kicker||'')+'</div>'
+   +'<h2>'+esc(CFG.title||'')+'</h2>'
+   +'<p>'+(CFG.lines||[]).map(esc).join('<br>')+'</p>'
+   +'<a class="ovl-si-watch" href="'+esc(CFG.link)+'" target="_blank" rel="noopener">▶ '+esc(CFG.cta||'Watch Now')+'</a>';
+  p.querySelector('.ovl-si-x').onclick=function(){dismiss(CFG.id||'popup')};
+  p.querySelector('.ovl-si-watch').addEventListener('click',function(){setTimeout(function(){dismiss(CFG.id||'popup')},300)});
   document.body.appendChild(p);
  }
  function tick(){if(!isHome()||blocked()){var p=document.getElementById('ovlSiMarathonPop');if(p)p.remove();return}show()}
- setTimeout(tick,1200);setInterval(tick,3000);
+ fetch('data/popup.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).then(function(d){CFG=d;tick()}).catch(function(){});
+ setInterval(tick,3000);
  window.addEventListener('hashchange',function(){setTimeout(tick,200)});
 }catch(e){}})();
