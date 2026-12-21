@@ -2060,8 +2060,8 @@
    }
   ],
   "importantNotes": [
-   "Admit cards released 18 Dec 2026; CBT 21–24 & 29–30 Dec 2026.",
-   "Data source: Original Advertisement No. 1/2026 for 815 regular Principal/Teacher posts; current notice is the admit-card release (18.12.2026). Post-wise detailed syllabus was issued as separate PDFs on the OAVS recruitment page and could not be extracted in text fetch on 2026-12-21; syllabus above follows the official modalities/pattern subjects. No direct official PDF URL obtainable, so the official OAVS website URL is given. Part-I language is qualifying (minimum 5 in English, 5 in Odia, 13 aggregate out of 40)."
+   "Updated 21 Dec: OAVS CBT starts today, 21 Dec 2026 (first shift TGT Odia, 9.00 AM–12.20 PM as per official CBT Exam Schedule on oav.edu.in). CBT dates 21–24 & 29–30 Dec 2026 — check your exact date, shift and centre on your admit card.",
+   "Admit cards released 18 Dec 2026."
   ],
   "faq": [
    {
@@ -3169,10 +3169,10 @@
  },
  {
   "id": "osssc-cre-2025-skill-test-2026",
-  "title": "OSSSC CRE-2025 Practical Skill Test 28 Dec 2026",
+  "title": "OSSSC CRE-2025 Practical Skill Test 28 Dec 2026 — Admission Letter Download Open",
   "org": "Odisha Sub-ordinate Staff Selection Commission (OSSSC)",
   "category": "Odisha Govt",
-  "status": "Upcoming",
+  "status": "Admit Card",
   "advtNo": "IIE-125/2026-3806/OSSSC dated 11 Dec 2026",
   "postedOn": "2026-12-14",
   "lastChecked": "2026-12-21",
@@ -3180,13 +3180,13 @@
   "totalVacancies": 0,
   "vacancyBreakup": "",
   "dates": {
-   "notification": "",
+   "notification": "2026-12-11",
    "applyStart": "",
    "applyEnd": "",
    "feeLastDate": "",
    "correction": "",
-   "admitCard": "",
-   "exam": "",
+   "admitCard": "2026-12-21",
+   "exam": "2026-12-28",
    "answerKey": "",
    "result": ""
   },
@@ -3306,8 +3306,8 @@
    }
   ],
   "importantNotes": [
-   "Practical Skill Test in Basic Computer Skills (50 marks: MCQ + typing) for RI, ICDS Supervisor, VAW, Junior Assistant, ARI, Amin and SFS posts under CRE-2025 will be held on 28 December 2026. Admission letters can be downloaded from 21 December 2026 by logging in at osssc.gov.in. ଅଧିକାରିକ ୱେବସାଇଟରେ ଯାଞ୍ଚ କରି ଆବେଦନ / ଫଳାଫଳ ଦେଖନ୍ତୁ।",
-   "Data source: Original Advertisement No. IIE-120/2025-3219/OSSSC dated 30.12.2025 (CRE-2025: RI, ICDS Supervisor, VAW, Junior Assistant, ARI, Amin, SFS); current notices are the skill-test notification/corrigendum of December 2026 confirmed on the official OSSSC homepage. The advertisement gives subjects and marks for the written test, not a topic-wise syllabus list. OSSSC serves PDFs from its official listing via postback; no direct PDF URL was obtainable in text fetch on 2026-12-21, so the official listing URL is given."
+   "Updated 21 Dec: Admission Letter download is open from 21 Dec 2026 — login at osssc.gov.in with your credentials (Notification No. IIE-125/2026-3806/OSSSC dated 11.12.2026). Practical Skill Test is on 28 Dec 2026.",
+   "Practical Skill Test in Basic Computer Skills (50 marks: MCQ + typing) for RI, ICDS Supervisor, VAW, Junior Assistant, ARI, Amin and SFS posts under CRE-2025."
   ],
   "faq": [
    {
@@ -4005,13 +4005,14 @@
    }
   ],
   "importantNotes": [
+   "Updated 21 Dec: Last date corrected to 30 Dec 2026 as per official SBI/IBPS application portal (closure 30/12/2026).",
    "Regular JMGS-I officer posts anywhere in India. ଅଧିକାରିକ ୱେବସାଇଟରେ ଯାଞ୍ଚ କରି ଆବେଦନ / ଫଳାଫଳ ଦେଖନ୍ତୁ।",
    "Data source: Official SBI advertisement CRPD/SCO/2026-27/32 PDF URL located but the PDF could not be fetched in this run, so age as-on date, relaxation, selection process, exam pattern and syllabus could not be verified from the official PDF and are marked not given/unavailable rather than copied from private sites. Fee, age range and qualification retained from existing jobs.json record. Dates and online fee payment verified on official portal ibpsreg.ibps.in/sbirajmoct26 (closure 30/12/2026, later than the 20/12/2026 in jobs.json). Parent/browser agent should re-fetch the official PDF to complete pattern/syllabus/relaxation."
   ],
   "faq": [
    {
     "q": "What is the last date?",
-    "a": "2026-12-20"
+    "a": "30 December 2026"
    },
    {
     "q": "How many posts?",
