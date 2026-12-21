@@ -418,3 +418,16 @@ function fix16(){
 fix16();setTimeout(fix16,400);setTimeout(fix16,1200);setInterval(fix16,60000);
 if(window.MutationObserver){var tm=null;new MutationObserver(function(){if(tm)return;tm=setTimeout(function(){tm=null;fix16()},250)}).observe(document.body,{childList:true,subtree:true})}
 }catch(e){}})();
+
+/* fix18: same Play-mode title-wrapper guard injected by JS (cache safety if
+   theme.css is stale). CSS-only, no mutation loop with play clean(). */
+(function(){try{var s=document.createElement('style');s.id='ovl-fix18';
+s.textContent='body.ovl-play-mode #view article.card .top,body.ovl-play-mode #tg article.card .top{display:flex!important;visibility:visible!important;opacity:1!important}'
++'body.ovl-play-mode #view article.card .top>div,body.ovl-play-mode #tg article.card .top>div{display:block!important;visibility:visible!important;opacity:1!important;flex:1 1 auto!important;min-width:0!important}'
++'body.ovl-play-mode #view article.card .row,body.ovl-play-mode #tg article.card .row{display:flex!important;visibility:visible!important;opacity:1!important;flex-wrap:wrap!important}'
++'body.ovl-play-mode #view article.card h3,body.ovl-play-mode #tg article.card h3{display:block!important;visibility:visible!important;opacity:1!important}'
++'body.ovl-play-mode #view article.card .meta,body.ovl-play-mode #tg article.card .meta{display:block!important;visibility:visible!important;opacity:1!important}'
++'body.ovl-play-mode #view article.card .tag,body.ovl-play-mode #tg article.card .tag{display:none!important}'
++'body.ovl-play-mode #view .promo>div{display:block!important;visibility:visible!important;opacity:1!important}'
++'body.ovl-play-mode #view .promo b{display:block!important;visibility:visible!important;opacity:1!important}';
+(document.body||document.documentElement).appendChild(s);}catch(e){}})();

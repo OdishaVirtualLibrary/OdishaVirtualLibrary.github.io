@@ -402,3 +402,18 @@ html body .chip.on{background:#2454d6!important;color:#fff!important}
 html body header{background:linear-gradient(135deg,#0e2a78,#2454d6)!important}
 html body .ovl-ticker .ovl-tick{min-width:max-content!important;width:auto!important;max-width:none!important}
 html body .ovl-ticker .ovl-tick-group{min-width:max-content!important;width:auto!important;max-width:none!important}
+
+/* fix18 2026-12-21: Play-mode (ovl_src=twa) clean() hides card title wrapper.
+   clean() hides any div with <=2 children whose text matches PAID/₹/coupon;
+   card .top>div (row+meta) and .row (h3+tag) match, so ALL card titles
+   vanished in Play/TWA profile (combo + All-in-One reported). Keep title
+   wrappers visible (!important beats inline display:none), hide only the
+   price/PAID tag itself. Normal web mode untouched. */
+body.ovl-play-mode #view article.card .top,body.ovl-play-mode #tg article.card .top{display:flex!important;visibility:visible!important;opacity:1!important}
+body.ovl-play-mode #view article.card .top>div,body.ovl-play-mode #tg article.card .top>div{display:block!important;visibility:visible!important;opacity:1!important;flex:1 1 auto!important;min-width:0!important}
+body.ovl-play-mode #view article.card .row,body.ovl-play-mode #tg article.card .row{display:flex!important;visibility:visible!important;opacity:1!important;flex-wrap:wrap!important}
+body.ovl-play-mode #view article.card h3,body.ovl-play-mode #tg article.card h3{display:block!important;visibility:visible!important;opacity:1!important}
+body.ovl-play-mode #view article.card .meta,body.ovl-play-mode #tg article.card .meta{display:block!important;visibility:visible!important;opacity:1!important}
+body.ovl-play-mode #view article.card .tag,body.ovl-play-mode #tg article.card .tag{display:none!important}
+body.ovl-play-mode #view .promo>div{display:block!important;visibility:visible!important;opacity:1!important}
+body.ovl-play-mode #view .promo b{display:block!important;visibility:visible!important;opacity:1!important}
