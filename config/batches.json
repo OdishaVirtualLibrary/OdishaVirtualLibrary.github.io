@@ -34,14 +34,14 @@
   "active": true,
   "batchId": "peo-batch",
   "name": "OSSSC PEO/JA Paid Batch",
-  "price": 159,
+  "price": 129,
   "tests": "peo-*"
  },
  {
   "active": true,
   "batchId": "osssc-batch",
   "name": "OSSSC / CUSE Batch",
-  "price": 159
+  "price": 129
  },
  {
   "active": true,
@@ -58,7 +58,7 @@
   "tests": "aso-*"
  },
  {
-  "active": false,
+  "active": true,
   "batchId": "ssb-batch",
   "name": "SSB Junior Assistant & Clerk",
   "price": 0,
@@ -68,15 +68,13 @@
   "active": true,
   "batchId": "combo-all",
   "name": "SI + CUSE + ASO + PEO Combo",
-  "price": 599,
+  "price": 349,
   "unlocks": [
    "si-batch",
    "osssc-batch",
    "aso-batch",
    "peo-batch"
-  ],
-  "coupon": "OVL",
-  "couponPrice": 399
+  ]
  },
  {
   "active": true,
@@ -94,7 +92,7 @@
   "active": true,
   "batchId": "combined-fresher",
   "name": "Combined Fresher Batch",
-  "price": 399,
+  "price": 199,
   "tests": "combined-fresher-*"
  },
  {
@@ -131,9 +129,7 @@
   "active": true,
   "batchId": "mre-computer-combo",
   "name": "OVL Math + Reasoning + English + Computer Combo",
-  "price": 399,
-  "coupon": "COMBO",
-  "couponPrice": 159,
+  "price": 159,
   "unlocks": [
    "math-reasoning-english-set",
    "computer-4007"
@@ -143,9 +139,7 @@
   "active": true,
   "batchId": "all-batch-combo",
   "name": "All Batch Combo (All Quizzes + Batch)",
-  "price": 799,
-  "coupon": "OVL",
-  "couponPrice": 599,
+  "price": 549,
   "unlocks": "ALL"
  },
  {
