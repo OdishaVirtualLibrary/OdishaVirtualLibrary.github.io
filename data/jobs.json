@@ -2,7 +2,7 @@
  {
   "posts": [],
   "totalVacancies": 0,
-  "vacancyBreakup": "",
+  "vacancyBreakup": "As per official notification",
   "dates": {
    "notification": "2026-12-19",
    "applyStart": "",
@@ -32,8 +32,8 @@
    "relaxation": "5 years for SC/ST/SEBC/Women; 10 years for PwD (cumulative over category relaxation for PwD of SC/ST/SEBC); ex-servicemen by period of defence service; contractual Nursing Officers under OSH&FW Society/Scheme and ASHAs up to 45 years"
   },
   "qualification": "+2 or equivalent with Diploma in General Nursing & Midwifery (GNM) or B.Sc. Nursing from a State Medical College/Hospital or an institution recognised/approved by the Indian Nursing Council; valid registration/renewal with the State Nursing Council on the date of online application submission; able to speak, read and write Odia with prescribed Odia pass qualification",
-  "qualificationShort": "See official notice",
-  "salary": "As per official notification — not announced yet",
+  "qualificationShort": "GNM / B.Sc. Nursing",
+  "salary": "As per official notification",
   "selectionProcess": [
    "Written Examination",
    "Document Verification"
@@ -167,7 +167,7 @@
  {
   "posts": [],
   "totalVacancies": 0,
-  "vacancyBreakup": "",
+  "vacancyBreakup": "Indicative State/UT-wise and category-wise vacancies in Annexure-I of the official notification (some banks NR — not reported); provisional allotment on actual vacancies reported by Participating Banks",
   "dates": {
    "notification": "",
    "applyStart": "",
@@ -197,8 +197,8 @@
    "relaxation": "SC/ST 5 years; OBC-NCL 3 years; PwBD 10 years; ESM/DESM actual defence service + 3 years (8 years for disabled ESM belonging to SC/ST), subject to maximum age 50; widows/divorced/legally separated women who have not remarried up to 35 years General/EWS, 38 OBC, 40 SC/ST"
   },
   "qualification": "Degree (graduation) in any discipline from a university recognised by Govt. of India or equivalent recognised by Central Government, as on 21.08.2026, with valid mark-sheet/degree certificate and graduation percentage at registration; proficiency in the specified/opted local language of the State/UT applied for; computer literacy mandatory (certificate/diploma/degree in computer operations/language, or Computer/IT studied in High School/College/Institute). Special matriculate ESM provision after at least 15 years' service also stated in notification.",
-  "qualificationShort": "See official notice",
-  "salary": "As per official notification — not announced yet",
+  "qualificationShort": "Graduate (any discipline)",
+  "salary": "Basic ₹24,050–64,480 (₹24050-1340/3-28070-1650/3-33020-2000/4-41020-2340/7-57400-4400/1-61800-2680/1-64480) plus allowances & perquisites as per Participating Bank rules",
   "selectionProcess": [
    "Online Preliminary Examination",
    "Online Main Examination",
@@ -344,7 +344,7 @@
  {
   "posts": [],
   "totalVacancies": 0,
-  "vacancyBreakup": "",
+  "vacancyBreakup": "As per official notification",
   "dates": {
    "notification": "",
    "applyStart": "",
@@ -370,8 +370,8 @@
    "relaxation": "Age relaxation applicable for eligible categories as per prescribed rules (category-wise years not stated in located official PIB/SATHEE source)"
   },
   "qualification": "Degree from a recognised university or equivalent, plus post-specific eligibility conditions as per CEN 06/2026 (posts: Chief Commercial cum Ticket Supervisor, Goods Train Manager, Junior Accounts Assistant cum Typist, Senior Clerk cum Typist).",
-  "qualificationShort": "See official notice",
-  "salary": "As per official notification — not announced yet",
+  "qualificationShort": "Graduate",
+  "salary": "As per official notification",
   "selectionProcess": [
    "CBT-1",
    "CBT-2",
@@ -548,7 +548,7 @@
  {
   "posts": [],
   "totalVacancies": 0,
-  "vacancyBreakup": "",
+  "vacancyBreakup": "Tentative vacancies in official notice: Havaldar in CBIC and CBN 1,075; MTS vacancies being collected (updated/detailed vacancies on SSC website)",
   "dates": {
    "notification": "",
    "applyStart": "",
@@ -578,8 +578,8 @@
    "relaxation": "SC/ST 5 years; OBC 3 years; PwBD UR/EWS 10 years, PwBD OBC 13 years, PwBD SC/ST 15 years; ESM 3 years after deduction of military service; defence personnel disabled in operations 3 years (8 for SC/ST); Central Government civilian employees up to age 40 (45 for SC/ST) after at least 3 years' regular continuous service; widows/divorced/judicially separated women not remarried up to 35 years (40 for SC/ST)"
   },
   "qualification": "Passed Matriculation Examination or equivalent from a recognized Board as on or before 01-08-2025 (Para 9.1 of official notice).",
-  "qualificationShort": "See official notice",
-  "salary": "As per official notification — not announced yet",
+  "qualificationShort": "Matriculation (10th pass)",
+  "salary": "Pay Level-1 as per Pay Matrix of 7th Pay Commission (MTS and Havaldar both)",
   "selectionProcess": [
    "MTS: Computer Based Examination only",
    "Havaldar: Computer Based Examination + Physical Efficiency Test / Physical Standard Test"
@@ -732,7 +732,7 @@
  {
   "posts": [],
   "totalVacancies": 0,
-  "vacancyBreakup": "",
+  "vacancyBreakup": "As per official notification (eligibility test — no vacancies stated)",
   "dates": {
    "notification": "",
    "applyStart": "2026-12-14",
@@ -771,7 +771,7 @@
   },
   "qualification": "Paper-I (Classes I–V): Higher Secondary with prescribed marks plus 2-year D.El.Ed./CT, or other NCTE-prescribed routes (B.El.Ed., D.Ed. Special Education, degree with D.El.Ed., degree with 50% plus B.Ed. as per BSE eligibility guidelines); final-year teacher-training candidates eligible as per guidelines. Paper-II (Classes VI–VIII): Graduation plus 2-year D.El.Ed./CT, or Graduation/Post-Graduation with prescribed marks plus B.Ed./B.Ed. Special Education, or Higher Secondary plus 4-year B.A.Ed./B.Sc.Ed. etc. 5% relaxation in minimum qualifying marks for SC/ST/SEBC/PwD",
   "qualificationShort": "Teacher training (paper-wise)",
-  "salary": "As per official notification — not announced yet",
+  "salary": "As per official notification",
   "selectionProcess": [
    "Written Examination – Paper-I and/or Paper-II (eligibility test, not a recruitment)"
   ],
@@ -920,43 +920,43 @@
     "name": "Constable (Civil)",
     "vacancies": 4219,
     "payLevel": "",
-    "payScale": ""
+    "payScale": "As per official notification"
    },
    {
     "name": "Constable (Communication)",
     "vacancies": 300,
     "payLevel": "",
-    "payScale": ""
+    "payScale": "As per official notification"
    },
    {
     "name": "Constable OISF",
     "vacancies": 2212,
     "payLevel": "",
-    "payScale": ""
+    "payScale": "As per official notification"
    },
    {
     "name": "Firefighter",
     "vacancies": 317,
     "payLevel": "",
-    "payScale": ""
+    "payScale": "As per official notification"
    },
    {
     "name": "Firefighting Driver",
     "vacancies": 62,
     "payLevel": "",
-    "payScale": ""
+    "payScale": "As per official notification"
    },
    {
     "name": "Driver PMT",
     "vacancies": 154,
     "payLevel": "",
-    "payScale": ""
+    "payScale": "As per official notification"
    },
    {
     "name": "Traffic Constable",
     "vacancies": 4,
     "payLevel": "",
-    "payScale": ""
+    "payScale": "As per official notification"
    }
   ],
   "totalVacancies": 7268,
@@ -991,7 +991,7 @@
   },
   "qualification": "Constable (Civil), Firefighter, Firefighting Driver, Traffic Constable: +2/Higher Secondary (CHSE Odisha) or equivalent. Constable (Communication): +2 Science with Physics, Chemistry and one of Mathematics/Electronics/Statistics/Computer Science/IT, or 3-year engineering diploma approved by SCTE&VT Odisha/AICTE/UGC. Constable (OISF): Class 10 pass. Driver (PMT): Class 10 pass with LMV/HMV driving licence held for 6 months. Firefighting Driver: +2 with HMV licence held for 1 year. Candidates must be able to speak, read and write Odia",
   "qualificationShort": "Below Graduate (post-wise)",
-  "salary": "As per official notification — not announced yet",
+  "salary": "As per official notification",
   "selectionProcess": [
    "Written Examination",
    "Physical Measurement Test / Physical Efficiency Test",
@@ -1536,7 +1536,7 @@
  {
   "posts": [],
   "totalVacancies": 0,
-  "vacancyBreakup": "",
+  "vacancyBreakup": "Indicative post-wise and category-wise vacancies of each Regional Rural Bank in Annexure-I of the official notification; provisional allotment on actual vacancies reported by RRBs",
   "dates": {
    "notification": "",
    "applyStart": "",
@@ -1566,8 +1566,8 @@
    "relaxation": "SC/ST 5 years; OBC-NCL 3 years; PwBD 10 years; eligible ex-servicemen commissioned officers/ECOs/SSCOs 5 years under stated conditions (Officer Scale-I)"
   },
   "qualification": "Bachelor's degree in any discipline from a recognised university or equivalent, as on last date of online registration stated in notification (21.09.2026). Preference for degrees in Agriculture, Horticulture, Forestry, Animal Husbandry, Veterinary Science, Agricultural Engineering, Pisciculture, Agricultural Marketing and Cooperation, IT, Management, Law, Economics or Accountancy. Proficiency in local language prescribed by participating RRB essential (Standard VIII/certificate route, or acquire within six months of joining, extendable within probation). Desirable: working knowledge of computer.",
-  "qualificationShort": "See official notice",
-  "salary": "As per official notification — not announced yet",
+  "qualificationShort": "Graduate (any discipline)",
+  "salary": "As per official notification",
   "selectionProcess": [
    "Online Preliminary Examination",
    "Online Main Examination",
@@ -1729,91 +1729,91 @@
     "name": "Pointsman (Operating)",
     "vacancies": 12000,
     "payLevel": "Level-1",
-    "payScale": ""
+    "payScale": "As per official notification"
    },
    {
     "name": "Assistant TL & AC (Electrical)",
     "vacancies": 500,
     "payLevel": "Level-1",
-    "payScale": ""
+    "payScale": "As per official notification"
    },
    {
     "name": "Assistant Loco Shed (Elect) (Electrical)",
     "vacancies": 500,
     "payLevel": "Level-1",
-    "payScale": ""
+    "payScale": "As per official notification"
    },
    {
     "name": "Assistant Operations (Elect) (Electrical)",
     "vacancies": 400,
     "payLevel": "Level-1",
-    "payScale": ""
+    "payScale": "As per official notification"
    },
    {
     "name": "Assistant TRD (Electrical)",
     "vacancies": 500,
     "payLevel": "Level-1",
-    "payScale": ""
+    "payScale": "As per official notification"
    },
    {
     "name": "Assistant Bridge (Engineering)",
     "vacancies": 400,
     "payLevel": "Level-1",
-    "payScale": ""
+    "payScale": "As per official notification"
    },
    {
     "name": "Assistant Track Machine (Engineering)",
     "vacancies": 300,
     "payLevel": "Level-1",
-    "payScale": ""
+    "payScale": "As per official notification"
    },
    {
     "name": "Assistant P-Way (Engineering)",
     "vacancies": 500,
     "payLevel": "Level-1",
-    "payScale": ""
+    "payScale": "As per official notification"
    },
    {
     "name": "Track Maintainers (Engineering)",
     "vacancies": 14000,
     "payLevel": "Level-1",
-    "payScale": ""
+    "payScale": "As per official notification"
    },
    {
     "name": "Assistant C & W (Mechanical)",
     "vacancies": 1300,
     "payLevel": "Level-1",
-    "payScale": ""
+    "payScale": "As per official notification"
    },
    {
     "name": "Assistant Loco Shed (DSL) (Mechanical)",
     "vacancies": 500,
     "payLevel": "Level-1",
-    "payScale": ""
+    "payScale": "As per official notification"
    },
    {
     "name": "Assistant Workshop (Mechanical)",
     "vacancies": 1300,
     "payLevel": "Level-1",
-    "payScale": ""
+    "payScale": "As per official notification"
    },
    {
     "name": "Assistant - S & T (S&T)",
     "vacancies": 3000,
     "payLevel": "Level-1",
-    "payScale": ""
+    "payScale": "As per official notification"
    },
    {
     "name": "General Assistant (General)",
     "vacancies": 300,
     "payLevel": "Level-1",
-    "payScale": ""
+    "payScale": "As per official notification"
    },
    {
     "name": "Office Assistant (Accounts)",
     "vacancies": 100,
     "payLevel": "Level-1",
-    "payScale": ""
+    "payScale": "As per official notification"
    }
   ],
   "totalVacancies": 35600,
@@ -1844,7 +1844,7 @@
   },
   "qualification": "Not given in official notification",
   "qualificationShort": "Notification awaited",
-  "salary": "Pay Level-1 (details as per official notification — not announced yet)",
+  "salary": "Pay Level-1 (as per official notification)",
   "selectionProcess": [
    "Not given in official notification"
   ],
@@ -1926,11 +1926,11 @@
     "name": "Principal / PGT / TGT / Art Teacher / PET / Computer Teacher",
     "vacancies": 815,
     "payLevel": "",
-    "payScale": ""
+    "payScale": "As per official notification"
    }
   ],
   "totalVacancies": 815,
-  "vacancyBreakup": "",
+  "vacancyBreakup": "As per official notification",
   "dates": {
    "notification": "",
    "applyStart": "",
@@ -1968,8 +1968,8 @@
    "relaxation": "5 years for SC/ST/SEBC/Women; 10 years for PwD"
   },
   "qualification": "Principal: Master's degree with at least 45% marks plus B.Ed. with prescribed teaching/administrative experience. PGT: Master's/2-year integrated PG in the subject with 50% (45% for SC/ST/SEBC/PwD) plus B.Ed. (PGT Computer Science: M.Sc. Computer Science/IT, MCA or M.E./M.Tech. CS/IT with 50%/45%). TGT: Bachelor's degree in the subject with 50%/45% plus B.Ed. or integrated degree route, with OSSTET/OTET Paper-II or CTET Paper-II. Art Teacher: BFA/BVA with 50%/45%. PET: B.P.Ed./M.P.Ed. with 50%/45%. Computer Teacher: prescribed computer qualification as per advertisement. MIL Odia up to ME standard required",
-  "qualificationShort": "See official notice",
-  "salary": "As per official notification — not announced yet",
+  "qualificationShort": "Post-wise (Principal/PGT/TGT & others)",
+  "salary": "As per official notification",
   "selectionProcess": [
    "Computer Based Test (CBT)",
    "Performance Test (Art Teacher and Computer Teacher)",
@@ -2089,7 +2089,7 @@
   "lastChecked": "2026-12-21",
   "posts": [],
   "totalVacancies": 0,
-  "vacancyBreakup": "",
+  "vacancyBreakup": "Indicative State/UT-wise and category-wise vacancies in Annexure-I of the official notification (some banks NR — not reported); provisional allotment on actual vacancies reported by Participating Banks",
   "dates": {
    "notification": "",
    "applyStart": "",
@@ -2119,8 +2119,8 @@
    "relaxation": "SC/ST 5 years; OBC-NCL 3 years; PwBD 10 years; ESM/DESM actual defence service + 3 years (8 years for disabled ESM belonging to SC/ST), subject to maximum age 50; widows/divorced/legally separated women who have not remarried up to 35 years General/EWS, 38 OBC, 40 SC/ST"
   },
   "qualification": "Degree (graduation) in any discipline from a university recognised by Govt. of India or equivalent recognised by Central Government, as on 21.08.2026, with valid mark-sheet/degree certificate and graduation percentage at registration; proficiency in the specified/opted local language of the State/UT applied for; computer literacy mandatory (certificate/diploma/degree in computer operations/language, or Computer/IT studied in High School/College/Institute). Special matriculate ESM provision after at least 15 years' service also stated in notification.",
-  "qualificationShort": "See official notice",
-  "salary": "As per official notification — not announced yet",
+  "qualificationShort": "Graduate (any discipline)",
+  "salary": "Basic ₹24,050–64,480 (₹24050-1340/3-28070-1650/3-33020-2000/4-41020-2340/7-57400-4400/1-61800-2680/1-64480) plus allowances & perquisites as per Participating Bank rules",
   "selectionProcess": [
    "Online Preliminary Examination",
    "Online Main Examination",
@@ -2281,29 +2281,29 @@
     "name": "Civil",
     "vacancies": 216,
     "payLevel": "",
-    "payScale": ""
+    "payScale": "As per official notification"
    },
    {
     "name": "Mechanical",
     "vacancies": 84,
     "payLevel": "",
-    "payScale": ""
+    "payScale": "As per official notification"
    },
    {
     "name": "Electrical",
     "vacancies": 64,
     "payLevel": "",
-    "payScale": ""
+    "payScale": "As per official notification"
    },
    {
     "name": "Electronics & Telecommunication",
     "vacancies": 105,
     "payLevel": "",
-    "payScale": ""
+    "payScale": "As per official notification"
    }
   ],
   "totalVacancies": 540,
-  "vacancyBreakup": "",
+  "vacancyBreakup": "Recommended: Civil 216 · Mechanical 84 · Electrical 64 · Electronics & Telecommunication 105 · Total recommended 469 against 540 reported vacancies",
   "dates": {
    "notification": "",
    "applyStart": "",
@@ -2329,8 +2329,8 @@
    "relaxation": "Not given in official notification"
   },
   "qualification": "Not given in official notification",
-  "qualificationShort": "See official notice",
-  "salary": "As per official notification — not announced yet",
+  "qualificationShort": "As per official notification",
+  "salary": "As per official notification",
   "selectionProcess": [
    "Stage-I: Engineering Services (Preliminary) Examination (08 Feb 2026)",
    "Stage-II: Engineering Services (Main) Examination (written, June 2026; result 24/07/2026)",
@@ -2421,14 +2421,14 @@
   "lastChecked": "2026-12-21",
   "posts": [
    {
-    "name": "RRB ALP CEN 01/2025 CBAT Result & DV Shortlist Out",
+    "name": "Assistant Loco Pilot (ALP)",
     "vacancies": 10970,
-    "payLevel": "",
-    "payScale": ""
+    "payLevel": "Level-2",
+    "payScale": "₹19,900/- initial pay"
    }
   ],
   "totalVacancies": 10970,
-  "vacancyBreakup": "",
+  "vacancyBreakup": "As per official notification",
   "dates": {
    "notification": "",
    "applyStart": "",
@@ -2458,8 +2458,8 @@
    "relaxation": "Not given in official notification"
   },
   "qualification": "Matriculation/SSLC plus ITI from NCVT/SCVT-recognised institutions in Fitter, Electrician, Instrument Mechanic, Millwright/Maintenance Mechanic, Mechanic (Radio & TV), Electronics Mechanic, Mechanic (Motor Vehicle), Wireman, Tractor Mechanic, Armature & Coil Winder, Mechanic (Diesel), Heat Engine, Turner, Machinist, or Refrigeration & Air-Conditioning Mechanic; OR Matriculation/SSLC plus Course Completed Act Apprenticeship in those trades; OR Matriculation/SSLC plus three-year Diploma in Mechanical/Electrical/Electronics/Automobile Engineering or combination of streams in lieu of ITI. Medical standard A-1.",
-  "qualificationShort": "See official notice",
-  "salary": "As per official notification — not announced yet",
+  "qualificationShort": "Matriculation + ITI",
+  "salary": "Pay Level-2, initial pay ₹19,900/- as per 7th CPC",
   "selectionProcess": [
    "CBT-1 (screening; marks not counted for final panel)",
    "CBT-2 Part-A and Part-B (Part-B qualifying, 35% for all categories)",
@@ -2653,9 +2653,28 @@
   "advtNo": "CRPD/SCO/2026-27/24",
   "postedOn": "2026-12-17",
   "lastChecked": "2026-12-21",
-  "posts": [],
-  "totalVacancies": 0,
-  "vacancyBreakup": "",
+  "posts": [
+   {
+    "name": "Deputy Vice President (Analytical Marketing & Campaign) (Contract)",
+    "vacancies": 1,
+    "payLevel": "Contract",
+    "payScale": "Annual CTC up to ₹63 lakh"
+   },
+   {
+    "name": "Deputy Vice President (Digital Marketing) (Contract)",
+    "vacancies": 2,
+    "payLevel": "Contract",
+    "payScale": "Annual CTC up to ₹63 lakh"
+   },
+   {
+    "name": "Content Specialist (Contract)",
+    "vacancies": 1,
+    "payLevel": "Contract",
+    "payScale": "Annual CTC up to ₹19 lakh"
+   }
+  ],
+  "totalVacancies": 4,
+  "vacancyBreakup": "UR 4 (Deputy Vice President (Analytical Marketing & Campaign) 1 · Deputy Vice President (Digital Marketing) 2 · Content Specialist 1)",
   "dates": {
    "notification": "",
    "applyStart": "",
@@ -2685,8 +2704,8 @@
    "relaxation": "Upper-age relaxation for reserved categories as per Government of India guidelines"
   },
   "qualification": "As on 31.08.2026 — Deputy Vice President (Analytical Marketing & Campaign) (1 post): Bachelor's degree in Marketing / Business Administration / Statistics / Data Science / Computer Science or related field (MBA/PGDM in Marketing/Business Analytics preferred) with minimum 10 years' post-qualification marketing experience in e-Commerce/Banking/Fintech/IT or a consumer-facing company. Deputy Vice President (Digital Marketing) (2 posts): Bachelor's degree in Marketing / Business Administration / Mass Communication / Digital Marketing or related field (MBA/PGDM preferred) with minimum 10 years' post-qualification marketing experience in e-Commerce/Banking/Fintech/IT or a consumer-facing company. Content Specialist (1 post): Bachelor's degree in Marketing / Communications / Journalism / Advertising or related field with 5-7 years' hands-on experience in content production, digital operations or creative coordination, ideally in financial services or other regulated industries.",
-  "qualificationShort": "See official notice",
-  "salary": "As per official notification — not announced yet",
+  "qualificationShort": "Bachelor's degree + post-wise experience",
+  "salary": "Annual CTC up to ₹63 lakh (Deputy Vice President posts) / up to ₹19 lakh (Content Specialist), negotiable (80% fixed + 20% variable pay)",
   "selectionProcess": [
    "Shortlisting",
    "Interview (100 marks; Deputy Vice President candidates also deliver a 5-10 minute PPT presentation on the relevant job profile as part of the interview)",
@@ -2781,11 +2800,11 @@
     "name": "OPSC ASO 2026 — 2,04,725 Candidates Provisionally Admitted, Exam 17 Jan 2027",
     "vacancies": 340,
     "payLevel": "",
-    "payScale": ""
+    "payScale": "As per official notification"
    }
   ],
   "totalVacancies": 340,
-  "vacancyBreakup": "",
+  "vacancyBreakup": "As per official notification",
   "dates": {
    "notification": "",
    "applyStart": "",
@@ -2815,8 +2834,8 @@
    "relaxation": "5 years for SEBC/SC/ST/Women/Ex-Servicemen; 10 years for PwD (40% or more); cumulative 15 years for PwD belonging to SEBC/SC/ST; only the most beneficial relaxation otherwise"
   },
   "qualification": "Bachelor's degree in any discipline from a recognised university or equivalent, with adequate knowledge of computer application; able to speak, read and write Odia with prescribed Odia pass qualification",
-  "qualificationShort": "See official notice",
-  "salary": "As per official notification — not announced yet",
+  "qualificationShort": "Graduate + computer knowledge",
+  "salary": "As per official notification",
   "selectionProcess": [
    "Written Examination (400 marks)",
    "Computer Skill Test (50 marks, qualifying – minimum 40%)"
@@ -2981,7 +3000,7 @@
   "lastChecked": "2026-12-21",
   "posts": [],
   "totalVacancies": 0,
-  "vacancyBreakup": "",
+  "vacancyBreakup": "As per official notification",
   "dates": {
    "notification": "",
    "applyStart": "",
@@ -3011,8 +3030,8 @@
    "relaxation": "5 years for SEBC/SC/ST/Women; 10 years for PwD; ex-servicemen by period of defence service"
   },
   "qualification": "Bachelor's degree in any discipline from a recognised university with computer knowledge (internet, email, word processing, data analysis, presentation); PGDCA additionally required for Common Cadre Auditor and specified Auditor posts; able to speak, read and write Odia with prescribed Odia pass qualification",
-  "qualificationShort": "See official notice",
-  "salary": "As per official notification — not announced yet",
+  "qualificationShort": "Graduate + computer knowledge",
+  "salary": "As per official notification",
   "selectionProcess": [
    "Stage-I: Preliminary Examination",
    "Stage-II: Main Written Examination (plus Mathematics Test for Auditor posts and Computer Skill Test for specified posts, both qualifying)",
@@ -3178,7 +3197,7 @@
   "lastChecked": "2026-12-21",
   "posts": [],
   "totalVacancies": 0,
-  "vacancyBreakup": "",
+  "vacancyBreakup": "As per official notification",
   "dates": {
    "notification": "2026-12-11",
    "applyStart": "",
@@ -3208,8 +3227,8 @@
    "relaxation": "5 years for SC/ST/SEBC; 5 years for women (except ICDS Supervisor, which is women-only); additional 5 years for Anganwadi workers for ICDS Supervisor; 10 years for PwD; up to 5 years for settlement/consolidation work experience for RI/ARI/Amin; ex-servicemen as per rules"
   },
   "qualification": "Revenue Inspector: Bachelor's degree in any discipline with computer knowledge. ICDS Supervisor (women only): Bachelor's degree in Arts/Science/Commerce. Village Agricultural Worker: +2 Science or +2 Vocational in an agriculture-related subject (Diploma in Agriculture Polytechnic, OUAT, desirable with 5% extra marks). Junior Assistant: +3 degree in Arts/Science/Commerce with computer skill. Assistant Revenue Inspector/Amin: +2 (CHSE Odisha) or equivalent, or Diploma in Engineering (SCTE&VT), with computer knowledge. Statistical Field Surveyor: +2 (CHSE/CBSE/CISCE) or equivalent. Candidates must be able to speak, read and write Odia with prescribed Odia pass qualification",
-  "qualificationShort": "See official notice",
-  "salary": "As per official notification — not announced yet",
+  "qualificationShort": "Post-wise (RI/ICDS Supervisor/VAW & others)",
+  "salary": "As per official notification",
   "selectionProcess": [
    "Stage-I: Written Test",
    "Stage-II: Practical Skill Test in Basic Computer Skills (qualifying – minimum 40%)",
@@ -3341,9 +3360,46 @@
   "advtNo": "CRP SPL-XVI",
   "postedOn": "2026-12-13",
   "lastChecked": "2026-12-21",
-  "posts": [],
-  "totalVacancies": 0,
-  "vacancyBreakup": "",
+  "posts": [
+   {
+    "name": "IT Officer (Scale-I)",
+    "vacancies": 301,
+    "payLevel": "Scale-I",
+    "payScale": "Basic ₹48,480–85,920"
+   },
+   {
+    "name": "Agricultural Field Officer (Scale-I)",
+    "vacancies": 190,
+    "payLevel": "Scale-I",
+    "payScale": "Basic ₹48,480–85,920"
+   },
+   {
+    "name": "Rajbhasha Adhikari (Scale-I)",
+    "vacancies": 89,
+    "payLevel": "Scale-I",
+    "payScale": "Basic ₹48,480–85,920"
+   },
+   {
+    "name": "Law Officer (Scale-I)",
+    "vacancies": 105,
+    "payLevel": "Scale-I",
+    "payScale": "Basic ₹48,480–85,920"
+   },
+   {
+    "name": "HR/Personnel Officer (Scale-I)",
+    "vacancies": 60,
+    "payLevel": "Scale-I",
+    "payScale": "Basic ₹48,480–85,920"
+   },
+   {
+    "name": "Marketing Officer (Scale-I)",
+    "vacancies": 0,
+    "payLevel": "Scale-I",
+    "payScale": "Basic ₹48,480–85,920"
+   }
+  ],
+  "totalVacancies": 745,
+  "vacancyBreakup": "Indicative vacancies (Annexure-I): SC 107 · ST 51 · OBC 195 · EWS 71 · UR 321 · Total 745 (some banks NR — not reported; may include backlog vacancies)",
   "dates": {
    "notification": "",
    "applyStart": "",
@@ -3373,8 +3429,8 @@
    "relaxation": "SC/ST: 5 years; OBC (non-creamy layer): 3 years; PwBD: 10 years; Ex-Servicemen/Commissioned Officers including ECOs/SSCOs with at least 5 years' military service and specified release conditions: 5 years. SC/ST/OBC relaxation is cumulative with only one of PwBD/Ex-Servicemen categories. Maximum age applies to General/EWS."
   },
   "qualification": "As on 21.07.2026 (apply for only one post) — IT Officer Scale-I: 4-year Engineering/Technology degree in Computer Science/Computer Applications/IT/Electronics/Electronics & Telecommunications/Electronics & Communication/Electronics & Instrumentation, OR PG degree in Electronics/Electronics & Telecommunication/Electronics & Communication/Electronics & Instrumentation/Computer Science/IT/Computer Applications, OR Graduate having passed DOEACC 'B' level. Agricultural Field Officer Scale-I: 4-year degree in Agriculture/Horticulture/Animal Husbandry/Veterinary Science/Dairy Science/Fishery Science/Pisciculture/Agri. Marketing & Cooperation/Co-operation & Banking/Agro-Forestry/Forestry/Agricultural Biotechnology/B.Tech Biotechnology/Food Science/Agriculture Business Management/Food Technology/Dairy Technology/Agricultural Engineering/Sericulture/Fisheries Engineering. Rajbhasha Adhikari Scale-I: PG degree in Hindi with English as a subject at degree level, OR PG degree in Sanskrit with English and Hindi as subjects at degree level. Law Officer Scale-I: Bachelor's degree in Law (LL.B) and enrolled as an advocate with Bar Council. HR/Personnel Officer Scale-I: Graduate plus 2-year full-time PG degree/diploma in Personnel Management/Industrial Relations/HR/HRD/Social Work/Labour Law. Marketing Officer Scale-I: Graduate plus 2-year full-time MMS (Marketing)/MBA (Marketing)/PGDBA/PGDBM/PGPM/PGDM with specialisation in Marketing. For posts other than IT Officer: certificate/diploma/degree in computer operations/language, or Computer/IT studied as a subject in High School/College/Institute.",
-  "qualificationShort": "See official notice",
-  "salary": "As per official notification — not announced yet",
+  "qualificationShort": "Post-wise specialist qualification (Scale-I)",
+  "salary": "Specialist Officers Scale-I Basic ₹48,480–85,920 (₹48480-2000/7-62480-2340/2-67160-2680/7-85920) plus allowances & perquisites as per Participating Bank rules",
   "selectionProcess": [
    "Online Preliminary Examination",
    "Online Main Examination (all tests except Professional Knowledge are qualifying; merit listing based on Professional Knowledge scores)",
@@ -3645,12 +3701,12 @@
    {
     "name": "OSSSC Medical Laboratory Technician Recruitment 2026",
     "vacancies": 380,
-    "payLevel": "",
+    "payLevel": "Level-7",
     "payScale": "Level-7, ₹25,500–81,100"
    }
   ],
   "totalVacancies": 380,
-  "vacancyBreakup": "",
+  "vacancyBreakup": "As per official notification",
   "dates": {
    "notification": "",
    "applyStart": "2026-11-17",
@@ -3789,12 +3845,12 @@
    {
     "name": "OPSC Insurance Medical Officer Recruitment 2026",
     "vacancies": 58,
-    "payLevel": "",
+    "payLevel": "Level-12",
     "payScale": "Level-12, ₹56,100"
    }
   ],
   "totalVacancies": 58,
-  "vacancyBreakup": "",
+  "vacancyBreakup": "As per official notification",
   "dates": {
    "notification": "",
    "applyStart": "2026-12-09",
@@ -3936,11 +3992,11 @@
     "name": "SBI Rajbhasha Adhikari Recruitment 2026",
     "vacancies": 21,
     "payLevel": "",
-    "payScale": ""
+    "payScale": "As per official notification"
    }
   ],
   "totalVacancies": 21,
-  "vacancyBreakup": "",
+  "vacancyBreakup": "As per official notification",
   "dates": {
    "notification": "",
    "applyStart": "2026-11-30",
@@ -3971,7 +4027,7 @@
   },
   "qualification": "Master's degree + translation experience (see official notice)",
   "qualificationShort": "Master's degree + translation experience (see notice)",
-  "salary": "As per official notification — not announced yet",
+  "salary": "As per official notification",
   "selectionProcess": [
    "Not given in official notification"
   ],
@@ -4046,11 +4102,11 @@
     "name": "OSSC Combined Higher Secondary (10+2) Specialist Posts 2026",
     "vacancies": 132,
     "payLevel": "",
-    "payScale": ""
+    "payScale": "As per official notification"
    }
   ],
   "totalVacancies": 132,
-  "vacancyBreakup": "",
+  "vacancyBreakup": "As per official notification",
   "dates": {
    "notification": "",
    "applyStart": "2026-11-25",
@@ -4081,7 +4137,7 @@
   },
   "qualification": "Caretaker: +2 in Arts/Science/Commerce or equivalent with Diploma in Hospitality/Hotel Management. Weaving Supervisor: Diploma in Handloom Technology/Textile Technology from IIHT or a recognised institution. Primary Investigator: +2/Higher Secondary with the prescribed qualification as per advertisement. Technical Assistant: HSC/Matriculation with PMF/Handloom Weaving & Design Training in a Government organisation. Tax and Fees Collector (special drive for ST & SC): Higher Secondary/+2 in Arts/Science/Commerce (CHSE) or equivalent with basic computer knowledge",
   "qualificationShort": "+2 + post-specific diploma/technical qualification",
-  "salary": "As per official notification — not announced yet",
+  "salary": "As per official notification",
   "selectionProcess": [
    "Stage-I: Preliminary Examination",
    "Stage-II: Main Written Examination (post-specific technical paper)",
@@ -4231,11 +4287,11 @@
     "name": "Odisha Police SI CPSE-2024 Written Exam 26–27 Dec 2026",
     "vacancies": 933,
     "payLevel": "",
-    "payScale": ""
+    "payScale": "As per official notification"
    }
   ],
   "totalVacancies": 933,
-  "vacancyBreakup": "",
+  "vacancyBreakup": "As per official notification",
   "dates": {
    "notification": "",
    "applyStart": "",
@@ -4262,7 +4318,7 @@
   },
   "qualification": "Sub-Inspector of Police, Sub-Inspector of Police (Armed) and Assistant Jailor: Bachelor's degree in any discipline from a recognised university. Station Officer (Fire Service): Graduate in Science or Engineering. Women are eligible for SI of Police and Assistant Jailor",
   "qualificationShort": "Graduate (see advt)",
-  "salary": "As per official notification — not announced yet",
+  "salary": "As per official notification",
   "selectionProcess": [
    "Written Test",
    "Physical Standard Test",
@@ -4398,14 +4454,14 @@
   "lastChecked": "2026-12-21",
   "posts": [
    {
-    "name": "RBI Officers in Grade A (General) 2026",
+    "name": "Officers in Grade 'A' (DR) (General) in CSG Cadre",
     "vacancies": 40,
-    "payLevel": "",
-    "payScale": ""
+    "payLevel": "Grade 'A'",
+    "payScale": "₹62,500–1,26,100 (starting basic ₹62,500/- p.m.)"
    }
   ],
   "totalVacancies": 40,
-  "vacancyBreakup": "",
+  "vacancyBreakup": "GEN/UR 17 · EWS 4 · OBC 10 · SC 6 · ST 3 · Total 40",
   "dates": {
    "notification": "",
    "applyStart": "2026-12-04",
@@ -4440,7 +4496,7 @@
   },
   "qualification": "As on 01.12.2026: Graduation degree in any discipline from a recognised University/equivalent recognised by Central Government with minimum 55% aggregate (45% for SC/ST/PwBD if post reserved), OR Post-graduation degree in any discipline from a recognised University/equivalent with pass class. Graduation = recognised course after Class XII of at least 3 years or recognised professional/technical qualification equivalent to graduation; Post-graduation = recognised course after graduation of at least 2 years or recognised equivalent professional/technical post-graduation.",
   "qualificationShort": "Graduate 55% / Post-Graduate",
-  "salary": "As per official notification — not announced yet",
+  "salary": "Starting basic pay ₹62,500/- p.m. in pay scale ₹62500-3600(4)-76900-4050(7)-105250-EB-4050(4)-121450-4650(1)-126100; initial monthly gross emoluments (without HRA) approx. ₹1,33,730/-",
   "selectionProcess": [
    "Online/CBT examination (200 marks)",
    "Personal Interaction: Group Activities (20 marks) + Interview (20 marks)",
@@ -4588,14 +4644,44 @@
   "lastChecked": "2026-12-21",
   "posts": [
    {
-    "name": "UPSC NDA & Naval Academy Examination (I) 2027",
-    "vacancies": 394,
-    "payLevel": "",
-    "payScale": ""
+    "name": "National Defence Academy — Army",
+    "vacancies": 208,
+    "payLevel": "Level 10 (on commissioning)",
+    "payScale": "₹56,100–1,77,500"
+   },
+   {
+    "name": "National Defence Academy — Navy (All Executive branch)",
+    "vacancies": 42,
+    "payLevel": "Level 10 (on commissioning)",
+    "payScale": "₹56,100–1,77,500"
+   },
+   {
+    "name": "National Defence Academy — Air Force Flying",
+    "vacancies": 92,
+    "payLevel": "Level 10 (on commissioning)",
+    "payScale": "₹56,100–1,77,500"
+   },
+   {
+    "name": "National Defence Academy — Air Force Ground Duties (Tech)",
+    "vacancies": 18,
+    "payLevel": "Level 10 (on commissioning)",
+    "payScale": "₹56,100–1,77,500"
+   },
+   {
+    "name": "National Defence Academy — Air Force Ground Duties (Non-Tech)",
+    "vacancies": 10,
+    "payLevel": "Level 10 (on commissioning)",
+    "payScale": "₹56,100–1,77,500"
+   },
+   {
+    "name": "Naval Academy (10+2 Cadet Entry Scheme)",
+    "vacancies": 24,
+    "payLevel": "Level 10 (on commissioning)",
+    "payScale": "₹56,100–1,77,500"
    }
   ],
   "totalVacancies": 394,
-  "vacancyBreakup": "",
+  "vacancyBreakup": "Army 208 (Male 198 · Female 10) · Navy 42 (Male 37 · Female 5) · Air Force Flying 92, Ground Duties (Tech) 18, Ground Duties (Non-Tech) 10 · Naval Academy (10+2 Cadet Entry) 24 · Total 394 (Male 370 · Female 24)",
   "dates": {
    "notification": "",
    "applyStart": "2026-12-02",
@@ -4634,7 +4720,7 @@
   },
   "qualification": "Only unmarried male/female candidates (undertaking not to marry until full training is complete). Army Wing: 12th Class pass of 10+2 pattern or equivalent from State Education Board/University. Air Force and Naval Wings of NDA and 10+2 Cadet Entry Scheme at Indian Naval Academy: 12th Class pass with Physics, Chemistry and Mathematics of 10+2 pattern or equivalent. Candidates appearing in 12th Class may also apply subject to proof by prescribed date; 11th-class candidates are not eligible.",
   "qualificationShort": "+2 (PCM for Air Force/Navy)",
-  "salary": "As per official notification — not announced yet",
+  "salary": "Fixed stipend ₹56,100/- p.m. during training (starting pay in Level 10); on commissioning Lt. Level 10 (₹56,100–1,77,500) plus MSP ₹15,500 p.m. and allowances as per official notification",
   "selectionProcess": [
    "Written examination (900 marks)",
    "SSB Test/Interview (900 marks): Stage-I Officer Intelligence Rating tests and Picture Perception and Description Test; Stage-II Interview, Group Testing Officer Tasks, Psychology Tests and Conference over 4 days"
@@ -4766,14 +4852,38 @@
   "lastChecked": "2026-12-21",
   "posts": [
    {
-    "name": "UPSC Combined Defence Services (CDS) Examination (I) 2027",
-    "vacancies": 451,
-    "payLevel": "",
-    "payScale": ""
+    "name": "Indian Military Academy, Dehradun — 164th (DE) Course",
+    "vacancies": 100,
+    "payLevel": "Level 10",
+    "payScale": "₹56,100–1,77,500"
+   },
+   {
+    "name": "Indian Naval Academy, Ezhimala — Executive Branch (General Service)/Hydro Branch",
+    "vacancies": 26,
+    "payLevel": "Level 10",
+    "payScale": "₹56,100–1,77,500"
+   },
+   {
+    "name": "Air Force Academy, Hyderabad — (Pre-Flying) Training Course 223 F(P)",
+    "vacancies": 32,
+    "payLevel": "Level 10",
+    "payScale": "₹56,100–1,77,500"
+   },
+   {
+    "name": "Officers' Training Academy, Chennai — 127th SSC (Men) (NT) (UPSC)",
+    "vacancies": 275,
+    "payLevel": "Level 10",
+    "payScale": "₹56,100–1,77,500"
+   },
+   {
+    "name": "Officers' Training Academy, Chennai — 127th SSC Women (NT) (UPSC)",
+    "vacancies": 18,
+    "payLevel": "Level 10",
+    "payScale": "₹56,100–1,77,500"
    }
   ],
   "totalVacancies": 451,
-  "vacancyBreakup": "",
+  "vacancyBreakup": "IMA Dehradun 100 · Indian Naval Academy Ezhimala 26 · Air Force Academy Hyderabad 32 · OTA Chennai SSC (Men) (NT) 275 · OTA Chennai SSC Women (NT) 18 · Total 451",
   "dates": {
    "notification": "",
    "applyStart": "2026-12-02",
@@ -4804,7 +4914,7 @@
   },
   "qualification": "IMA and OTA Chennai: Degree of a recognised University or equivalent. Indian Naval Academy: Degree in Engineering OR B.Sc. with Physics as core/elective subject from recognised University/Institution, with Physics and Mathematics at 10+2 level. Air Force Academy: Degree of recognised University with Physics and Mathematics at 10+2 level, OR Bachelor of Engineering. Final-year/semester degree candidates may apply subject to proof by prescribed course dates. Recognised professional/technical qualifications equivalent to professional/technical degrees are eligible. OTA SSC Women Non-Technical: unmarried women, issueless widows who have not remarried, and issueless divorcees with divorce documents who have not remarried.",
   "qualificationShort": "Graduate (see notice)",
-  "salary": "As per official notification — not announced yet",
+  "salary": "Lieutenant Level 10 (₹56,100–1,77,500) plus MSP ₹15,500 p.m. and allowances as per official notification; stipend during training as per official notification",
   "selectionProcess": [
    "Written examination",
    "Interview for Intelligence and Personality Test/SSB: Stage-I Officer Intelligence Rating tests and Picture Perception & Description Test; Stage-II Interview, Group Testing Officer Tasks, Psychology Tests and Conference over 4 days"
@@ -4953,7 +5063,7 @@
   "lastChecked": "2026-12-21",
   "posts": [],
   "totalVacancies": 0,
-  "vacancyBreakup": "",
+  "vacancyBreakup": "Indicative post-wise and category-wise vacancies of each Regional Rural Bank in Annexure-I of the official notification; provisional allotment on actual vacancies reported by RRBs",
   "dates": {
    "notification": "",
    "applyStart": "",
@@ -4983,8 +5093,8 @@
    "relaxation": "SC/ST: 5 years; OBC (non-creamy layer): 3 years; PwBD: 10 years; Ex-Servicemen commissioned officers including ECOs/SSCOs with at least 5 years' military service and specified release conditions (for Officers): 5 years. SC/ST/OBC relaxation cumulative with only one remaining permitted category. Maximum age applies to General/EWS."
   },
   "qualification": "Officer Scale-I (Assistant Manager), as on last date of online registration 21.09.2026 in notification: Bachelor's degree in any discipline from a recognised University or equivalent (preference for degrees in Agriculture, Horticulture, Forestry, Animal Husbandry, Veterinary Science, Agricultural Engineering, Pisciculture, Agricultural Marketing and Cooperation, Information Technology, Management, Law, Economics or Accountancy). Proficiency in local language as prescribed by participating RRB is essential (standard-VIII/certificate and six-month acquisition provisions in notification). Desirable: working knowledge of Computer. No post-qualification experience required.",
-  "qualificationShort": "See official notice",
-  "salary": "As per official notification — not announced yet",
+  "qualificationShort": "Graduate (any discipline)",
+  "salary": "As per official notification",
   "selectionProcess": [
    "Online Preliminary Examination",
    "Online Main Examination",
@@ -5126,7 +5236,7 @@
   "lastChecked": "2026-12-21",
   "posts": [],
   "totalVacancies": 0,
-  "vacancyBreakup": "",
+  "vacancyBreakup": "As per official notification",
   "dates": {
    "notification": "",
    "applyStart": "",
@@ -5156,8 +5266,8 @@
    "relaxation": "Not given in official notification"
   },
   "qualification": "Not given in official notification",
-  "qualificationShort": "See official notice",
-  "salary": "As per official notification — not announced yet",
+  "qualificationShort": "As per official notification",
+  "salary": "As per official notification",
   "selectionProcess": [
    "Paper-I (Computer Based Examination) - tentative answer keys and response sheets uploaded on SSC website, including Paper-I (Telecommunication)"
   ],
