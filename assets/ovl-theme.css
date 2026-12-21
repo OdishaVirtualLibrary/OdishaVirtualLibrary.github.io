@@ -435,3 +435,6 @@ button,a.btn,.btn,input,select{min-height:40px}
 /* dark toggle light override */
 body:not(.dark){--base:#f6f8ff;--solid:#fff}
 @media(max-width:640px){header a,footer a{display:inline-flex;align-items:center;min-height:40px}.chip,.sec button,.xtop button,.sets .btn{min-height:40px}}
+
+/* recheck 21Dec tap targets */
+@media(max-width:700px){a,button,input,select,summary,[role=button]{min-height:40px}nav a,footer a,.chip,.tag{display:inline-flex;align-items:center}}
