@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><script>try{var t=localStorage.getItem("ovl_theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><!-- Google AdSense publisher ID: ca-pub-1145072680451408 (also set as window.OVL_ADSENSE_CLIENT; clear that value to disable ad slots) --><meta name="google-adsense-account" content="ca-pub-1145072680451408"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1145072680451408" crossorigin="anonymous"></script><script>window.OVL_ADSENSE_CLIENT="ca-pub-1145072680451408";</script><style>.ovl-ad-slot{margin:0 auto;max-width:970px;text-align:center;overflow:hidden}.ovl-ad-slot ins{display:block}.ovl-ad-slot ins[data-ad-status="unfilled"]{display:none!important}</style>
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
-<title>OVL Current Affairs 2026 | Odisha Virtual Library</title>
+<title>OVL Current Affairs 2026 | Odisha Virtual Library</title><link rel="canonical" href="https://odishavirtuallibrary.in/current-affairs.html">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
@@ -301,7 +301,7 @@ function home(){
     if(!m){h+='<div class="mcard off"><span class="tag">Soon</span><div class="mn">'+mn+'</div><div class="mc">Coming soon</div></div>';return}
     var p=progress(m.key),pc=Math.round(p.n*100/m.q.length);
     h+='<div class="mcard" onclick="go(\'month\','+DB.months.indexOf(m)+')"><div class="mn">'+mn+'</div><div class="mc">'+m.q.length+' Qs · '+p.n+' done · '+(p.n?Math.round(p.ok*100/p.n):0)+'% correct</div><div class="bar"><i style="width:'+pc+'%"></i></div></div>'});
-  if(DB.adda.length){h+='</div><div class="sec"><h2>One-Liner Sets (Adda247) · '+ADALL.length+' Qs</h2></div><div class="grid">';
+  if(DB.adda.length){h+='</div><div class="sec"><h2>One-Liner Sets · '+ADALL.length+' Qs</h2></div><div class="grid">';
     DB.adda.forEach(function(m,i){var p=progress(m.key),pc=Math.round(p.n*100/m.q.length);
       h+='<div class="mcard" onclick="go(\'adda\','+i+')" style="border-top:3px solid var(--accent)"><div class="mn" style="color:var(--accent)">'+m.name+'</div><div class="mc">'+m.q.length+' Qs · '+p.n+' done · '+(p.n?Math.round(p.ok*100/p.n):0)+'% correct</div><div class="bar"><i style="width:'+pc+'%"></i></div></div>'});}
   h+='</div><div class="sec"><h2>Practice &amp; Tests</h2></div><div class="tiles">'+

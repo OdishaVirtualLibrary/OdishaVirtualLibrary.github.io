@@ -67,7 +67,7 @@ body.dark .best{background:#173a28;color:#7fe0a9}
 .seg button.on{border-color:var(--m);background:#eef3ff;color:var(--m)}body.dark .seg button.on{background:#1d2a4a;color:#9db8ff}
 .modes{display:grid;grid-template-columns:1fr 1fr;gap:10px}.mode{border:2px solid var(--ln);border-radius:16px;padding:12px;text-align:left;background:var(--card)}
 .mode.on{border-color:var(--m);box-shadow:0 0 0 3px rgba(36,84,214,.14)}.mode b{display:block;font-size:15px}.mode small{color:var(--mu)}
-/* ===== EXAM (Testbook style) ===== */
+/* ===== EXAM (real exam style) ===== */
 #exam{position:fixed;inset:0;z-index:40;background:var(--bg);display:flex;flex-direction:column}
 .xtop{display:flex;align-items:center;gap:10px;padding:9px 12px;background:#1c1f2a;color:#fff}
 .xtop .nm{flex:1;min-width:0}.xtop .nm b{display:block;font-size:14.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.xtop .nm small{color:#aab0c3;font-size:12px}
@@ -204,7 +204,7 @@ let totalQ=8877,totalTopics=58;
 /* ---------- HOME ---------- */
 function home(){syncSQ();closeExam();$("sub").textContent="SSC CGL Test Series · Tier-1 pattern";
  const act=LS.get("ovl_cgl_active",null);
- let h=`<section class="hero"><span class="chip">OVL · SSC CGL TEST SERIES</span><h1>SSC CGL Test Series<br>Tier-1 Mock &amp; Quiz</h1><p>4 sections · topic-wise practice · Testbook-style exam screen · full solutions</p>
+ let h=`<section class="hero"><span class="chip">OVL · SSC CGL TEST SERIES</span><h1>SSC CGL Test Series<br>Tier-1 Mock &amp; Quiz</h1><p>4 sections · topic-wise practice · Real exam-style screen · full solutions</p>
  <div class="hstats"><div><b>9000+</b><span>Questions</span></div><div><b>${S.length}</b><span>Sections</span></div><div><b>${totalTopics}</b><span>Topics</span></div><div><b>${SEEN.size.toLocaleString("en-IN")}</b><span>You practised</span></div></div></section>`;
  if(act&&act.idx)h+=`<div class="resume"><div><b>⏸ Unfinished test</b><br><small>${esc(act.name)} · Q ${act.cur+1}/${act.idx.length}</small></div><button class="btn p sm" onclick="resumeTest()">Resume</button><button class="btn sm" onclick="dropTest()">✕</button></div>`;
  h+=lockCardCGL();h+=`<input class="search" id="q" type="search" placeholder="🔍 Search topic — e.g. Percentage, Syllogism, Polity, Cloze…" oninput="search(this.value)"><div id="sres"></div>`;
