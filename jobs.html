@@ -38,7 +38,7 @@ main{max-width:820px;margin:0 auto;padding:4px 12px 28px}
 @keyframes p{50%{opacity:.55}}@media(prefers-reduced-motion:reduce){.skel{animation:none}}
 .empty{text-align:center;color:var(--mu);padding:34px 10px}details{margin:14px 0}summary{font-weight:800;cursor:pointer;padding:8px 0}
 h3.sec{margin:16px 0 2px;font-size:16px}
-</style><link rel="stylesheet" href="assets/ovl-theme.css?v=14"><script src="assets/ovl-glass.js?v=13" defer></script></head>
+</style><link rel="stylesheet" href="assets/ovl-theme.css?v=16"><script src="assets/ovl-glass.js?v=15" defer></script></head>
 <body>
 <header><h1>💼 Odisha Job Alert</h1><p id="upd">Updated today 6:00 AM · Official links only</p>
 <input id="q" type="search" placeholder="Search post, exam, org…" aria-label="Search jobs"></header>
@@ -57,7 +57,7 @@ function $(id){return document.getElementById(id)}
 function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
 function istToday(){var n=new Date(),ist=new Date(n.getTime()+(330+n.getTimezoneOffset())*60000);return new Date(ist.getFullYear(),ist.getMonth(),ist.getDate())}
 function dparse(s){if(!s)return null;var p=String(s).slice(0,10).split("-");if(p.length<3)return null;var d=new Date(+p[0],+p[1]-1,+p[2]);return isNaN(d)?null:d}
-function daysLeft(it){var d=dparse(it.last);if(!d)return null;return Math.round((d-istToday())/86400000)}
+function endDate(it){return it.applyEnd||it.last}function jobStatus(it){var d=dparse(endDate(it));if(d&&istToday()>d)return 'Closed';return it.status||''}function daysLeft(it){var d=dparse(endDate(it));if(!d)return null;return Math.round((d-istToday())/86400000)}
 function isNew(it){var d=dparse(it.added);return d&&(istToday()-d)/86400000<2&&(istToday()-d)>=0}
 function fmt(s){var d=dparse(s);return d?d.toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"}):esc(s||"—")}
 function qual(it){var t=((it.qual||"")+" "+(it.tags||[]).join(" ")).toLowerCase();
@@ -87,9 +87,9 @@ function card(it){
  return '<article class="card '+esc(it.type)+'" id="'+esc(it.id)+'"><span class="badge">'+esc(it.type)+"</span>"+
   (isNew(it)?'<span class="badge new">NEW</span>':"")+(d!==null&&d>=0&&d<=3?'<span class="badge hot">🔥 Closing soon</span>':"")+
   "<h2>"+esc(it.title)+'</h2><div class="meta">'+esc(it.org||"")+(it.posts?" · "+esc(it.posts)+" Posts":"")+(it.qual?" · "+esc(it.qual):"")+"</div>"+
-  countHtml(it)+'<div class="btns"><a class="btn" href="job.html?id='+encodeURIComponent(it.id)+'">Details ▸</a>'+
+  countHtml(it)+(jobStatus(it)==='Closed'?'<div class="count closed">Status: Closed</div>':'')+'<div class="btns"><a class="btn" href="job.html?id='+encodeURIComponent(it.id)+'">Details ▸</a>'+
   (it.official?'<a class="btn pri" href="'+esc(it.official)+'" target="_blank" rel="noopener">Official Notice ↗</a>':"")+
-  (it.type==="job"&&it.apply?'<a class="btn" href="'+esc(it.apply)+'" target="_blank" rel="noopener">Apply ↗</a>':"")+
+  (it.type==="job"&&it.apply&&jobStatus(it)!=='Closed'?'<a class="btn" href="'+esc(it.apply)+'" target="_blank" rel="noopener">Apply ↗</a>':"")+
   '<a class="btn" href="'+shareUrl(it)+'" target="_blank" rel="noopener">📤 Share</a>'+
   (it.ovlTest?'<a class="btn" href="'+esc(it.ovlTest)+'">📝 Practice for this exam</a>':"")+
   '<button class="btn" data-save="'+esc(it.id)+'">'+(isSaved?"★ Saved":"☆ Save")+"</button></div>"+det+"</article>"}
