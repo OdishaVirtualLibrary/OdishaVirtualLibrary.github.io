@@ -119,7 +119,7 @@ html[data-theme=dark] main .card p,html[data-theme=dark] main .card small,html[d
 /* fix3 2026-12-19: payment modal dark-on-dark (Tapas screenshot 10:30).
    Root cause: modal shell inline background:var(--surf) flips dark navy in dark
    mode, but a later inline phase style redefines --ink:#1d2433 unconditionally,
-   so title/instructions/Device ID/coupon render dark on dark; QR inline fix
+   so title/instructions/Device ID/code render dark on dark; QR inline fix
    width:100%/max-280 pushed to bottom under invisible text blocks.
    Fix: modal is ALWAYS light solid with explicit colours (vars untrusted),
    compact spacing, full-width Pay Online, OR divider, QR ~240px.
@@ -133,8 +133,8 @@ html[data-theme=dark] main .card p,html[data-theme=dark] main .card small,html[d
 #ovlGatePanel p b,#ovlGatePanel b{color:#14213d!important}
 #ovlGatePanel .ovl-combo-badge{display:inline-block!important;background:#fff7e6!important;color:#7c2d12!important;border:1px solid #f5c26b!important;border-radius:999px!important;padding:5px 12px!important;font-size:13px!important;font-weight:700!important;margin:4px 0!important}
 #ovlGatePanel .ovl-combo-badge b{color:#7c2d12!important}
-#ovlCoupon,#ovlCodeIn{display:block!important;width:100%!important;box-sizing:border-box!important;padding:12px 14px!important;margin:8px 0!important;border:1.5px solid #c3d0ee!important;border-radius:14px!important;background:#fff!important;color:#14213d!important;font:inherit!important;font-size:15px!important}
-#ovlCoupon::placeholder,#ovlCodeIn::placeholder{color:#7a87a3!important;opacity:1!important}
+#ovlCodeIn{display:block!important;width:100%!important;box-sizing:border-box!important;padding:12px 14px!important;margin:8px 0!important;border:1.5px solid #c3d0ee!important;border-radius:14px!important;background:#fff!important;color:#14213d!important;font:inherit!important;font-size:15px!important}
+#ovlCodeIn::placeholder{color:#7a87a3!important;opacity:1!important}
 #ovlGatePanel .actions{display:flex!important;gap:8px!important;flex-wrap:wrap!important;margin:8px 0!important}
 #ovlGatePanel .actions .btn{flex:1 1 140px!important;min-height:48px!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;border-radius:14px!important;font-weight:800!important;text-decoration:none!important}
 #ovlPayBtn{flex:1 1 100%!important;width:100%!important;min-height:54px!important;background:linear-gradient(180deg,#2f63e7,#2454d6)!important;color:#fff!important;font-size:15px!important;border:0!important;box-shadow:0 8px 22px rgba(36,84,214,.35)!important}
@@ -417,3 +417,14 @@ body.ovl-play-mode #view article.card .meta,body.ovl-play-mode #tg article.card 
 body.ovl-play-mode #view article.card .tag,body.ovl-play-mode #tg article.card .tag{display:none!important}
 body.ovl-play-mode #view .promo>div{display:block!important;visibility:visible!important;opacity:1!important}
 body.ovl-play-mode #view .promo b{display:block!important;visibility:visible!important;opacity:1!important}
+/* fix17 popup: SI Marathon YouTube (home only, dismiss per day) */
+#ovlSiMarathonPop{position:fixed;left:12px;right:12px;bottom:calc(150px + env(safe-area-inset-bottom));z-index:55;max-width:520px;margin:0 auto;background:linear-gradient(135deg,#0e2a78,#2454d6 58%,#7c1d1d);color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:20px;padding:16px 44px 16px 16px;box-shadow:0 18px 44px rgba(10,20,60,.42);font-family:Inter,"Noto Sans Oriya",system-ui,sans-serif;animation:ovlSiPopIn .35s ease both}
+@keyframes ovlSiPopIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){#ovlSiMarathonPop{animation:none}}
+#ovlSiMarathonPop .ovl-si-kick{font-size:12px;font-weight:900;letter-spacing:.06em;color:#ffd76a;text-transform:uppercase}
+#ovlSiMarathonPop h2{margin:4px 0 4px!important;font-size:19px!important;line-height:1.25!important;color:#fff!important;font-weight:900!important}
+#ovlSiMarathonPop p{margin:0 0 12px;font-size:13.5px;line-height:1.45;color:#e8eefc}
+#ovlSiMarathonPop .ovl-si-watch{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,#ffb03a,#ff7a1a);color:#14213d!important;font-weight:900;font-size:15px;text-decoration:none;padding:11px 18px;border-radius:999px;min-height:44px;box-sizing:border-box}
+#ovlSiMarathonPop .ovl-si-x{position:absolute;top:8px;right:8px;width:36px;height:36px;border:0;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;font-size:18px;line-height:1;cursor:pointer}
+@media(min-width:900px){#ovlSiMarathonPop{left:auto;right:24px;bottom:24px;width:400px}}
+html[data-theme=dark] #ovlSiMarathonPop,body.dark #ovlSiMarathonPop{background:linear-gradient(135deg,#081a4d,#173a8f 58%,#5c1414);border-color:rgba(255,255,255,.22)}

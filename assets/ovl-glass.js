@@ -431,3 +431,76 @@ s.textContent='body.ovl-play-mode #view article.card .top,body.ovl-play-mode #tg
 +'body.ovl-play-mode #view .promo>div{display:block!important;visibility:visible!important;opacity:1!important}'
 +'body.ovl-play-mode #view .promo b{display:block!important;visibility:visible!important;opacity:1!important}';
 (document.body||document.documentElement).appendChild(s);}catch(e){}})();
+
+/* fix17: SSB batch FREE (Tapas order 2026-12-20) — ungate SSB only */
+(function(){try{
+function fix17(){
+ /* day cards + any link to ssb-day files: remove gate */
+ document.querySelectorAll('a[href*="batch/ssb-day"]').forEach(function(a){
+  a.removeAttribute('data-gate-batch');a.removeAttribute('data-ovl-temp-gate');a.removeAttribute('data-ovl-pay-param');
+  if(a.style.display==='none')a.style.display='';
+ });
+ /* batch head when SSB selected */
+ document.querySelectorAll('.bhead').forEach(function(h){
+  if(!/SSB Junior Assistant/.test(h.textContent||''))return;
+  h.querySelectorAll('.lk').forEach(function(e){e.textContent='🆓 FREE Batch';e.style.background='#16a34a';e.style.color='#fff'});
+  h.querySelectorAll('a[data-gate-batch],a[data-open-batch="ssb"]').forEach(function(a){
+   a.removeAttribute('data-gate-batch');a.removeAttribute('data-open-batch');
+   a.href='batch/ssb-day51.html';a.textContent='🆓 Open FREE — Start Day 51 ▸';
+  });
+ });
+ /* batch selector chips/cards mentioning SSB: FREE label, no price/lock text */
+ document.querySelectorAll('button,a,div').forEach(function(e){
+  if(e.children.length>3)return;
+  var t=(e.textContent||'').trim();
+  if(/^SSB$/.test(t)||/SSB Junior Assistant Batch/.test(t)){
+   e.querySelectorAll('*').forEach(function(c){if(/🔒|PAID|₹/.test(c.textContent||'')&&c.children.length===0)c.textContent='🆓 FREE'});
+  }
+ });
+}
+fix17();setTimeout(fix17,300);setTimeout(fix17,900);
+if(window.MutationObserver){var tm=null;new MutationObserver(function(){if(tm)return;tm=setTimeout(function(){tm=null;fix17()},200)}).observe(document.body,{childList:true,subtree:true})}
+window.addEventListener('hashchange',function(){setTimeout(fix17,150);setTimeout(fix17,700)});
+document.addEventListener('click',function(){setTimeout(fix17,150);setTimeout(fix17,700)},true);
+}catch(e){}})();
+
+/* fix17b: SSB free navigation — bypass batch/ gate intercept for ssb-day only */
+(function(){try{
+document.addEventListener('click',function(e){
+ var a=e.target&&e.target.closest?e.target.closest('a[href*="batch/ssb-day"]'):null;
+ if(!a)return;
+ e.preventDefault();e.stopPropagation();e.stopImmediatePropagation();
+ location.href=a.getAttribute('href');
+},true);
+}catch(e){}})();
+
+/* fix17 popup: SI Marathon YouTube video — home only, close remembered per day (IST),
+   never over exam/payment/gate modals, no backdrop so page stays usable. */
+(function(){try{
+ var KEY='ovl_si_marathon_popup_';
+ function today(){try{return new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Kolkata'})}catch(e){return new Date().toISOString().slice(0,10)}}
+ function dismissed(){try{return localStorage.getItem(KEY+today())==='1'}catch(e){return false}}
+ function dismiss(){try{localStorage.setItem(KEY+today(),'1')}catch(e){}var p=document.getElementById('ovlSiMarathonPop');if(p)p.remove()}
+ function isHome(){var f=(location.pathname.split('/').pop()||'index.html');var h=location.hash||'';return (f===''||f==='index.html')&&(h===''||h==='#home')}
+ function blocked(){
+  if(document.body.classList.contains('exam-on'))return true;
+  var sels=['#ovlProfileModal','.ovl-unlock-panel','.ovl-pay-modal','[id*="UnlockModal"]','[id*="PayModal"]','[class*="gate-modal"]','[role="dialog"][aria-modal="true"]'];
+  for(var i=0;i<sels.length;i++){var e=document.querySelector(sels[i]);if(!e)continue;var cs=getComputedStyle(e),r=e.getBoundingClientRect();if(cs.display!=='none'&&cs.visibility!=='hidden'&&cs.opacity!=='0'&&r.width>0&&r.height>0)return true}
+  return false;
+ }
+ function show(){
+  if(!isHome()||dismissed()||blocked()||document.getElementById('ovlSiMarathonPop'))return;
+  var p=document.createElement('div');p.id='ovlSiMarathonPop';p.setAttribute('role','complementary');p.setAttribute('aria-label','Odisha Police SI Marathon video');
+  p.innerHTML='<button type="button" class="ovl-si-x" aria-label="Close">✕</button>'
+   +'<div class="ovl-si-kick">📢 ନୂଆ ଭିଡିଓ ଆସିଗଲା!</div>'
+   +'<h2>🔥 Odisha Police SI 2026 GK/GS Marathon Class</h2>'
+   +'<p>📝 100 Sure-Shot MCQ<br>📖 Odisha GK • History • Polity • Geography • Science</p>'
+   +'<a class="ovl-si-watch" href="https://youtu.be/88vhRpMfTpo" target="_blank" rel="noopener">▶ Watch Now</a>';
+  p.querySelector('.ovl-si-x').onclick=dismiss;
+  p.querySelector('.ovl-si-watch').addEventListener('click',function(){setTimeout(dismiss,300)});
+  document.body.appendChild(p);
+ }
+ function tick(){if(!isHome()||blocked()){var p=document.getElementById('ovlSiMarathonPop');if(p)p.remove();return}show()}
+ setTimeout(tick,1200);setInterval(tick,3000);
+ window.addEventListener('hashchange',function(){setTimeout(tick,200)});
+}catch(e){}})();
