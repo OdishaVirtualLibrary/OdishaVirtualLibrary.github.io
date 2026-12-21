@@ -428,3 +428,10 @@ body.ovl-play-mode #view .promo b{display:block!important;visibility:visible!imp
 #ovlSiMarathonPop .ovl-si-x{position:absolute;top:8px;right:8px;width:36px;height:36px;border:0;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;font-size:18px;line-height:1;cursor:pointer}
 @media(min-width:900px){#ovlSiMarathonPop{left:auto;right:24px;bottom:24px;width:360px}}
 html[data-theme=dark] #ovlSiMarathonPop,body.dark #ovlSiMarathonPop{background:linear-gradient(135deg,#081a4d,#173a8f 58%,#5c1414);border-color:rgba(255,255,255,.22)}
+
+/* A-Z audit 21Dec: tap targets */
+button,a.btn,.btn,input,select{min-height:40px}
+@media(max-width:600px){button,a.btn,.btn{min-height:44px}}
+/* dark toggle light override */
+body:not(.dark){--base:#f6f8ff;--solid:#fff}
+@media(max-width:640px){header a,footer a{display:inline-flex;align-items:center;min-height:40px}.chip,.sec button,.xtop button,.sets .btn{min-height:40px}}
