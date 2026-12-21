@@ -327,3 +327,94 @@ if(window.MutationObserver){var tm=null;new MutationObserver(function(){if(tm)re
 window.addEventListener('hashchange',function(){setTimeout(fix13,150);setTimeout(fix13,700)});
 document.addEventListener('click',function(){setTimeout(fix13,150);setTimeout(fix13,700)},true);
 }catch(e){}})();
+
+/* fix14: home All in One card blank/missing.
+   Root cause: index home-organizer adds .ovl-hide to the All in One .promo
+   (display:none!important), home Test Series slice P.slice(0,6) excludes
+   product aio (7th) and freeApps() excludes it (price not in its list), so
+   home had no visible/clickable All in One card. #tests card was fine.
+   Fix: unhide + repair that promo (title/subtitle/price, gated Open link,
+   FREE Demo link), idempotent, re-applied on mutation/hash/click. */
+(function(){try{
+var s=document.createElement('style');s.id='ovl-fix14';
+s.textContent='html body #view>.promo.ovl-fix14-aio{display:flex!important;visibility:visible!important;opacity:1!important;align-items:center!important;gap:12px!important;flex-wrap:wrap!important}'
++'html body #view>.promo.ovl-fix14-aio b,html body #view>.promo.ovl-fix14-aio p{display:block!important;visibility:visible!important;opacity:1!important;white-space:normal!important;overflow:visible!important}'
++'html body #view>.promo.ovl-fix14-aio .btn{display:inline-flex!important;visibility:visible!important;opacity:1!important}'
++'@media(max-width:560px){html body #view>.promo.ovl-fix14-aio>div{flex:1 1 calc(100% - 76px)!important;min-width:200px!important}html body #view>.promo.ovl-fix14-aio .btn{flex:1 1 40%!important;justify-content:center!important}}';
+document.body.appendChild(s);
+function fix14(){try{
+ document.querySelectorAll('#view>.promo,#view .promo').forEach(function(c){
+  var link=c.querySelector('a[href*="all-in-one-11557-mcq.html"]');
+  var t=(c.textContent||'').replace(/\s+/g,' ');
+  if(!link&&!/All in One \u2014 11,557/.test(t))return;
+  if(c.classList.contains('ovl-hide'))c.classList.remove('ovl-hide');
+  if(!c.classList.contains('ovl-fix14-aio'))c.classList.add('ovl-fix14-aio');
+  var b=c.querySelector('b'); if(b&&!/All in One/.test(b.textContent))b.textContent='All in One \u2014 11,557 MCQ';
+  var p=c.querySelector('p'); if(p&&!/\u20b999/.test(p.textContent))p.textContent='Odia \u00b7 GK/GS \u00b7 Maths \u00b7 Reasoning \u00b7 English \u00b7 Computer \u2014 \u20b999 \u00b7 \ud83d\udd12 PAID';
+  if(!link){link=document.createElement('a');link.className='btn gd';link.href='all-in-one-11557-mcq.html';link.textContent='Open';c.appendChild(link)}
+  if(link.getAttribute('data-gate-batch')!=='all-in-one')link.setAttribute('data-gate-batch','all-in-one');
+  if(!c.querySelector('a[href*="all-in-one-demo.html"]')){
+   var d=document.createElement('a');d.className='btn o';d.href='all-in-one-demo.html';d.textContent='FREE Demo';
+   d.style.cssText='background:#1e7b34;color:#fff;border-color:#1e7b34';
+   c.appendChild(d);
+  }
+ });
+ /* guard: #tests All in One card title visible (blank-logo report) */
+ document.querySelectorAll('#view article.card').forEach(function(c){
+  if(!c.querySelector('[data-gate-batch="all-in-one"]'))return;
+  var h=c.querySelector('h3'); if(!h)return;
+  if(!(h.textContent||'').trim())h.textContent='All in One \u2014 11,557 MCQ';
+  h.style.setProperty('display','block','important');h.style.setProperty('visibility','visible','important');h.style.setProperty('opacity','1','important');
+ });
+}catch(e){}}
+fix14();setTimeout(fix14,300);setTimeout(fix14,900);setTimeout(fix14,1800);setTimeout(fix14,3000);
+if(window.MutationObserver){var tm=null;new MutationObserver(function(){if(tm)return;tm=setTimeout(function(){tm=null;fix14()},200)}).observe(document.body,{childList:true,subtree:true})}
+window.addEventListener('hashchange',function(){setTimeout(fix14,150);setTimeout(fix14,700)});
+document.addEventListener('click',function(){setTimeout(fix14,150);setTimeout(fix14,700)},true);
+}catch(e){}})();
+
+/* fix16 Round2: ticker trim 5 unique, sticky time logic, meta inject */
+(function(){try{
+function istNow(){return new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Kolkata'}))}
+function fix16(){
+ /* ticker max 5 unique per group */
+ document.querySelectorAll('.ovl-tick-group').forEach(function(g){
+  var seen={},items=[].slice.call(g.children);
+  items.forEach(function(it){var k=(it.textContent||'').trim();if(seen[k]){it.remove()}else seen[k]=1});
+  [].slice.call(g.children).slice(5).forEach(function(it){it.remove()});
+ });
+ var tr=document.querySelector('.ovl-ticker-track');
+ if(tr&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  tr.style.setProperty('animation-name','ovlTicker16','important');
+  tr.style.setProperty('animation-duration','30s','important');
+  tr.style.setProperty('animation-timing-function','linear','important');
+  tr.style.setProperty('animation-iteration-count','infinite','important');
+  tr.style.setProperty('flex-wrap','nowrap','important');tr.style.setProperty('width','max-content','important');
+ }
+ /* sticky */
+ var b=document.getElementById('ovlP3Sticky');
+ var today=istNow(),key='ovl_p3_sticky_off_'+today.getFullYear()+'-'+(today.getMonth()+1)+'-'+today.getDate();
+ var closed=false;try{closed=!!localStorage.getItem(key)}catch(e){}
+ var regEnd=new Date('2026-12-20T09:00:00+05:30'),resEnd=new Date('2026-12-20T18:30:00+05:30'),now=new Date();
+ if(b){
+  if(closed||now>resEnd){b.style.display='none';document.body.classList.remove('ovl-fix16-sticky')}
+  else{
+   var a=b.querySelector('.ovl-p3-sq');
+   if(a){a.textContent=now<regEnd?'\ud83c\udfc6 Live Test FREE \u00b7 Register \u25b8':'\ud83c\udfc6 Live Test result 6 PM \u25b8';
+    if(a.tagName==='A')a.href='live/aso-mock01.html';}
+   var c=b.querySelector('.ovl-p3-sc');if(c)c.remove();
+   var x=b.querySelector('.ovl-p3-sx');
+   if(x&&!x.dataset.fix16){x.dataset.fix16='1';x.onclick=function(){b.remove();try{localStorage.setItem(key,'1')}catch(e){};document.body.classList.remove('ovl-fix16-sticky')}}
+   document.body.classList.add('ovl-fix16-sticky');
+  }
+ }
+ /* generic meta description if missing (batch players etc) */
+ if(!document.querySelector('meta[name="description"]')){
+  var m=document.createElement('meta');m.name='description';
+  m.content='Odisha Virtual Library (OVL) exam practice MCQ with answers and explanations for Odisha government job aspirants.';
+  document.head.appendChild(m);
+ }
+}
+fix16();setTimeout(fix16,400);setTimeout(fix16,1200);setInterval(fix16,60000);
+if(window.MutationObserver){var tm=null;new MutationObserver(function(){if(tm)return;tm=setTimeout(function(){tm=null;fix16()},250)}).observe(document.body,{childList:true,subtree:true})}
+}catch(e){}})();

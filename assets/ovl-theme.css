@@ -362,3 +362,43 @@ html body article.card h3[data-ovl-fix13-title],html body .card h3[data-ovl-fix1
 html body header .top>.brand,html body header .brand:not(:has(>span)):not(:has(>img)){display:block!important;flex:0 1 auto!important;max-width:none!important;min-width:max-content!important;margin-right:0!important;overflow:visible!important}
 html body header .top>.brand b,html body header .top>.brand small,html body header .brand:not(:has(>span)):not(:has(>img)) b,html body header .brand:not(:has(>span)):not(:has(>img)) small{display:block!important;white-space:normal!important;overflow:visible!important;text-overflow:clip!important;max-width:none!important}
 @media(max-width:640px){html body header .top>.brand,html body header .brand:not(:has(>span)):not(:has(>img)){min-width:0!important;max-width:calc(100vw - 110px)!important}}
+
+/* fix14: home All in One promo unhide (organizer .ovl-hide) */
+html body #view>.promo.ovl-fix14-aio{display:flex!important;visibility:visible!important;opacity:1!important;align-items:center!important;gap:12px!important;flex-wrap:wrap!important}
+html body #view>.promo.ovl-fix14-aio b,html body #view>.promo.ovl-fix14-aio p{display:block!important;visibility:visible!important;opacity:1!important;white-space:normal!important;overflow:visible!important}
+html body #view>.promo.ovl-fix14-aio .btn{display:inline-flex!important;visibility:visible!important;opacity:1!important}
+@media(max-width:560px){html body #view>.promo.ovl-fix14-aio>div{flex:1 1 calc(100% - 76px)!important;min-width:200px!important}html body #view>.promo.ovl-fix14-aio .btn{flex:1 1 40%!important;justify-content:center!important}}
+
+/* fix16 Round2 20Dec: ticker 40px one-line marquee, sticky slim, maroon cleanup */
+html body .ovl-ticker{height:40px!important;min-height:40px!important;max-height:40px!important;overflow:hidden!important;border-radius:999px!important;background:linear-gradient(90deg,#0e2a78,#2454d6)!important;border:1px solid rgba(255,255,255,.25)!important;box-shadow:0 10px 24px -14px rgba(14,42,120,.7)!important;padding:0!important;margin:10px 12px 0!important}
+html[data-theme="dark"] body .ovl-ticker{background:linear-gradient(90deg,#071633,#123a8f)!important}
+html body .ovl-ticker .ovl-ticker-track{display:flex!important;flex-wrap:nowrap!important;width:max-content!important;max-width:none!important;height:40px!important;align-items:center!important;animation-name:ovlTicker16!important;animation-duration:30s!important;animation-timing-function:linear!important;animation-iteration-count:infinite!important}
+@keyframes ovlTicker16{to{transform:translateX(-50%)}}
+html body .ovl-ticker:hover .ovl-ticker-track,html body .ovl-ticker:focus-within .ovl-ticker-track{animation-play-state:paused!important}
+html body .ovl-tick-group{display:flex!important;flex-wrap:nowrap!important;align-items:center!important;height:40px!important}
+html body .ovl-tick-group[aria-hidden="true"]{display:flex!important}
+html body .ovl-tick{white-space:nowrap!important;flex:none!important;padding:0 18px!important;height:40px!important;display:inline-flex!important;align-items:center!important;font:600 13.5px Inter,"Noto Sans Oriya",system-ui,sans-serif!important;color:#fff!important}
+@media(prefers-reduced-motion:reduce){html body .ovl-ticker-track{animation:none!important}html body .ovl-tick-group[aria-hidden="true"]{display:none!important}html body .ovl-tick-group .ovl-tick:not(:first-child){display:none!important}}
+/* sticky slim pill */
+html body #ovlP3Sticky{max-height:52px!important;height:52px!important;left:12px!important;right:12px!important;bottom:calc(86px + env(safe-area-inset-bottom))!important;border-radius:999px!important;padding:4px!important;background:linear-gradient(90deg,#0e2a78,#2454d6)!important;border:1px solid rgba(255,255,255,.3)!important;align-items:center!important}
+html body #ovlP3Sticky .ovl-p3-sq{flex:1!important;min-height:44px!important;height:44px!important;border-radius:999px!important;background:linear-gradient(90deg,#ffb03a,#ff7a1a)!important;color:#14213d!important;font-weight:900!important;display:flex!important;align-items:center!important;justify-content:center!important;text-decoration:none!important;white-space:nowrap!important;overflow:hidden!important}
+html body #ovlP3Sticky .ovl-p3-sc{display:none!important}
+html body #ovlP3Sticky .ovl-p3-sx{flex:0 0 40px!important;min-height:44px!important;color:#fff!important;background:transparent!important}
+html body.ovl-fix16-sticky main{padding-bottom:170px!important}
+/* maroon/Georgia cleanup home + yt */
+html body #ovlYt,html body .ovl-yt{background:linear-gradient(135deg,#0e2a78,#2454d6)!important;color:#fff!important;border-color:rgba(255,255,255,.25)!important;font-family:Inter,"Noto Sans Oriya",system-ui,sans-serif!important}
+html body .ovl-yt-kicker,html body .ovl-yt h2{font-family:Inter,"Noto Sans Oriya",system-ui,sans-serif!important;color:#fff!important}
+html body .ovl-yt-kicker{color:#ffd76a!important}
+html body .ovl-yt-btn{background:linear-gradient(135deg,#ffb03a,#ff7a1a)!important;color:#14213d!important}
+html body h1,html body h2,html body h3,html body .sec h2{font-family:Inter,"Noto Sans Oriya",system-ui,sans-serif!important}
+html body .ovl-pay-flash{background:linear-gradient(135deg,#0e2a78,#2454d6)!important;border-color:#ffb03a!important}
+html body .ovl-cgl-cutoff-card{border-color:#2454d6!important}
+/* pyq blue buttons, keep green practice */
+html body .btns a:not(.practice){background:#2454d6!important;color:#fff!important}
+html body .btns a.alt{background:#0e2a78!important}
+html body .btns a.practice{background:#1f7a4d!important}
+html body .chip{border-color:#2454d6!important;color:#2454d6!important;background:#fff!important}
+html body .chip.on{background:#2454d6!important;color:#fff!important}
+html body header{background:linear-gradient(135deg,#0e2a78,#2454d6)!important}
+html body .ovl-ticker .ovl-tick{min-width:max-content!important;width:auto!important;max-width:none!important}
+html body .ovl-ticker .ovl-tick-group{min-width:max-content!important;width:auto!important;max-width:none!important}
