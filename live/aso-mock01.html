@@ -114,7 +114,7 @@ body.dark .pb.na{background:#3a1715;border-color:#6b2c28;color:#f6c9c5}
 .mb{background:var(--card);border-radius:16px;max-width:460px;width:100%;padding:18px;border:2px solid var(--gd);max-height:90vh;overflow:auto}
 .mb h3{color:var(--m);margin-bottom:8px}
 .row2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
-.hide{display:none!important}
+.hide{display:none!important}body:not(.inexam) #bar{display:none!important}
 .toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:#222;color:#fff;padding:9px 14px;border-radius:10px;font-size:13.5px;z-index:50;opacity:0;transition:.25s;pointer-events:none;max-width:90vw;text-align:center}
 .toast.on{opacity:1}
 :root{--qfs:16.5px}
@@ -201,7 +201,7 @@ label.chk{display:flex;gap:8px;align-items:center;font-weight:600}label.chk inpu
    <tr><td><b>Paper I</b> · General Awareness</td><td>9:30–11:00 AM<br><small>100 Q · 90 min</small></td></tr>
    <tr><td><b>Paper II</b> · Reasoning + Maths</td><td>11:30 AM–1:00 PM<br><small>100 Q · 90 min</small></td></tr>
    <tr><td><b>Paper III</b> · English + Odia</td><td>2:00–4:00 PM<br><small>200 Q · 120 min</small></td></tr>
-   <tr><td>Result + All Odisha Rank</td><td>6:00 PM<br><small>website + email</small></td></tr>
+   <tr><td>Result + All Odisha Rank</td><td>6:00 PM<br><small>website</small></td></tr>
   </table>
  </section>
 
@@ -283,7 +283,7 @@ label.chk{display:flex;gap:8px;align-items:center;font-weight:600}label.chk inpu
 const API="https://ovl-live.bunnytapas.workers.dev";
 const TID="aso-mock01";
 const T=s=>Date.parse(s);
-const S={close:T("2026-12-20T09:00:00+05:30"),result:T("2026-12-20T18:00:00+05:30"),
+let CFG=null;const S={close:T("2026-12-20T09:00:00+05:30"),result:T("2026-12-20T18:00:00+05:30"),
  papers:{1:{s:T("2026-12-20T09:30:00+05:30"),e:T("2026-12-20T11:00:00+05:30"),n:"Paper I",t:"General Awareness",cal:"20261220T040000Z/20261220T053000Z"},
  2:{s:T("2026-12-20T11:30:00+05:30"),e:T("2026-12-20T13:00:00+05:30"),n:"Paper II",t:"Reasoning + Mathematics",cal:"20261220T060000Z/20261220T073000Z"},
  3:{s:T("2026-12-20T14:00:00+05:30"),e:T("2026-12-20T16:00:00+05:30"),n:"Paper III",t:"English + Odia",cal:"20261220T083000Z/20261220T103000Z"}}};
@@ -355,7 +355,7 @@ $("recVerify").onclick=async()=>{try{const d=await api("/recover-verify",{email:
 
 /* ---------- instructions ---------- */
 let pending=null;const paperCache={};
-async function loadPaper(p){if(paperCache[p])return paperCache[p];const r=await fetch("../tests/live/aso-mock01-p"+p+".json",{cache:"no-cache"});if(!r.ok)throw new Error("Question file not loading — check internet");return paperCache[p]=await r.json()}
+async function loadPaper(p){if(paperCache[p])return paperCache[p];const r=await fetch((CFG&&CFG.papers&&CFG.papers[p-1]&&CFG.papers[p-1].questionFile)||("../tests/live/aso-mock01-p"+p+".json"),{cache:"no-cache"});if(!r.ok)throw new Error("Question file not loading — check internet");return paperCache[p]=await r.json()}
 window.openInst=async p=>{pending=p;const P=S.papers[p];show("inst");$("iBadge").textContent=P.n.toUpperCase();$("iTitle").textContent=P.t;
  $("iSub").textContent=hm(P.s)+" – "+hm(P.e)+" · Paper closes at "+hm(P.e);$("iMsg").textContent="";
  const qn=p===3?200:100;$("iQ").textContent=qn;$("iM").textContent=qn;$("iT").textContent=p===3?120:90;
@@ -441,7 +441,7 @@ function finishPaper(msg){const p=E.p;clearInterval(E.ti);clearInterval(E.si);cl
  localStorage.setItem("ovl_live_done_"+p,"1");LS.del("ovl_live_active");E.token=null;E.submitting=false;
  const c=counts(0,E.qs.length);
  $("dnTitle").textContent=S.papers[p].n+" submitted ✅";$("dnMsg").textContent=msg;
- $("dnBox").innerHTML=`<h3>Your attempt</h3><div class="stats"><div class="cG"><b>${c.an+c.am}</b><span>Answered</span></div><div><b>${c.na+c.nv}</b><span>Skipped</span></div><div><b>${E.qs.length}</b><span>Total Q</span></div></div><p class="mu sm">Score, rank & answer key: Sunday 6:00 PM on this page + email.</p>`;
+ $("dnBox").innerHTML=`<h3>Your attempt</h3><div class="stats"><div class="cG"><b>${c.an+c.am}</b><span>Answered</span></div><div><b>${c.na+c.nv}</b><span>Skipped</span></div><div><b>${E.qs.length}</b><span>Total Q</span></div></div><p class="mu sm">Score, rank & answer key: Sunday 6:00 PM on this website.</p>`;
  show("done");doneTick()}
 function doneTick(){const now=Date.now(),next=[1,2,3].find(p=>!isDone(p)&&now<S.papers[p].e);
  $("dnCount").textContent=next?(now<S.papers[next].s?"⏳ "+S.papers[next].n+" starts in "+fmt(S.papers[next].s-now):"🔴 "+S.papers[next].n+" is LIVE now"):(now<S.result?"⏳ Result in "+fmt(S.result-now):"✅ Result published")}
@@ -452,7 +452,10 @@ document.addEventListener("click",e=>{const im=e.target.closest(".qt img,.op img
 $("zoom").onclick=()=>$("zoom").classList.add("hide");
 
 /* ---------- boot ---------- */
-(function boot(){lobbyTick();renderDash();
+(async function boot(){try{const r=await fetch("tests/"+TID+".json",{cache:"no-cache"});if(r.ok){CFG=await r.json();
+ if(CFG.registrationClose)S.close=T(CFG.registrationClose);if(CFG.resultAt)S.result=T(CFG.resultAt);
+ (CFG.papers||[]).forEach(function(pp,i){if(S.papers[i+1]){if(pp.start)S.papers[i+1].s=T(pp.start);if(pp.end)S.papers[i+1].e=T(pp.end);if(pp.name)S.papers[i+1].n=pp.name;if(pp.title)S.papers[i+1].t=pp.title}});}}catch(e){}
+ lobbyTick();renderDash();
  const act=LS.get("ovl_live_active",null);
  if(act&&reg()&&!isDone(act.p)&&Date.now()<act.endsAt&&Date.now()<S.papers[act.p].e){openInst(act.p).then(()=>{$("iMsg").textContent="Paper chaluchhi — ⟲ Resume dabantu."})}
  else if(act&&Date.now()>=act.endsAt&&!isDone(act.p)){toast("Time over — submitting your saved answers…");loadPaper(act.p).then(paper=>{startExam(act.p,paper,act);submitPaper(true)}).catch(()=>{})}})();
