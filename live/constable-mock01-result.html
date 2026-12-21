@@ -7,7 +7,7 @@ button{background:var(--maroon);color:#fff;border:0;border-radius:10px;padding:1
 @media print{button{display:none}body{background:#fff}}@media(prefers-color-scheme:dark){body{background:#171310;color:#f3e9d7}.card{background:#241d18}}
 </style></head><body><header><h1>🏆 Constable Mock 01 Result · All Odisha Rank</h1></header><div class="wrap">
 <div class="card" id="mine">Loading result…</div>
-<div class="card"><h2>Leaderboard · Top 50</h2><div id="board">Loading…</div></div>
+<div class="card"><h2>Leaderboard · Top 200</h2><div id="board">Loading…</div></div>
 <div class="card"><h2>Answer Key &amp; Solutions</h2><button onclick="window.print()">Download / Print Answer Key (PDF)</button>
 <button id="share">Share Rank Card</button><div id="sol"></div></div>
 <p><a href="constable-mock01.html">← Live Test page</a> · <a href="../index.html">OVL Home</a></p></div>
@@ -22,7 +22,7 @@ async function load(){
   const b=await (await fetch(API+"/live/"+MOCK+"/leaderboard")).json();
   if(b.error)throw new Error(b.error);
   document.getElementById("board").innerHTML="<table><tr><th>Rank</th><th>Name</th><th>District</th><th>Score</th></tr>"+
-   b.leaderboard.map(r=>`<tr><td>#${r.rank}</td><td>${esc(r.name)}</td><td>${esc(r.district)}</td><td>${r.total}/100</td></tr>`).join("")+"</table>";
+   b.leaderboard.slice(0,200).map(r=>`<tr><td>#${r.rank}</td><td>${esc(r.name)}</td><td>${esc(r.district)}</td><td>${r.total}/100</td></tr>`).join("")+"</table>";
   if(regId){const d=await (await fetch(API+"/live/"+MOCK+"/result?regId="+encodeURIComponent(regId))).json();
    if(d.result){my=d.result;const r=my;
     document.getElementById("mine").innerHTML=`<h2>${esc(r.displayName)} · ${esc(r.rollNo)}</h2>
