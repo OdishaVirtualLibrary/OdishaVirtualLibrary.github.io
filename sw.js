@@ -1,14 +1,14 @@
 /* OVL light service worker: caches only the small app shell, never big test files */
-const C='ovl-shell-v84';
-const SHELL=['/','/index.html','/manifest.json','/logo.png','/icon-192.png','/icon-512.png','/quizzes.json','/assets/ovl-theme.css','/assets/ovl-glass.js','/pyq/index.json'];
+const C='ovl-shell-v85';
+const SHELL=['/manifest.json','/logo.png','/icon-192.png','/icon-512.png','/assets/ovl-theme.css','/assets/ovl-glass.js'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(SHELL)).catch(()=>{}));self.skipWaiting()});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==C).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
 self.addEventListener('fetch',e=>{
   if(e.request.method!=='GET')return;
   const u=new URL(e.request.url);
   if(u.origin!==location.origin)return;
-  const p=u.pathname==='/'?'/':u.pathname;
+  const p=u.pathname;
   if(p==='/data/jobs.json'||p==='/jobs.json'||p==='/jobs-lite.json'){e.respondWith(fetch(e.request).then(r=>{if(r&&r.ok){const cp=r.clone();caches.open(C).then(c=>c.put(e.request,cp))}return r}).catch(()=>caches.match(e.request)));return;}
-  if(!SHELL.includes(p))return; /* big HTML / JS go straight to network, no copy kept */
-  e.respondWith(fetch(e.request).then(r=>{if(r&&r.ok){const cp=r.clone();caches.open(C).then(c=>c.put(e.request,cp))}return r}).catch(()=>caches.match(e.request)));
+  if(SHELL.includes(p)){e.respondWith(caches.match(e.request).then(hit=>{const net=fetch(e.request).then(r=>{if(r&&r.ok){const cp=r.clone();caches.open(C).then(c=>c.put(e.request,cp))}return r}).catch(()=>hit);return hit||net;}));return;}
+  if(p==='/'||p==='/index.html'){e.respondWith(fetch(e.request).then(r=>{if(r&&r.ok){const cp=r.clone();caches.open(C).then(c=>c.put(e.request,cp))}return r}).catch(()=>caches.match(e.request)));}
 });
