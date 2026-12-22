@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-21T08:15:00+05:30",
+ "updated": "2026-12-22T08:15:00+05:30",
  "items": [
+  {
+   "id": "ibps-direct-recruitment-call-letter-2026",
+   "type": "admit",
+   "title": "IBPS Direct Recruitment — Online Exam Call Letter Out (Server Administrator, Assistant & Programming Assistant)",
+   "org": "Institute of Banking Personnel Selection (IBPS)",
+   "last": "2026-12-26",
+   "added": "2026-12-22",
+   "important": true
+  },
   {
    "id": "osssc-nursing-officer-2026-dv-additional-list",
    "type": "job",
@@ -148,7 +157,7 @@
   {
    "id": "osssc-cre-2025-skill-test-2026",
    "type": "notice",
-   "title": "OSSSC CRE-2025 Practical Skill Test 28 Dec 2026 — Admission Letter Download Open",
+   "title": "OSSSC CRE-2025 Practical Skill Test 28 Dec 2026",
    "org": "Odisha Sub-ordinate Staff Selection Commission (OSSSC)",
    "last": null,
    "added": "2026-12-14",
@@ -201,8 +210,8 @@
   },
   {
    "id": "ousssc-cpse-2024-exam-2026",
-   "type": "notice",
-   "title": "Odisha Police SI CPSE-2024 Written Exam 26–27 Dec 2026",
+   "type": "admit",
+   "title": "Odisha Police SI CPSE-2024 — Admission Letter Download from 22 Dec 10 AM, Exam 26–27 Dec 2026",
    "org": "Odisha Uniformed Services Staff Selection Commission (OUSSSC)",
    "last": "2026-12-26",
    "added": "2026-12-12",
