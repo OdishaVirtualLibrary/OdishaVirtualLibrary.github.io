@@ -1389,6 +1389,7 @@ function tick(){
   var target=new Date(el.getAttribute('data-ovl-p3-target')).getTime();
   if(!isFinite(target)){el.textContent='—';return}
   var diff=target-Date.now();
+  if(diff<=-86400000){var row=el.parentElement;if(row)row.style.display='none';return}
   if(diff<=0){el.textContent='Exam day!';return}
   var s=Math.floor(diff/1000);
   el.textContent=Math.floor(s/86400)+'d '+pad(Math.floor(s%86400/3600))+'h '+pad(Math.floor(s%3600/60))+'m '+pad(s%60)+'s';
