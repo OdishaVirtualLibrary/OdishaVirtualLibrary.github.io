@@ -175,7 +175,7 @@ body.dark{background:#14110f!important;color:#efe8dc}body.dark .card{background:
  <section class="card" id="regCard">
   <h2 id="regHead">📝 Register FREE</h2>
   <p class="mu sm" id="regCloseLine">Registration closes Sun 20 Dec, 9:00 AM. Same email/mobile can register only once.</p>
-  <div id="resultState" class="hide"><a class="btn bg full" href="aso-mock01-result.html">✅ Result published → See Result &amp; All Odisha Rank</a><p class="mu sm">Already registered? Open my scorecard below with your registered email.</p><p class="mu sm">Next All Odisha Live Test: coming soon — join Telegram <a href="https://t.me/Target_ASO" target="_blank" rel="noopener">@Target_ASO</a> for the date.</p></div>
+  <div id="resultState" class="hide"><a class="btn bg full" href="aso-mock01-result.html">✅ Result published → See Result &amp; All Odisha Rank</a><p class="mu sm">Already registered? Open my scorecard below with your registered email.</p><a class="btn bp full" href="aso-mock02.html">🏆 Next: ASO Mock 02 · Sun 27 Dec · Register FREE</a></div>
   <form id="regForm" autocomplete="on">
    <label>Full name*<input name="name" maxlength="60" required autocomplete="name"></label>
    <label>Email*<input name="email" type="email" required autocomplete="email"></label>
@@ -327,7 +327,7 @@ setInterval(lobbyTick,1000);
 
 let dashSig="";
 function renderDash(){const r=reg();$("dash").classList.toggle("hide",!r);$("regCard").classList.toggle("hide",!!r&&true);
- if(!r){if(Date.now()>=S.result){$("regForm").classList.add("hide");$("resultState").classList.remove("hide");const b=document.querySelector(".badge");if(b)b.textContent="✅ RESULT PUBLISHED";const rec=document.querySelector("#regCard details.rec");if(rec){rec.open=true;const sm=rec.querySelector("summary");if(sm)sm.textContent="Already registered? Open my scorecard";}}else if(Date.now()>=S.close){$("regBtn").disabled=true;$("regMsg").textContent="Registration closed. Registered students: use “Already registered?” below.";}return;}
+ if(!r){if(Date.now()>=S.result){$("regForm").classList.add("hide");$("regHead").classList.add("hide");$("regCloseLine").classList.add("hide");$("resultState").classList.remove("hide");const b=document.querySelector(".badge");if(b)b.textContent="✅ RESULT PUBLISHED";const rec=document.querySelector("#regCard details.rec");if(rec){rec.open=true;const sm=rec.querySelector("summary");if(sm)sm.textContent="Already registered? Open my scorecard";}}else if(Date.now()>=S.close){$("regBtn").disabled=true;$("regMsg").textContent="Registration closed. Registered students: use “Already registered?” below.";}return;}
  $("dName").textContent=r.name||r.displayName||"Student";$("dRoll").textContent=r.rollNo||"—";
  const now=Date.now();let h="",sig="";
  [1,2,3].forEach(p=>{const P=S.papers[p],done=isDone(p),act=LS.get("ovl_live_active",null),open=now>=P.s&&now<P.e,before=now<P.s;
