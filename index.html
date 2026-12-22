@@ -2468,6 +2468,10 @@ try{var v=document.getElementById('view');if(v&&window.MutationObserver)new Muta
 #ovl-si01 a.s1-btn{display:inline-block;font-weight:800;text-decoration:none;border-radius:999px;padding:12px 20px;font-size:15px}
 #ovl-si01 a.s1-main{background:#f3d98b;color:#3d0a10}
 #ovl-si01 a.s1-sub{background:rgba(255,255,255,.14);color:#fff;border:1.5px solid rgba(243,217,139,.8)}
+#ovl-si01 .s1-wrap{display:flex;gap:16px;align-items:center}
+#ovl-si01 .s1-text{flex:1;min-width:0}
+#ovl-si01 .s1-photo{width:150px;height:150px;object-fit:cover;object-position:center 18%;border-radius:20px;border:3px solid #fff;box-shadow:0 10px 24px rgba(0,0,0,.35);transform:rotate(2deg);flex:0 0 auto;background:#fff}
+@media(max-width:560px){#ovl-si01 .s1-wrap{gap:12px}#ovl-si01 .s1-photo{width:96px;height:124px;border-radius:16px}}
 </style>
 <script id="ovl-si01-home">
 /* SI Live Mock 01 (Wed 23 Dec 2026): FIRST live card (nearest test) + ticker. */
@@ -2481,12 +2485,12 @@ function card(){
    :now>=close?['live/si-mock01.html','🔴 Open Live Test — SI Mock 01']
    :['live/si-mock01.html','📝 Register FREE — SI Mock 01'];
  var d=document.createElement('section');d.id='ovl-si01';
- d.innerHTML='<span class="s1-badge">🔴 ALL ODISHA LIVE TEST · 100% FREE</span>'
-  +'<h2>👮 Odisha Police SI · FREE Full Mock</h2>'
+ d.innerHTML='<div class="s1-wrap"><div class="s1-text"><span class="s1-badge">🔴 ALL ODISHA LIVE TEST · 100% FREE</span>'
+  +'<h2>Odisha Police SI · FREE Full Mock</h2>'
   +'<p><b>Wednesday, 23 December 2026 · 10:00 AM</b> · Registration closes 9:30 AM</p>'
   +'<p>Paper I 10:00–11:30 AM (100 Q) · Paper II 1:30–4:30 PM (200 Q)<br>Same pattern & same timing as the real exam · Result + All Odisha Rank: 7:00 PM</p>'
   +'<div class="s1-btns"><a class="s1-btn s1-main" data-ovl-free href="'+main[0]+'">'+main[1]+'</a>'
-  +'<a class="s1-btn s1-sub" data-ovl-free href="live/constable-mock01.html">👮 Constable Mock · Sat 26 Dec</a></div>';
+  +'<a class="s1-btn s1-sub" data-ovl-free href="live/constable-mock01.html">👮 Constable Mock · Sat 26 Dec</a></div></div><img class="s1-photo" src="assets/si-police-photo.jpg" alt="Odisha Police SI officers" loading="lazy" decoding="async"></div>';
  v.insertBefore(d,v.firstChild);
 }
 function ticker(){
