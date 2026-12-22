@@ -1,0 +1,70 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Odisha Police SI Mock 01 Result · All Odisha Rank · OVL</title><meta name="description" content="Odisha Police SI 2026 FREE Full Mock result, All Odisha Rank, leaderboard and answer key with solutions — Odisha Virtual Library."><style>
+:root{--maroon:#6d0f1b;--cream:#fff8ec}body{margin:0;font-family:system-ui,'Noto Sans Oriya',sans-serif;background:var(--cream)}
+.wrap{max-width:980px;margin:auto;padding:16px}header{background:var(--maroon);color:#fff;padding:20px;text-align:center}
+.card{background:#fff;border:1px solid #ead9b8;border-radius:14px;padding:16px;margin:14px 0}table{width:100%;border-collapse:collapse}td,th{padding:8px;border-bottom:1px solid #eee}
+button{background:var(--maroon);color:#fff;border:0;border-radius:10px;padding:11px 16px;font-weight:700;cursor:pointer}
+@media print{button{display:none}body{background:#fff}}@media(prefers-color-scheme:dark){body{background:#171310;color:#f3e9d7}.card{background:#241d18}}
+</style></head><body><header><h1>🏆 Odisha Police SI Mock 01 Result · All Odisha Rank</h1></header><div class="wrap">
+<div class="card" id="mine">Loading result…</div>
+<div class="card"><h2>Leaderboard · Top 200</h2><div id="board">Loading…</div></div>
+<div class="card"><h2>Answer Key &amp; Solutions</h2><button onclick="window.print()">Download / Print Answer Key (PDF)</button>
+<button id="share">Share Rank Card</button><div id="sol"></div></div>
+<p><a href="si-mock01.html">← Live Test page</a> · <a href="../index.html">OVL Home</a></p></div>
+<script>
+const API="https://ovl-live.bunnytapas.workers.dev"; // same Worker URL as si-mock01.html
+const MOCK="si-mock01";
+const regId=new URLSearchParams(location.search).get("r")||(JSON.parse(localStorage.getItem("ovl_si01_reg")||"{}").regId);
+let my=null;
+const esc=v=>String(v==null?"":v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+async function load(){
+ try{
+  const b=await (await fetch(API+"/live/"+MOCK+"/leaderboard")).json();
+  if(b.error)throw new Error(b.error);
+  document.getElementById("board").innerHTML="<table><tr><th>Rank</th><th>Name</th><th>District</th><th>Score</th></tr>"+
+   b.leaderboard.slice(0,200).map(r=>`<tr><td>#${r.rank}</td><td>${esc(r.name)}</td><td>${esc(r.district)}</td><td>${r.total}/300</td></tr>`).join("")+"</table>";
+  if(regId){const d=await (await fetch(API+"/live/"+MOCK+"/result?regId="+encodeURIComponent(regId))).json();
+   if(d.result){my=d.result;const r=my;
+    document.getElementById("mine").innerHTML=`<h2>${esc(r.displayName)} · ${esc(r.rollNo)}</h2>
+    <p><b>Total ${r.total}/300 · Rank #${r.rank} of ${d.totalStudents} · Percentile ${r.percentile}</b></p>
+    <p>Topper ${d.topper}/300 · Average ${d.average}/300</p>`+
+    [1,2,3].map(p=>r.papers[p].absent?`<p>Paper ${p}: Absent</p>`:`<p>Paper ${p}: ${r.papers[p].score}/${r.papers[p].max} · Correct ${r.papers[p].correct} · Wrong ${r.papers[p].wrong} · Skipped ${r.papers[p].skipped}</p>`).join("");
+   } else document.getElementById("mine").textContent=d.error||"No result found";
+  } else {document.getElementById("mine").innerHTML="<h2>See my scorecard</h2><p>Enter your registered email. We will email a 6-digit code to verify you.</p><input id='recEmail' type='email' placeholder='Registered email' style='width:100%;padding:12px;margin:6px 0;box-sizing:border-box'><button id='recBtn' type='button'>Email me a 6-digit code</button><input id='recCode' inputmode='numeric' maxlength='6' placeholder='6-digit code' style='width:100%;padding:12px;margin:6px 0;box-sizing:border-box'><button id='recVerify' type='button'>Open my scorecard</button><p id='recMsg'></p>";
+   document.getElementById("recBtn").onclick=async()=>{const em=document.getElementById("recEmail").value.trim();if(!em)return document.getElementById("recMsg").textContent="Enter your email";try{await fetch(API+"/live/"+MOCK+"/recover",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email:em})});document.getElementById("recMsg").textContent="If this email is registered, a 6-digit code has been sent. Check Inbox / Spam."}catch(e){document.getElementById("recMsg").textContent=e.message}};
+   document.getElementById("recVerify").onclick=async()=>{try{const d=await (await fetch(API+"/live/"+MOCK+"/recover-verify",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email:document.getElementById("recEmail").value.trim(),code:document.getElementById("recCode").value.trim()})})).json();if(d.error)throw new Error(d.error);localStorage.setItem("ovl_si01_reg",JSON.stringify(d));location.href="si-mock01-result.html?r="+encodeURIComponent(d.regId||"")}catch(e){document.getElementById("recMsg").textContent=e.message}};}
+  const s=await (await fetch(API+"/live/"+MOCK+"/solutions")).json();
+  if(!s.solutions){document.getElementById("sol").textContent="Solutions not uploaded yet.";}
+  else{
+   const names={1:"Paper I · General English & Odia Language (100 Q)",2:"Paper II · General Studies (200 Q)"};
+   const solPapers=(s.solutions&&s.solutions.papers)||s.solutions||{};
+   const wp=s.papers||null; // worker sends questions with solutions after result; never static for mock02
+   let html="",missing=false;
+   for(const p of [1,2,3]){
+    let paper=wp?(wp["p"+p]||wp[p]||wp[p-1]):null;
+    if(Array.isArray(paper))paper={questions:paper};
+    if((!paper||!Array.isArray(paper.questions))&&MOCK==="aso-mock01"){try{paper=await (await fetch("../tests/live/aso-mock01-p"+p+".json")).json()}catch(e){}}
+    if(!paper||!Array.isArray(paper.questions)){missing=true;continue}
+    const key={}; (solPapers["p"+p]||solPapers[p]||[]).forEach(k=>key[k.id]=k);
+    html+="<h3>"+names[p]+"</h3>";
+    paper.questions.forEach((q,i)=>{
+     const k=key[q.id]||{};
+     html+="<div style='border-top:1px solid #eee;padding:12px 0'><b>Q"+(i+1)+".</b> "+q.q+
+      q.o.map((o,j)=>"<div style='padding:6px 10px;margin:4px 0;border-radius:8px;"+(j===k.a?"background:#e6f7e6;font-weight:700":"")+"'>"+String.fromCharCode(65+j)+". "+o+(j===k.a?" ✔ Correct":"")+"</div>").join("")+
+      (k.e?"<div style='background:#fff8ec;padding:8px 10px;border-radius:8px'><b>Explanation:</b> "+k.e+"</div>":"")+"</div>";
+    });
+   }
+   document.getElementById("sol").innerHTML=html||"Answer key not uploaded yet.";
+   if(missing&&html)document.getElementById("sol").innerHTML+="<p>Some papers\u2019 answer key is not uploaded yet.</p>";
+  }
+ }catch(e){document.getElementById("mine").textContent="⏳ "+e.message;document.getElementById("board").textContent="";}
+}
+document.getElementById("share").onclick=()=>{if(!my)return alert("Result first");
+ const c=document.createElement("canvas");c.width=900;c.height=500;const x=c.getContext("2d");
+ x.fillStyle="#6d0f1b";x.fillRect(0,0,900,500);x.fillStyle="#fff";x.font="bold 42px sans-serif";
+ x.fillText("ODISHA VIRTUAL LIBRARY",60,90);x.font="34px sans-serif";
+ x.fillText("SI Live Mock 01",60,160);x.fillText("Score "+my.total+"/300",60,240);
+ x.fillText("All Odisha Rank #"+my.rank,60,320);x.fillText("Percentile "+my.percentile,60,400);
+ const a=document.createElement("a");a.download="ovl-rank-card.png";a.href=c.toDataURL();a.click();};
+load();
+</script></body></html>
