@@ -13,7 +13,7 @@ function isOn(href){if(href.indexOf('.html')>-1&&href.indexOf('#')<0)return here
 tabs.forEach(function(t,i){var a=el('a',isOn(t[1])?'on':'','<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="'+t[2]+'"/></svg><span>'+t[0]+'</span>');a.href=t[1];a.setAttribute('aria-label',t[0]);bar.appendChild(a)});
 document.body.appendChild(bar);
 var side=el('nav','ovl-glass-side','<b>Odisha Virtual Library</b>');side.setAttribute('aria-label','Main');
-tabs.concat([['Daily Quiz',base+'#quiz'],['Current Affairs','daily-current-affairs.html'],['Live Test','live/aso-mock01.html']]).forEach(function(t,i){var a=el('a',isOn(t[1])?'on':'',t[0]);a.href=t[1];if(t[0]==='Current Affairs'){a.setAttribute('data-ovl-glass-nav','current-affairs');a.addEventListener('click',function(e){e.stopPropagation();if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();location.href='daily-current-affairs.html'})}side.appendChild(a)});
+tabs.concat([['Daily Quiz',base+'#quiz'],['Current Affairs','daily-current-affairs.html'],['Live Test','live/index.html']]).forEach(function(t,i){var a=el('a',isOn(t[1])?'on':'',t[0]);a.href=t[1];if(t[0]==='Current Affairs'){a.setAttribute('data-ovl-glass-nav','current-affairs');a.addEventListener('click',function(e){e.stopPropagation();if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();location.href='daily-current-affairs.html'})}side.appendChild(a)});
 document.body.appendChild(side);
 /* search across real page links */
 var search=el('div','ovl-search','<div class="box" role="dialog" aria-label="Search"><input type="search" placeholder="Search tests, PYQ, jobs, current affairs" aria-label="Search"><div class="res"></div></div>');
@@ -104,7 +104,7 @@ window.addEventListener('hashchange',function(){setTimeout(ovlFix7,150);setTimeo
    screenshot 12-tile Quick access was demo-only (toast demo wording).
    Replace nav.qa contents in DOM; index data/payment untouched. */
 try{
-var QA=[['Daily Quiz','#quiz','?','#e8efff','#2454d6'],['Mock Tests','#tests','▤','#f3e8ff','#7c3aed'],['PYQ Papers','pyq-papers.html','▦','#e6f7ef','#16a34a'],['Current Affairs','daily-current-affairs.html','▧','#e0f2fe','#0284c7'],['Job Alert','jobs.html','▣','#fdecea','#dc2626'],['Live Test','live/aso-mock01.html','◎','#fff1e3','#ea580c'],['My Batch','@mybatch','▭','#e8efff','#2454d6'],['Results','@results','▥','#e6f7ef','#16a34a'],['Odia Grammar','odia-grammar.html','ଅ','#fce7f3','#be185d'],['Computer','computer-knowledge.html','▭','#ecfeff','#0e7490'],['GK eBooks','odisha-gk-ebook.html','◎','#f3e8ff','#7c3aed'],['Skill Test','osssc-skill-test-mock.html','⌨','#fef3c7','#b45309']];
+var QA=[['Daily Quiz','#quiz','?','#e8efff','#2454d6'],['Mock Tests','#tests','▤','#f3e8ff','#7c3aed'],['PYQ Papers','pyq-papers.html','▦','#e6f7ef','#16a34a'],['Current Affairs','daily-current-affairs.html','▧','#e0f2fe','#0284c7'],['Job Alert','jobs.html','▣','#fdecea','#dc2626'],['Live Test','live/index.html','◎','#fff1e3','#ea580c'],['My Batch','@mybatch','▭','#e8efff','#2454d6'],['Results','@results','▥','#e6f7ef','#16a34a'],['Odia Grammar','odia-grammar.html','ଅ','#fce7f3','#be185d'],['Computer','computer-knowledge.html','▭','#ecfeff','#0e7490'],['GK eBooks','odisha-gk-ebook.html','◎','#f3e8ff','#7c3aed'],['Skill Test','osssc-skill-test-mock.html','⌨','#fef3c7','#b45309']];
 function qaGo(dest){
  if(dest==='@mybatch'){var b=document.querySelector('#tabbar [data-t="mybatch"],.tabbar [data-t="mybatch"]');if(b){b.click();return}location.hash='#me';return}
  if(dest==='@results'){location.hash='#me';var n=0;(function sc(){var els=document.querySelectorAll('#view *');for(var i=0;i<els.length;i++){if(/Test History|My Results|Results/.test(els[i].textContent||'')&&els[i].children.length<3){els[i].scrollIntoView({block:'start'});return}}if(++n<15)setTimeout(sc,200)})();return}
@@ -431,80 +431,3 @@ s.textContent='body.ovl-play-mode #view article.card .top,body.ovl-play-mode #tg
 +'body.ovl-play-mode #view .promo>div{display:block!important;visibility:visible!important;opacity:1!important}'
 +'body.ovl-play-mode #view .promo b{display:block!important;visibility:visible!important;opacity:1!important}';
 (document.body||document.documentElement).appendChild(s);}catch(e){}})();
-
-/* fix17: SSB batch FREE (Tapas order 2026-12-20) — ungate SSB only */
-(function(){try{
-function fix17(){
- /* day cards + any link to ssb-day files: remove gate */
- document.querySelectorAll('a[href*="batch/ssb-day"]').forEach(function(a){
-  a.removeAttribute('data-gate-batch');a.removeAttribute('data-ovl-temp-gate');a.removeAttribute('data-ovl-pay-param');
-  if(a.style.display==='none')a.style.display='';
- });
- /* batch head when SSB selected */
- document.querySelectorAll('.bhead').forEach(function(h){
-  if(!/SSB Junior Assistant/.test(h.textContent||''))return;
-  h.querySelectorAll('.lk').forEach(function(e){e.textContent='🆓 FREE Batch';e.style.background='#16a34a';e.style.color='#fff'});
-  h.querySelectorAll('a[data-gate-batch],a[data-open-batch="ssb"]').forEach(function(a){
-   a.removeAttribute('data-gate-batch');a.removeAttribute('data-open-batch');
-   a.href='batch/ssb-day51.html';a.textContent='🆓 Open FREE — Start Day 51 ▸';
-  });
- });
- /* batch selector chips/cards mentioning SSB: FREE label, no price/lock text */
- document.querySelectorAll('button,a,div').forEach(function(e){
-  if(e.children.length>3)return;
-  var t=(e.textContent||'').trim();
-  if(/^SSB$/.test(t)||/SSB Junior Assistant Batch/.test(t)){
-   e.querySelectorAll('*').forEach(function(c){if(/🔒|PAID|₹/.test(c.textContent||'')&&c.children.length===0)c.textContent='🆓 FREE'});
-  }
- });
-}
-fix17();setTimeout(fix17,300);setTimeout(fix17,900);
-if(window.MutationObserver){var tm=null;new MutationObserver(function(){if(tm)return;tm=setTimeout(function(){tm=null;fix17()},200)}).observe(document.body,{childList:true,subtree:true})}
-window.addEventListener('hashchange',function(){setTimeout(fix17,150);setTimeout(fix17,700)});
-document.addEventListener('click',function(){setTimeout(fix17,150);setTimeout(fix17,700)},true);
-}catch(e){}})();
-
-/* fix17b: SSB free navigation — bypass batch/ gate intercept for ssb-day only */
-(function(){try{
-document.addEventListener('click',function(e){
- var a=e.target&&e.target.closest?e.target.closest('a[href*="batch/ssb-day"]'):null;
- if(!a)return;
- e.preventDefault();e.stopPropagation();e.stopImmediatePropagation();
- location.href=a.getAttribute('href');
-},true);
-}catch(e){}})();
-
-/* fix20 popup: data-driven from data/popup.json (title,lines,link,startDate,endDate);
-   home only, once per day per device (close or Watch), never over exam/payment/gate. */
-(function(){try{
- var KEY='ovl_popup_';
- function today(){try{return new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Kolkata'})}catch(e){return new Date().toISOString().slice(0,10)}}
- function dismissed(id){try{return localStorage.getItem(KEY+id+'_'+today())==='1'}catch(e){return false}}
- function dismiss(id){try{localStorage.setItem(KEY+id+'_'+today(),'1')}catch(e){}var p=document.getElementById('ovlSiMarathonPop');if(p)p.remove()}
- function isHome(){var f=(location.pathname.split('/').pop()||'index.html');var h=location.hash||'';return (f===''||f==='index.html')&&(h===''||h==='#home')}
- function blocked(){
-  if(document.body.classList.contains('exam-on'))return true;
-  var sels=['#ovlProfileModal','.ovl-unlock-panel','.ovl-pay-modal','[id*="UnlockModal"]','[id*="PayModal"]','[class*="gate-modal"]','[role="dialog"][aria-modal="true"]'];
-  for(var i=0;i<sels.length;i++){var e=document.querySelector(sels[i]);if(!e)continue;var cs=getComputedStyle(e),r=e.getBoundingClientRect();if(cs.display!=='none'&&cs.visibility!=='hidden'&&cs.opacity!=='0'&&r.width>0&&r.height>0)return true}
-  return false;
- }
- var CFG=null;
- function esc(v){return String(v==null?'':v).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
- function show(){
-  if(!CFG||!isHome()||dismissed(CFG.id||'popup')||blocked()||document.getElementById('ovlSiMarathonPop'))return;
-  var t=today();if(CFG.startDate&&t<CFG.startDate)return;if(CFG.endDate&&t>CFG.endDate)return;
-  var p=document.createElement('div');p.id='ovlSiMarathonPop';p.setAttribute('role','complementary');p.setAttribute('aria-label',CFG.title||'OVL update');
-  p.innerHTML='<button type="button" class="ovl-si-x" aria-label="Close">✕</button>'
-   +'<div class="ovl-si-kick">'+esc(CFG.kicker||'')+'</div>'
-   +'<h2>'+esc(CFG.title||'')+'</h2>'
-   +'<p>'+(CFG.lines||[]).map(esc).join('<br>')+'</p>'
-   +'<a class="ovl-si-watch" href="'+esc(CFG.link)+'" target="_blank" rel="noopener">▶ '+esc(CFG.cta||'Watch Now')+'</a>';
-  p.querySelector('.ovl-si-x').onclick=function(){dismiss(CFG.id||'popup')};
-  p.querySelector('.ovl-si-watch').addEventListener('click',function(){setTimeout(function(){dismiss(CFG.id||'popup')},300)});
-  document.body.appendChild(p);
- }
- function tick(){if(!isHome()||blocked()){var p=document.getElementById('ovlSiMarathonPop');if(p)p.remove();return}show()}
- fetch('data/popup.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).then(function(d){CFG=d;tick()}).catch(function(){});
- setInterval(tick,3000);
- window.addEventListener('hashchange',function(){setTimeout(tick,200)});
-}catch(e){}})();
