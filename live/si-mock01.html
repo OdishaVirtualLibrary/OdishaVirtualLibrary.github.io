@@ -169,6 +169,8 @@ body.dark{background:#14110f!important;color:#efe8dc}body.dark .card{background:
   <h2>👋 <span id="dName"></span></h2>
   <p class="mu">Roll No. <b id="dRoll"></b> · Registered ✔</p>
   <div id="papers" class="papers"></div>
+  <label class="mu sm">Paper start kariba purbaru nijara registered email / mobile confirm karantu<input id="confirmId" type="text" autocomplete="email" placeholder="Registered email or 10-digit mobile" style="width:100%;padding:12px;border:1px solid #cbd5e1;border-radius:10px;margin:6px 0"></label>
+  <p class="mu sm"><a href="#" id="notYou">Not you? Switch / register another person</a></p>
   <a class="btn bo full" id="shareBtn" target="_blank" rel="noopener">📤 Share with friends (WhatsApp)</a>
   <p class="mu sm" id="calLinks"></p>
  </section>
@@ -212,7 +214,7 @@ body.dark{background:#14110f!important;color:#efe8dc}body.dark .card{background:
   <ol class="ins">
    <li>Marking: <b>+1</b> correct, <b>−0.25</b> wrong, 0 skipped. Total <b>300 marks</b>.</li>
    <li>Each paper opens only in its time window. Late start = less time; the paper closes at the window end.</li>
-   <li>Paper II opens after Paper I is submitted.</li>
+   <li><b>Each paper is independent</b> — Paper II opens at 1:30 PM for every registered student, even if Paper I was missed. Paper I not attempted = 0 for Paper I; rank is on the total.</li>
    <li>Answers save automatically on your phone and on the server. Net gale bi answer haraiba nahin — net asile auto-sync heba.</li>
    <li>Page reload / phone restart hele bi same paper <b>Resume</b> heba, timer chalu rahiba.</li>
    <li>Time sesa hele paper <b>auto-submit</b> heba.</li>
@@ -336,7 +338,7 @@ function renderDash(){const r=reg();$("dash").classList.toggle("hide",!r);$("reg
   else if(open){st="🔴 LIVE · closes "+hm(P.e);btn=`<button class="btn ${resume?"bgo":"bp"}" onclick="openInst(${p})">${resume?"⟲ Resume":"▶ Start"} ${P.n}</button>`;}
   else if(before){st="Opens "+hm(P.s)+(P.s-now<86400000*3?" · in "+fmt(P.s-now):"");btn=`<button class="btn bo" disabled>🔒 ${hm(P.s)}</button>`;}
   else st="⛔ Closed";
-  const hint=(p>1&&!isDone(p-1)&&!done)?`<small class="mu">${S.papers[p-1].n} submit karile ${P.n} khulibe</small>`:"";
+  const hint=(p>1&&!isDone(p-1)&&!done&&Date.now()>=S.papers[p-1].e)?`<small class="mu">${S.papers[p-1].n} not attempted = 0 — ${P.n} dei paribe</small>`:"";
   sig+=p+st+btn;
   h+=`<div class="pcard ${open&&!done?"live":""}"><div><b>${P.n}</b> · ${P.t}<br><small>${hm(P.s)}–${hm(P.e)} · ${p===2?"200 Q · 180 min":"100 Q · 90 min"}</small><br><span class="pst">${st}</span>${hint?"<br>"+hint:""}</div>${btn}</div>`;});
  if(now>=S.result)h+=`<a class="btn bg full" href="si-mock01-result.html?r=${encodeURIComponent(r.regId||"")}">🏆 See my Result & Rank</a>`;
@@ -344,15 +346,17 @@ function renderDash(){const r=reg();$("dash").classList.toggle("hide",!r);$("reg
  $("calLinks").innerHTML="📅 Add to Google Calendar: "+[1,2].map(p=>`<a target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent("OVL SI Live Mock 01 · "+S.papers[p].n)}&dates=${S.papers[p].cal}&details=${encodeURIComponent("https://odishavirtuallibrary.in/live/si-mock01.html")}">${S.papers[p].n}</a>`).join(" · ");
  $("shareBtn").href="https://wa.me/?text="+encodeURIComponent("👮 FREE All Odisha Live Test · Odisha Police SI 2026 Full Mock · Wednesday 23 Dec · Paper I 10 AM · Paper II 1:30 PM · All Odisha Rank at 7 PM\nRegister: https://odishavirtuallibrary.in/live/si-mock01.html");}
 
+try{const r0=reg();if(r0&&$("confirmId"))$("confirmId").value=r0.email||r0.phone||""}catch(e){}
+const ny=$("notYou");if(ny)ny.onclick=e=>{e.preventDefault();if(!confirm("Ei browser ru saved registration hataiba? Paper start pain nijara email/mobile darkar heba."))return;Object.keys(localStorage).filter(k=>k.startsWith("ovl_si01_")&&k!=="ovl_si01_device").forEach(k=>localStorage.removeItem(k));dashSig="";renderDash();window.scrollTo(0,0)};
 $("regForm").onsubmit=async e=>{e.preventDefault();const btn=$("regBtn");if(btn.disabled)return;
  if(Date.now()>=S.close){$("regMsg").textContent="⚠️ Registration closed (Wed 9:30 AM).";return}
  const f=new FormData(e.target);btn.disabled=true;btn.textContent="Registering…";$("regMsg").textContent="";
  const payload={name:f.get("name").trim(),email:f.get("email").trim(),phone:f.get("phone").trim(),district:f.get("district").trim(),examTarget:f.get("examTarget"),showName:!!f.get("showName"),emailOk:true,deviceId:deviceId()};
- try{const d=await api("/register",payload);if(!d.name)d.name=payload.name;LS.set("ovl_si01_reg",d);toast("✅ Registered · Roll No. "+(d.rollNo||""));renderDash();window.scrollTo(0,0);}
+ try{const d=await api("/register",payload);if(!d.name)d.name=payload.name;d.email=payload.email;d.phone=payload.phone;LS.set("ovl_si01_reg",d);toast("✅ Registered · Roll No. "+(d.rollNo||""));renderDash();window.scrollTo(0,0);}
  catch(err){$("regMsg").textContent="⚠️ "+err.message}finally{btn.disabled=false;btn.textContent="Register FREE"}};
 $("recBtn").onclick=async()=>{const em=$("recEmail").value.trim();if(!em)return $("recMsg").textContent="Enter your email";
  $("recBtn").disabled=true;try{await api("/recover",{email:em});$("recMsg").textContent="If this email is registered, a 6-digit code has been sent. Check Inbox / Spam."}catch(e){$("recMsg").textContent="⚠️ "+e.message}finally{setTimeout(()=>$("recBtn").disabled=false,20000)}};
-$("recVerify").onclick=async()=>{try{const d=await api("/recover-verify",{email:$("recEmail").value.trim(),code:$("recCode").value.trim()});LS.set("ovl_si01_reg",d);toast("✅ Registration opened");renderDash();window.scrollTo(0,0)}catch(e){$("recMsg").textContent="⚠️ "+e.message}};
+$("recVerify").onclick=async()=>{try{const d=await api("/recover-verify",{email:$("recEmail").value.trim(),code:$("recCode").value.trim()});d.email=$("recEmail").value.trim();LS.set("ovl_si01_reg",d);toast("✅ Registration opened");renderDash();window.scrollTo(0,0)}catch(e){$("recMsg").textContent="⚠️ "+e.message}};
 
 /* ---------- instructions ---------- */
 let pending=null;const paperCache={};
@@ -367,7 +371,7 @@ async function loadPaper(p,token){if(paperCache[p])return paperCache[p];
  return paperCache[p]=paper}
 window.openInst=async p=>{pending=p;const P=S.papers[p];show("inst");$("iBadge").textContent=P.n.toUpperCase();$("iTitle").textContent=P.t;
  $("iSub").textContent=hm(P.s)+" – "+hm(P.e)+" · Paper closes at "+hm(P.e);$("iMsg").textContent="";
- const qn=p===3?200:100;$("iQ").textContent=qn;$("iM").textContent=qn;$("iT").textContent=p===3?120:90;
+ const qn=p===2?200:100;$("iQ").textContent=qn;$("iM").textContent=qn;$("iT").textContent=p===2?180:90;
  $("agree").checked=!!LS.get("ovl_si01_agree_"+p,false);$("iStart").disabled=!$("agree").checked;
  const act=LS.get("ovl_si01_active",null);$("iStart").textContent=(act&&act.p===p)?"⟲ Resume Paper":"▶ Start Paper";
  $("iSecs").innerHTML=STATIC_SECTIONS[p].map(s=>`<div><b>${esc(s.n)}</b><small>${s.c} Q · ${s.c} marks</small></div>`).join("")};
@@ -375,7 +379,7 @@ $("agree").onchange=()=>{$("iStart").disabled=!$("agree").checked;if(pending)LS.
 $("iBack").onclick=()=>{show("lobby");renderDash()};
 $("iStart").onclick=async()=>{const p=pending,r=reg();if(!r)return;$("iStart").disabled=true;$("iMsg").textContent="Starting…";
  try{let d;
-  try{d=await api("/start",{regId:r.regId,deviceId:deviceId(),paper:p})}
+  const cid=(($("confirmId")&&$("confirmId").value)||"").trim()||r.email||r.phone||"";const act0=LS.get("ovl_si01_active",null);if(!cid&&!(act0&&act0.p===p&&act0.token))throw new Error("Dashboard re nijara registered email / mobile confirm kari asantu");try{d=await api("/start",{regId:r.regId,deviceId:deviceId(),paper:p,email:cid.includes("@")?cid:"",phone:cid.includes("@")?"":cid})}
   catch(err){const act=LS.get("ovl_si01_active",null);if(act&&act.p===p&&act.token&&Date.now()<act.endsAt){d=act;toast("Offline resume — answers will sync")}else throw err}
   let paper;try{paper=await loadPaper(p,d.token)}
   catch(err){const emb=d.paper||(Array.isArray(d.questions)?d:null);if(emb&&Array.isArray(emb.questions)&&emb.questions.length)paper=paperCache[p]=emb;else throw err}

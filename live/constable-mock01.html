@@ -168,6 +168,8 @@ body.dark{background:#14110f!important;color:#efe8dc}body.dark .card{background:
   <h2>👋 <span id="dName"></span></h2>
   <p class="mu">Roll No. <b id="dRoll"></b> · Registered ✔</p>
   <div id="papers" class="papers"></div>
+  <label class="mu sm">Paper start kariba purbaru nijara registered email / mobile confirm karantu<input id="confirmId" type="text" autocomplete="email" placeholder="Registered email or 10-digit mobile" style="width:100%;padding:12px;border:1px solid #cbd5e1;border-radius:10px;margin:6px 0"></label>
+  <p class="mu sm"><a href="#" id="notYou">Not you? Switch / register another person</a></p>
   <a class="btn bo full" id="shareBtn" target="_blank" rel="noopener">📤 Share with friends (WhatsApp)</a>
   <p class="mu sm" id="calLinks"></p>
  </section>
@@ -354,15 +356,17 @@ function renderDash(){const r=reg();$("dash").classList.toggle("hide",!r);$("reg
  $("calLinks").innerHTML="📅 Add to Google Calendar: "+[1].map(p=>`<a target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent("OVL Constable Live Mock 01 · "+S.papers[p].n)}&dates=${S.papers[p].cal}&details=${encodeURIComponent("https://odishavirtuallibrary.in/live/constable-mock01.html")}">${S.papers[p].n}</a>`).join(" · ");
  $("shareBtn").href="https://wa.me/?text="+encodeURIComponent("🏆 FREE All Odisha Live Test · Odisha Police Constable Mock 01 · Saturday 26 Dec · 10 AM · All Odisha Rank at 5 PM\nRegister: https://odishavirtuallibrary.in/live/constable-mock01.html");}
 
+try{const r0=reg();if(r0&&$("confirmId"))$("confirmId").value=r0.email||r0.phone||""}catch(e){}
+const ny=$("notYou");if(ny)ny.onclick=e=>{e.preventDefault();if(!confirm("Ei browser ru saved registration hataiba? Paper start pain nijara email/mobile darkar heba."))return;Object.keys(localStorage).filter(k=>k.startsWith("ovl_const01_")&&k!=="ovl_const01_device").forEach(k=>localStorage.removeItem(k));dashSig="";renderDash();window.scrollTo(0,0)};
 $("regForm").onsubmit=async e=>{e.preventDefault();const btn=$("regBtn");if(btn.disabled)return;
  if(Date.now()>=S.close){$("regMsg").textContent="⚠️ Registration closed (Sat 9:30 AM).";return}
  const f=new FormData(e.target);btn.disabled=true;btn.textContent="Registering…";$("regMsg").textContent="";
  const payload={name:f.get("name").trim(),email:f.get("email").trim(),phone:f.get("phone").trim(),district:f.get("district").trim(),examTarget:f.get("examTarget"),showName:!!f.get("showName"),emailOk:true,deviceId:deviceId()};
- try{const d=await api("/register",payload);if(!d.name)d.name=payload.name;LS.set("ovl_const01_reg",d);toast("✅ Registered · Roll No. "+(d.rollNo||""));renderDash();window.scrollTo(0,0);}
+ try{const d=await api("/register",payload);if(!d.name)d.name=payload.name;d.email=payload.email;d.phone=payload.phone;LS.set("ovl_const01_reg",d);toast("✅ Registered · Roll No. "+(d.rollNo||""));renderDash();window.scrollTo(0,0);}
  catch(err){$("regMsg").textContent="⚠️ "+err.message}finally{btn.disabled=false;btn.textContent="Register FREE"}};
 $("recBtn").onclick=async()=>{const em=$("recEmail").value.trim();if(!em)return $("recMsg").textContent="Enter your email";
  $("recBtn").disabled=true;try{await api("/recover",{email:em});$("recMsg").textContent="If this email is registered, a 6-digit code has been sent. Check Inbox / Spam."}catch(e){$("recMsg").textContent="⚠️ "+e.message}finally{setTimeout(()=>$("recBtn").disabled=false,20000)}};
-$("recVerify").onclick=async()=>{try{const d=await api("/recover-verify",{email:$("recEmail").value.trim(),code:$("recCode").value.trim()});LS.set("ovl_const01_reg",d);toast("✅ Registration opened");renderDash();window.scrollTo(0,0)}catch(e){$("recMsg").textContent="⚠️ "+e.message}};
+$("recVerify").onclick=async()=>{try{const d=await api("/recover-verify",{email:$("recEmail").value.trim(),code:$("recCode").value.trim()});d.email=$("recEmail").value.trim();LS.set("ovl_const01_reg",d);toast("✅ Registration opened");renderDash();window.scrollTo(0,0)}catch(e){$("recMsg").textContent="⚠️ "+e.message}};
 
 /* ---------- instructions ---------- */
 let pending=null;const paperCache={};
@@ -385,7 +389,7 @@ $("agree").onchange=()=>{$("iStart").disabled=!$("agree").checked;if(pending)LS.
 $("iBack").onclick=()=>{show("lobby");renderDash()};
 $("iStart").onclick=async()=>{const p=pending,r=reg();if(!r)return;$("iStart").disabled=true;$("iMsg").textContent="Starting…";
  try{let d;
-  try{d=await api("/start",{regId:r.regId,deviceId:deviceId(),paper:p})}
+  const cid=(($("confirmId")&&$("confirmId").value)||"").trim()||r.email||r.phone||"";const act0=LS.get("ovl_const01_active",null);if(!cid&&!(act0&&act0.p===p&&act0.token))throw new Error("Dashboard re nijara registered email / mobile confirm kari asantu");try{d=await api("/start",{regId:r.regId,deviceId:deviceId(),paper:p,email:cid.includes("@")?cid:"",phone:cid.includes("@")?"":cid})}
   catch(err){const act=LS.get("ovl_const01_active",null);if(act&&act.p===p&&act.token&&Date.now()<act.endsAt){d=act;toast("Offline resume — answers will sync")}else throw err}
   let paper;try{paper=await loadPaper(p,d.token)}
   catch(err){const emb=d.paper||(Array.isArray(d.questions)?d:null);if(emb&&Array.isArray(emb.questions)&&emb.questions.length)paper=paperCache[p]=emb;else throw err}

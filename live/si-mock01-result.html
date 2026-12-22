@@ -57,7 +57,7 @@ async function load(){
    document.getElementById("sol").innerHTML=html||"Answer key not uploaded yet.";
    if(missing&&html)document.getElementById("sol").innerHTML+="<p>Some papers\u2019 answer key is not uploaded yet.</p>";
   }
- }catch(e){document.getElementById("mine").textContent="⏳ "+e.message;document.getElementById("board").textContent="";}
+ }catch(e){document.getElementById("mine").textContent="⏳ "+e.message;document.getElementById("board").textContent="⏳ "+e.message+" — leaderboard, rank au answer key sehi samayare khuliba.";}
 }
 document.getElementById("share").onclick=()=>{if(!my)return alert("Result first");
  const c=document.createElement("canvas");c.width=900;c.height=500;const x=c.getContext("2d");
