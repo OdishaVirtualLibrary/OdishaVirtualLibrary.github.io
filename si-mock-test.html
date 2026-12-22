@@ -36,6 +36,12 @@ a.btn:not(.green),button.btn:not(.green),.btn-primary:not(.green),.cta,.start-bt
 .card,.paper-card,.job-card{background:#fff;border-color:#e2e8f3}
 a{color:#2454d6}
 </style>
+<style id="ovl-contrast-1222">
+/* contrast fix 2026-12-22: FAQ details stayed #fff, text inherited theme dark #e8eefc.
+   main .card already covered by ovl-theme.css fix4 (dark bg + light text in OS-dark). */
+main details{background:#fff!important;color:#14213d!important;-webkit-text-fill-color:#14213d!important}
+main details summary,main details p,main details li{color:#14213d!important;-webkit-text-fill-color:#14213d!important}
+</style>
 </head>
 <body>
 <header><a href="index.html">Odisha Virtual Library</a><a href="daily-quiz-odisha.html">Daily Quiz</a><a href="daily-current-affairs.html">Current Affairs</a><a href="odisha-government-jobs.html">Jobs</a><a href="pyq-papers-odisha.html">PYQ</a></header>

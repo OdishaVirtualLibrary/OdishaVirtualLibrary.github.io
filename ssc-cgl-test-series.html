@@ -151,6 +151,19 @@ body.dark .resume{background:linear-gradient(135deg,#3a2c10,#4a3812);border-colo
 <meta property="og:image" content="https://odishavirtuallibrary.in/icons/icon-512.png">
 <link rel="stylesheet" href="assets/ovl-theme.css?v=1">
 <script src="assets/ovl-social.js" defer></script>
+<style id="ovl-contrast-1222">
+/* OPTIONAL edge fix 2026-12-22: OS-dark + student previously toggled page dark OFF
+   (stored ovl_*_dark=false) => body.dark not added but theme --ink still flips #e8eefc.
+   Default OS-dark is already clean (JS adds body.dark). Apply only if Tapas approves. */
+@media(prefers-color-scheme:dark){
+ body:not(.dark) .secl div,body:not(.dark) .links a,body:not(.dark) .bar,body:not(.dark) .sh,
+ body:not(.dark) .mb,body:not(.dark) .pcard,body:not(.dark) .ring div,body:not(.dark) .stats div,
+ body:not(.dark) .ex,body:not(.dark) .scard,body:not(.dark) .tcard,body:not(.dark) .mbox,
+ body:not(.dark) .xsec,body:not(.dark) .xside,body:not(.dark) .xfoot,body:not(.dark) .mode,
+ body:not(.dark) .notes,body:not(.dark) .rstats div{background:#fff!important;color:#14213d!important;-webkit-text-fill-color:#14213d!important}
+ body:not(.dark) .resume{background:#fff4e6!important;color:#14213d!important;-webkit-text-fill-color:#14213d!important}
+}
+</style>
 </head>
 <body>
 <div id="wm" aria-hidden="true"></div>

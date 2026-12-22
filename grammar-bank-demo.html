@@ -156,7 +156,32 @@ footer{text-align:center;font:12px Arial;color:var(--muted);margin:30px 0 10px}
 .startq:active{transform:scale(.97)}
 .mcard{border-top:4px solid var(--brand2)}
 .mcard:hover{transform:translateY(-3px);box-shadow:0 8px 18px #0002}.facts div{white-space:pre-line;font-size:14.5px}
-</style><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+Oriya:wght@400;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/ovl-theme.css?v=1"></head>
+</style><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+Oriya:wght@400;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/ovl-theme.css?v=1"><style id="ovl-contrast-1222">
+/* contrast fix 2026-12-22: light surfaces keep dark text in OS-dark (theme --ink flips #e8eefc).
+   qcard/opt/hero/mcard/tile/chip already covered by ovl-theme.css fix8 body:has(>header.top). */
+.panel,.note,.lk{background:#fff!important;color:#14213d!important;-webkit-text-fill-color:#14213d!important}
+.panel p,.panel small,.panel li,.note p,.facts p,.why p{color:#33415e!important;-webkit-text-fill-color:#33415e!important}
+.facts{background:#fffaf0!important;color:#14213d!important;-webkit-text-fill-color:#14213d!important}
+.why{background:#fdecea!important;color:#7f1d1d!important;-webkit-text-fill-color:#7f1d1d!important}
+.pill,.res div{background:#f3ecdd!important;color:#14213d!important;-webkit-text-fill-color:#14213d!important}
+.timer,.streak{background:#fff3cd!important;color:#5e4300!important;-webkit-text-fill-color:#5e4300!important}
+.timer.low{background:#fde2e1!important;color:#b3261e!important;-webkit-text-fill-color:#b3261e!important}
+.nav{background:#fffdf8!important;color:#14213d!important}
+.nav .btn,.btn{background:#f3ecdd!important;color:#14213d!important;-webkit-text-fill-color:#14213d!important}
+.nav .btn.p,.btn.p{background:#2454d6!important;color:#fff!important;-webkit-text-fill-color:#fff!important}
+.nav .btn.b,.btn.b{background:#0f4c81!important;color:#fff!important;-webkit-text-fill-color:#fff!important}
+.nav .btn.g,.btn.g{background:#1f7a4d!important;color:#fff!important;-webkit-text-fill-color:#fff!important}
+.palette button{background:#fff!important;color:#14213d!important;-webkit-text-fill-color:#14213d!important}
+.palette .a{background:#dbe9f7!important}.palette .ok{background:#cdebd9!important}.palette .no{background:#f6d2d0!important}.palette .rv{background:#f3e1ff!important}
+.seg button{background:#fff!important;color:#14213d!important;-webkit-text-fill-color:#14213d!important}
+.seg button.on{background:#2454d6!important;color:#fff!important;-webkit-text-fill-color:#fff!important}
+.opt .l{background:#f3ecdd!important;color:#14213d!important;-webkit-text-fill-color:#14213d!important}
+.opt.ok .l{background:#1f7a4d!important;color:#fff!important;-webkit-text-fill-color:#fff!important}
+.opt.no .l{background:#b3261e!important;color:#fff!important;-webkit-text-fill-color:#fff!important}
+.unlock{background:#fff8e6!important;color:#14213d!important;-webkit-text-fill-color:#14213d!important}
+input,select,textarea{background:#fff!important;color:#14213d!important;-webkit-text-fill-color:#14213d!important}
+</style>
+</head>
 <body oncontextmenu="return false">
 <div class="wm" id="wm"></div>
 <header class="top"><div class="tb">

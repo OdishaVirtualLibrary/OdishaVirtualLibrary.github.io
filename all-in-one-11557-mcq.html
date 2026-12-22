@@ -329,6 +329,20 @@ a.btn:not(.green),button.btn:not(.green),.btn-primary:not(.green),.cta,.start-bt
 .card,.paper-card,.job-card{background:#fff;border-color:#e2e8f3}
 a{color:#2454d6}
 </style>
+<style id="ovl-contrast-1222">
+/* contrast fix 2026-12-22: theme redefines --ink to #e8eefc in OS-dark; page used var(--ink)
+   as dark surface (.bar/.exbar/.connect/.toast) and light cards inherited near-white text. */
+.bar,.exbar,.connect,.toast{background:#0b2a66!important;color:#fff!important}
+.timer{background:#fff!important;color:#07173b!important;-webkit-text-fill-color:#07173b!important}
+.timer.danger{background:#d7202a!important;color:#fff!important;-webkit-text-fill-color:#fff!important}
+.tile,.index,.qcard,.opt,.side,.modal,.item,table.t,.exact,.star,.qr{background:#fff!important;color:#131d36!important;-webkit-text-fill-color:#131d36!important}
+.tile p,.tile small,.qcard p,.side p,.item p,.modal p{color:#33415e!important;-webkit-text-fill-color:#33415e!important}
+.resume,.star.on{background:#fff7d6!important;color:#131d36!important;-webkit-text-fill-color:#131d36!important}
+.seg button{background:#fff!important;color:#131d36!important;-webkit-text-fill-color:#131d36!important}
+.seg button.on{background:#0b2a66!important;color:#fff!important;-webkit-text-fill-color:#fff!important}
+.empty{background:#fff!important;color:#5a6785!important;-webkit-text-fill-color:#5a6785!important}
+input,select,textarea{background:#fff!important;color:#131d36!important;-webkit-text-fill-color:#131d36!important}
+</style>
 </head>
 <body>
 <div class="wm"></div>
