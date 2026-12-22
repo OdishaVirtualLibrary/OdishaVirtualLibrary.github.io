@@ -1890,7 +1890,7 @@ function organize(){
   [].forEach.call(v.querySelectorAll(':scope>.hero,:scope>#ovlCarousel,:scope>#ovlP3Spot,:scope>#ovlP3Trust'),function(e){e.classList.add('ovl-hide')});
   q(v,'.promo',/Join Premium Batch/).forEach(function(e){e.classList.add('ovl-hide')});
   q(v,'.promo',/Full Mock|All in One/).forEach(function(e){e.classList.add('ovl-hide')});
-  var want=[].concat(q(v,'#ovlAnimHero'),q(v,'#ovl-mock02'),q(v,'#ovl-constable01'),sec(v,/^Your Exam/),q(v,'nav.qa'),q(v,'#ovl-my-batch'),sec(v,/^Today Batch Test/),sec(v,/^Daily Quiz/),q(v,'#ovl-daily-ca'),q(v,'#ovl-latest-jobs'),sec(v,/^Test Series/),q(v,'.ovl-pay-flash'),sec(v,/^Previous Year Questions/),q(v,'.ovl-cgl-cutoff-card'),q(v,'#ovl-traffic'),q(v,'#ovlYt'),q(v,'#ovlP3Share'));
+  var want=[].concat(q(v,'#ovlAnimHero'),q(v,'#ovl-si01'),q(v,'#ovl-mock02'),q(v,'#ovl-constable01'),sec(v,/^Your Exam/),q(v,'nav.qa'),q(v,'#ovl-my-batch'),sec(v,/^Today Batch Test/),sec(v,/^Daily Quiz/),q(v,'#ovl-daily-ca'),q(v,'#ovl-latest-jobs'),sec(v,/^Test Series/),q(v,'.ovl-pay-flash'),sec(v,/^Previous Year Questions/),q(v,'.ovl-cgl-cutoff-card'),q(v,'#ovl-traffic'),q(v,'#ovlYt'),q(v,'#ovlP3Share'));
   var cur=[].filter.call(v.children,function(e){return want.indexOf(e)>-1});
   var same=cur.length===want.length&&cur.every(function(e,i){return e===want[i]});
   var mb=Date.now()-(window.__ovlMbAt||0)<2500;
@@ -2449,6 +2449,55 @@ function ticker(){
   var first=g.querySelector('a.ovl-tick,span.ovl-tick');
   if(first&&first.textContent.indexOf('Mock 02')>-1&&first.nextSibling)g.insertBefore(a,first.nextSibling);
   else g.insertBefore(a,g.firstChild);
+ });
+}
+function run(){try{card();ticker()}catch(e){}}
+run();
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);
+window.addEventListener('hashchange',function(){setTimeout(run,60)});
+var tries=0,iv=setInterval(function(){run();if(++tries>40)clearInterval(iv)},500);
+try{var v=document.getElementById('view');if(v&&window.MutationObserver)new MutationObserver(function(){run()}).observe(v,{childList:true})}catch(e){}
+})();
+</script>
+<style id="ovl-si01-css">
+#ovl-si01{margin:12px;padding:18px;border-radius:18px;color:#fff;background:linear-gradient(135deg,#3d0a10,#7d1622 55%,#0d2440);border:2px solid #f3d98b;box-shadow:0 14px 30px -18px rgba(61,10,16,.7);font-family:Inter,"Noto Sans Oriya",system-ui,sans-serif}
+#ovl-si01 .s1-badge{display:inline-block;background:#f3d98b;color:#3d2a00;font-weight:800;font-size:12px;border-radius:999px;padding:4px 12px;letter-spacing:.4px}
+#ovl-si01 h2{margin:10px 0 4px;font-size:clamp(20px,5.5vw,27px);line-height:1.2;color:#ffd27a!important}
+#ovl-si01 p{margin:4px 0;font-size:14px;line-height:1.55;opacity:.95;color:#fff!important}
+#ovl-si01 .s1-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+#ovl-si01 a.s1-btn{display:inline-block;font-weight:800;text-decoration:none;border-radius:999px;padding:12px 20px;font-size:15px}
+#ovl-si01 a.s1-main{background:#f3d98b;color:#3d0a10}
+#ovl-si01 a.s1-sub{background:rgba(255,255,255,.14);color:#fff;border:1.5px solid rgba(243,217,139,.8)}
+</style>
+<script id="ovl-si01-home">
+/* SI Live Mock 01 (Wed 23 Dec 2026): FIRST live card (nearest test) + ticker. */
+(function(){
+function isHome(){var h=location.hash;return !h||h==='#home'||h==='#/home'}
+function card(){
+ if(!isHome()||document.getElementById('ovl-si01'))return;
+ var v=document.getElementById('view');if(!v)return;
+ var now=Date.now(),close=Date.parse('2026-12-23T09:30:00+05:30'),result=Date.parse('2026-12-23T19:00:00+05:30');
+ var main=now>=result?['live/si-mock01-result.html','🏆 See SI Result & Rank']
+   :now>=close?['live/si-mock01.html','🔴 Open Live Test — SI Mock 01']
+   :['live/si-mock01.html','📝 Register FREE — SI Mock 01'];
+ var d=document.createElement('section');d.id='ovl-si01';
+ d.innerHTML='<span class="s1-badge">🔴 ALL ODISHA LIVE TEST · 100% FREE</span>'
+  +'<h2>👮 Odisha Police SI · FREE Full Mock</h2>'
+  +'<p><b>Wednesday, 23 December 2026 · 10:00 AM</b> · Registration closes 9:30 AM</p>'
+  +'<p>Paper I 10:00–11:30 AM (100 Q) · Paper II 1:30–4:30 PM (200 Q)<br>Same pattern & same timing as the real exam · Result + All Odisha Rank: 7:00 PM</p>'
+  +'<div class="s1-btns"><a class="s1-btn s1-main" data-ovl-free href="'+main[0]+'">'+main[1]+'</a>'
+  +'<a class="s1-btn s1-sub" data-ovl-free href="live/constable-mock01.html">👮 Constable Mock · Sat 26 Dec</a></div>';
+ v.insertBefore(d,v.firstChild);
+}
+function ticker(){
+ var groups=document.querySelectorAll('.ovl-tick-group');
+ [].forEach.call(groups,function(g){
+  if(g.textContent.indexOf('SI FREE Full Mock')>-1)return;
+  var a=document.createElement('a');a.className='ovl-tick';a.setAttribute('data-ovl-free','');
+  a.href='live/si-mock01.html';
+  a.textContent='👮 SI FREE Full Mock tomorrow 10 AM · Same pattern as 26 Dec exam · Register now';
+  if(g.getAttribute('aria-hidden')==='true')a.setAttribute('tabindex','-1');
+  g.insertBefore(a,g.firstChild);
  });
 }
 function run(){try{card();ticker()}catch(e){}}
