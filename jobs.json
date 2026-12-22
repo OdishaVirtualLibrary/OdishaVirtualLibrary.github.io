@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T08:15:00+05:30",
+ "updated": "2026-12-22",
  "items": [
   {
    "added": "2026-12-22",
@@ -30,14 +30,14 @@
    "verified": "2026-12-22"
   },
   {
-   "type": "job",
+   "type": "result",
    "exam": null,
    "district": null,
    "important": true,
    "verified": "2026-12-20",
    "added": "2026-12-20",
-   "updatedAt": "2026-12-20",
-   "removeAfter": "2027-02-28",
+   "updatedAt": "2026-12-22",
+   "removeAfter": "2027-01-31",
    "posts": 5989,
    "qual": "GNM / B.Sc. Nursing",
    "age": "21–42 years",
@@ -63,14 +63,14 @@
    ]
   },
   {
-   "type": "job",
+   "type": "admit",
    "exam": null,
    "district": null,
    "important": true,
    "verified": "2026-12-20",
    "added": "2026-12-20",
-   "updatedAt": "2026-12-20",
-   "removeAfter": "2027-02-28",
+   "updatedAt": "2026-12-22",
+   "removeAfter": "2027-01-31",
    "posts": null,
    "qual": "Graduate (any discipline)",
    "age": "20–28 years",
@@ -97,14 +97,14 @@
    ]
   },
   {
-   "type": "job",
+   "type": "admit",
    "exam": null,
    "district": null,
    "important": true,
    "verified": "2026-12-20",
    "added": "2026-12-20",
-   "updatedAt": "2026-12-20",
-   "removeAfter": "2027-02-28",
+   "updatedAt": "2026-12-22",
+   "removeAfter": "2027-01-31",
    "posts": 3548,
    "qual": "Graduate (post-wise)",
    "age": "18–33 years",
@@ -129,14 +129,14 @@
    ]
   },
   {
-   "type": "job",
+   "type": "result",
    "exam": null,
    "district": null,
    "important": true,
    "verified": "2026-12-20",
    "added": "2026-12-20",
-   "updatedAt": "2026-12-20",
-   "removeAfter": "2027-02-28",
+   "updatedAt": "2026-12-22",
+   "removeAfter": "2027-01-31",
    "posts": null,
    "qual": "Matriculation (10th)",
    "age": "18–25 years (MTS) · 18–27 years (Havaldar)",
@@ -514,14 +514,14 @@
    "id": "osssc-cre-2025-skill-test-2026",
    "type": "notice",
    "scope": "odisha",
-   "title": "OSSSC CRE-2025 Practical Skill Test 28 Dec 2026",
+   "title": "OSSSC CRE-2025 Practical Skill Test (RI, ICDS Supervisor, VAW, Jr Assistant, ARI, Amin, SFS) — Admission Letter from 22/12/2026",
    "org": "Odisha Sub-ordinate Staff Selection Commission (OSSSC)",
-   "advt": "IIE-125/2026-3806/OSSSC dated 11 Dec 2026",
-   "summary": "Practical Skill Test in Basic Computer Skills (50 marks: MCQ + typing) for RI, ICDS Supervisor, VAW, Junior Assistant, ARI, Amin and SFS posts under CRE-2025 will be held on 28 December 2026. Admission letters can be downloaded from 21 December 2026 by logging in at osssc.gov.in. ଅଧିକାରିକ ୱେବସାଇଟରେ ଯାଞ୍ଚ କରି ଆବେଦନ / ଫଳାଫଳ ଦେଖନ୍ତୁ।",
+   "advt": "CRE-2025 · Corrigendum No. IIE-125/2026-3870/OSSSC dt 14.12.2026",
+   "summary": "Practical Skill Test in Basic Computer Skills for RI, ICDS Supervisor, VAW, Junior Assistant, ARI, Amin and SFS posts under CRE-2025 will be held on 28 December 2026 (2 shifts). Admission Letter can be downloaded from 22/12/2026 by logging in at osssc.gov.in. Corrigendum No. IIE-125/2026-3870/OSSSC dt 14.12.2026.",
    "official": "https://www.osssc.gov.in/",
    "apply": "https://www.osssc.gov.in/",
    "src": "osssc.gov.in",
-   "verified": "2026-12-14",
+   "verified": "2026-12-22",
    "added": "2026-12-14",
    "removeAfter": "2026-12-29",
    "tags": [
@@ -531,8 +531,9 @@
    ],
    "ovlTest": "osssc-mock-test.html",
    "important": true,
-   "updatedAt": "2026-12-14",
-   "district": null
+   "updatedAt": "2026-12-22",
+   "district": null,
+   "exam": "28 Dec 2026"
   },
   {
    "id": "ibps-so-spl-xvi-interview-call-letter-2026",

@@ -57,7 +57,7 @@ function $(id){return document.getElementById(id)}
 function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
 function istToday(){var n=new Date(),ist=new Date(n.getTime()+(330+n.getTimezoneOffset())*60000);return new Date(ist.getFullYear(),ist.getMonth(),ist.getDate())}
 function dparse(s){if(!s)return null;var p=String(s).slice(0,10).split("-");if(p.length<3)return null;var d=new Date(+p[0],+p[1]-1,+p[2]);return isNaN(d)?null:d}
-function endDate(it){return it.applyEnd||it.last}function jobStatus(it){var d=dparse(endDate(it));if(d&&istToday()>d)return 'Closed';return it.status||''}function daysLeft(it){var d=dparse(endDate(it));if(!d)return null;return Math.round((d-istToday())/86400000)}
+function endDate(it){return it.type==='job'?(it.applyEnd||it.last):null}function jobStatus(it){var d=dparse(endDate(it));if(d&&istToday()>d)return 'Closed';return it.status||''}function daysLeft(it){var d=dparse(endDate(it));if(!d)return null;return Math.round((d-istToday())/86400000)}
 function isNew(it){var d=dparse(it.added);return d&&(istToday()-d)/86400000<2&&(istToday()-d)>=0}
 function fmt(s){var d=dparse(s);return d?d.toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"}):esc(s||"—")}
 function qual(it){var t=((it.qual||"")+" "+(it.tags||[]).join(" ")).toLowerCase();
@@ -70,8 +70,9 @@ function match(it){
  if(["admit","result","answerkey"].indexOf(filter)>-1)return it.type===filter;
  if(filter.charAt(0)==="q")return qual(it)===filter;
  return it.scope===filter}
-function countHtml(it){var d=daysLeft(it);if(d===null)return it.exam?'<div class="count">📅 '+esc(it.exam)+"</div>":"";
+function countHtml(it){var d=daysLeft(it);if(d===null)return it.exam?'<div class="count">📅 '+esc(it.exam)+"</div>":(it.type!=="job"?'<div class="count">✅ Official notice — check official link</div>':"");
  if(d<0)return '<div class="count closed">Last date '+fmt(it.last)+" · Closed</div>";
+ if(it.type!=="job")return it.exam?'<div class="count">📅 '+esc(it.exam)+"</div>":'<div class="count">✅ Official notice — check official link</div>';
  return '<div class="count'+(d<=3?" soon":"")+'">Last date '+fmt(it.last)+" · "+(d===0?"Today is the last day":d+" day"+(d>1?"s":"")+" left")+"</div>"}
 function shareUrl(it){var t="🔔 "+it.title+"\n📅 Last date: "+(it.last?fmt(it.last):"See official notice")+"\n✅ Official: "+(it.official||"")+"\n📲 Daily Odisha job alerts + free mock: https://odishavirtuallibrary.in/jobs.html";
  return "https://wa.me/?text="+encodeURIComponent(t)}
