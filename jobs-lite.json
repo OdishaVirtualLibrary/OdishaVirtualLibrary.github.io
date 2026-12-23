@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-23T08:15:00+05:30",
+ "updated": "2026-12-23T20:40:00+05:30",
  "items": [
+  {
+   "id": "ossc-cglre-2026-indicative",
+   "type": "job",
+   "title": "OSSC CGLRE-2026 (Combined Graduate Level) — 1,133 Posts, Indicative Advertisement Out, Apply Date Coming Soon",
+   "org": "Odisha Staff Selection Commission (OSSC)",
+   "last": null,
+   "added": "2026-12-23",
+   "important": true
+  },
+  {
+   "id": "ossc-tutor-nursing-2026-indicative",
+   "type": "job",
+   "title": "OSSC Tutor (Group-B) Recruitment 2026 — 197 Posts, M.Sc Nursing, Indicative Advertisement Out",
+   "org": "Odisha Staff Selection Commission (OSSC)",
+   "last": null,
+   "added": "2026-12-23",
+   "important": true
+  },
+  {
+   "id": "ossc-jr-stenographer-deo-2026-indicative",
+   "type": "job",
+   "title": "OSSC Junior Stenographer & Data Entry Operator 2026 — 20 Posts, Indicative Advertisement Out",
+   "org": "Odisha Staff Selection Commission (OSSC)",
+   "last": null,
+   "added": "2026-12-23",
+   "important": true
+  },
   {
    "id": "osssc-ophthalmic-officer-2026-extension",
    "type": "job",
