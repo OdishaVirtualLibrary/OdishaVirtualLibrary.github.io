@@ -2520,5 +2520,51 @@ var tries=0,iv=setInterval(function(){run();if(++tries>40)clearInterval(iv)},500
 try{var v=document.getElementById('view');if(v&&window.MutationObserver)new MutationObserver(function(){run()}).observe(v,{childList:true})}catch(e){}
 })();
 </script>
+<!-- OVL OSSC new-notification popup 2026-12-23 -->
+<style>
+#ovlOsscPop{position:fixed;inset:0;z-index:9998;background:rgba(5,10,30,.72);display:flex;align-items:center;justify-content:center;padding:16px;box-sizing:border-box}
+#ovlOsscPop .box{position:relative;width:min(440px,100%);background:linear-gradient(160deg,#0e2a78,#123a8f 60%,#0a1c52);color:#fff;border:2px solid #ff7a1a;border-radius:20px;padding:22px 18px 18px;box-sizing:border-box;text-align:center;box-shadow:0 24px 60px rgba(0,0,0,.5);font-family:inherit}
+#ovlOsscPop .ribbon{display:inline-block;background:#c00;color:#fff;font-weight:900;font-size:12px;letter-spacing:.12em;padding:5px 14px;border-radius:999px;margin-bottom:12px}
+#ovlOsscPop h2{margin:0 0 14px;font-size:24px;line-height:1.2}
+#ovlOsscPop .job{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.35);border-radius:14px;padding:12px;margin:0 0 10px}
+#ovlOsscPop .job b{display:block;font-size:17px;line-height:1.3}
+#ovlOsscPop .job span{display:block;color:#ffd75e;font-weight:900;font-size:15px;margin:3px 0 9px}
+#ovlOsscPop a.watch{display:inline-block;background:#c00;color:#fff;font-weight:900;text-decoration:none;padding:10px 22px;border-radius:999px;font-size:15px}
+#ovlOsscPop a.jobs{display:block;margin-top:12px;background:#ff7a1a;color:#fff;font-weight:900;text-decoration:none;padding:12px;border-radius:12px;font-size:16px}
+#ovlOsscPop .close{position:absolute;top:10px;right:10px;width:36px;height:36px;border:0;border-radius:50%;background:rgba(255,255,255,.18);color:#fff;font-size:20px;line-height:1;cursor:pointer}
+#ovlOsscPop .note{font-size:12px;opacity:.85;margin:10px 0 0}
+</style>
+<script>
+(function(){
+  var KEY='ovl_ossc_popup_seen';
+  function today(){var d=new Date();return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate();}
+  try{if(localStorage.getItem(KEY)===today())return;}catch(e){}
+  function show(){
+    if(document.getElementById('ovlOsscPop'))return;
+    if(document.getElementById('ovlGateModal')){setTimeout(show,3000);return;}
+    var pm=document.getElementById('ovlProfileModal');
+    if(pm&&!pm.hidden){setTimeout(show,3000);return;}
+    if(document.body.classList.contains('exam-on'))return;
+    var w=document.createElement('div');w.id='ovlOsscPop';
+    w.setAttribute('role','dialog');w.setAttribute('aria-modal','true');w.setAttribute('aria-label','New OSSC notification');
+    w.innerHTML='<div class="box"><button type="button" class="close" aria-label="Close">&times;</button>'
+      +'<span class="ribbon">NEW NOTIFICATION &middot; OSSC</span>'
+      +'<h2>New OSSC Jobs Out!</h2>'
+      +'<div class="job"><b>OSSC CGLRE 2026</b><span>1133 Posts</span>'
+      +'<a class="watch" target="_blank" rel="noopener" href="https://youtu.be/-9ROwkgE6Xo">&#9654; Watch Video</a></div>'
+      +'<div class="job"><b>Jr Stenographer &amp; DEO 2026</b><span>20 Posts</span>'
+      +'<a class="watch" target="_blank" rel="noopener" href="https://youtu.be/bqkEuzARpp8">&#9654; Watch Video</a></div>'
+      +'<a class="jobs" href="jobs.html">View Jobs</a>'
+      +'<p class="note">Indicative advertisement &mdash; apply date coming soon on ossc.gov.in</p></div>';
+    document.body.appendChild(w);
+    function close(){try{localStorage.setItem(KEY,today());}catch(e){} w.remove();}
+    w.querySelector('.close').onclick=close;
+    w.addEventListener('click',function(e){if(e.target===w)close();});
+    document.addEventListener('keydown',function esc(e){if(e.key==='Escape'){close();document.removeEventListener('keydown',esc);}});
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(show,1200);});
+  else setTimeout(show,1200);
+})();
+</script>
 </body>
 </html>
