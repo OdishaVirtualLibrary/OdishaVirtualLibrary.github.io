@@ -2423,21 +2423,21 @@ try{var v=document.getElementById('view');if(v&&window.MutationObserver)new Muta
 #ovl-constable01 a.c1-sub{background:rgba(255,255,255,.14);color:#fff;border:1.5px solid rgba(243,217,139,.8)}
 </style>
 <script id="ovl-constable01-home">
-/* Constable Live Mock 01 (Sat 26 Dec 2026): second home card under ASO Mock 02 + ticker line.
+/* Constable Live Mock 01 (Sat 2 Jan 2027): second home card under ASO Mock 02 + ticker line.
    Card id is in the home organizer want-list, right after #ovl-mock02. */
 (function(){
 function isHome(){var h=location.hash;return !h||h==='#home'||h==='#/home'}
 function card(){
  if(!isHome()||document.getElementById('ovl-constable01'))return;
  var v=document.getElementById('view');if(!v)return;
- var now=Date.now(),close=Date.parse('2026-12-26T09:30:00+05:30'),result=Date.parse('2026-12-26T17:00:00+05:30');
+ var now=Date.now(),close=Date.parse('2027-01-02T09:30:00+05:30'),result=Date.parse('2027-01-02T17:00:00+05:30');
  var main=now>=result?['live/constable-mock01-result.html','🏆 See Constable Result & Rank']
    :now>=close?['live/constable-mock01.html','🔴 Open Live Test — Constable Mock 01']
    :['live/constable-mock01.html','📝 Register FREE — Constable Mock 01'];
  var d=document.createElement('section');d.id='ovl-constable01';
  d.innerHTML='<span class="c1-badge">🔴 ALL ODISHA LIVE TEST · 100% FREE</span>'
   +'<h2>👮 Odisha Police Constable Mock 01</h2>'
-  +'<p><b>Saturday, 26 December 2026 · 10:00 AM–12:00 PM</b> · Registration closes 9:30 AM</p>'
+  +'<p><b>Saturday, 2 January 2027 · 10:00 AM–12:00 PM</b> · Registration closes 9:30 AM</p>'
   +'<p>Single paper · 100 Questions · 120 minutes<br>Odia 15 · English 15 · Arithmetic 20 · GK 25 · Reasoning 15 · Computer 10<br>Result + All Odisha Rank: 5:00 PM, same day</p>'
   +'<div class="c1-btns"><a class="c1-btn c1-main" data-ovl-free href="'+main[0]+'">'+main[1]+'</a>'
   +'<a class="c1-btn c1-sub" data-ovl-free href="live/aso-mock02.html">🏆 ASO Mock 02 · Sun 27 Dec</a></div>';
@@ -2450,7 +2450,7 @@ function ticker(){
   if(g.textContent.indexOf('Constable Mock 01')>-1)return;
   var a=document.createElement('a');a.className='ovl-tick';a.setAttribute('data-ovl-free','');
   a.href='live/constable-mock01.html';
-  a.textContent='👮 FREE All Odisha Live Test · Odisha Police Constable Mock 01 · Sat 26 Dec 10 AM · 100 Q · Register FREE · Rank at 5 PM';
+  a.textContent='👮 FREE All Odisha Live Test · Odisha Police Constable Mock 01 · Sat 2 Jan 10 AM · 100 Q · Register FREE · Rank at 5 PM';
   if(g.getAttribute('aria-hidden')==='true')a.setAttribute('tabindex','-1');
   var first=g.querySelector('a.ovl-tick,span.ovl-tick');
   if(first&&first.textContent.indexOf('Mock 02')>-1&&first.nextSibling)g.insertBefore(a,first.nextSibling);
@@ -2498,7 +2498,7 @@ function card(){
   +'<p><b>🎯 Police SI Admit Card asigala — Download Now 👇</b></p>'
   +'<div class="s1-btns"><a class="s1-btn s1-main" data-ovl-free href="https://ousssc.odisha.gov.in/Public/OUSSSC/Default.aspx" target="_blank" rel="noopener">📥 SI Admit Card Download</a>'
   +'<a class="s1-btn s1-sub" data-ovl-free href="'+main[0]+'">'+main[1]+'</a>'
-  +'<a class="s1-btn s1-sub" data-ovl-free href="live/constable-mock01.html">👮 Constable Mock · Sat 26 Dec</a></div></div><img class="s1-photo" src="assets/si-police-photo.jpg" alt="Odisha Police SI officers" loading="lazy" decoding="async"></div>';
+  +'<a class="s1-btn s1-sub" data-ovl-free href="live/constable-mock01.html">👮 Constable Mock · Sat 2 Jan</a></div></div><img class="s1-photo" src="assets/si-police-photo.jpg" alt="Odisha Police SI officers" loading="lazy" decoding="async"></div>';
  v.insertBefore(d,v.firstChild);
 }
 function ticker(){
