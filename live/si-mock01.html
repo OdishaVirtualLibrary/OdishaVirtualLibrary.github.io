@@ -366,7 +366,7 @@ async function loadPaper(p,token){if(paperCache[p])return paperCache[p];
  const r=await fetch(API+"/live/"+TID+"/questions?paper="+p+"&token="+encodeURIComponent(token),{cache:"no-store",headers:{"Authorization":"Bearer "+token}});
  let d={};try{d=await r.json()}catch(e){}
  if(!r.ok||d.error)throw new Error(d.error||("Questions not loading (server "+r.status+") — check internet"));
- const paper=d.paper||d;
+ const paper=(d.paper&&Array.isArray(d.paper.questions))?d.paper:d;
  if(!paper||!Array.isArray(paper.questions)||!paper.questions.length)throw new Error("Questions not loading — check internet");
  return paperCache[p]=paper}
 window.openInst=async p=>{pending=p;const P=S.papers[p];show("inst");$("iBadge").textContent=P.n.toUpperCase();$("iTitle").textContent=P.t;
