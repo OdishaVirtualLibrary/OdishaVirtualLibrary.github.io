@@ -107,8 +107,8 @@ function home(){
  clearInterval(timerInt);
  const tabs=['All','Full Mocks','ଓଡ଼ିଆ ବ୍ୟାକରଣ'];
  let list=tests.filter(t=>(filter==='All'||(filter==='Full Mocks'?t.kind==='mock':t.subject===filter))&&t.title.toLowerCase().includes(query));
- $('app').innerHTML=`<header class="top"><img src="${LOGO}"><div><b>Odisha Virtual Library</b><small>Explore · Learn · Grow · odishavirtuallibrary.in</small></div><div class="sp"></div><button class="btn blue" onclick="filter='All';query='';home()">All Tests</button></header>
- <main><div class="hero"><img src="${LOGO}"><h1>ଓଡ଼ିଆ ବ୍ୟାକରଣ Best eBook</h1><p>Theory + MCQ · 39 Chapters · Explore · Learn · Grow</p>
+ $('app').innerHTML=`<header class="top"><img alt="Odisha Virtual Library logo" src="${LOGO}"><div><b>Odisha Virtual Library</b><small>Explore · Learn · Grow · odishavirtuallibrary.in</small></div><div class="sp"></div><button class="btn blue" onclick="filter='All';query='';home()">All Tests</button></header>
+ <main><div class="hero"><img alt="Odisha Virtual Library logo" src="${LOGO}"><h1>ଓଡ଼ିଆ ବ୍ୟାକରଣ Best eBook</h1><p>Theory + MCQ · 39 Chapters · Explore · Learn · Grow</p>
  <div><span class="chip">📝 ${tests.length} Tests</span><span class="chip">❓ ${TOTAL} Questions</span><span class="chip">🎯 +1 / −0.25</span><span class="chip">🌐 ଓଡ଼ିଆ</span></div></div>
  <div class="tabs">${tabs.map(t=>`<button class="tab ${filter===t?'on':''}" onclick="filter='${t}';home()">${t==='All'?'All Tests':t}</button>`).join('')}</div>
  <input id="search" placeholder="🔍 Search tests / chapters…" value="${esc(query)}" oninput="query=this.value.toLowerCase();home();const s=$('search');s.focus();s.setSelectionRange(s.value.length,s.value.length)">
@@ -121,7 +121,7 @@ function home(){
 function instructions(id,m){
  cur=tests.find(t=>t.id===id);mode=m;limitQ=cur.idx.length;
  const mins=cur.kind==='mock'?60:Math.max(1,Math.round(limitQ*0.6));
- $('app').innerHTML=`<div class="navybar"><img src="${LOGO}"><div class="tt">${esc(cur.title)}</div></div><main>
+ $('app').innerHTML=`<div class="navybar"><img alt="Odisha Virtual Library logo" src="${LOGO}"><div class="tt">${esc(cur.title)}</div></div><main>
  <div class="boxes"><div class="box"><b>${limitQ}</b>Questions</div><div class="box"><b>${limitQ}</b>Max Marks</div><div class="box"><b>${mins}</b>Minutes</div><div class="box"><b>+1 / −0.25</b>Marking</div></div>
  ${cur.idx.length>100?`<div class="card"><b>Choose number of questions:</b><br>${[25,50,100,cur.idx.length].map(n=>`<label style="margin-right:14px"><input type="radio" name="nq" value="${n}" ${n===cur.idx.length?'checked':''} onchange="limitQ=${n}"> ${n===cur.idx.length?'Full ('+n+')':n}</label>`).join('')}</div>`:''}
  <div class="card"><h3>General Instructions</h3><ul>
@@ -143,11 +143,11 @@ function begin(){
 function counts(){let a=0,na=0,nv=0,mk=0,am=0;cur.idx.forEach((_,i)=>{const has=ans[i]!=null;if(has&&marked[i])am++;else if(marked[i])mk++;else if(has)a++;else if(visited[i])na++;else nv++});return{a,na,nv,mk,am}}
 function exam(){
  const q=DATA[cur.idx[pos]],c=counts();
- $('app').innerHTML=`<div class="navybar"><img src="${LOGO}"><div class="tt">${esc(cur.title)}</div><div class="sp"></div><span id="timer">${mode==='test'?'Time Left ':'Time '}${fmtT(mode==='test'?timeLeft:0)}</span>${mode==='test'?'<button class="btn green" onclick="submitPopup()">Submit</button>':''}</div>
+ $('app').innerHTML=`<div class="navybar"><img alt="Odisha Virtual Library logo" src="${LOGO}"><div class="tt">${esc(cur.title)}</div><div class="sp"></div><span id="timer">${mode==='test'?'Time Left ':'Time '}${fmtT(mode==='test'?timeLeft:0)}</span>${mode==='test'?'<button class="btn green" onclick="submitPopup()">Submit</button>':''}</div>
  <div class="secbar"><span>Section: <b>${esc(q.s)}</b> · ${esc(q.c||'')}</span><button class="btn outline" style="padding:5px 12px" onclick="togglePal()">☰ Questions ${pos+1}/${cur.idx.length}</button></div>
  <div class="examwrap"><div class="qarea"><div class="qcard">
  <div class="qhead"><span>Question No. ${pos+1} of ${cur.idx.length}</span><span>Marks <b style="color:var(--green)">+1</b> <b style="color:var(--red)">−0.25</b></span></div>
- <div class="qtext">${esc(q.q)}</div>${q.i?`<img class="fig" src="${q.i}" draggable="false">`:''}
+ <div class="qtext">${esc(q.q)}</div>${q.i?`<img alt="Question figure" class="fig" src="${q.i}" draggable="false">`:''}
  <div>${(q.o||[]).map((o,i)=>{let cls='',lab='';
    if(mode==='practice'&&locked[pos]!=null){if(i===q.a){cls='good';lab='<span class="lbl g">Correct</span>'}else if(i===ans[pos]){cls='bad';lab='<span class="lbl r">Your answer</span>'}}
    else if(ans[pos]===i)cls='sel';
@@ -159,7 +159,7 @@ function exam(){
  :`<button class="btn grey" onclick="go(pos-1)">← Previous</button>${pos<cur.idx.length-1?'<button class="btn blue" onclick="go(pos+1)">Next →</button>':'<button class="btn green" onclick="submit(true)">Finish</button>'}`}</div>
  </div>
  <div class="shade" id="shade" onclick="togglePal()"></div>
- <aside class="palette" id="pal"><div class="userbox"><img src="${LOGO}"><div><b>OVL Student</b><br><small style="color:var(--muted)">Odisha Virtual Library</small></div></div>
+ <aside class="palette" id="pal"><div class="userbox"><img alt="Odisha Virtual Library logo" src="${LOGO}"><div><b>OVL Student</b><br><small style="color:var(--muted)">Odisha Virtual Library</small></div></div>
  <div class="legend"><span class="lg ans">${c.a}</span>Answered<br><span class="lg not">${c.na}</span>Not Answered<br><span class="lg nv">${c.nv}</span>Not Visited<br><span class="lg mark">${c.mk}</span>Marked for Review<br><span class="lg am">${c.am}</span>Answered &amp; Marked (will be evaluated)</div>
  <div class="pgrid">${cur.idx.map((_,i)=>{let cls=ans[i]!=null&&marked[i]?'am':marked[i]?'mark':ans[i]!=null?'ans':visited[i]?'not':'';return `<button class="${cls} ${i===pos?'cur':''}" onclick="go(${i});togglePal(true)">${i+1}</button>`}).join('')}</div>
  ${mode==='test'?'<button class="btn green" style="width:100%" onclick="submitPopup()">Submit Test</button>':'<button class="btn green" style="width:100%" onclick="submit(true)">Finish</button>'}
@@ -188,7 +188,7 @@ function submit(force){const m=$('modal');if(m)m.remove();clearInterval(timerInt
 }
 function result(){const r=window._res,pct=Math.max(0,Math.min(100,r.score/cur.idx.length*100));
  const rows=cur.idx.map((qi,i)=>({q:DATA[qi],i})).filter(({q,i})=>solFilter==='All'||(solFilter==='Correct'&&ans[i]===q.a)||(solFilter==='Incorrect'&&ans[i]!=null&&ans[i]!==q.a)||(solFilter==='Unattempted'&&ans[i]==null));
- $('app').innerHTML=`<div class="navybar"><img src="${LOGO}"><div class="tt">Result — ${esc(cur.title)}</div></div><main>
+ $('app').innerHTML=`<div class="navybar"><img alt="Odisha Virtual Library logo" src="${LOGO}"><div class="tt">Result — ${esc(cur.title)}</div></div><main>
  <div class="hero"><div class="ring" style="--p:${pct}%"><div class="in"><b style="font-size:26px">${r.score}</b><small>/ ${cur.idx.length}</small></div></div><h1>${esc(cur.title)}</h1></div>
  <div class="tiles" style="margin-top:14px">
  ${[['Score',r.score],['Correct',r.correct],['Incorrect',r.wrong],['Unattempted',r.un],['Accuracy',r.acc+'%'],['Time Taken',fmtT(r.taken)]].map(x=>`<div class="box"><b>${x[1]}</b>${x[0]}</div>`).join('')}</div>
@@ -198,7 +198,7 @@ function result(){const r=window._res,pct=Math.max(0,Math.min(100,r.score/cur.id
  <p><button class="btn blue" onclick="instructions('${cur.id}','${mode}')">↻ Reattempt</button> <button class="btn outline" onclick="home()">⌂ All Tests</button></p>
  <div class="tabs">${['All','Correct','Incorrect','Unattempted'].map(f=>`<button class="tab ${solFilter===f?'on':''}" onclick="solFilter='${f}';result()">${f}</button>`).join('')}</div>
  ${rows.map(({q,i})=>`<div class="qcard" style="margin:10px 0"><div class="qhead"><span>Question ${i+1} · ${esc(q.s)} · ${esc(q.c||'')}</span></div>
- <div class="qtext">${esc(q.q)}</div>${q.i?`<img class="fig" src="${q.i}">`:''}
+ <div class="qtext">${esc(q.q)}</div>${q.i?`<img alt="Question figure" class="fig" src="${q.i}">`:''}
  ${(q.o||[]).map((o,j)=>`<div class="opt ${j===q.a?'good':j===ans[i]?'bad':''}" style="cursor:default"><span class="circ">${'ABCDEFGH'[j]}</span><span>${esc(o)} ${j===q.a?'<span class="lbl g">Correct</span>':j===ans[i]?'<span class="lbl r">Your answer</span>':''}</span></div>`).join('')}
  ${q.a==null?'<p>Answer not given in PDF</p>':''}
  ${q.e?`<div class="sol"><b class="h">DETAILED SOLUTION</b>\n${esc(q.e)}</div>`:''}</div>`).join('')||'<p>No questions in this filter.</p>'}
@@ -207,7 +207,7 @@ function result(){const r=window._res,pct=Math.max(0,Math.min(100,r.score/cur.id
 
 function theory(title){
  const secs=THEORY[title]||[];const cols=['#2454D6','#FF7A1A','#12A150','#7C3AED','#E5484D','#0E7490'];
- $('app').innerHTML=`<div class="navybar"><img src="${LOGO}"><div class="tt">📖 ${esc(title)} — Theory</div><div class="sp"></div><button class="btn grey" onclick="home()">← Home</button></div><main>
+ $('app').innerHTML=`<div class="navybar"><img alt="Odisha Virtual Library logo" src="${LOGO}"><div class="tt">📖 ${esc(title)} — Theory</div><div class="sp"></div><button class="btn grey" onclick="home()">← Home</button></div><main>
  ${secs.map((s,i)=>`<div class="card" style="border-left:6px solid ${cols[i%6]}"><h3 style="color:${cols[i%6]};margin-top:0">${esc(s.h)}</h3><ul style="line-height:1.9;font-size:16px">${s.points.map(p=>`<li>${esc(p)}</li>`).join('')}</ul></div>`).join('')||'<div class="card">Theory coming soon.</div>'}
  <p><button class="btn outline" onclick="home()">⌂ All Chapters</button></p>
  <footer>© Odisha Virtual Library (OVL) · Not for resale</footer></main>`;window.scrollTo(0,0);
