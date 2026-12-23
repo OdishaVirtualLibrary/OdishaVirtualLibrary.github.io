@@ -46,10 +46,7 @@ async function ovlSyncUnlocks(extra){try{
  if(!idToken&&!body.paymentId)return{ok:false,error:"no identity yet"};
  let r=await ovlFetchTimeout(OVL_PAY_WORKER+"/sync",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)},15000);
  let out=await r.json().catch(()=>({}));
- if(!r.ok&&body.paymentId&&(body.email||body.phone)){/* form email/phone may differ from payment record: retry claim without identity */
-  const b2=Object.assign({},body,{email:"",phone:""});
-  r=await ovlFetchTimeout(OVL_PAY_WORKER+"/sync",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(b2)},15000);
-  out=await r.json().catch(()=>({}));}
+  /* identity-matched claim only: no retry without email/phone (loophole fix 23 Dec) */
  if(!r.ok||!out.codes)return{ok:false,error:out.error||"sync failed"};
  const t=JSON.parse(localStorage.getItem("ovl_unlocked")||"{}");let added=0;
  for(const b in out.codes){if(!t[b])added++;t[b]=out.codes[b]}
