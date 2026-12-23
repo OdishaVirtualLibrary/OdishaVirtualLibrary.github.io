@@ -1,114 +1,225 @@
 {
-  "date": "2026-12-22",
-  "label": "22 Dec 2026",
+  "date": "2026-12-23",
+  "label": "23 Dec 2026",
   "items": [
     {
       "category": "Odisha",
-      "examPoint": "Mahanadi: affidavits by 28 Dec 2026; five-State Chief Secretaries' meeting 31 Dec chaired by Home Secretary Govind Mohan; Tribunal tenure ends 13 Jan; CWC monsoon ratio Odisha 60.74% : Chhattisgarh 39.26%.",
-      "headline": "Mahanadi dispute: affidavits by 28 December, five-State meeting on 31 December",
-      "icon": "🌊",
-      "summary": "Odisha and Chhattisgarh have been asked to file affidavits through their Chief Secretaries by 28 December, stating their positions on the Central Water Commission's final report on Mahanadi water sharing. The Mahanadi Water Disputes Tribunal will hear the matter next on 28 December, and Union Home Secretary Govind Mohan will chair a meeting of the Chief Secretaries of five basin States - Odisha, Chhattisgarh, Jharkhand, Maharashtra and Madhya Pradesh - on 31 December. Odisha Advocate General Pitambar Acharya said after the 21 December hearing that a solution is likely before the Tribunal's tenure ends on 13 January. The Commission has recommended a monsoon sharing ratio of 60.74 per cent for Odisha and 39.26 per cent for Chhattisgarh."
-    },
-    {
-      "category": "Odisha",
-      "examPoint": "Barabati rebuild: Rs 1,200 crore (Rs 800 crore stadium + Rs 400 crore retractable roof), 60,000 seats, Kataka; OCA proposal; land transfer needs State Cabinet approval; target before 2029.",
-      "headline": "Barabati Stadium Rs 1,200 crore rebuild plan: 60,000 seats, retractable roof",
-      "icon": "🏟️",
-      "summary": "The Odisha Cricket Association has proposed rebuilding Barabati Stadium in Kataka as a 60,000-seat all-weather venue at an estimated cost of Rs 1,200 crore. The plan is in two phases - Rs 800 crore for the new stadium and Rs 400 crore for a retractable roof - with air-conditioning and modern spectator facilities, and completion targeted before 2029. A London-based firm is preparing the Detailed Project Report, expected by the end of January. The stadium land is registered with the Odisha Olympic Association, so State Cabinet approval is needed for its transfer before the project can proceed."
-    },
-    {
-      "category": "Odisha",
-      "examPoint": "IMD Odisha fog: yellow warning, dense fog 21-25 Dec 2026 (Sundargarh, Jharsuguda, Kandhamal, Kalahandi, Koraput, later Kataka-Khordha); visibility 50 m Koraput; warming by 2-3°C around 26-27 Dec.",
-      "headline": "IMD yellow warning: dense fog in Odisha districts till 25 December",
-      "icon": "🌫️",
-      "summary": "The India Meteorological Department has issued a yellow warning for dense fog in parts of Odisha this week, with light to moderate fog expected in the early morning hours in different districts between 21 and 25 December. Dense fog is likely in Sundargarh, Jharsuguda, Kandhamal, Kalahandi and Koraput on 21 and 22 December, extending to Kataka and Khordha during 23 to 25 December. Visibility had already dropped to 50 metres in Koraput and 100 metres in Paralakhemundi. Minimum temperatures are expected to rise by 2 to 3 degrees Celsius around 26 and 27 December as the cold spell eases."
-    },
-    {
-      "category": "National",
-      "examPoint": "PM Varanasi 22 Dec 2026: CM Kamal Yojana first Rs 10,000 instalment (total up to Rs 20,000 in two parts); Rani Laxmibai Scooty Yojana about 2,500 students; 100-bed Sadguru Netra Chikitsalaya; Banas Dairy bonus about Rs 105 crore.",
-      "headline": "PM in Varanasi today: Kamal Yojana first instalment, scooties for 2,500 students",
-      "icon": "🏛️",
-      "summary": "Prime Minister Narendra Modi visits Varanasi on 22 December to inaugurate the 100-bed Sadguru Netra Chikitsalaya at Kashi and join the Nari Samman Karyakram at Sampurnanand Sanskrit Vishwavidyalaya. He will transfer the first instalment of Rs 10,000 under the CM Kamal Yojana, which gives eligible women grant assistance of up to Rs 20,000 in two instalments for livelihood and self-employment, with bank-linked credit support. He will also distribute scooties, with registration and insurance, to around 2,500 meritorious female students under the Rani Laxmibai Scooty Yojana, and transfer about Rs 105 crore as bonus to over 4 lakh milk producers of Banas Dairy."
-    },
-    {
-      "category": "National",
-      "examPoint": "VISTAR: Viksit Bharat Initiative for Statistical Transformation, Analytics and Research; Rs 4,371.10 crore, FY2026-27 to FY2030-31; MoSPI; 3 components including Economic Census; 59 surveys planned.",
-      "headline": "Cabinet approves VISTAR scheme of Rs 4,371.10 crore to modernise statistics",
-      "icon": "📊",
-      "summary": "The Union Cabinet has approved the Viksit Bharat Initiative for Statistical Transformation, Analytics and Research (VISTAR) for 2026-27 to 2030-31 with an outlay of Rs 4,371.10 crore. The scheme will build a dynamic, real-time official statistical system with better timeliness, data granularity and AI-ready datasets under the Ministry of Statistics and Programme Implementation. It has three components - comprehensive statistical operations, support for statistical strengthening, and the Economic Census with States and Union Territories. About 59 surveys are envisaged during 2026-31, against 43 in the previous cycle."
-    },
-    {
-      "category": "National",
-      "examPoint": "Jal Jeevan Mission: 16.01 crore (82.73%) rural households with tap water as on 15 Dec 2026; JJM 2.0 extended to Dec 2028; service level 55 LPCD; started Aug 2019 at 16.72%.",
-      "headline": "Jal Jeevan Mission: 16.01 crore rural households now have tap water",
-      "icon": "🚰",
-      "summary": "About 16.01 crore of India's 19.35 crore rural households, or 82.73 per cent, had tap water connections as on 15 December 2026, up from only 3.24 crore (16.72 per cent) when the Jal Jeevan Mission began in August 2019. The Union Cabinet has approved Jal Jeevan Mission 2.0 up to December 2028 with an enhanced outlay, shifting focus from creating infrastructure to assured service delivery at 55 litres per capita per day. Community assessment through Jal Seva Aankalan and Jal Arpan of completed schemes, already held in 24,104 villages, will strengthen local ownership and maintenance."
-    },
-    {
-      "category": "International",
-      "examPoint": "India-Egypt defence talks: 21 Dec 2026, New Delhi; Rajnath Singh and Lt Gen Ashraf Salem Zaher; navies exchanged hydrography Implementing Arrangements; Strategic Partnership since 2023.",
-      "headline": "India-Egypt defence talks: navies exchange hydrography arrangements",
-      "icon": "🤝",
-      "summary": "Defence Minister Rajnath Singh held bilateral talks with Egypt's Minister of Defense and Military Production, Lieutenant General Ashraf Salem Zaher, in New Delhi on 21 December. The two sides welcomed the exchange of Implementing Arrangements on Hydrography between the Indian and Egyptian navies to support regional peace and maritime security. They discussed expanding defence industrial collaboration, including co-production and supply-chain integration, and new areas such as cyber and military medicine, training and larger bilateral exercises. Egypt's Defence Minister invited Rajnath Singh to visit Egypt."
-    },
-    {
-      "category": "International",
-      "examPoint": "Indian seafarers: 40 safe (21 on MT SHT2 off Iraq, 20 Dec; 19 on MT RUHA GAS, Red Sea, 19 Dec); confirmed by Minister Sarbananda Sonowal on 21 Dec 2026; no casualties.",
-      "headline": "All 40 Indian seafarers safe after attacks on two tankers",
-      "icon": "🚢",
-      "summary": "All 40 Indian seafarers aboard two tankers attacked in West Asian waters are safe, Union Ports, Shipping and Waterways Minister Sarbananda Sonowal confirmed on 21 December. Twenty-one Indians were on the Marshall Islands-flagged oil product tanker MT SHT2, targeted in a drone attack near Khor Al Zubair Outer Port Limits in Iraq on 20 December. Another 19 were on the Mozambique-flagged LPG tanker MT RUHA GAS, hit by a projectile while moored at Ras Isa Terminal in the Red Sea on 19 December. No casualties were reported on either vessel, and the government is monitoring both situations with the ship management companies."
-    },
-    {
-      "category": "Economy",
-      "examPoint": "Index of Core Industries Nov 2026: +4.5% (provisional), Oct 2026 revised +11.6%; Apr-Nov 2026 +5.9%; base year 2022-23; electricity highest at +12.1%.",
-      "headline": "Core industries grow 4.5 per cent in November 2026",
       "icon": "🏭",
-      "summary": "The Index of Core Industries grew 4.5 per cent year-on-year in November 2026 on a provisional basis, slower than the revised 11.6 per cent growth recorded in October 2026. Electricity led with 12.1 per cent growth, followed by iron ore at 5.3 per cent, coal at 5.1 per cent, refinery products at 5.0 per cent and steel at 4.6 per cent, while natural gas, crude oil, fertilisers and cement contracted. Cumulative growth during April-November 2026 was 5.9 per cent, against 2.4 per cent in the same period last year. The index, with base year 2022-23, covers nine core sectors including coal, steel, cement and electricity."
+      "headline": "Odisha clears 37 projects worth Rs 84,614 crore, expects 39,095 jobs",
+      "summary": "Odisha on 22 December approved 37 investment proposals worth Rs 84,614 crore, expected to generate 39,095 jobs across 15 districts, Chief Minister Mohan Charan Majhi said. The High-Level Clearance Authority cleared 16 projects worth Rs 79,197.46 crore, while the State Level Single Window Clearance Authority approved 21 projects worth Rs 5,416.59 crore. Major proposals include NTPC's Rs 11,861 crore Talcher thermal expansion in Angul, a Rs 9,000 crore 100 MW AI data centre in Khordha, Vedanta's Rs 7,899 crore Jharsuguda smelter expansion and NHPC's Rs 7,732 crore 1,000 MW pumped-storage plant in Deogarh. The State says it has cleared 81 projects worth Rs 5.04 lakh crore in 2026, with 1.54 lakh jobs across 22 districts.",
+      "examPoint": "37 projects, Rs 84,614 crore, 39,095 jobs, 15 districts; HLCA 47th meeting and SLSWCA 153rd meeting; 2026 total 81 projects, Rs 5.04 lakh crore."
+    },
+    {
+      "category": "Odisha",
+      "icon": "📚",
+      "headline": "Santali in Ol Chiki script from Class VI to XII; PESA rules soon, says CM Majhi",
+      "summary": "Chief Minister Mohan Charan Majhi announced at the state-level Santali Language Day celebration at Bijatala in Mayurbhanj on 22 December that Santali teaching in the Ol Chiki script will be introduced from Class VI to XII. The move will follow the National Education Policy 2020 and the three-language formula, and steps will also be taken for a B.Ed course in Santali, IANS reported. Majhi said PESA rules, approved by the State Tribes Advisory Council, will next go to the State Cabinet before implementation in Scheduled Areas. Santali entered the Eighth Schedule through the 92nd Constitutional Amendment, passed by the Lok Sabha on 22 December 2003 and the Rajya Sabha on 23 December 2003.",
+      "examPoint": "Santali-Ol Chiki Class VI-XII, NEP 2020 three-language formula, Santali B.Ed proposed; PESA Act 1996 rules await Cabinet; 92nd Amendment, Eighth Schedule, 2003."
+    },
+    {
+      "category": "Odisha",
+      "icon": "🏙️",
+      "headline": "Odisha sanctions 407 municipal posts for 28 NACs, six municipalities and Puri",
+      "summary": "The Odisha Government has sanctioned 407 posts under Municipal Service Cadres for 28 newly constituted Notified Area Councils, six upgraded municipalities and Puri Municipal Corporation, the Housing and Urban Development Department said on 22 December. Of these, 308 posts are for the 28 NACs at 11 each, 60 additional posts are for Asika, Bhanjanagar, Chhatrapur, Kabisuryanagar, Polasara and Boudhgarh at 10 each, and 39 posts are for Puri excluding sanitation posts. Housing and Urban Development Minister Krushna Chandra Mahapatra said the posts will strengthen administration, engineering, revenue, audit and civic services. Puri received extra posts because of its religious and tourist importance and rising pilgrim footfall.",
+      "examPoint": "407 posts = 308 (28 NACs x 11) + 60 (6 municipalities x 10) + 39 (Puri Municipal Corporation); Minister Krushna Chandra Mahapatra."
+    },
+    {
+      "category": "National",
+      "icon": "⚖️",
+      "headline": "Supreme Court at full strength of 38 as two judges take oath",
+      "summary": "Justice Ashwani Kumar Mishra and Additional Solicitor General K. M. Nataraj were sworn in as Supreme Court judges on 22 December, taking the Court to its full sanctioned strength of 38 including the Chief Justice of India. Chief Justice Surya Kant administered the oath in New Delhi, a day after the Centre notified the appointments. Justice Mishra was Chief Justice of the Punjab and Haryana High Court, with Allahabad as his parent High Court. The sanctioned strength was raised from 34 to 38 in 2026, first by ordinance in May and then by the Supreme Court (Number of Judges) Amendment Act.",
+      "examPoint": "Full strength 38 including CJI; new judges Ashwani Kumar Mishra and K. M. Nataraj; oath by CJI Surya Kant on 22 Dec 2026; strength raised 34 to 38 in 2026."
+    },
+    {
+      "category": "National",
+      "icon": "🏥",
+      "headline": "Rare diseases policy expanded: five more diseases, coverage rises to 68",
+      "summary": "The Union Health Ministry has expanded the National Policy for Rare Diseases, 2021 by adding five diseases, taking coverage from 63 to 68, PIB said on 22 December. The additions include LRBA deficiency, dyskeratosis congenita and congenital amegakaryocytic thrombocytopenia with inherited bone marrow failure syndromes in Group 1, and tuberous sclerosis and lysinuric protein intolerance in Group 2, with LRBA deficiency placed by treatment need. Eligible patients can get financial assistance of up to Rs 50 lakh per patient at 16 notified Centres of Excellence. The expansion followed a review by the Central Technical Committee for Rare Diseases under the Directorate General of Health Services.",
+      "examPoint": "NPRD 2021: 63 to 68 diseases; aid up to Rs 50 lakh per patient; 16 Centres of Excellence; Group 1 one-time curative, Group 2 long-term treatment."
+    },
+    {
+      "category": "National",
+      "icon": "🌾",
+      "headline": "Kisan Diwas today: National Farmers' Day marks Charan Singh's 124th birth anniversary",
+      "summary": "India observes Kisan Diwas, or National Farmers' Day, on 23 December to honour farmers and mark the 124th birth anniversary of former Prime Minister Chaudhary Charan Singh. Born on 23 December 1902 at Noorpur in Meerut district, Charan Singh served as India's fifth Prime Minister from July 1979 to January 1980 and is remembered for land reforms and farmers' rights. The Government of India designated 23 December as National Farmers' Day in 2001. Charan Singh received the Bharat Ratna posthumously in 2024, and his memorial in Delhi is Kisan Ghat.",
+      "examPoint": "Kisan Diwas 23 December; Chaudhary Charan Singh born 1902, fifth PM 1979-80; day designated in 2001; Bharat Ratna posthumous 2024; memorial Kisan Ghat."
+    },
+    {
+      "category": "International",
+      "icon": "🌍",
+      "headline": "63 Indians recruited into Russian Army have died, 122 still there: MEA",
+      "summary": "The Ministry of External Affairs said on 22 December that 63 Indian nationals recruited into the Russian Army have died, while 122 remain with Russian forces. MEA spokesperson Randhir Jaiswal said 325 Indians have been recruited so far, of whom 140 have returned after India's intervention, and mortal remains have come back in most cases. India remains in touch with the Russian side on the whereabouts of the 122 who remain. The MEA again cautioned citizens against job offers made by unscrupulous agents.",
+      "examPoint": "MEA 22 Dec 2026: 325 recruited, 140 returned, 63 died, 122 still with Russian forces; spokesperson Randhir Jaiswal."
+    },
+    {
+      "category": "International",
+      "icon": "🇧🇩",
+      "headline": "Sheikh Hasina says she may return to Bangladesh between 25 and 27 December",
+      "summary": "Former Bangladesh Prime Minister Sheikh Hasina has said she could return to Bangladesh on any day between 25 and 27 December, narrowing an earlier December timeframe, The Business Standard reported on 22 December. The Awami League shared her announcement in a post on X, quoting her address to a rally organised by the party in the United States, without giving a route or exact day. Border Guard Bangladesh said 135 platoons were deployed across 11 districts to maintain public order. Hasina left Bangladesh for India after the July-August 2024 student-led uprising, and the Bangladesh government has said she would need a presidential pardon if she returns after her conviction and death sentence.",
+      "examPoint": "Hasina return window 25-27 Dec 2026; Awami League chief; left Bangladesh in August 2024; BGB deployed 135 platoons in 11 districts."
     },
     {
       "category": "Economy",
-      "examPoint": "Trade deals: India-Canada, India-US and India-EU concluded within five days; India now has 10 FTAs; Canada investment commitment $250 billion, potential nearly $1 trillion with domestic funds.",
-      "headline": "Three trade agreements in five days; Canada commits $250 billion investment",
-      "icon": "🤝",
-      "summary": "India has concluded three landmark trade agreements - with Canada, the United States and the European Union - within a five-day period, Commerce and Industry Minister Piyush Goyal said on 21 December. India's 10 Free Trade Agreements show growing global confidence in the country as a trusted trade partner, he said, adding that sensitive sectors such as agriculture, fisheries, MSMEs, handicrafts and handlooms were protected. Canada has committed $250 billion in investment, which with domestic investment and debt financing could catalyse nearly $1 trillion of investment in infrastructure, manufacturing, clean energy and innovation. Farmers, small businesses, artisans and exporters are expected to gain from wider market access."
+      "icon": "📱",
+      "headline": "UPI hits 19,068 crore transactions worth Rs 239.59 lakh crore till November",
+      "summary": "Unified Payments Interface transactions reached 19,068.22 crore by volume and Rs 239.59 lakh crore by value in the current financial year up to November, the government told the Rajya Sabha on 22 December. Minister of State for Finance Pankaj Chaudhary gave the figures in a written reply. In the full financial year 2025-26, UPI recorded 24,161.69 crore transactions worth Rs 314.23 lakh crore. The reply also said Jan Dhan accounts rose to 59.77 crore as on 2 December 2026, from 42.20 crore in March 2021.",
+      "examPoint": "UPI till Nov 2026-27: 19,068.22 crore transactions, Rs 239.59 lakh crore; FY 2025-26: 24,161.69 crore, Rs 314.23 lakh crore; Jan Dhan 59.77 crore."
+    },
+    {
+      "category": "Economy",
+      "icon": "🌾",
+      "headline": "Millet exports rise to $61.57 million in 2025-26, reaching over 100 countries",
+      "summary": "India's millet exports rose to US$ 61.57 million, or Rs 543.40 crore, in 2025-26 and reached more than 100 countries, Minister of State for Commerce and Industry Jitin Prasada told the Lok Sabha, PIB said on 22 December. Export quantity increased to 138.69 thousand metric tonnes, from 132.99 thousand metric tonnes in 2023-24. The UAE was the largest destination with 22.4 per cent of export value, followed by Saudi Arabia at 12.7 per cent, Nepal at 7.8 per cent, the USA at 6.7 per cent and Morocco at 3.8 per cent. Together, the top five destinations accounted for 53.4 per cent of millet export value.",
+      "examPoint": "Millets (Shree Anna) 2025-26: $61.57 million, Rs 543.40 crore, 138.69 thousand MT, 100+ countries; top buyer UAE 22.4%."
     },
     {
       "category": "Sports",
-      "examPoint": "India vs Sri Lanka ODI series 2026: India won 2-1; 3rd ODI Ahmedabad, Gill 172*, Kohli 107* (57th ODI hundred), 273-run stand; T20Is: Rajkot 22 Dec, Kataka 24 Dec, Pune 27 Dec.",
-      "headline": "Gill 172 not out, Kohli 107 not out: India seal ODI series 2-1, T20Is begin today",
       "icon": "🏏",
-      "summary": "India beat Sri Lanka by nine wickets in the third ODI at Ahmedabad to clinch the three-match series 2-1, chasing 312 with 16 balls to spare at 314 for 1 in 47.2 overs. Captain Shubman Gill scored an unbeaten 172 off 157 balls and Virat Kohli made 107 not out, his 57th ODI century, in an unbroken 273-run partnership - India's highest in an ODI run chase. Gill was Player of the Match and Rohit Sharma Player of the Series. The tour now moves to three T20 Internationals, starting in Rajkot on 22 December, then Kataka on 24 December and Pune on 27 December."
+      "headline": "Axar 4/26, Abhishek 48: India beat Sri Lanka by five wickets in first T20I",
+      "summary": "India beat Sri Lanka by five wickets in the first T20 International at Rajkot on 22 December to take a 1-0 lead in the three-match series. Axar Patel took a career-best 4 for 26 as Sri Lanka were restricted to 168 for 8, with Kamindu Mendis scoring 58 and Lahiru Udara 45. Abhishek Sharma hit 48 off 19 balls and Ishan Kishan made 41 as India reached 169 for 5 in 16.3 overs, winning with 21 balls to spare. The second T20I will be played at Barabati Stadium, Cuttack, on 24 December.",
+      "examPoint": "1st T20I Rajkot: Sri Lanka 168/8, India 169/5 in 16.3 overs; Axar Patel 4/26 player of the match; 2nd T20I Cuttack 24 Dec."
     },
     {
       "category": "Sports",
-      "examPoint": "Khelo India Youth Games 2026 (Telangana): Maharashtra lead with 54 gold; Lodenga Ramu and Anamika Ajesh golden doubles with meet records; Odisha's Sunita Nayak girls' recurve archery gold; Diptimayee Das 100m hurdles silver.",
-      "headline": "Khelo India Youth Games: Maharashtra lead medals; Odisha's Sunita Nayak wins archery gold",
-      "icon": "🥇",
-      "summary": "Maharashtra topped the medal table at the Khelo India Youth Games 2026 in Telangana with 54 gold, 32 silver and 45 bronze medals, ahead of Haryana. Telangana's Lodenga Ramu and Kerala's Anamika Ajesh completed golden doubles with meet records in athletics, among 11 new meet records set. In archery at Khammam, Rajasthan emerged overall champions, while Odisha's Sunita Nayak won gold in the girls' individual recurve event. Odisha's Diptimayee Das also took silver in the girls' 100 metres hurdles in 14.03 seconds."
+      "icon": "🏆",
+      "headline": "Smriti Mandhana back to No. 1 in ICC Women's ODI batting rankings",
+      "summary": "India captain Smriti Mandhana has reclaimed the No. 1 spot in the ICC Women's ODI Batting Rankings in the update released on 22 December. Mandhana scored 40 at Paarl and 66 at Cape Town in the first two matches against South Africa, taking her to 761 rating points, ahead of South Africa captain Laura Wolvaardt on 747. This is Mandhana's seventh stint at the top, and she remains the only Indian apart from Mithali Raj to top the women's ODI batting rankings, the ICC said. West Indies captain Hayley Matthews also returned to No. 1 among ODI all-rounders.",
+      "examPoint": "Mandhana No. 1 ICC Women's ODI batter, 761 points; Wolvaardt second 747; seventh stint at top; only Indian besides Mithali Raj."
     },
     {
       "category": "Awards",
-      "examPoint": "National Mathematics Day: 22 December (Ramanujan born 22 Dec 1887, Erode); 2026 SASTRA-Ramanujan Award to Sarah Peluse (Stanford), $10,000; inaugural SASTRA-Ramanujan Medal to Ken Ono.",
-      "headline": "National Mathematics Day today; Sarah Peluse receives SASTRA-Ramanujan Award",
-      "icon": "🏆",
-      "summary": "India observes National Mathematics Day on 22 December, the birth anniversary of Srinivasa Ramanujan, who was born in Erode in 1887. Stanford University mathematician Sarah Peluse has received the 2026 SASTRA-Ramanujan Award at Kumbakonam for her work in arithmetic combinatorics and analytic number theory, carrying a cash prize of $10,000. University of Virginia professor Ken Ono received the inaugural SASTRA-Ramanujan Medal at the same international conference on Ramanujan. Peluse will deliver the Srinivasa Ramanujan Birthday Commemorative Lecture on 22 December."
+      "icon": "🍰",
+      "headline": "Chhena Poda 97th in TasteAtlas 100 Best Cakes, only Indian sweet on list",
+      "summary": "Odisha's Chhena Poda has secured 97th position in TasteAtlas' 100 Best Cakes in the World list in the TasteAtlas Awards 2026-27, becoming the only Indian sweet on the list. The baked cottage-cheese delicacy scored 3.72 out of 5 in rankings based on 18,494 valid ratings covering 416 cake varieties. Spain's Gazta tarta, or Basque cheesecake, topped the list. Chhena Poda is linked to Dasapalla in Nayagarh district and sweet-maker Sudarshan Sahoo, in whose honour Chhena Poda Dibasa is celebrated on 11 April, though the sweet still awaits a GI tag.",
+      "examPoint": "Chhena Poda: TasteAtlas Awards 2026-27, rank 97, rating 3.72/5, only Indian entry; Nayagarh origin; Chhena Poda Dibasa 11 April; GI tag awaited."
     },
     {
       "category": "Science",
-      "examPoint": "HTT-40 'Ankur': HAL-built basic trainer inducted at Air Force Station Tambaram on 22 Dec 2026; 70 aircraft for Rs 6,828.36 crore approved March 2023; supplements Pilatus PC-7 Mk II.",
-      "headline": "IAF inducts indigenous HTT-40 'Ankur' trainer at Tambaram today",
-      "icon": "✈️",
-      "summary": "The Indian Air Force formally inducts the indigenously developed HTT-40 basic trainer aircraft, named 'Ankur', at Air Force Station Tambaram near Chennai on 22 December. Built by Hindustan Aeronautics Limited, the two-seat turboprop will strengthen ab-initio training of new military pilots, supplementing the imported Pilatus PC-7 Mk II fleet. Chief of the Air Staff Air Chief Marshal Ashutosh Dixit and Training Command chief Air Marshal S. Shrinivas will attend and fly the aircraft. The Cabinet had approved procurement of 70 HTT-40 aircraft from HAL for Rs 6,828.36 crore in March 2023."
+      "icon": "💻",
+      "headline": "India's first indigenous 10-qubit quantum processor unveiled in Amaravati",
+      "summary": "India's first indigenously designed 10-qubit superconducting quantum processor was unveiled at the Quantum Leap Day event in Amaravati on 21 December. The processor was jointly developed by Srsti Quantum and the SRM Institute of Science and Technology and was presented under the Amaravati Quantum Valley initiative in the presence of Andhra Pradesh Chief Minister N. Chandrababu Naidu. The event also saw indigenous quantum control systems, the open-source Bharat Quantum OS and plans for an Open Quantum Foundry in Amaravati. Export orders for Amaravati-made quantum systems to buyers in the United States and Europe were also flagged off.",
+      "examPoint": "10-qubit superconducting processor, Amaravati, 21 Dec 2026; Srsti Quantum + SRMIST; Bharat Quantum OS; Open Quantum Foundry planned."
     },
     {
       "category": "Science",
-      "examPoint": "Antibiotic adjuvant peptides: Bose Institute team led by Prof. Anirban Bhunia; 23-amino-acid peptides weaken Gram-negative outer membrane; half-dose tobramycin worked like full dose in mouse model; published in Small, 2026.",
-      "headline": "Designed peptides may revive existing antibiotics against resistant bacteria",
-      "icon": "💊",
-      "summary": "Researchers led by Prof. Anirban Bhunia of Bose Institute, Kolkata, have designed peptides that weaken the outer membrane of Gram-negative bacteria so existing antibiotics can reach their targets. The 23-amino-acid peptides do not kill bacteria directly; they act as adjuvants, triggering bacterial aggregation and self-assembling into amyloid-like structures on the membrane. In a mouse model of corneal infection, half the usual dose of tobramycin with the peptides reduced bacterial levels about as well as the full dose alone. The work, published in the journal Small in 2026, offers a way to extend the life of current antibiotics amid rising antimicrobial resistance."
+      "icon": "🐊",
+      "headline": "National Action Plan for Gharial 2026-2036 released at NBWL meeting",
+      "summary": "The National Action Plan for Gharial (2026-2036) and a Gharial Progress Report 2026 were released at the 93rd meeting of the Standing Committee of the National Board for Wildlife in New Delhi on 22 December, PIB said. Union Environment Minister Bhupender Yadav chaired the meeting, which considered 52 proposals across 14 categories in and around protected areas, tiger reserves, wildlife corridors and eco-sensitive zones. The Wildlife Institute of India publications set out a framework for in-situ conservation, environmental flows, nesting-habitat protection, captive breeding, reintroduction and inter-State coordination. The Standing Committee also approved an expert committee to identify standard generic and site-specific clearance conditions.",
+      "examPoint": "93rd SC-NBWL, New Delhi, 22 Dec 2026, chaired by Bhupender Yadav; 52 proposals; Gharial Action Plan 2026-2036 by WII; NBWL under Wild Life (Protection) Act, 1972."
     }
   ],
   "archive": [
+    {
+      "date": "2026-12-22",
+      "label": "22 Dec 2026",
+      "items": [
+        {
+          "category": "Odisha",
+          "examPoint": "Mahanadi: affidavits by 28 Dec 2026; five-State Chief Secretaries' meeting 31 Dec chaired by Home Secretary Govind Mohan; Tribunal tenure ends 13 Jan; CWC monsoon ratio Odisha 60.74% : Chhattisgarh 39.26%.",
+          "headline": "Mahanadi dispute: affidavits by 28 December, five-State meeting on 31 December",
+          "icon": "🌊",
+          "summary": "Odisha and Chhattisgarh have been asked to file affidavits through their Chief Secretaries by 28 December, stating their positions on the Central Water Commission's final report on Mahanadi water sharing. The Mahanadi Water Disputes Tribunal will hear the matter next on 28 December, and Union Home Secretary Govind Mohan will chair a meeting of the Chief Secretaries of five basin States - Odisha, Chhattisgarh, Jharkhand, Maharashtra and Madhya Pradesh - on 31 December. Odisha Advocate General Pitambar Acharya said after the 21 December hearing that a solution is likely before the Tribunal's tenure ends on 13 January. The Commission has recommended a monsoon sharing ratio of 60.74 per cent for Odisha and 39.26 per cent for Chhattisgarh."
+        },
+        {
+          "category": "Odisha",
+          "examPoint": "Barabati rebuild: Rs 1,200 crore (Rs 800 crore stadium + Rs 400 crore retractable roof), 60,000 seats, Kataka; OCA proposal; land transfer needs State Cabinet approval; target before 2029.",
+          "headline": "Barabati Stadium Rs 1,200 crore rebuild plan: 60,000 seats, retractable roof",
+          "icon": "🏟️",
+          "summary": "The Odisha Cricket Association has proposed rebuilding Barabati Stadium in Kataka as a 60,000-seat all-weather venue at an estimated cost of Rs 1,200 crore. The plan is in two phases - Rs 800 crore for the new stadium and Rs 400 crore for a retractable roof - with air-conditioning and modern spectator facilities, and completion targeted before 2029. A London-based firm is preparing the Detailed Project Report, expected by the end of January. The stadium land is registered with the Odisha Olympic Association, so State Cabinet approval is needed for its transfer before the project can proceed."
+        },
+        {
+          "category": "Odisha",
+          "examPoint": "IMD Odisha fog: yellow warning, dense fog 21-25 Dec 2026 (Sundargarh, Jharsuguda, Kandhamal, Kalahandi, Koraput, later Kataka-Khordha); visibility 50 m Koraput; warming by 2-3°C around 26-27 Dec.",
+          "headline": "IMD yellow warning: dense fog in Odisha districts till 25 December",
+          "icon": "🌫️",
+          "summary": "The India Meteorological Department has issued a yellow warning for dense fog in parts of Odisha this week, with light to moderate fog expected in the early morning hours in different districts between 21 and 25 December. Dense fog is likely in Sundargarh, Jharsuguda, Kandhamal, Kalahandi and Koraput on 21 and 22 December, extending to Kataka and Khordha during 23 to 25 December. Visibility had already dropped to 50 metres in Koraput and 100 metres in Paralakhemundi. Minimum temperatures are expected to rise by 2 to 3 degrees Celsius around 26 and 27 December as the cold spell eases."
+        },
+        {
+          "category": "National",
+          "examPoint": "PM Varanasi 22 Dec 2026: CM Kamal Yojana first Rs 10,000 instalment (total up to Rs 20,000 in two parts); Rani Laxmibai Scooty Yojana about 2,500 students; 100-bed Sadguru Netra Chikitsalaya; Banas Dairy bonus about Rs 105 crore.",
+          "headline": "PM in Varanasi today: Kamal Yojana first instalment, scooties for 2,500 students",
+          "icon": "🏛️",
+          "summary": "Prime Minister Narendra Modi visits Varanasi on 22 December to inaugurate the 100-bed Sadguru Netra Chikitsalaya at Kashi and join the Nari Samman Karyakram at Sampurnanand Sanskrit Vishwavidyalaya. He will transfer the first instalment of Rs 10,000 under the CM Kamal Yojana, which gives eligible women grant assistance of up to Rs 20,000 in two instalments for livelihood and self-employment, with bank-linked credit support. He will also distribute scooties, with registration and insurance, to around 2,500 meritorious female students under the Rani Laxmibai Scooty Yojana, and transfer about Rs 105 crore as bonus to over 4 lakh milk producers of Banas Dairy."
+        },
+        {
+          "category": "National",
+          "examPoint": "VISTAR: Viksit Bharat Initiative for Statistical Transformation, Analytics and Research; Rs 4,371.10 crore, FY2026-27 to FY2030-31; MoSPI; 3 components including Economic Census; 59 surveys planned.",
+          "headline": "Cabinet approves VISTAR scheme of Rs 4,371.10 crore to modernise statistics",
+          "icon": "📊",
+          "summary": "The Union Cabinet has approved the Viksit Bharat Initiative for Statistical Transformation, Analytics and Research (VISTAR) for 2026-27 to 2030-31 with an outlay of Rs 4,371.10 crore. The scheme will build a dynamic, real-time official statistical system with better timeliness, data granularity and AI-ready datasets under the Ministry of Statistics and Programme Implementation. It has three components - comprehensive statistical operations, support for statistical strengthening, and the Economic Census with States and Union Territories. About 59 surveys are envisaged during 2026-31, against 43 in the previous cycle."
+        },
+        {
+          "category": "National",
+          "examPoint": "Jal Jeevan Mission: 16.01 crore (82.73%) rural households with tap water as on 15 Dec 2026; JJM 2.0 extended to Dec 2028; service level 55 LPCD; started Aug 2019 at 16.72%.",
+          "headline": "Jal Jeevan Mission: 16.01 crore rural households now have tap water",
+          "icon": "🚰",
+          "summary": "About 16.01 crore of India's 19.35 crore rural households, or 82.73 per cent, had tap water connections as on 15 December 2026, up from only 3.24 crore (16.72 per cent) when the Jal Jeevan Mission began in August 2019. The Union Cabinet has approved Jal Jeevan Mission 2.0 up to December 2028 with an enhanced outlay, shifting focus from creating infrastructure to assured service delivery at 55 litres per capita per day. Community assessment through Jal Seva Aankalan and Jal Arpan of completed schemes, already held in 24,104 villages, will strengthen local ownership and maintenance."
+        },
+        {
+          "category": "International",
+          "examPoint": "India-Egypt defence talks: 21 Dec 2026, New Delhi; Rajnath Singh and Lt Gen Ashraf Salem Zaher; navies exchanged hydrography Implementing Arrangements; Strategic Partnership since 2023.",
+          "headline": "India-Egypt defence talks: navies exchange hydrography arrangements",
+          "icon": "🤝",
+          "summary": "Defence Minister Rajnath Singh held bilateral talks with Egypt's Minister of Defense and Military Production, Lieutenant General Ashraf Salem Zaher, in New Delhi on 21 December. The two sides welcomed the exchange of Implementing Arrangements on Hydrography between the Indian and Egyptian navies to support regional peace and maritime security. They discussed expanding defence industrial collaboration, including co-production and supply-chain integration, and new areas such as cyber and military medicine, training and larger bilateral exercises. Egypt's Defence Minister invited Rajnath Singh to visit Egypt."
+        },
+        {
+          "category": "International",
+          "examPoint": "Indian seafarers: 40 safe (21 on MT SHT2 off Iraq, 20 Dec; 19 on MT RUHA GAS, Red Sea, 19 Dec); confirmed by Minister Sarbananda Sonowal on 21 Dec 2026; no casualties.",
+          "headline": "All 40 Indian seafarers safe after attacks on two tankers",
+          "icon": "🚢",
+          "summary": "All 40 Indian seafarers aboard two tankers attacked in West Asian waters are safe, Union Ports, Shipping and Waterways Minister Sarbananda Sonowal confirmed on 21 December. Twenty-one Indians were on the Marshall Islands-flagged oil product tanker MT SHT2, targeted in a drone attack near Khor Al Zubair Outer Port Limits in Iraq on 20 December. Another 19 were on the Mozambique-flagged LPG tanker MT RUHA GAS, hit by a projectile while moored at Ras Isa Terminal in the Red Sea on 19 December. No casualties were reported on either vessel, and the government is monitoring both situations with the ship management companies."
+        },
+        {
+          "category": "Economy",
+          "examPoint": "Index of Core Industries Nov 2026: +4.5% (provisional), Oct 2026 revised +11.6%; Apr-Nov 2026 +5.9%; base year 2022-23; electricity highest at +12.1%.",
+          "headline": "Core industries grow 4.5 per cent in November 2026",
+          "icon": "🏭",
+          "summary": "The Index of Core Industries grew 4.5 per cent year-on-year in November 2026 on a provisional basis, slower than the revised 11.6 per cent growth recorded in October 2026. Electricity led with 12.1 per cent growth, followed by iron ore at 5.3 per cent, coal at 5.1 per cent, refinery products at 5.0 per cent and steel at 4.6 per cent, while natural gas, crude oil, fertilisers and cement contracted. Cumulative growth during April-November 2026 was 5.9 per cent, against 2.4 per cent in the same period last year. The index, with base year 2022-23, covers nine core sectors including coal, steel, cement and electricity."
+        },
+        {
+          "category": "Economy",
+          "examPoint": "Trade deals: India-Canada, India-US and India-EU concluded within five days; India now has 10 FTAs; Canada investment commitment $250 billion, potential nearly $1 trillion with domestic funds.",
+          "headline": "Three trade agreements in five days; Canada commits $250 billion investment",
+          "icon": "🤝",
+          "summary": "India has concluded three landmark trade agreements - with Canada, the United States and the European Union - within a five-day period, Commerce and Industry Minister Piyush Goyal said on 21 December. India's 10 Free Trade Agreements show growing global confidence in the country as a trusted trade partner, he said, adding that sensitive sectors such as agriculture, fisheries, MSMEs, handicrafts and handlooms were protected. Canada has committed $250 billion in investment, which with domestic investment and debt financing could catalyse nearly $1 trillion of investment in infrastructure, manufacturing, clean energy and innovation. Farmers, small businesses, artisans and exporters are expected to gain from wider market access."
+        },
+        {
+          "category": "Sports",
+          "examPoint": "India vs Sri Lanka ODI series 2026: India won 2-1; 3rd ODI Ahmedabad, Gill 172*, Kohli 107* (57th ODI hundred), 273-run stand; T20Is: Rajkot 22 Dec, Kataka 24 Dec, Pune 27 Dec.",
+          "headline": "Gill 172 not out, Kohli 107 not out: India seal ODI series 2-1, T20Is begin today",
+          "icon": "🏏",
+          "summary": "India beat Sri Lanka by nine wickets in the third ODI at Ahmedabad to clinch the three-match series 2-1, chasing 312 with 16 balls to spare at 314 for 1 in 47.2 overs. Captain Shubman Gill scored an unbeaten 172 off 157 balls and Virat Kohli made 107 not out, his 57th ODI century, in an unbroken 273-run partnership - India's highest in an ODI run chase. Gill was Player of the Match and Rohit Sharma Player of the Series. The tour now moves to three T20 Internationals, starting in Rajkot on 22 December, then Kataka on 24 December and Pune on 27 December."
+        },
+        {
+          "category": "Sports",
+          "examPoint": "Khelo India Youth Games 2026 (Telangana): Maharashtra lead with 54 gold; Lodenga Ramu and Anamika Ajesh golden doubles with meet records; Odisha's Sunita Nayak girls' recurve archery gold; Diptimayee Das 100m hurdles silver.",
+          "headline": "Khelo India Youth Games: Maharashtra lead medals; Odisha's Sunita Nayak wins archery gold",
+          "icon": "🥇",
+          "summary": "Maharashtra topped the medal table at the Khelo India Youth Games 2026 in Telangana with 54 gold, 32 silver and 45 bronze medals, ahead of Haryana. Telangana's Lodenga Ramu and Kerala's Anamika Ajesh completed golden doubles with meet records in athletics, among 11 new meet records set. In archery at Khammam, Rajasthan emerged overall champions, while Odisha's Sunita Nayak won gold in the girls' individual recurve event. Odisha's Diptimayee Das also took silver in the girls' 100 metres hurdles in 14.03 seconds."
+        },
+        {
+          "category": "Awards",
+          "examPoint": "National Mathematics Day: 22 December (Ramanujan born 22 Dec 1887, Erode); 2026 SASTRA-Ramanujan Award to Sarah Peluse (Stanford), $10,000; inaugural SASTRA-Ramanujan Medal to Ken Ono.",
+          "headline": "National Mathematics Day today; Sarah Peluse receives SASTRA-Ramanujan Award",
+          "icon": "🏆",
+          "summary": "India observes National Mathematics Day on 22 December, the birth anniversary of Srinivasa Ramanujan, who was born in Erode in 1887. Stanford University mathematician Sarah Peluse has received the 2026 SASTRA-Ramanujan Award at Kumbakonam for her work in arithmetic combinatorics and analytic number theory, carrying a cash prize of $10,000. University of Virginia professor Ken Ono received the inaugural SASTRA-Ramanujan Medal at the same international conference on Ramanujan. Peluse will deliver the Srinivasa Ramanujan Birthday Commemorative Lecture on 22 December."
+        },
+        {
+          "category": "Science",
+          "examPoint": "HTT-40 'Ankur': HAL-built basic trainer inducted at Air Force Station Tambaram on 22 Dec 2026; 70 aircraft for Rs 6,828.36 crore approved March 2023; supplements Pilatus PC-7 Mk II.",
+          "headline": "IAF inducts indigenous HTT-40 'Ankur' trainer at Tambaram today",
+          "icon": "✈️",
+          "summary": "The Indian Air Force formally inducts the indigenously developed HTT-40 basic trainer aircraft, named 'Ankur', at Air Force Station Tambaram near Chennai on 22 December. Built by Hindustan Aeronautics Limited, the two-seat turboprop will strengthen ab-initio training of new military pilots, supplementing the imported Pilatus PC-7 Mk II fleet. Chief of the Air Staff Air Chief Marshal Ashutosh Dixit and Training Command chief Air Marshal S. Shrinivas will attend and fly the aircraft. The Cabinet had approved procurement of 70 HTT-40 aircraft from HAL for Rs 6,828.36 crore in March 2023."
+        },
+        {
+          "category": "Science",
+          "examPoint": "Antibiotic adjuvant peptides: Bose Institute team led by Prof. Anirban Bhunia; 23-amino-acid peptides weaken Gram-negative outer membrane; half-dose tobramycin worked like full dose in mouse model; published in Small, 2026.",
+          "headline": "Designed peptides may revive existing antibiotics against resistant bacteria",
+          "icon": "💊",
+          "summary": "Researchers led by Prof. Anirban Bhunia of Bose Institute, Kolkata, have designed peptides that weaken the outer membrane of Gram-negative bacteria so existing antibiotics can reach their targets. The 23-amino-acid peptides do not kill bacteria directly; they act as adjuvants, triggering bacterial aggregation and self-assembling into amyloid-like structures on the membrane. In a mouse model of corneal infection, half the usual dose of tobramycin with the peptides reduced bacterial levels about as well as the full dose alone. The work, published in the journal Small in 2026, offers a way to extend the life of current antibiotics amid rising antimicrobial resistance."
+        }
+      ]
+    },
     {
       "date": "2026-12-21",
       "label": "21 Dec 2026",
