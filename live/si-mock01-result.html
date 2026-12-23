@@ -5,11 +5,12 @@
 .card{background:#fff;border:1px solid #ead9b8;border-radius:14px;padding:16px;margin:14px 0}table{width:100%;border-collapse:collapse}td,th{padding:8px;border-bottom:1px solid #eee}
 button{background:var(--maroon);color:#fff;border:0;border-radius:10px;padding:11px 16px;font-weight:700;cursor:pointer}
 @media print{button{display:none}body{background:#fff}}@media(prefers-color-scheme:dark){body{background:#171310;color:#f3e9d7}.card{background:#241d18}}
-</style></head><body><header><h1>🏆 Odisha Police SI Mock 01 Result · All Odisha Rank</h1></header><div class="wrap">
+</style><link rel="canonical" href="https://odishavirtuallibrary.in/live/si-mock01-result.html"><meta property="og:type" content="website"><meta property="og:site_name" content="Odisha Virtual Library"><meta property="og:title" content="Odisha Police SI Mock 01 Result · All Odisha Rank · OVL"><meta property="og:description" content="Odisha Police SI 2026 FREE Full Mock result, All Odisha Rank, leaderboard and answer key with solutions — Odisha Virtual Library."><meta property="og:url" content="https://odishavirtuallibrary.in/live/si-mock01-result.html"><meta property="og:image" content="https://odishavirtuallibrary.in/icon-512.png"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="Odisha Police SI Mock 01 Result · All Odisha Rank · OVL"><meta name="twitter:description" content="Odisha Police SI 2026 FREE Full Mock result, All Odisha Rank, leaderboard and answer key with solutions — Odisha Virtual Library."><meta name="twitter:image" content="https://odishavirtuallibrary.in/icon-512.png"></head><body><header><h1>🏆 Odisha Police SI Mock 01 Result · All Odisha Rank</h1></header><div class="wrap">
 <div class="card" id="mine">Loading result…</div>
 <div class="card"><h2>Leaderboard · Top 200</h2><div id="board">Loading…</div></div>
 <div class="card"><h2>Answer Key &amp; Solutions</h2><button onclick="window.print()">Download / Print Answer Key (PDF)</button>
 <button id="share">Share Rank Card</button><div id="sol"></div></div>
+<div class="card"><h2>📝 Practice this paper FREE</h2><p>SI Free Full Mock 01 (Practice) — Paper 1: General English &amp; Odia (100 Q) · Paper 2: General Studies (200 Q). Practice mode with solutions, no registration.</p><p><a href="si-mock01-practice.html"><button type="button">▶ Start FREE Practice</button></a></p></div>
 <p><a href="si-mock01.html">← Live Test page</a> · <a href="../index.html">OVL Home</a></p></div>
 <script>
 const API="https://ovl-live.bunnytapas.workers.dev"; // same Worker URL as si-mock01.html
@@ -38,7 +39,7 @@ async function load(){
   else{
    const names={1:"Paper I · General English & Odia Language (100 Q)",2:"Paper II · General Studies (200 Q)"};
    const solPapers=(s.solutions&&s.solutions.papers)||s.solutions||{};
-   const wp=s.questions||s.papers||null; // worker sends questions with solutions after result; never static for mock02
+   const wp=s.papers||null; // worker sends questions with solutions after result; never static for mock02
    let html="",missing=false;
    for(const p of [1,2,3]){
     let paper=wp?(wp["p"+p]||wp[p]||wp[p-1]):null;
