@@ -38,7 +38,7 @@ async function load(){
   else{
    const names={1:"Paper I · General English & Odia Language (100 Q)",2:"Paper II · General Studies (200 Q)"};
    const solPapers=(s.solutions&&s.solutions.papers)||s.solutions||{};
-   const wp=s.papers||null; // worker sends questions with solutions after result; never static for mock02
+   const wp=s.questions||s.papers||null; // worker sends questions with solutions after result; never static for mock02
    let html="",missing=false;
    for(const p of [1,2,3]){
     let paper=wp?(wp["p"+p]||wp[p]||wp[p-1]):null;
