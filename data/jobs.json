@@ -1,5 +1,381 @@
 [
  {
+  "id": "ossc-assistant-lecturer-instructor-2026",
+  "title": "OSSC Assistant Lecturer & Instructor Recruitment 2026 — 18 Posts, Apply 5 Jan to 7 Feb 2027",
+  "org": "Odisha Staff Selection Commission (OSSC)",
+  "category": "Teaching",
+  "status": "Upcoming",
+  "advtNo": "Advertisement No. IIE-94/2026-4687/OSSC dated 23.12.2026 (Post Code: 511)",
+  "postedOn": "2026-12-24",
+  "lastChecked": "2026-12-24",
+  "posts": [
+   {
+    "name": "Assistant Lecturer in Tabla",
+    "vacancies": 4,
+    "payLevel": "Group-B, Level-9, Cell-1 of ORSP, 2017",
+    "payScale": ""
+   },
+   {
+    "name": "Assistant Lecturer in Odissi Vocal",
+    "vacancies": 2,
+    "payLevel": "Group-B, Level-9, Cell-1 of ORSP, 2017",
+    "payScale": ""
+   },
+   {
+    "name": "Assistant Lecturer in Odissi Pakhwaj",
+    "vacancies": 3,
+    "payLevel": "Group-B, Level-9, Cell-1 of ORSP, 2017",
+    "payScale": ""
+   },
+   {
+    "name": "Instructor in Oil Painting",
+    "vacancies": 1,
+    "payLevel": "Group-B, Level-9, Cell-1 of ORSP, 2017",
+    "payScale": ""
+   },
+   {
+    "name": "Instructor in Painting",
+    "vacancies": 1,
+    "payLevel": "Group-B, Level-9, Cell-1 of ORSP, 2017",
+    "payScale": ""
+   },
+   {
+    "name": "Instructor in Indian Painting",
+    "vacancies": 2,
+    "payLevel": "Group-B, Level-9, Cell-1 of ORSP, 2017",
+    "payScale": ""
+   },
+   {
+    "name": "Instructor in Applied Art",
+    "vacancies": 1,
+    "payLevel": "Group-B, Level-9, Cell-1 of ORSP, 2017",
+    "payScale": ""
+   },
+   {
+    "name": "Instructor in Graphic Art",
+    "vacancies": 3,
+    "payLevel": "Group-B, Level-9, Cell-1 of ORSP, 2017",
+    "payScale": ""
+   },
+   {
+    "name": "Instructor in Modelling & Sculpture",
+    "vacancies": 1,
+    "payLevel": "Group-B, Level-9, Cell-1 of ORSP, 2017",
+    "payScale": ""
+   }
+  ],
+  "totalVacancies": 18,
+  "vacancyBreakup": "Total 18 (Women 3): UR 12 (W-3), SEBC Nil, SC 01, ST 05. One Assistant Lecturer in Tabla vacancy reserved for PwD Category-III.",
+  "dates": {
+   "notification": "2026-12-23",
+   "applyStart": "2027-01-05",
+   "applyEnd": "2027-02-07",
+   "feeLastDate": "2027-02-04",
+   "correction": "Editing of online application form till 10.02.2027",
+   "admitCard": "",
+   "exam": "As per official notification — not announced yet",
+   "answerKey": "",
+   "result": ""
+  },
+  "fee": [
+   {
+    "category": "All candidates except SC/ST/PwD",
+    "amount": "₹500"
+   },
+   {
+    "category": "SC/ST/PwD",
+    "amount": "Nil (exempted)"
+   }
+  ],
+  "feeMode": "Online through Odisha Treasury portal linked with the online application form, 05.01.2027 to 04.02.2027; fee refunded to candidates who actually appear in the first stage of recruitment examination",
+  "age": {
+   "min": "21 years",
+   "max": "42 years",
+   "asOn": "2026-01-01",
+   "relaxation": "5 years for SEBC/SC/ST/Women; 10 years for PwD; ex-servicemen by total defence service period (only one most-beneficial relaxation)"
+  },
+  "qualification": "Post-wise Bachelor's Degree: Assistant Lecturer posts — Bachelor's Degree in Music / Performing Art in the concerned subject (Tabla, Odissi Vocal, Odissi Pakhwaj). Instructor posts — Bachelor's Degree in Visual Art in the concerned subject (Oil Painting/Painting, Indian Painting, Applied Art, Graphic Art/Print Making, Modelling & Sculpture). Candidate must be able to read, write and speak Odia as prescribed in the advertisement. Posts are in Utkal Sangeet Mahavidyalaya and Arts & Crafts Colleges/Schools under the Odia Language, Literature and Culture Department.",
+  "qualificationShort": "Bachelor's in Music/Performing Art/Visual Art (post-wise)",
+  "salary": "Group-B, Pay Matrix Level-9, Cell-1 of ORSP, 2017",
+  "selectionProcess": [
+   "Stage-I: Written Examination (technical paper; syllabus in Annexure-D of advertisement)",
+   "Stage-II: Practical Test (50 marks, qualifying — 25 marks; syllabus in Annexure-E)",
+   "Stage-III: Certificate Verification"
+  ],
+  "examPattern": [],
+  "syllabus": [
+   {
+    "subject": "Written / Practical syllabus",
+    "topics": [
+     "Technical paper syllabus is given in Annexure-D of the official advertisement",
+     "Practical Test syllabus is given in Annexure-E of the official advertisement"
+    ]
+   }
+  ],
+  "howToApply": [
+   "Apply online only at www.ossc.gov.in (Post Code 511); no physical/hard copy to be submitted",
+   "Online Registration: 05.01.2027 to 04.02.2027",
+   "Payment of examination fees: 05.01.2027 to 04.02.2027",
+   "Submission of Online Application Form: 05.01.2027 to 07.02.2027 (by 23:59 hours)",
+   "Editing of Online Application Form: 05.01.2027 to 10.02.2027",
+   "Candidates may apply for more than one post if eligible; post preference submitted is final"
+  ],
+  "documents": [
+   "Photo",
+   "Signature",
+   "Educational qualification certificates and mark sheets",
+   "HSC certificate (date of birth/age)",
+   "Odia language certificate",
+   "Caste/category certificate (if applicable)",
+   "PwD / Ex-Serviceman certificate (if applicable)"
+  ],
+  "links": {
+   "officialNotificationPdf": "https://www.ossc.gov.in/Public/OSSC/Default.aspx",
+   "applyOnline": "https://www.ossc.gov.in/",
+   "officialWebsite": "https://www.ossc.gov.in/",
+   "syllabusPdf": "",
+   "admitCard": "",
+   "answerKey": "",
+   "result": ""
+  },
+  "ovlPractice": [
+   {
+    "label": "Free Daily Quiz",
+    "url": "/daily-quiz.html"
+   }
+  ],
+  "faq": [
+   {
+    "q": "How many posts?",
+    "a": "18 Group-B posts (Women 3) — Assistant Lecturer 9 and Instructor 9 across 9 disciplines."
+   },
+   {
+    "q": "What is the last date?",
+    "a": "Online registration and fee payment till 04.02.2027; submission of online application form till 07.02.2027 (23:59 hours); editing till 10.02.2027. Applications open 05.01.2027."
+   },
+   {
+    "q": "What is the qualification?",
+    "a": "Post-wise Bachelor's Degree in Music/Performing Art (Assistant Lecturer) or Visual Art (Instructor) in the concerned subject, with prescribed Odia language qualification."
+   },
+   {
+    "q": "What is the age limit?",
+    "a": "21–42 years as on 01.01.2026, with relaxation as per advertisement."
+   },
+   {
+    "q": "What is the fee?",
+    "a": "₹500 for candidates other than SC/ST/PwD (refunded if you actually appear in the first stage); SC/ST/PwD exempted."
+   },
+   {
+    "q": "Where to apply?",
+    "a": "Only online at www.ossc.gov.in from 05.01.2027. No hard copy."
+   }
+  ],
+  "importantNotes": [
+   "Updated 24 Dec: OSSC published Advertisement No. IIE-94/2026-4687/OSSC dated 23.12.2026 for 18 Assistant Lecturer & Instructor posts (Post Code 511). Online application opens 05.01.2027 — do not pay anyone for applying before the official link is live.",
+   "Data source: Official OSSC Advertisement No. IIE-94/2026-4687/OSSC dated 23.12.2026, read from the official PDF on ossc.gov.in What's New (PDF is served by postback from the official listing, so the official listing URL is given)."
+  ]
+ },
+ {
+  "id": "ibps-csa-xvi-prelim-scores-updated-vacancies-2026",
+  "title": "IBPS CRP CSA-XVI — Prelims Scores Out + Updated Vacancies (Odisha 441), Corrigendum 23 Dec 2026",
+  "org": "Institute of Banking Personnel Selection (IBPS)",
+  "category": "Bank",
+  "status": "Result",
+  "advtNo": "CRP-CSA-XVI; Corrigendum dated 23.12.2026 (Detailed Notification dated 01.08.2026)",
+  "postedOn": "2026-12-24",
+  "lastChecked": "2026-12-24",
+  "posts": [
+   {
+    "name": "Customer Service Associate (CSA) in Participating Public Sector Banks — Odisha vacancies (updated, indicative)",
+    "vacancies": 441,
+    "payLevel": "",
+    "payScale": ""
+   }
+  ],
+  "totalVacancies": 441,
+  "vacancyBreakup": "Odisha updated vacancies as on 23.12.2026 (Annexure-I): Total 441 — SC 67, ST 88, OBC (NCL) 52, EWS 39, UR 195. Bank-wise Odisha: Canara Bank 100, Punjab National Bank 85, Bank of India 48, Indian Bank 45, Indian Overseas Bank 41, Bank of Baroda 38, UCO Bank 26, Union Bank of India 26, Central Bank of India 19, Bank of Maharashtra 8, Punjab & Sind Bank 5. Vacancies are indicative/anticipated; provisional allotment will be on actual vacancies reported by the banks.",
+  "dates": {
+   "notification": "2026-08-01",
+   "applyStart": "",
+   "applyEnd": "",
+   "feeLastDate": "",
+   "correction": "",
+   "admitCard": "",
+   "exam": "Online Preliminary Examination — scores released 23 Dec 2026; Main Exam call letter already released 19 Dec 2026",
+   "answerKey": "",
+   "result": "2026-12-23"
+  },
+  "fee": [],
+  "feeMode": "",
+  "age": {
+   "min": "",
+   "max": "",
+   "asOn": "",
+   "relaxation": "As per official notification"
+  },
+  "qualification": "Only candidates who applied under CRP-CSA-XVI can check their Preliminary Examination scores by logging in on the official IBPS website. This update is about prelims scores and updated indicative vacancies; it is not a fresh application.",
+  "qualificationShort": "See official notice",
+  "salary": "As per official notification — not announced yet",
+  "selectionProcess": [
+   "Online Preliminary Examination (scores out 23 Dec 2026)",
+   "Online Main Examination (call letter released 19 Dec 2026)",
+   "Provisional Allotment on actual vacancies"
+  ],
+  "examPattern": [],
+  "syllabus": [],
+  "howToApply": [
+   "Open the official IBPS CRP CSA-XVI page linked on this page.",
+   "Click 'Scores of Online Preliminary Examination for CRP-CSA-XVI' (23 Dec 2026).",
+   "Login with Registration No / Roll No and Password / Date of Birth and view/print your score.",
+   "For updated vacancies, open the official Corrigendum and Annexure-I PDFs linked on this page and check the Odisha table."
+  ],
+  "documents": [
+   "Registration / Roll Number",
+   "Password / Date of Birth (for login)",
+   "Valid photo ID proof"
+  ],
+  "links": {
+   "officialNotificationPdf": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf",
+   "applyOnline": "",
+   "officialWebsite": "https://www.ibps.in/index.php/clerical-cadre-xvi/",
+   "syllabusPdf": "",
+   "admitCard": "https://www.ibps.in/index.php/clerical-cadre-xvi/",
+   "answerKey": "",
+   "result": "https://www.ibps.in/index.php/clerical-cadre-xvi/"
+  },
+  "ovlPractice": [
+   {
+    "label": "Free Daily Quiz",
+    "url": "/daily-quiz.html"
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is new?",
+    "a": "IBPS released CRP-CSA-XVI Preliminary Examination scores on 23 Dec 2026 and updated indicative vacancies by corrigendum dated 23.12.2026."
+   },
+   {
+    "q": "How many Odisha vacancies now?",
+    "a": "441 updated indicative vacancies for Odisha (SC 67, ST 88, OBC-NCL 52, EWS 39, UR 195) as per Annexure-I dated 23.12.2026."
+   },
+   {
+    "q": "Where to check my score?",
+    "a": "Only on the official IBPS CRP CSA-XVI page linked here, by logging in with your registration/roll number and password/date of birth."
+   },
+   {
+    "q": "Are these vacancies final?",
+    "a": "No. IBPS says they are indicative and anticipated; provisional allotment will be based on actual vacancies reported by Participating Public Sector Banks."
+   },
+   {
+    "q": "Is this a fresh application?",
+    "a": "No. Only candidates who already applied under CRP-CSA-XVI are concerned."
+   }
+  ],
+  "importantNotes": [
+   "Updated 24 Dec: IBPS released Scores of Online Preliminary Examination for CRP-CSA-XVI on 23 Dec 2026, and by Corrigendum dated 23.12.2026 updated the indicative vacancies in Annexure-I. Odisha updated total is 441. All other terms of the Detailed Notification dated 01.08.2026 remain unchanged.",
+   "Data source: Official IBPS CRP Updates page and CRP CSA-XVI page (ibps.in), Corrigendum dated 23.12.2026 and Annexure-I Updated Vacancies as on 23.12.2026 (official PDFs linked on this page)."
+  ]
+ },
+ {
+  "id": "upsc-epfo-apfc-provisional-answer-key-2026",
+  "title": "UPSC EPFO APFC Recruitment Test — Provisional Answer Key Out (80 Posts)",
+  "org": "Union Public Service Commission (UPSC)",
+  "category": "Central Govt",
+  "status": "Answer Key",
+  "advtNo": "Advertisement No. 52/2026 (Special), Vacancy No. 26085201722",
+  "postedOn": "2026-12-24",
+  "lastChecked": "2026-12-24",
+  "posts": [
+   {
+    "name": "Assistant Provident Fund Commissioner (APFC) in EPFO, Ministry of Labour and Employment",
+    "vacancies": 80,
+    "payLevel": "",
+    "payScale": ""
+   }
+  ],
+  "totalVacancies": 80,
+  "vacancyBreakup": "Category-wise breakup as per official advertisement on upsc.gov.in.",
+  "dates": {
+   "notification": "",
+   "applyStart": "",
+   "applyEnd": "",
+   "feeLastDate": "",
+   "correction": "",
+   "admitCard": "",
+   "exam": "Recruitment Test — question paper uploaded on UPSC website 21 Dec 2026",
+   "answerKey": "2026-12-24",
+   "result": ""
+  },
+  "fee": [],
+  "feeMode": "",
+  "age": {
+   "min": "",
+   "max": "",
+   "asOn": "",
+   "relaxation": "As per official notification"
+  },
+  "qualification": "Only candidates who appeared in the UPSC Recruitment Test for 80 Assistant Provident Fund Commissioner (APFC) posts in EPFO can use this provisional answer key. This is not a fresh application.",
+  "qualificationShort": "See official notice",
+  "salary": "As per official notification — not announced yet",
+  "selectionProcess": [
+   "Recruitment Test (provisional answer key out)",
+   "Further stages as per official advertisement"
+  ],
+  "examPattern": [],
+  "syllabus": [],
+  "howToApply": [
+   "Open the official UPSC provisional answer key page linked on this page.",
+   "Download the Provisional Answer Key PDF (80 Posts of APFC in EPFO).",
+   "Match your answers and keep checking upsc.gov.in for any representation notice and the result."
+  ],
+  "documents": [
+   "Registration / Roll Number",
+   "Password / Date of Birth (for login)",
+   "Valid photo ID proof"
+  ],
+  "links": {
+   "officialNotificationPdf": "https://www.upsc.gov.in/latest-updates/recruitment-test/28654/",
+   "applyOnline": "",
+   "officialWebsite": "https://www.upsc.gov.in/",
+   "syllabusPdf": "",
+   "admitCard": "",
+   "answerKey": "https://www.upsc.gov.in/latest-updates/recruitment-test/28654/",
+   "result": ""
+  },
+  "ovlPractice": [
+   {
+    "label": "Free Daily Quiz",
+    "url": "/daily-quiz.html"
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is out?",
+    "a": "The Provisional Answer Key for the UPSC Recruitment Test for 80 APFC posts in EPFO, on the official UPSC website."
+   },
+   {
+    "q": "How many posts?",
+    "a": "80 posts of Assistant Provident Fund Commissioner (APFC) in EPFO."
+   },
+   {
+    "q": "Where to download?",
+    "a": "Only from the official UPSC page linked here (upsc.gov.in)."
+   },
+   {
+    "q": "What about representations/result?",
+    "a": "Follow only the notice/deadline given on the official UPSC website. Result date is as per official notification — not announced yet on this page."
+   },
+   {
+    "q": "Is this a fresh application?",
+    "a": "No. It is only for candidates who appeared in the Recruitment Test."
+   }
+  ],
+  "importantNotes": [
+   "Updated 24 Dec: UPSC has uploaded the Provisional Answer Key for the Recruitment Test for 80 posts of Assistant Provident Fund Commissioner (APFC) in EPFO on its official website (checked 24 Dec 2026). Check the official UPSC page for any representation notice/deadline — do not rely on any other website.",
+   "Data source: Official UPSC page 'Provisional Answer Key: 80 Posts of Assistant Provident Fund Commissioner (APFC) in EPFO' (upsc.gov.in, linked on this page) and UPSC Recruitment Tests Question Papers list (Advt. No. 52/2026 Special, Vacancy No. 26085201722, question paper uploaded 21/12/2026)."
+  ]
+ },
+ {
   "id": "ossc-cglre-2026-indicative",
   "title": "OSSC CGLRE-2026 (Combined Graduate Level) — 1,133 Posts, Indicative Advertisement Out, Apply Date Coming Soon",
   "org": "Odisha Staff Selection Commission (OSSC)",
