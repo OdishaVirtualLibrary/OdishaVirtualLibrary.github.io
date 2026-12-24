@@ -1,5 +1,5 @@
 /* OVL light service worker: caches only the small app shell, never big test files */
-const C='ovl-shell-v93';
+const C='ovl-shell-v94';
 const SHELL=['/manifest.json','/logo.png','/icon-192.png','/icon-512.png','/assets/ovl-theme.css','/assets/ovl-glass.js'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(SHELL)).catch(()=>{}));self.skipWaiting()});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==C).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
