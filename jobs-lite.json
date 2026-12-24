@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-23T20:40:00+05:30",
+ "updated": "2026-12-24T08:15:00+05:30",
  "items": [
+  {
+   "id": "ossc-assistant-lecturer-instructor-2026",
+   "type": "job",
+   "title": "OSSC Assistant Lecturer & Instructor Recruitment 2026 — 18 Posts, Apply 5 Jan to 7 Feb 2027",
+   "org": "Odisha Staff Selection Commission (OSSC)",
+   "last": "2027-02-07",
+   "added": "2026-12-24",
+   "important": true
+  },
+  {
+   "id": "ibps-csa-xvi-prelim-scores-updated-vacancies-2026",
+   "type": "job",
+   "title": "IBPS CRP CSA-XVI — Prelims Scores Out + Updated Vacancies (Odisha 441), Corrigendum 23 Dec 2026",
+   "org": "Institute of Banking Personnel Selection (IBPS)",
+   "last": null,
+   "added": "2026-12-24",
+   "important": true
+  },
+  {
+   "id": "upsc-epfo-apfc-provisional-answer-key-2026",
+   "type": "job",
+   "title": "UPSC EPFO APFC Recruitment Test — Provisional Answer Key Out (80 Posts)",
+   "org": "Union Public Service Commission (UPSC)",
+   "last": null,
+   "added": "2026-12-24",
+   "important": true
+  },
   {
    "id": "ossc-cglre-2026-indicative",
    "type": "job",
