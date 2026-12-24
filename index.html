@@ -2547,7 +2547,7 @@ try{var v=document.getElementById('view');if(v&&window.MutationObserver)new Muta
 </style>
 <script>
 (function(){
-  var KEY='ovl_ossc_popup_seen_v3';
+  var KEY='ovl_ossc_popup_seen_v4';
   function today(){var d=new Date();return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate();}
   try{if(localStorage.getItem(KEY)===today())return;}catch(e){}
   function show(){
@@ -2560,9 +2560,11 @@ try{var v=document.getElementById('view');if(v&&window.MutationObserver)new Muta
     w.setAttribute('role','dialog');w.setAttribute('aria-modal','true');w.setAttribute('aria-label','New OSSC notification');
     w.innerHTML='<div class="box"><button type="button" class="close" aria-label="Close">&times;</button>'
       +'<span class="ribbon">NEW NOTIFICATION &middot; OSSC</span>'
-      +'<h2>Odisha CA 2026 Marathon</h2>'
+      +'<h2>Marathon Videos Live</h2>'
       +'<div class="job"><b>Odisha Current Affairs 2026 Marathon</b><span>Complete Revision MCQ</span>'
       +'<a class="watch" target="_blank" rel="noopener" href="https://youtu.be/DzAgz394bb4">&#9654; Watch Video</a></div>'
+      +'<div class="job"><b>Computer Marathon 500 MCQ</b><span>Complete Computer GK One Shot</span>'
+      +'<a class="watch" target="_blank" rel="noopener" href="https://youtu.be/TuxNp3cNpyk">&#9654; Watch Video</a></div>'
       +'<a class="jobs" href="jobs.html">View Jobs</a>'
       +'<p class="note">Indicative advertisement &mdash; apply date coming soon on ossc.gov.in</p></div>';
     document.body.appendChild(w);
