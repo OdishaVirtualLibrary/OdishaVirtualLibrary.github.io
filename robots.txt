@@ -30,6 +30,7 @@ Disallow: /mega50000-data/
 Disallow: /assets/mega50000-enc/
 Disallow: /ssc-cgl-test-series.html
 Disallow: /gs-17000.html
+Disallow: /ssb-tgt-special.html
 Disallow: /math-reasoning-english-set.html
 Disallow: /odisha-current-affairs.html
 Disallow: /grammar-bank.html
