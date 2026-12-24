@@ -1,114 +1,225 @@
 {
-  "date": "2026-12-23",
-  "label": "23 Dec 2026",
+  "date": "2026-12-24",
+  "label": "24 Dec 2026",
   "items": [
     {
       "category": "Odisha",
-      "icon": "🏭",
-      "headline": "Odisha clears 37 projects worth Rs 84,614 crore, expects 39,095 jobs",
-      "summary": "Odisha on 22 December approved 37 investment proposals worth Rs 84,614 crore, expected to generate 39,095 jobs across 15 districts, Chief Minister Mohan Charan Majhi said. The High-Level Clearance Authority cleared 16 projects worth Rs 79,197.46 crore, while the State Level Single Window Clearance Authority approved 21 projects worth Rs 5,416.59 crore. Major proposals include NTPC's Rs 11,861 crore Talcher thermal expansion in Angul, a Rs 9,000 crore 100 MW AI data centre in Khordha, Vedanta's Rs 7,899 crore Jharsuguda smelter expansion and NHPC's Rs 7,732 crore 1,000 MW pumped-storage plant in Deogarh. The State says it has cleared 81 projects worth Rs 5.04 lakh crore in 2026, with 1.54 lakh jobs across 22 districts.",
-      "examPoint": "37 projects, Rs 84,614 crore, 39,095 jobs, 15 districts; HLCA 47th meeting and SLSWCA 153rd meeting; 2026 total 81 projects, Rs 5.04 lakh crore."
+      "icon": "🕯️",
+      "headline": "Nine workers die in Kandhamal; Rs 4 lakh state aid, Rs 2 lakh PMNRF announced",
+      "summary": "Nine mason workers staying together at Puruna Sahi under Sarangada police station in Kandhamal district were found dead on the morning of 23 December, with police suspecting asphyxiation from a generator left running inside the closed house through the night. Chief Minister Mohan Charan Majhi announced Rs 4 lakh for each bereaved family and ordered a Revenue Divisional Commissioner-level inquiry to fix responsibility. Prime Minister Narendra Modi announced a further Rs 2 lakh per family from the Prime Minister's National Relief Fund and Rs 50,000 for each injured person. The exact cause is to be confirmed after post-mortem reports.",
+      "examPoint": "Sarangada, Kandhamal: 9 workers dead, suspected generator-fume asphyxiation; Odisha aid Rs 4 lakh + PMNRF Rs 2 lakh per family; RDC-level inquiry ordered."
     },
     {
       "category": "Odisha",
-      "icon": "📚",
-      "headline": "Santali in Ol Chiki script from Class VI to XII; PESA rules soon, says CM Majhi",
-      "summary": "Chief Minister Mohan Charan Majhi announced at the state-level Santali Language Day celebration at Bijatala in Mayurbhanj on 22 December that Santali teaching in the Ol Chiki script will be introduced from Class VI to XII. The move will follow the National Education Policy 2020 and the three-language formula, and steps will also be taken for a B.Ed course in Santali, IANS reported. Majhi said PESA rules, approved by the State Tribes Advisory Council, will next go to the State Cabinet before implementation in Scheduled Areas. Santali entered the Eighth Schedule through the 92nd Constitutional Amendment, passed by the Lok Sabha on 22 December 2003 and the Rajya Sabha on 23 December 2003.",
-      "examPoint": "Santali-Ol Chiki Class VI-XII, NEP 2020 three-language formula, Santali B.Ed proposed; PESA Act 1996 rules await Cabinet; 92nd Amendment, Eighth Schedule, 2003."
+      "icon": "📖",
+      "headline": "Odisha launches Aarohan Abhiyan for play-based foundational learning",
+      "summary": "Deputy Chief Minister Pravati Parida on 23 December inaugurated Aarohan Abhiyan, a Women and Child Development Department initiative to strengthen foundational literacy and numeracy among young children through play-based learning. Launched at a two-day state-level orientation programme at Lok Seva Bhawan, Bhubaneswar, it will work through Anganwadi centres, parents and local communities with activities such as letter recognition, counting, storytelling, rhymes and games. Each child's progress will be tracked through a 'Mo Bikash Patra', and a 'Vidya Arambh Certificate' will mark school readiness before formal education.",
+      "examPoint": "Aarohan Abhiyan: Odisha Women and Child Development Dept, launched by Dy CM Pravati Parida; Anganwadi-based play learning; Mo Bikash Patra + Vidya Arambh Certificate."
     },
     {
       "category": "Odisha",
-      "icon": "🏙️",
-      "headline": "Odisha sanctions 407 municipal posts for 28 NACs, six municipalities and Puri",
-      "summary": "The Odisha Government has sanctioned 407 posts under Municipal Service Cadres for 28 newly constituted Notified Area Councils, six upgraded municipalities and Puri Municipal Corporation, the Housing and Urban Development Department said on 22 December. Of these, 308 posts are for the 28 NACs at 11 each, 60 additional posts are for Asika, Bhanjanagar, Chhatrapur, Kabisuryanagar, Polasara and Boudhgarh at 10 each, and 39 posts are for Puri excluding sanitation posts. Housing and Urban Development Minister Krushna Chandra Mahapatra said the posts will strengthen administration, engineering, revenue, audit and civic services. Puri received extra posts because of its religious and tourist importance and rising pilgrim footfall.",
-      "examPoint": "407 posts = 308 (28 NACs x 11) + 60 (6 municipalities x 10) + 39 (Puri Municipal Corporation); Minister Krushna Chandra Mahapatra."
+      "icon": "☀️",
+      "headline": "Eight southern Odisha villages named Model Solar Villages, Rs 1 crore each",
+      "summary": "Eight villages in southern Odisha have been selected as Model Solar Villages under PM Surya Ghar: Muft Bijli Yojana, one from each district in the TP Southern Odisha Distribution Limited area. They are Golanthara in Ganjam, Mahasingi in Kandhamal, Kourkonda in Malkangiri, Papadahandi in Nabarangpur, Ranipeta in Gajapati, Padmapur in Rayagada, Pottangi in Koraput and Laxmiprasad in Boudh, chosen for the highest cumulative distributed renewable-energy capacity added within their revenue boundaries. Each village is eligible for Rs 1 crore Central Financial Assistance for approved projects in a Detailed Project Report prepared by the Odisha Renewable Energy Development Agency. The national component aims at one Model Solar Village in every district.",
+      "examPoint": "8 Model Solar Villages in southern Odisha, Rs 1 crore CFA each, DPR by OREDA; Golanthara (Ganjam), Mahasingi (Kandhamal), Pottangi (Koraput) among them; MNRE aims one per district."
     },
     {
       "category": "National",
       "icon": "⚖️",
-      "headline": "Supreme Court at full strength of 38 as two judges take oath",
-      "summary": "Justice Ashwani Kumar Mishra and Additional Solicitor General K. M. Nataraj were sworn in as Supreme Court judges on 22 December, taking the Court to its full sanctioned strength of 38 including the Chief Justice of India. Chief Justice Surya Kant administered the oath in New Delhi, a day after the Centre notified the appointments. Justice Mishra was Chief Justice of the Punjab and Haryana High Court, with Allahabad as his parent High Court. The sanctioned strength was raised from 34 to 38 in 2026, first by ordinance in May and then by the Supreme Court (Number of Judges) Amendment Act.",
-      "examPoint": "Full strength 38 including CJI; new judges Ashwani Kumar Mishra and K. M. Nataraj; oath by CJI Surya Kant on 22 Dec 2026; strength raised 34 to 38 in 2026."
+      "headline": "Rajya Sabha passes Anti-Doping Amendment Bill: up to 10 years for suppliers",
+      "summary": "The Rajya Sabha on 23 December passed the National Anti-Doping (Amendment) Bill, 2026 by voice vote, rejecting a move to send it to a select committee; it now goes to the Lok Sabha. The Bill amends the National Anti-Doping Act, 2022 and adds criminal penalties for trafficking, selling, prescribing or administering prohibited substances, up to five years' jail and Rs 2 lakh fine, rising to 10 years and Rs 5 lakh where the athlete is below 18 or the offence is commercial or organised. Offences will be cognisable and non-bailable and tried by a Sessions Court or above, while athletes themselves face no criminal action, only sporting bans. The change aligns Indian law with the revised World Anti-Doping Code effective 1 January 2027.",
+      "examPoint": "Anti-Doping (Amendment) Bill 2026: RS passed 23 Dec, amends 2022 Act; suppliers 5 yrs/Rs 2 lakh, aggravated (minor/commercial/organised) 10 yrs/Rs 5 lakh; athletes not criminalised; WADA Code 2027."
     },
     {
       "category": "National",
-      "icon": "🏥",
-      "headline": "Rare diseases policy expanded: five more diseases, coverage rises to 68",
-      "summary": "The Union Health Ministry has expanded the National Policy for Rare Diseases, 2021 by adding five diseases, taking coverage from 63 to 68, PIB said on 22 December. The additions include LRBA deficiency, dyskeratosis congenita and congenital amegakaryocytic thrombocytopenia with inherited bone marrow failure syndromes in Group 1, and tuberous sclerosis and lysinuric protein intolerance in Group 2, with LRBA deficiency placed by treatment need. Eligible patients can get financial assistance of up to Rs 50 lakh per patient at 16 notified Centres of Excellence. The expansion followed a review by the Central Technical Committee for Rare Diseases under the Directorate General of Health Services.",
-      "examPoint": "NPRD 2021: 63 to 68 diseases; aid up to Rs 50 lakh per patient; 16 Centres of Excellence; Group 1 one-time curative, Group 2 long-term treatment."
+      "icon": "🌞",
+      "headline": "PM Surya Ghar crosses 75 lakh households with about 22 GW rooftop solar",
+      "summary": "PM Surya Ghar: Muft Bijli Yojana has crossed 75 lakh beneficiary households, reaching 75.13 lakh homes and about 22 GW of commissioned rooftop solar capacity as on 22 December, the Ministry of New and Renewable Energy said on 23 December. The scheme, launched with an outlay of Rs 75,021 crore, targets solarising one crore households, and more than 41 lakh households joined in the first nine months of 2026-27 alone. It also set a single-day record on 17 December, when 32,507 households benefited. Nearly 34 lakh households have reported a zero electricity bill in at least one billing cycle.",
+      "examPoint": "PM Surya Ghar: 75.13 lakh households, ~22 GW by 22 Dec 2026; outlay Rs 75,021 crore, target 1 crore homes; record 32,507 households on 17 Dec; MNRE."
     },
     {
       "category": "National",
-      "icon": "🌾",
-      "headline": "Kisan Diwas today: National Farmers' Day marks Charan Singh's 124th birth anniversary",
-      "summary": "India observes Kisan Diwas, or National Farmers' Day, on 23 December to honour farmers and mark the 124th birth anniversary of former Prime Minister Chaudhary Charan Singh. Born on 23 December 1902 at Noorpur in Meerut district, Charan Singh served as India's fifth Prime Minister from July 1979 to January 1980 and is remembered for land reforms and farmers' rights. The Government of India designated 23 December as National Farmers' Day in 2001. Charan Singh received the Bharat Ratna posthumously in 2024, and his memorial in Delhi is Kisan Ghat.",
-      "examPoint": "Kisan Diwas 23 December; Chaudhary Charan Singh born 1902, fifth PM 1979-80; day designated in 2001; Bharat Ratna posthumous 2024; memorial Kisan Ghat."
+      "icon": "✈️",
+      "headline": "Thoise in Nubra Valley to get civil airport terminal under RCS-UDAN",
+      "summary": "The Ladakh administration on 23 December signed a quadripartite Memorandum of Understanding to open 1.5 acres of defence land at Air Force Station Thoise in the Nubra Valley for a new civil airport terminal. The signatories are the Indian Air Force, the Airports Authority of India, the Union Territory Administration of Ladakh and the Defence Estates Officer, Leh Circle. The terminal will provide dedicated civil aviation infrastructure and domestic flight operations under the Regional Connectivity Scheme, RCS-UDAN. Nubra Valley, about 160 km from Leh, received 4.91 lakh tourists between January and October 2026.",
+      "examPoint": "Thoise, Nubra Valley (Ladakh): 1.5 acres defence land for civil terminal; quadripartite MoU - IAF, AAI, Ladakh UT, Defence Estates Officer Leh; flights under RCS-UDAN."
     },
     {
       "category": "International",
       "icon": "🌍",
-      "headline": "63 Indians recruited into Russian Army have died, 122 still there: MEA",
-      "summary": "The Ministry of External Affairs said on 22 December that 63 Indian nationals recruited into the Russian Army have died, while 122 remain with Russian forces. MEA spokesperson Randhir Jaiswal said 325 Indians have been recruited so far, of whom 140 have returned after India's intervention, and mortal remains have come back in most cases. India remains in touch with the Russian side on the whereabouts of the 122 who remain. The MEA again cautioned citizens against job offers made by unscrupulous agents.",
-      "examPoint": "MEA 22 Dec 2026: 325 recruited, 140 returned, 63 died, 122 still with Russian forces; spokesperson Randhir Jaiswal."
+      "headline": "India condemns Pakistan airstrikes in Afghanistan's Paktika province",
+      "summary": "India on 23 December unequivocally condemned Pakistan's early-morning airstrikes on Afghan territory, saying residential areas in Barmal district of Paktika province were reportedly targeted and calling the strikes a violation of international law and a threat to regional peace. The UN Assistance Mission in Afghanistan confirmed at least eight civilians, including children, were killed and 19 injured, while the Taliban administration put the toll at 12 killed and about 20 wounded. Pakistan said it struck Tehreek-i-Taliban Pakistan hideouts, killed 19 militants and denied civilian casualties. India reaffirmed support for Afghanistan's sovereignty and territorial integrity.",
+      "examPoint": "Paktika (Barmal), Afghanistan: Pakistan airstrikes 23 Dec; India condemned as violation of international law; UNAMA - at least 8 civilians killed, 19 injured; Pakistan claims 19 TTP militants killed."
     },
     {
       "category": "International",
-      "icon": "🇧🇩",
-      "headline": "Sheikh Hasina says she may return to Bangladesh between 25 and 27 December",
-      "summary": "Former Bangladesh Prime Minister Sheikh Hasina has said she could return to Bangladesh on any day between 25 and 27 December, narrowing an earlier December timeframe, The Business Standard reported on 22 December. The Awami League shared her announcement in a post on X, quoting her address to a rally organised by the party in the United States, without giving a route or exact day. Border Guard Bangladesh said 135 platoons were deployed across 11 districts to maintain public order. Hasina left Bangladesh for India after the July-August 2024 student-led uprising, and the Bangladesh government has said she would need a presidential pardon if she returns after her conviction and death sentence.",
-      "examPoint": "Hasina return window 25-27 Dec 2026; Awami League chief; left Bangladesh in August 2024; BGB deployed 135 platoons in 11 districts."
+      "icon": "🤝",
+      "headline": "Arindam Bagchi named India's next High Commissioner to Sri Lanka",
+      "summary": "Senior diplomat Arindam Bagchi has been appointed India's next High Commissioner to Sri Lanka, the Ministry of External Affairs announced on 22 December. Bagchi, a 1995-batch Indian Foreign Service officer, is currently India's Permanent Representative to the United Nations and other international organisations in Geneva and is expected to take up the Colombo assignment soon. He will succeed Santosh Jha, who is completing his tenure, while Amit Kumar will succeed Bagchi in Geneva. Bagchi earlier served as the MEA's Official Spokesperson from 2021 to 2024.",
+      "examPoint": "Arindam Bagchi (IFS 1995): next High Commissioner to Sri Lanka, succeeds Santosh Jha; currently PR to UN, Geneva; Amit Kumar to succeed him in Geneva; former MEA spokesperson."
     },
     {
       "category": "Economy",
-      "icon": "📱",
-      "headline": "UPI hits 19,068 crore transactions worth Rs 239.59 lakh crore till November",
-      "summary": "Unified Payments Interface transactions reached 19,068.22 crore by volume and Rs 239.59 lakh crore by value in the current financial year up to November, the government told the Rajya Sabha on 22 December. Minister of State for Finance Pankaj Chaudhary gave the figures in a written reply. In the full financial year 2025-26, UPI recorded 24,161.69 crore transactions worth Rs 314.23 lakh crore. The reply also said Jan Dhan accounts rose to 59.77 crore as on 2 December 2026, from 42.20 crore in March 2021.",
-      "examPoint": "UPI till Nov 2026-27: 19,068.22 crore transactions, Rs 239.59 lakh crore; FY 2025-26: 24,161.69 crore, Rs 314.23 lakh crore; Jan Dhan 59.77 crore."
+      "icon": "💰",
+      "headline": "Parliament clears Rs 1.10 lakh crore supplementary spending for 2026-27",
+      "summary": "Parliament on 23 December approved the first batch of Supplementary Demands for Grants for 2026-27, as the Rajya Sabha returned the Appropriation (No. 4) Bill, 2026 after the Lok Sabha passed it a day earlier. Gross additional expenditure is Rs 1,57,702.19 crore, of which Rs 1,10,426.60 crore is net cash outgo and Rs 47,274.71 crore is matched by savings, enhanced receipts and recoveries. Major provisions include about Rs 30,614 crore for the Ministry of New and Renewable Energy, around Rs 21,800 crore for fertiliser subsidy and about Rs 12,660 crore for food subsidy under the Pradhan Mantri Garib Kalyan Anna Yojana. Finance Minister Nirmala Sitharaman said the extra spending was needed amid changing global circumstances and rising import costs.",
+      "examPoint": "First Supplementary Demands 2026-27: gross Rs 1,57,702.19 crore, net cash Rs 1,10,426.60 crore; Appropriation (No. 4) Bill; biggest heads MNRE Rs 30,614 cr, fertiliser ~Rs 21,800 cr, food ~Rs 12,660 cr."
     },
     {
       "category": "Economy",
-      "icon": "🌾",
-      "headline": "Millet exports rise to $61.57 million in 2025-26, reaching over 100 countries",
-      "summary": "India's millet exports rose to US$ 61.57 million, or Rs 543.40 crore, in 2025-26 and reached more than 100 countries, Minister of State for Commerce and Industry Jitin Prasada told the Lok Sabha, PIB said on 22 December. Export quantity increased to 138.69 thousand metric tonnes, from 132.99 thousand metric tonnes in 2023-24. The UAE was the largest destination with 22.4 per cent of export value, followed by Saudi Arabia at 12.7 per cent, Nepal at 7.8 per cent, the USA at 6.7 per cent and Morocco at 3.8 per cent. Together, the top five destinations accounted for 53.4 per cent of millet export value.",
-      "examPoint": "Millets (Shree Anna) 2025-26: $61.57 million, Rs 543.40 crore, 138.69 thousand MT, 100+ countries; top buyer UAE 22.4%."
+      "icon": "🏭",
+      "headline": "Core sector growth slows to 4.5% in November, a six-month low",
+      "summary": "India's core sector output grew 4.5 per cent year-on-year in November 2026, slowing from a revised 11.6 per cent in October and marking the slowest expansion in six months, government data released on 21 December showed. Electricity grew fastest at 12.1 per cent, followed by iron ore, coal, refinery products and steel, while fertilisers contracted 20.5 per cent, natural gas 11 per cent, crude oil 4.3 per cent and cement 3.2 per cent. Cumulative growth during April-November stood at 5.9 per cent, against 2.4 per cent a year earlier. The Index of Core Industries now covers nine industries on base 2022-23, iron ore being the ninth, and is compiled by the Office of the Economic Adviser, DPIIT.",
+      "examPoint": "Index of Core Industries Nov 2026: +4.5% (Oct revised +11.6%), six-month low; electricity +12.1% highest, fertilisers -20.5% lowest; 9 industries, base 2022-23, iron ore the ninth; Apr-Nov +5.9%."
     },
     {
       "category": "Sports",
-      "icon": "🏏",
-      "headline": "Axar 4/26, Abhishek 48: India beat Sri Lanka by five wickets in first T20I",
-      "summary": "India beat Sri Lanka by five wickets in the first T20 International at Rajkot on 22 December to take a 1-0 lead in the three-match series. Axar Patel took a career-best 4 for 26 as Sri Lanka were restricted to 168 for 8, with Kamindu Mendis scoring 58 and Lahiru Udara 45. Abhishek Sharma hit 48 off 19 balls and Ishan Kishan made 41 as India reached 169 for 5 in 16.3 overs, winning with 21 balls to spare. The second T20I will be played at Barabati Stadium, Cuttack, on 24 December.",
-      "examPoint": "1st T20I Rajkot: Sri Lanka 168/8, India 169/5 in 16.3 overs; Axar Patel 4/26 player of the match; 2nd T20I Cuttack 24 Dec."
+      "icon": "🏐",
+      "headline": "Ahmedabad Defenders beat Bengaluru to win second Prime Volleyball League title",
+      "summary": "Ahmedabad Defenders defeated defending champions Bengaluru Torpedoes 15-13, 15-11, 17-15 in the Prime Volleyball League Season 5 final at the Veer Savarkar Sports Complex in Ahmedabad on 23 December. The straight-sets win made Ahmedabad the first team to lift the PVL trophy twice, having also beaten Bengaluru in the 2023 final. Nihal was named Most Valuable Player of the final for his all-round contribution, with late spikes from Nihal and Luvi closing the third set 17-15. Bengaluru's Joel Benjamin was named Most Valuable Player of the season despite the defeat.",
+      "examPoint": "PVL Season 5: Ahmedabad Defenders beat Bengaluru Torpedoes 15-13, 15-11, 17-15; first team with two PVL titles (also 2023); final MVP Nihal, season MVP Joel Benjamin."
     },
     {
       "category": "Sports",
-      "icon": "🏆",
-      "headline": "Smriti Mandhana back to No. 1 in ICC Women's ODI batting rankings",
-      "summary": "India captain Smriti Mandhana has reclaimed the No. 1 spot in the ICC Women's ODI Batting Rankings in the update released on 22 December. Mandhana scored 40 at Paarl and 66 at Cape Town in the first two matches against South Africa, taking her to 761 rating points, ahead of South Africa captain Laura Wolvaardt on 747. This is Mandhana's seventh stint at the top, and she remains the only Indian apart from Mithali Raj to top the women's ODI batting rankings, the ICC said. West Indies captain Hayley Matthews also returned to No. 1 among ODI all-rounders.",
-      "examPoint": "Mandhana No. 1 ICC Women's ODI batter, 761 points; Wolvaardt second 747; seventh stint at top; only Indian besides Mithali Raj."
+      "icon": "♟️",
+      "headline": "Chennai to host inaugural Total Chess World Championship Tour leg in March 2027",
+      "summary": "Chennai will host the opening leg of the inaugural Total Chess World Championship Tour in March 2027, under a three-year agreement signed on 23 December between Total Chess, the Government of Tamil Nadu and the Sports Development Authority of Tamil Nadu, which will see Chennai stage the opening round in 2027, 2028 and 2029. The Tour, conceived by Norway Chess and sanctioned by FIDE, will be played over four legs in its 2027 season and combines three formats - Fast Classic, Rapid and Blitz - to crown a FIDE Combined World Champion. Chennai is the home city of five-time world champion and FIDE Deputy President Viswanathan Anand and of world champion D. Gukesh. A pilot edition was held in Budapest in November 2026 with 24 leading players.",
+      "examPoint": "Total Chess World Championship Tour: Chennai hosts inaugural leg March 2027, 3-year SDAT deal (2027-29); conceived by Norway Chess, sanctioned by FIDE; Fast Classic + Rapid + Blitz; 4 legs in 2027."
     },
     {
       "category": "Awards",
-      "icon": "🍰",
-      "headline": "Chhena Poda 97th in TasteAtlas 100 Best Cakes, only Indian sweet on list",
-      "summary": "Odisha's Chhena Poda has secured 97th position in TasteAtlas' 100 Best Cakes in the World list in the TasteAtlas Awards 2026-27, becoming the only Indian sweet on the list. The baked cottage-cheese delicacy scored 3.72 out of 5 in rankings based on 18,494 valid ratings covering 416 cake varieties. Spain's Gazta tarta, or Basque cheesecake, topped the list. Chhena Poda is linked to Dasapalla in Nayagarh district and sweet-maker Sudarshan Sahoo, in whose honour Chhena Poda Dibasa is celebrated on 11 April, though the sweet still awaits a GI tag.",
-      "examPoint": "Chhena Poda: TasteAtlas Awards 2026-27, rank 97, rating 3.72/5, only Indian entry; Nayagarh origin; Chhena Poda Dibasa 11 April; GI tag awaited."
+      "icon": "🏆",
+      "headline": "Azim Premji chosen for 2026 Indira Gandhi Prize for Peace, Disarmament and Development",
+      "summary": "Entrepreneur and philanthropist Azim Premji has been named recipient of the Indira Gandhi Prize for Peace, Disarmament and Development for 2026, the award jury announced on 22 December. The international jury, chaired by former National Security Adviser Shivshankar Menon, cited his contribution to ethical enterprise and transformative philanthropy and his commitment to strengthening public education, healthcare and social development. Premji established the Azim Premji Foundation in 2001. The prize, instituted in 1985 and administered by the Indira Gandhi Memorial Trust, carries Rs 1 crore and a citation.",
+      "examPoint": "Indira Gandhi Prize for Peace, Disarmament and Development 2026: Azim Premji; jury chair Shivshankar Menon; Rs 1 crore + citation; instituted 1985, Indira Gandhi Memorial Trust."
     },
     {
       "category": "Science",
-      "icon": "💻",
-      "headline": "India's first indigenous 10-qubit quantum processor unveiled in Amaravati",
-      "summary": "India's first indigenously designed 10-qubit superconducting quantum processor was unveiled at the Quantum Leap Day event in Amaravati on 21 December. The processor was jointly developed by Srsti Quantum and the SRM Institute of Science and Technology and was presented under the Amaravati Quantum Valley initiative in the presence of Andhra Pradesh Chief Minister N. Chandrababu Naidu. The event also saw indigenous quantum control systems, the open-source Bharat Quantum OS and plans for an Open Quantum Foundry in Amaravati. Export orders for Amaravati-made quantum systems to buyers in the United States and Europe were also flagged off.",
-      "examPoint": "10-qubit superconducting processor, Amaravati, 21 Dec 2026; Srsti Quantum + SRMIST; Bharat Quantum OS; Open Quantum Foundry planned."
+      "icon": "🔬",
+      "headline": "NITI Aayog releases first Institutional Research Translation Score report",
+      "summary": "NITI Aayog on 23 December released the Institutional Research Translation Score (IRTS) report, developed with FAST India, assessing how 31 institutions - 14 higher education institutions and 17 centrally funded research laboratories - turn research into products, licences, start-ups and public solutions, using data for 2024-25 and 2025-26. The framework scores four pillars: translation outputs, translation pathways, industry collaboration, and leadership and culture, and is meant as a diagnostic tool, not a ranking. It found industry provides a median of only about 7 per cent of research funding at assessed institutions despite accounting for about 45 per cent of national R&D expenditure. Universities filed 4,509 patents in the period but commercialised only 169, about 3.7 per cent.",
+      "examPoint": "IRTS report: NITI Aayog + FAST India, released 23 Dec by Vice Chairman Ashok Kumar Lahiri; 31 institutions (14 HEIs + 17 labs), 4 pillars; industry median funding ~7%; only 169 of 4,509 university patents commercialised."
     },
     {
       "category": "Science",
-      "icon": "🐊",
-      "headline": "National Action Plan for Gharial 2026-2036 released at NBWL meeting",
-      "summary": "The National Action Plan for Gharial (2026-2036) and a Gharial Progress Report 2026 were released at the 93rd meeting of the Standing Committee of the National Board for Wildlife in New Delhi on 22 December, PIB said. Union Environment Minister Bhupender Yadav chaired the meeting, which considered 52 proposals across 14 categories in and around protected areas, tiger reserves, wildlife corridors and eco-sensitive zones. The Wildlife Institute of India publications set out a framework for in-situ conservation, environmental flows, nesting-habitat protection, captive breeding, reintroduction and inter-State coordination. The Standing Committee also approved an expert committee to identify standard generic and site-specific clearance conditions.",
-      "examPoint": "93rd SC-NBWL, New Delhi, 22 Dec 2026, chaired by Bhupender Yadav; 52 proposals; Gharial Action Plan 2026-2036 by WII; NBWL under Wild Life (Protection) Act, 1972."
+      "icon": "⚛️",
+      "headline": "India targets 100 GW nuclear capacity by 2047, from 8.78 GW now",
+      "summary": "India is targeting nuclear power capacity of 100 GW by 2047 under the Nuclear Energy Mission, with present installed capacity of 8.78 GW expected to rise to about 22 GW by 2031-32 as projects under implementation are completed, Minister of State Dr Jitendra Singh told the Lok Sabha in a written reply on 23 December. NPCIL envisages adding another 32 GW beyond 2032, taking its contribution to about 54 GW by 2047, while the remaining 46 GW is envisaged through other public sector enterprises, State governments, the private sector and joint ventures. At Rawatbhata in Rajasthan, Unit 7 commenced commercial operation on 15 April 2026 and Unit 8 has achieved first approach to criticality. Nuclear projects worth about Rs 1.05 lakh crore are under pre-project activities.",
+      "examPoint": "Nuclear roadmap: 8.78 GW now, ~22 GW by 2031-32, 100 GW by 2047 (Nuclear Energy Mission); NPCIL ~54 GW, others 46 GW; Rawatbhata Unit 7 commercial from 15 Apr 2026."
     }
   ],
   "archive": [
+    {
+      "date": "2026-12-23",
+      "label": "23 Dec 2026",
+      "items": [
+        {
+          "category": "Odisha",
+          "icon": "🏭",
+          "headline": "Odisha clears 37 projects worth Rs 84,614 crore, expects 39,095 jobs",
+          "summary": "Odisha on 22 December approved 37 investment proposals worth Rs 84,614 crore, expected to generate 39,095 jobs across 15 districts, Chief Minister Mohan Charan Majhi said. The High-Level Clearance Authority cleared 16 projects worth Rs 79,197.46 crore, while the State Level Single Window Clearance Authority approved 21 projects worth Rs 5,416.59 crore. Major proposals include NTPC's Rs 11,861 crore Talcher thermal expansion in Angul, a Rs 9,000 crore 100 MW AI data centre in Khordha, Vedanta's Rs 7,899 crore Jharsuguda smelter expansion and NHPC's Rs 7,732 crore 1,000 MW pumped-storage plant in Deogarh. The State says it has cleared 81 projects worth Rs 5.04 lakh crore in 2026, with 1.54 lakh jobs across 22 districts.",
+          "examPoint": "37 projects, Rs 84,614 crore, 39,095 jobs, 15 districts; HLCA 47th meeting and SLSWCA 153rd meeting; 2026 total 81 projects, Rs 5.04 lakh crore."
+        },
+        {
+          "category": "Odisha",
+          "icon": "📚",
+          "headline": "Santali in Ol Chiki script from Class VI to XII; PESA rules soon, says CM Majhi",
+          "summary": "Chief Minister Mohan Charan Majhi announced at the state-level Santali Language Day celebration at Bijatala in Mayurbhanj on 22 December that Santali teaching in the Ol Chiki script will be introduced from Class VI to XII. The move will follow the National Education Policy 2020 and the three-language formula, and steps will also be taken for a B.Ed course in Santali, IANS reported. Majhi said PESA rules, approved by the State Tribes Advisory Council, will next go to the State Cabinet before implementation in Scheduled Areas. Santali entered the Eighth Schedule through the 92nd Constitutional Amendment, passed by the Lok Sabha on 22 December 2003 and the Rajya Sabha on 23 December 2003.",
+          "examPoint": "Santali-Ol Chiki Class VI-XII, NEP 2020 three-language formula, Santali B.Ed proposed; PESA Act 1996 rules await Cabinet; 92nd Amendment, Eighth Schedule, 2003."
+        },
+        {
+          "category": "Odisha",
+          "icon": "🏙️",
+          "headline": "Odisha sanctions 407 municipal posts for 28 NACs, six municipalities and Puri",
+          "summary": "The Odisha Government has sanctioned 407 posts under Municipal Service Cadres for 28 newly constituted Notified Area Councils, six upgraded municipalities and Puri Municipal Corporation, the Housing and Urban Development Department said on 22 December. Of these, 308 posts are for the 28 NACs at 11 each, 60 additional posts are for Asika, Bhanjanagar, Chhatrapur, Kabisuryanagar, Polasara and Boudhgarh at 10 each, and 39 posts are for Puri excluding sanitation posts. Housing and Urban Development Minister Krushna Chandra Mahapatra said the posts will strengthen administration, engineering, revenue, audit and civic services. Puri received extra posts because of its religious and tourist importance and rising pilgrim footfall.",
+          "examPoint": "407 posts = 308 (28 NACs x 11) + 60 (6 municipalities x 10) + 39 (Puri Municipal Corporation); Minister Krushna Chandra Mahapatra."
+        },
+        {
+          "category": "National",
+          "icon": "⚖️",
+          "headline": "Supreme Court at full strength of 38 as two judges take oath",
+          "summary": "Justice Ashwani Kumar Mishra and Additional Solicitor General K. M. Nataraj were sworn in as Supreme Court judges on 22 December, taking the Court to its full sanctioned strength of 38 including the Chief Justice of India. Chief Justice Surya Kant administered the oath in New Delhi, a day after the Centre notified the appointments. Justice Mishra was Chief Justice of the Punjab and Haryana High Court, with Allahabad as his parent High Court. The sanctioned strength was raised from 34 to 38 in 2026, first by ordinance in May and then by the Supreme Court (Number of Judges) Amendment Act.",
+          "examPoint": "Full strength 38 including CJI; new judges Ashwani Kumar Mishra and K. M. Nataraj; oath by CJI Surya Kant on 22 Dec 2026; strength raised 34 to 38 in 2026."
+        },
+        {
+          "category": "National",
+          "icon": "🏥",
+          "headline": "Rare diseases policy expanded: five more diseases, coverage rises to 68",
+          "summary": "The Union Health Ministry has expanded the National Policy for Rare Diseases, 2021 by adding five diseases, taking coverage from 63 to 68, PIB said on 22 December. The additions include LRBA deficiency, dyskeratosis congenita and congenital amegakaryocytic thrombocytopenia with inherited bone marrow failure syndromes in Group 1, and tuberous sclerosis and lysinuric protein intolerance in Group 2, with LRBA deficiency placed by treatment need. Eligible patients can get financial assistance of up to Rs 50 lakh per patient at 16 notified Centres of Excellence. The expansion followed a review by the Central Technical Committee for Rare Diseases under the Directorate General of Health Services.",
+          "examPoint": "NPRD 2021: 63 to 68 diseases; aid up to Rs 50 lakh per patient; 16 Centres of Excellence; Group 1 one-time curative, Group 2 long-term treatment."
+        },
+        {
+          "category": "National",
+          "icon": "🌾",
+          "headline": "Kisan Diwas today: National Farmers' Day marks Charan Singh's 124th birth anniversary",
+          "summary": "India observes Kisan Diwas, or National Farmers' Day, on 23 December to honour farmers and mark the 124th birth anniversary of former Prime Minister Chaudhary Charan Singh. Born on 23 December 1902 at Noorpur in Meerut district, Charan Singh served as India's fifth Prime Minister from July 1979 to January 1980 and is remembered for land reforms and farmers' rights. The Government of India designated 23 December as National Farmers' Day in 2001. Charan Singh received the Bharat Ratna posthumously in 2024, and his memorial in Delhi is Kisan Ghat.",
+          "examPoint": "Kisan Diwas 23 December; Chaudhary Charan Singh born 1902, fifth PM 1979-80; day designated in 2001; Bharat Ratna posthumous 2024; memorial Kisan Ghat."
+        },
+        {
+          "category": "International",
+          "icon": "🌍",
+          "headline": "63 Indians recruited into Russian Army have died, 122 still there: MEA",
+          "summary": "The Ministry of External Affairs said on 22 December that 63 Indian nationals recruited into the Russian Army have died, while 122 remain with Russian forces. MEA spokesperson Randhir Jaiswal said 325 Indians have been recruited so far, of whom 140 have returned after India's intervention, and mortal remains have come back in most cases. India remains in touch with the Russian side on the whereabouts of the 122 who remain. The MEA again cautioned citizens against job offers made by unscrupulous agents.",
+          "examPoint": "MEA 22 Dec 2026: 325 recruited, 140 returned, 63 died, 122 still with Russian forces; spokesperson Randhir Jaiswal."
+        },
+        {
+          "category": "International",
+          "icon": "🇧🇩",
+          "headline": "Sheikh Hasina says she may return to Bangladesh between 25 and 27 December",
+          "summary": "Former Bangladesh Prime Minister Sheikh Hasina has said she could return to Bangladesh on any day between 25 and 27 December, narrowing an earlier December timeframe, The Business Standard reported on 22 December. The Awami League shared her announcement in a post on X, quoting her address to a rally organised by the party in the United States, without giving a route or exact day. Border Guard Bangladesh said 135 platoons were deployed across 11 districts to maintain public order. Hasina left Bangladesh for India after the July-August 2024 student-led uprising, and the Bangladesh government has said she would need a presidential pardon if she returns after her conviction and death sentence.",
+          "examPoint": "Hasina return window 25-27 Dec 2026; Awami League chief; left Bangladesh in August 2024; BGB deployed 135 platoons in 11 districts."
+        },
+        {
+          "category": "Economy",
+          "icon": "📱",
+          "headline": "UPI hits 19,068 crore transactions worth Rs 239.59 lakh crore till November",
+          "summary": "Unified Payments Interface transactions reached 19,068.22 crore by volume and Rs 239.59 lakh crore by value in the current financial year up to November, the government told the Rajya Sabha on 22 December. Minister of State for Finance Pankaj Chaudhary gave the figures in a written reply. In the full financial year 2025-26, UPI recorded 24,161.69 crore transactions worth Rs 314.23 lakh crore. The reply also said Jan Dhan accounts rose to 59.77 crore as on 2 December 2026, from 42.20 crore in March 2021.",
+          "examPoint": "UPI till Nov 2026-27: 19,068.22 crore transactions, Rs 239.59 lakh crore; FY 2025-26: 24,161.69 crore, Rs 314.23 lakh crore; Jan Dhan 59.77 crore."
+        },
+        {
+          "category": "Economy",
+          "icon": "🌾",
+          "headline": "Millet exports rise to $61.57 million in 2025-26, reaching over 100 countries",
+          "summary": "India's millet exports rose to US$ 61.57 million, or Rs 543.40 crore, in 2025-26 and reached more than 100 countries, Minister of State for Commerce and Industry Jitin Prasada told the Lok Sabha, PIB said on 22 December. Export quantity increased to 138.69 thousand metric tonnes, from 132.99 thousand metric tonnes in 2023-24. The UAE was the largest destination with 22.4 per cent of export value, followed by Saudi Arabia at 12.7 per cent, Nepal at 7.8 per cent, the USA at 6.7 per cent and Morocco at 3.8 per cent. Together, the top five destinations accounted for 53.4 per cent of millet export value.",
+          "examPoint": "Millets (Shree Anna) 2025-26: $61.57 million, Rs 543.40 crore, 138.69 thousand MT, 100+ countries; top buyer UAE 22.4%."
+        },
+        {
+          "category": "Sports",
+          "icon": "🏏",
+          "headline": "Axar 4/26, Abhishek 48: India beat Sri Lanka by five wickets in first T20I",
+          "summary": "India beat Sri Lanka by five wickets in the first T20 International at Rajkot on 22 December to take a 1-0 lead in the three-match series. Axar Patel took a career-best 4 for 26 as Sri Lanka were restricted to 168 for 8, with Kamindu Mendis scoring 58 and Lahiru Udara 45. Abhishek Sharma hit 48 off 19 balls and Ishan Kishan made 41 as India reached 169 for 5 in 16.3 overs, winning with 21 balls to spare. The second T20I will be played at Barabati Stadium, Cuttack, on 24 December.",
+          "examPoint": "1st T20I Rajkot: Sri Lanka 168/8, India 169/5 in 16.3 overs; Axar Patel 4/26 player of the match; 2nd T20I Cuttack 24 Dec."
+        },
+        {
+          "category": "Sports",
+          "icon": "🏆",
+          "headline": "Smriti Mandhana back to No. 1 in ICC Women's ODI batting rankings",
+          "summary": "India captain Smriti Mandhana has reclaimed the No. 1 spot in the ICC Women's ODI Batting Rankings in the update released on 22 December. Mandhana scored 40 at Paarl and 66 at Cape Town in the first two matches against South Africa, taking her to 761 rating points, ahead of South Africa captain Laura Wolvaardt on 747. This is Mandhana's seventh stint at the top, and she remains the only Indian apart from Mithali Raj to top the women's ODI batting rankings, the ICC said. West Indies captain Hayley Matthews also returned to No. 1 among ODI all-rounders.",
+          "examPoint": "Mandhana No. 1 ICC Women's ODI batter, 761 points; Wolvaardt second 747; seventh stint at top; only Indian besides Mithali Raj."
+        },
+        {
+          "category": "Awards",
+          "icon": "🍰",
+          "headline": "Chhena Poda 97th in TasteAtlas 100 Best Cakes, only Indian sweet on list",
+          "summary": "Odisha's Chhena Poda has secured 97th position in TasteAtlas' 100 Best Cakes in the World list in the TasteAtlas Awards 2026-27, becoming the only Indian sweet on the list. The baked cottage-cheese delicacy scored 3.72 out of 5 in rankings based on 18,494 valid ratings covering 416 cake varieties. Spain's Gazta tarta, or Basque cheesecake, topped the list. Chhena Poda is linked to Dasapalla in Nayagarh district and sweet-maker Sudarshan Sahoo, in whose honour Chhena Poda Dibasa is celebrated on 11 April, though the sweet still awaits a GI tag.",
+          "examPoint": "Chhena Poda: TasteAtlas Awards 2026-27, rank 97, rating 3.72/5, only Indian entry; Nayagarh origin; Chhena Poda Dibasa 11 April; GI tag awaited."
+        },
+        {
+          "category": "Science",
+          "icon": "💻",
+          "headline": "India's first indigenous 10-qubit quantum processor unveiled in Amaravati",
+          "summary": "India's first indigenously designed 10-qubit superconducting quantum processor was unveiled at the Quantum Leap Day event in Amaravati on 21 December. The processor was jointly developed by Srsti Quantum and the SRM Institute of Science and Technology and was presented under the Amaravati Quantum Valley initiative in the presence of Andhra Pradesh Chief Minister N. Chandrababu Naidu. The event also saw indigenous quantum control systems, the open-source Bharat Quantum OS and plans for an Open Quantum Foundry in Amaravati. Export orders for Amaravati-made quantum systems to buyers in the United States and Europe were also flagged off.",
+          "examPoint": "10-qubit superconducting processor, Amaravati, 21 Dec 2026; Srsti Quantum + SRMIST; Bharat Quantum OS; Open Quantum Foundry planned."
+        },
+        {
+          "category": "Science",
+          "icon": "🐊",
+          "headline": "National Action Plan for Gharial 2026-2036 released at NBWL meeting",
+          "summary": "The National Action Plan for Gharial (2026-2036) and a Gharial Progress Report 2026 were released at the 93rd meeting of the Standing Committee of the National Board for Wildlife in New Delhi on 22 December, PIB said. Union Environment Minister Bhupender Yadav chaired the meeting, which considered 52 proposals across 14 categories in and around protected areas, tiger reserves, wildlife corridors and eco-sensitive zones. The Wildlife Institute of India publications set out a framework for in-situ conservation, environmental flows, nesting-habitat protection, captive breeding, reintroduction and inter-State coordination. The Standing Committee also approved an expert committee to identify standard generic and site-specific clearance conditions.",
+          "examPoint": "93rd SC-NBWL, New Delhi, 22 Dec 2026, chaired by Bhupender Yadav; 52 proposals; Gharial Action Plan 2026-2036 by WII; NBWL under Wild Life (Protection) Act, 1972."
+        }
+      ]
+    },
     {
       "date": "2026-12-22",
       "label": "22 Dec 2026",
