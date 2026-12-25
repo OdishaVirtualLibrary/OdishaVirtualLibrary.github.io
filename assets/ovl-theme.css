@@ -438,3 +438,8 @@ body:not(.dark){--base:#f6f8ff;--solid:#fff}
 
 /* recheck 21Dec tap targets */
 @media(max-width:700px){a,button,input,select,summary,[role=button]{min-height:40px}nav a,footer a,.chip,.tag{display:inline-flex;align-items:center}}
+/* OVL interface skin 2026-12-25 standalone pages */
+.qcard{border:1px solid #cbd5e1!important;border-radius:10px!important}
+.opt{border:1px solid #94a3b8!important;border-radius:8px!important;text-align:left}
+.opt.right{background:#dcfce7!important;border-color:#16a34a!important}
+.opt.wrong{background:#fee2e2!important;border-color:#dc2626!important}
