@@ -139,3 +139,6 @@ ovlSyncBatchFlags();
 const _ovlVerifyOrig=ovlVerify;
 window.ovlVerify=async function(deviceId,batchId,code){const ok=await _ovlVerifyOrig(deviceId,batchId,code);if(ok){await ovlVerifyStored();ovlSyncBatchFlags()}return ok};
 setTimeout(async()=>{const back=await ovlRestoreFromIdb();const out=await ovlSyncUnlocks();if((back>0||(out.ok&&out.added>0))&&!sessionStorage.getItem("ovl_synced_reload")){try{sessionStorage.setItem("ovl_synced_reload","1")}catch(e){}location.reload()}},1200);
+
+/* OVL interface layer loader 2026-12-25 (skin/palette only) */
+(function(){try{if(window.__ovlIface)return;var c=document.currentScript&&document.currentScript.src||"";var base=c.replace(/ovl-[a-z-]+\.js.*$/,"");var s=document.createElement("script");s.src=(base||"assets/")+"ovl-interface.js?v=1";document.head.appendChild(s);}catch(e){}})();

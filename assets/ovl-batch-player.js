@@ -199,3 +199,6 @@ window.OVL_BATCH_PLAYER=function(cfg){
  }
 };
 })();
+
+/* Interface layer loader (2026-12-25): skin+palette only */
+(function(){var s=document.createElement("script");s.src="../assets/ovl-interface.js?v=1";document.head.appendChild(s);})();

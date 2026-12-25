@@ -431,3 +431,6 @@ s.textContent='body.ovl-play-mode #view article.card .top,body.ovl-play-mode #tg
 +'body.ovl-play-mode #view .promo>div{display:block!important;visibility:visible!important;opacity:1!important}'
 +'body.ovl-play-mode #view .promo b{display:block!important;visibility:visible!important;opacity:1!important}';
 (document.body||document.documentElement).appendChild(s);}catch(e){}})();
+
+/* OVL interface layer loader 2026-12-25 (skin/palette only) */
+(function(){try{if(window.__ovlIface)return;var c=document.currentScript&&document.currentScript.src||"";var base=c.replace(/ovl-[a-z-]+\.js.*$/,"");var s=document.createElement("script");s.src=(base||"assets/")+"ovl-interface.js?v=1";document.head.appendChild(s);}catch(e){}})();
