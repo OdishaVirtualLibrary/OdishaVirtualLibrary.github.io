@@ -1,6 +1,87 @@
 {
- "updated": "2026-12-24T08:15:00+05:30",
+ "updated": "2026-12-25T08:15:00+05:30",
  "items": [
+  {
+   "id": "ossc-ctsre-je-civil-architectural-assistant-2026",
+   "type": "job",
+   "title": "OSSC CTSRE-2026 — 294 Junior Engineer (Civil) & Architectural Assistant Posts, Apply 2 Jan to 4 Feb 2027",
+   "org": "Odisha Staff Selection Commission (OSSC)",
+   "last": "2027-02-04",
+   "added": "2026-12-25",
+   "important": true
+  },
+  {
+   "id": "ossc-cglre-specialist-2026-indicative",
+   "type": "job",
+   "title": "OSSC CGLRE Specialist-2026 — 77 Group-B Specialist Posts, Indicative Advertisement Out",
+   "org": "Odisha Staff Selection Commission (OSSC)",
+   "last": null,
+   "added": "2026-12-25",
+   "important": true
+  },
+  {
+   "id": "ibps-po-mt-xvi-updated-vacancies-corrigendum-2026",
+   "type": "job",
+   "title": "IBPS CRP PO/MTs-XVI — Updated Vacancies 8,302, Corrigendum 24 Dec 2026",
+   "org": "Institute of Banking Personnel Selection (IBPS)",
+   "last": null,
+   "added": "2026-12-25",
+   "important": true
+  },
+  {
+   "id": "ibps-spl-xvi-updated-vacancies-corrigendum-2026",
+   "type": "job",
+   "title": "IBPS CRP SPL-XVI Specialist Officers — Updated Vacancies 1,109, Corrigendum 24 Dec 2026",
+   "org": "Institute of Banking Personnel Selection (IBPS)",
+   "last": null,
+   "added": "2026-12-25",
+   "important": true
+  },
+  {
+   "id": "upsc-advt-16-2026-jso-veterinary-officer",
+   "type": "job",
+   "title": "UPSC Advt. 16/2026 — 17 Junior Scientific Officer (Psychology) & Veterinary Officer Posts, Apply 14 Jan to 3 Feb 2027",
+   "org": "Union Public Service Commission (UPSC)",
+   "last": "2027-02-03",
+   "added": "2026-12-25",
+   "important": true
+  },
+  {
+   "id": "ssc-stenographer-grade-c-d-2026-cbe-result",
+   "type": "job",
+   "title": "SSC Stenographer Grade 'C' & 'D' Examination 2026 — CBE Result Out, 5,744 + 18,666 Qualify for Skill Test",
+   "org": "Staff Selection Commission (SSC)",
+   "last": null,
+   "added": "2026-12-25",
+   "important": true
+  },
+  {
+   "id": "ossc-cre-pmt-pet-2025-physical-test-2027",
+   "type": "job",
+   "title": "OSSC CRE-2025 (PMT/PET Posts) — Physical Test 11–12 Jan 2027, Admission Letter from 5 Jan",
+   "org": "Odisha Staff Selection Commission (OSSC)",
+   "last": null,
+   "added": "2026-12-25",
+   "important": true
+  },
+  {
+   "id": "opsc-aso-2026-admitted-list",
+   "type": "notice",
+   "title": "OPSC ASO 2026 — Written Exam 17 Jan 2027 (4 Papers), Admission Certificate from 9 Jan, 2,04,725 Admitted",
+   "org": "Odisha Public Service Commission (OPSC)",
+   "last": null,
+   "added": "2026-12-16",
+   "important": true
+  },
+  {
+   "id": "osssc-mlt-2026",
+   "type": "job",
+   "title": "OSSSC Medical Laboratory Technician Recruitment 2026 — 380 Posts, Last Date Extended to 9 Jan 2027",
+   "org": "Odisha Sub-ordinate Staff Selection Commission (OSSSC) · Health & FW Dept",
+   "last": "2027-01-09",
+   "added": "2026-12-12",
+   "important": true
+  },
   {
    "id": "ossc-assistant-lecturer-instructor-2026",
    "type": "job",
@@ -209,15 +290,6 @@
    "important": false
   },
   {
-   "id": "opsc-aso-2026-admitted-list",
-   "type": "notice",
-   "title": "OPSC ASO 2026 — 2,04,725 Candidates Provisionally Admitted, Exam 17 Jan 2027",
-   "org": "Odisha Public Service Commission (OPSC)",
-   "last": null,
-   "added": "2026-12-16",
-   "important": true
-  },
-  {
    "id": "ossc-cglre-2025-result-2026",
    "type": "result",
    "title": "OSSC CGLRE-2025 Final Result — 1,578 Candidates Provisionally Recommended",
@@ -243,15 +315,6 @@
    "last": null,
    "added": "2026-12-13",
    "important": false
-  },
-  {
-   "id": "osssc-mlt-2026",
-   "type": "job",
-   "title": "OSSSC Medical Laboratory Technician Recruitment 2026",
-   "org": "Odisha Sub-ordinate Staff Selection Commission (OSSSC) · Health & FW Dept",
-   "last": "2026-12-27",
-   "added": "2026-12-12",
-   "important": true
   },
   {
    "id": "opsc-imo-2026",
