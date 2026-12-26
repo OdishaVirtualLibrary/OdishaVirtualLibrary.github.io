@@ -1,6 +1,69 @@
 {
- "updated": "2026-12-25T08:15:00+05:30",
+ "updated": "2026-12-26T08:15:00+05:30",
  "items": [
+  {
+   "id": "rrb-cen-07-2026-city-intimation",
+   "type": "job",
+   "title": "RRB CEN 07/2026 NTPC (Under Graduate) — Exam City Intimation Out, CBT-1 on 2, 4–9 & 11 Jan 2027",
+   "org": "Railway Recruitment Boards (RRB)",
+   "last": null,
+   "added": "2026-12-26",
+   "important": true
+  },
+  {
+   "id": "rrb-cen-06-2026-patna-reschedule",
+   "type": "job",
+   "title": "RRB CEN 06/2026 NTPC (Graduate) — Patna Venue Shift-3 CBT-1 Rescheduled to 4 Jan 2027",
+   "org": "Railway Recruitment Boards (RRB)",
+   "last": null,
+   "added": "2026-12-26",
+   "important": true
+  },
+  {
+   "id": "opsc-lecturer-physical-education-2026-exam-programme",
+   "type": "job",
+   "title": "OPSC Lecturer in Govt. College of Physical Education — Written Exam 3–4 Jan 2027, Admission Certificate from 30 Dec",
+   "org": "Odisha Public Service Commission (OPSC)",
+   "last": null,
+   "added": "2026-12-26",
+   "important": true
+  },
+  {
+   "id": "upsc-legal-posts-eadmit-card-2026",
+   "type": "job",
+   "title": "UPSC Legal Posts Recruitment Test — e-Admit Card Notices Out (APP 140, PP/Addl. PP, Legal Advisers)",
+   "org": "Union Public Service Commission (UPSC)",
+   "last": null,
+   "added": "2026-12-26",
+   "important": true
+  },
+  {
+   "id": "upsc-principal-vice-principal-gnctd-eadmit-card-2026",
+   "type": "job",
+   "title": "UPSC Principal (124) & Vice-Principal (704), GNCTD — e-Admit Card Notice Out",
+   "org": "Union Public Service Commission (UPSC)",
+   "last": null,
+   "added": "2026-12-26",
+   "important": true
+  },
+  {
+   "id": "upsc-nda-na-i-2027",
+   "type": "job",
+   "title": "UPSC NDA & Naval Academy Examination (I) 2027",
+   "org": "Union Public Service Commission (UPSC)",
+   "last": "2026-12-24",
+   "added": "2026-12-12",
+   "important": false
+  },
+  {
+   "id": "upsc-cds-i-2027",
+   "type": "job",
+   "title": "UPSC Combined Defence Services (CDS) Examination (I) 2027",
+   "org": "Union Public Service Commission (UPSC)",
+   "last": "2026-12-24",
+   "added": "2026-12-12",
+   "important": false
+  },
   {
    "id": "ossc-ctsre-je-civil-architectural-assistant-2026",
    "type": "job",
@@ -358,24 +421,6 @@
    "title": "RBI Officers in Grade A (General) 2026",
    "org": "Reserve Bank of India Services Board (RBISB)",
    "last": "2026-12-24",
-   "added": "2026-12-12",
-   "important": false
-  },
-  {
-   "id": "upsc-nda-na-i-2027",
-   "type": "job",
-   "title": "UPSC NDA & Naval Academy Examination (I) 2027",
-   "org": "Union Public Service Commission (UPSC)",
-   "last": "2026-12-22",
-   "added": "2026-12-12",
-   "important": false
-  },
-  {
-   "id": "upsc-cds-i-2027",
-   "type": "job",
-   "title": "UPSC Combined Defence Services (CDS) Examination (I) 2027",
-   "org": "Union Public Service Commission (UPSC)",
-   "last": "2026-12-22",
    "added": "2026-12-12",
    "important": false
   },
