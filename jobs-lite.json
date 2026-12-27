@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-26T08:15:00+05:30",
+ "updated": "2026-12-27T08:15:00+05:30",
  "items": [
+  {
+   "id": "rcf-officer-finance-e1-2026",
+   "type": "job",
+   "title": "RCF Officer (Finance) E1 Grade Recruitment 2026 — 10 Posts, Apply by 9 Jan 2027",
+   "org": "Rashtriya Chemicals and Fertilizers Limited (RCF Ltd)",
+   "last": "2027-01-09",
+   "added": "2026-12-27",
+   "important": true
+  },
+  {
+   "id": "rcf-operator-chemical-trainee-2026",
+   "type": "job",
+   "title": "RCF Operator (Chemical) Trainee Recruitment 2026 — 50 Posts, Apply by 6 Jan 2027",
+   "org": "Rashtriya Chemicals and Fertilizers Limited (RCF Ltd)",
+   "last": "2027-01-06",
+   "added": "2026-12-27",
+   "important": true
+  },
+  {
+   "id": "upsc-assistant-legislative-counsel-interview-deferred-2026",
+   "type": "job",
+   "title": "UPSC Assistant Legislative Counsel (Regional Language) — Interview Deferred, 14 Posts",
+   "org": "Union Public Service Commission (UPSC)",
+   "last": null,
+   "added": "2026-12-27",
+   "important": true
+  },
+  {
+   "id": "upsc-homoeopathic-physician-ndmc-scrutiny-2026",
+   "type": "job",
+   "title": "UPSC Homoeopathic Physician (NDMC) — 18 Candidates Shortlisted for Interview, 4 Posts",
+   "org": "Union Public Service Commission (UPSC)",
+   "last": null,
+   "added": "2026-12-27",
+   "important": true
+  },
   {
    "id": "rrb-cen-07-2026-city-intimation",
    "type": "job",
