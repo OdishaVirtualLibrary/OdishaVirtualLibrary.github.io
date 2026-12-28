@@ -58,7 +58,7 @@ function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){retur
 function istToday(){var n=new Date(),ist=new Date(n.getTime()+(330+n.getTimezoneOffset())*60000);return new Date(ist.getFullYear(),ist.getMonth(),ist.getDate())}
 function dparse(s){if(!s)return null;var p=String(s).slice(0,10).split("-");if(p.length<3)return null;var d=new Date(+p[0],+p[1]-1,+p[2]);return isNaN(d)?null:d}
 function endDate(it){return it.type==='job'?(it.applyEnd||it.last):null}function jobStatus(it){var d=dparse(endDate(it));if(d&&istToday()>d)return 'Closed';return it.status||''}function daysLeft(it){var d=dparse(endDate(it));if(!d)return null;return Math.round((d-istToday())/86400000)}
-function isNew(it){var d=dparse(it.added);return d&&(istToday()-d)/86400000<2&&(istToday()-d)>=0}
+function isNew(it){var d=dparse(it.added),e=daysLeft(it);return d&&(e===null||e>=0)&&(istToday()-d)/86400000<2&&(istToday()-d)>=0}
 function fmt(s){var d=dparse(s);return d?d.toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"}):esc(s||"—")}
 function qual(it){var t=((it.qual||"")+" "+(it.tags||[]).join(" ")).toLowerCase();
  if(/10th|matric/.test(t))return"q10";if(/\+2|12th|higher secondary|intermediate/.test(t))return"q12";
@@ -122,7 +122,7 @@ $("chips").innerHTML=CHIPS.map(function(c){return '<button class="chip'+(c[0]===
 $("q").addEventListener("input",render);
 fetch("jobs.json").then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
  DATA=(d&&d.items)||[];
- if(d&&d.updated){var u=new Date(d.updated);if(!isNaN(u))$("upd").textContent="Updated "+u.toLocaleDateString("en-IN",{day:"numeric",month:"short"})+" 6:00 AM · Official links only"}
+ if(d&&d.updated){var u=new Date(d.updated);if(!isNaN(u))$("upd").textContent="Updated "+u.toLocaleString("en-IN",{day:"numeric",month:"short",hour:"numeric",minute:"2-digit",timeZone:"Asia/Kolkata"})+" IST · Official links only"}
  render();
  if(location.hash){var el=document.getElementById(location.hash.slice(1));if(el)el.scrollIntoView()}
 }).catch(function(){$("feed").innerHTML='<div class="empty">⚠️ Jobs load failed. Internet check କରି refresh କରନ୍ତୁ।</div>'});
