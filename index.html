@@ -2514,7 +2514,7 @@ function ticker(){
   g.insertBefore(a,g.firstChild);
  });
 }
-function run(){try{card();ticker()}catch(e){}}
+function run(){try{ticker()}catch(e){}}/* SI Mock 23 Dec card removed 28 Dec on user approval */
 run();
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);
 window.addEventListener('hashchange',function(){setTimeout(run,60)});
