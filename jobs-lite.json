@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-27T08:15:00+05:30",
+ "updated": "2026-12-29T08:15:00+05:30",
  "items": [
+  {
+   "id": "rrb-cen-02-2026-technician-grade-i-result",
+   "type": "job",
+   "title": "RRB CEN 02/2026 Technician Grade I Signal — CBT Result, DV Shortlist & Cut-off Out (Kolkata)",
+   "org": "Railway Recruitment Boards (RRB)",
+   "last": null,
+   "added": "2026-12-29",
+   "important": true
+  },
+  {
+   "id": "upsc-consultant-psychiatrist-ladakh-scrutiny-2026",
+   "type": "job",
+   "title": "UPSC Consultant Psychiatrist (UT Ladakh) — Final Shortlisting Out, 5 Candidates for Interview, 2 Posts",
+   "org": "Union Public Service Commission (UPSC)",
+   "last": null,
+   "added": "2026-12-29",
+   "important": true
+  },
+  {
+   "id": "upsc-consultant-ent-ladakh-scrutiny-2026",
+   "type": "job",
+   "title": "UPSC Consultant ENT (UT Ladakh) — Final Shortlisting Out, 4 Candidates for Interview, 2 Posts",
+   "org": "Union Public Service Commission (UPSC)",
+   "last": null,
+   "added": "2026-12-29",
+   "important": true
+  },
   {
    "id": "rcf-officer-finance-e1-2026",
    "type": "job",
