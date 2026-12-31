@@ -443,3 +443,25 @@ body:not(.dark){--base:#f6f8ff;--solid:#fff}
 .opt{border:1px solid #94a3b8!important;border-radius:8px!important;text-align:left}
 .opt.right{background:#dcfce7!important;border-color:#16a34a!important}
 .opt.wrong{background:#fee2e2!important;border-color:#dc2626!important}
+
+/* fix 2026-12-31: job detail (job.html + jobs/*.html) shifted right / invisible
+   heading. Theme sidebar padding-left:232px at >=1100px applied even on pages
+   with no sidebar; dark vars flipped ink/cards while bg stayed light.
+   Scope to pages with job tiles: no sidebar offset, coherent light/dark. */
+@media(min-width:1100px){body:not(:has(.ovl-glass-side)){padding-left:0!important}}
+body:has(main .tiles){padding-left:0!important;background:#f4f7fc!important;color:#17233b!important;overflow-x:clip!important}
+body:has(main .tiles) main{max-width:900px!important;width:100%!important;margin:0 auto!important;padding:12px!important;box-sizing:border-box!important}
+body:has(main .tiles) main h1{color:#17233b!important;-webkit-text-fill-color:#17233b!important;overflow-wrap:break-word}
+body:has(main .tiles) main .meta{color:#5b6b82!important;-webkit-text-fill-color:#5b6b82!important}
+body:has(main .tiles) .tile,body:has(main .tiles) main .card{background:#fff!important;color:#17233b!important;border-color:#dbe4f0!important;min-width:0!important}
+body:has(main .tiles) .tile b,body:has(main .tiles) main .card b,body:has(main .tiles) main .card summary{color:#17233b!important;-webkit-text-fill-color:#17233b!important;overflow-wrap:break-word}
+body:has(main .tiles) .tile span,body:has(main .tiles) main td:first-child{color:#5b6b82!important}
+body:has(main .tiles) .tiles{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+@media(min-width:700px){body:has(main .tiles) .tiles{grid-template-columns:repeat(4,minmax(0,1fr))!important}}
+body:has(main .tiles) .btns .btn{max-width:100%!important;white-space:normal!important;text-align:center}
+body:has(main .tiles) td,body:has(main .tiles) th{overflow-wrap:break-word}
+@media(prefers-color-scheme:dark){html:not([data-theme=light]) body:has(main .tiles){background:#0f1622!important;color:#e8eef7!important}html:not([data-theme=light]) body:has(main .tiles) main h1{color:#e8eef7!important;-webkit-text-fill-color:#e8eef7!important}html:not([data-theme=light]) body:has(main .tiles) main .meta,html:not([data-theme=light]) body:has(main .tiles) .tile span,html:not([data-theme=light]) body:has(main .tiles) main td:first-child{color:#a9b8cc!important;-webkit-text-fill-color:#a9b8cc!important}html:not([data-theme=light]) body:has(main .tiles) .tile,html:not([data-theme=light]) body:has(main .tiles) main .card{background:#182234!important;color:#e8eef7!important;border-color:#2b3a52!important}html:not([data-theme=light]) body:has(main .tiles) .tile b,html:not([data-theme=light]) body:has(main .tiles) main .card b,html:not([data-theme=light]) body:has(main .tiles) main .card summary{color:#e8eef7!important;-webkit-text-fill-color:#e8eef7!important}}
+html[data-theme=dark] body:has(main .tiles){background:#0f1622!important;color:#e8eef7!important}
+html[data-theme=dark] body:has(main .tiles) main h1{color:#e8eef7!important;-webkit-text-fill-color:#e8eef7!important}
+html[data-theme=dark] body:has(main .tiles) .tile,html[data-theme=dark] body:has(main .tiles) main .card{background:#182234!important;color:#e8eef7!important;border-color:#2b3a52!important}
+html[data-theme=dark] body:has(main .tiles) .tile b,html[data-theme=dark] body:has(main .tiles) main .card b,html[data-theme=dark] body:has(main .tiles) main .card summary{color:#e8eef7!important;-webkit-text-fill-color:#e8eef7!important}
