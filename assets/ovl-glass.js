@@ -435,19 +435,43 @@ s.textContent='body.ovl-play-mode #view article.card .top,body.ovl-play-mode #tg
 /* OVL interface layer loader 2026-12-25 (skin/palette only) */
 (function(){try{if(window.__ovlIface)return;var c=document.currentScript&&document.currentScript.src||"";var base=c.replace(/ovl-[a-z-]+\.js.*$/,"");var s=document.createElement("script");s.src=(base||"assets/")+"ovl-interface.js?v=1";document.head.appendChild(s);}catch(e){}})();
 
-/* OVL New Year 2027 full-page fireworks: bottom to top, till 10 Jan 2027 IST */
+/* OVL New Year 2027 homepage fireworks + Happy New Year text burst, till 10 Jan 2027 IST */
 (function(){try{
+ var pth=location.pathname;
+ if(!(pth==='/'||pth==='/index.html'))return; /* homepage interface only, never exam/test pages */
  var now=new Date(),ist=new Date(now.getTime()+(now.getTimezoneOffset()+330)*60000);
  if(ist>new Date(2027,0,10,23,59,59))return;
  if(document.getElementById('ovl-ny-fireworks'))return;
  var cv=document.createElement('canvas');cv.id='ovl-ny-fireworks';cv.setAttribute('aria-hidden','true');
  cv.style.cssText='position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:2147483000';
  document.body.appendChild(cv);
- var ctx=cv.getContext('2d'),rockets=[],parts=[],dpr=Math.min(devicePixelRatio||1,2);
+ var ctx=cv.getContext('2d'),rockets=[],parts=[],tparts=[],dpr=Math.min(devicePixelRatio||1,2);
  function size(){cv.width=innerWidth*dpr;cv.height=innerHeight*dpr}size();addEventListener('resize',size);
  function launch(){rockets.push({x:cv.width*(.06+Math.random()*.88),y:cv.height+10,vy:-(cv.height*.011+Math.random()*cv.height*.006),ty:cv.height*(.05+Math.random()*.38),hue:[45,35,55,0,320,200][Math.random()*6|0]})}
  for(var i=0;i<8;i++)setTimeout(launch,i*200);
  setInterval(function(){if(!document.hidden)launch()},520);
+ /* Text burst: particles form Happy New Year 2027 in the sky */
+ function textBurst(){
+  if(document.hidden)return;
+  var off=document.createElement('canvas'),octx=off.getContext('2d');
+  var W=cv.width,H=cv.height;off.width=W;off.height=H;
+  var fs=Math.min(W/11,H/7);
+  octx.fillStyle='#fff';octx.textAlign='center';octx.textBaseline='middle';
+  octx.font='900 '+fs+'px Arial, sans-serif';
+  octx.fillText('Happy New Year',W/2,H*0.20);
+  octx.font='900 '+(fs*1.25)+'px Arial, sans-serif';
+  octx.fillText('2027',W/2,H*0.20+fs*1.35);
+  var img;try{img=octx.getImageData(0,0,W,H).data}catch(e){return}
+  var step=Math.max(4,Math.round(5*dpr)),pts=[];
+  for(var y=0;y<H;y+=step)for(var x=0;x<W;x+=step){if(img[(y*W+x)*4+3]>140)pts.push([x,y])}
+  if(pts.length>1400){var keep=[];for(var k=0;k<pts.length;k+=Math.ceil(pts.length/1400))keep.push(pts[k]);pts=keep}
+  var cx=W/2,cy=H*0.24;
+  pts.forEach(function(pt){
+   tparts.push({x:cx+(Math.random()-.5)*W*.15,y:H+10,tx:pt[0],ty:pt[1],life:200,hue:[45,50,38,55][Math.random()*4|0]});
+  });
+ }
+ setTimeout(textBurst,1200);
+ setInterval(textBurst,7000);
  (function tick(){
   ctx.clearRect(0,0,cv.width,cv.height);
   rockets=rockets.filter(function(r){r.y+=r.vy;
@@ -456,6 +480,15 @@ s.textContent='body.ovl-play-mode #view article.card .top,body.ovl-play-mode #tg
    if(r.y<=r.ty){for(var i=0;i<90;i++){var a=Math.random()*Math.PI*2,sp=(1.6+Math.random()*5)*dpr;parts.push({x:r.x,y:r.y,vx:Math.cos(a)*sp,vy:Math.sin(a)*sp,life:60+Math.random()*40,hue:r.hue})}return false}return true});
   parts=parts.filter(function(p){p.x+=p.vx;p.y+=p.vy;p.vy+=.04*dpr;p.vx*=.99;p.life--;
    ctx.fillStyle='hsla('+p.hue+',100%,68%,'+Math.max(p.life/90,0)+')';ctx.beginPath();ctx.arc(p.x,p.y,2.7*dpr,0,7);ctx.fill();return p.life>0});
+  tparts=tparts.filter(function(p){
+   p.life--;
+   var ease=p.life>150?0.055:(p.life>45?0.12:0.02);
+   p.x+=(p.tx-p.x)*ease;p.y+=(p.ty-p.y)*ease;
+   var alpha=p.life>170?(200-p.life)/30:(p.life<45?p.life/45:1);
+   ctx.fillStyle='hsla('+p.hue+',100%,72%,'+Math.max(Math.min(alpha,1),0)+')';
+   ctx.shadowColor='rgba(255,200,70,.9)';ctx.shadowBlur=8*dpr;
+   ctx.beginPath();ctx.arc(p.x,p.y,2.3*dpr,0,7);ctx.fill();ctx.shadowBlur=0;
+   return p.life>0});
   requestAnimationFrame(tick);
  })();
 }catch(e){}})();
