@@ -1,5 +1,122 @@
 [
  {
+  "id": "opsc-ocs-2026",
+  "title": "OPSC Odisha Civil Services Examination 2026 — 187 Posts, Apply from 18 Jan 2027, Last Date 10 Feb 2027",
+  "org": "Odisha Public Service Commission (OPSC)",
+  "category": "Odisha Govt",
+  "status": "Upcoming",
+  "advtNo": "Advt. No. 17 of 2026-27 dated 31.12.2026 (Notice No. 7305/PSC)",
+  "postedOn": "2026-12-31",
+  "lastChecked": "2026-12-31",
+  "posts": [
+   {
+    "name": "Odisha Civil Services (various Group-A and Group-B services/posts)",
+    "vacancies": 187,
+    "payLevel": "",
+    "payScale": ""
+   }
+  ],
+  "totalVacancies": 187,
+  "vacancyBreakup": "Total 187 vacancies, including 58 for women. Service/category-wise break-up is in the official advertisement on opsc.gov.in.",
+  "dates": {
+   "notification": "2026-12-31",
+   "applyStart": "2027-01-18",
+   "applyEnd": "2027-02-10",
+   "feeLastDate": "",
+   "correction": "",
+   "admitCard": "",
+   "exam": "2027-06-06",
+   "answerKey": "",
+   "result": ""
+  },
+  "fee": [
+   {
+    "category": "General / Others",
+    "amount": "Rs.700"
+   },
+   {
+    "category": "SC / ST / PwD / Ex-servicemen",
+    "amount": "Exempted, as per official advertisement"
+   }
+  ],
+  "feeMode": "Online, as stated in the official advertisement",
+  "age": {
+   "min": "21 years",
+   "max": "42 years",
+   "asOn": "2026-01-01",
+   "relaxation": "As per rules stated in the official advertisement"
+  },
+  "qualification": "Bachelor's Degree in any discipline from a recognised University.",
+  "qualificationShort": "Any Graduate",
+  "salary": "As per official notification",
+  "selectionProcess": [
+   "Preliminary Examination (tentative 06.06.2027)",
+   "Main Examination",
+   "Personality Test / Interview"
+  ],
+  "examPattern": [],
+  "syllabus": [],
+  "howToApply": [
+   "Open opsc.gov.in from 18.01.2027",
+   "Apply online for Odisha Civil Services Examination 2026 (Advt. No. 17 of 2026-27)",
+   "Pay examination fee if applicable and submit by 10.02.2027, 5.00 PM",
+   "Download/print the application for future reference"
+  ],
+  "documents": [
+   "Photo",
+   "Signature",
+   "Educational certificates",
+   "Valid photo ID proof"
+  ],
+  "links": {
+   "officialNotificationPdf": "https://opsc.gov.in/wp-content/uploads/2026/12/172627_OCS26_Advt.pdf",
+   "applyOnline": "https://opsc.gov.in/",
+   "officialWebsite": "https://opsc.gov.in/advertisement/",
+   "syllabusPdf": "",
+   "admitCard": "",
+   "answerKey": "",
+   "result": ""
+  },
+  "ovlPractice": [
+   {
+    "label": "Free Daily Quiz",
+    "url": "/daily-quiz-odisha.html"
+   }
+  ],
+  "faq": [
+   {
+    "q": "How many posts?",
+    "a": "187 vacancies, including 58 for women."
+   },
+   {
+    "q": "Apply dates?",
+    "a": "18.01.2027 to 10.02.2027, 5.00 PM, on opsc.gov.in."
+   },
+   {
+    "q": "Qualification?",
+    "a": "Bachelor's Degree in any discipline from a recognised University."
+   },
+   {
+    "q": "Age limit?",
+    "a": "21-42 years as on 01.01.2026, with relaxations as stated."
+   },
+   {
+    "q": "Fee?",
+    "a": "Rs.700; exemptions as per official advertisement."
+   },
+   {
+    "q": "Prelims date?",
+    "a": "Tentative 06.06.2027."
+   }
+  ],
+  "importantNotes": [
+   "OPSC Advertisement No. 17 of 2026-27 dated 31.12.2026 invites online applications for Odisha Civil Services Examination 2026 — 187 vacancies (58 women).",
+   "Apply online on opsc.gov.in from 18.01.2027 to 10.02.2027, 5.00 PM. Preliminary Examination is tentatively scheduled on 06.06.2027.",
+   "Syllabi are available under the Syllabus section on opsc.gov.in.",
+   "Data source: Official OPSC Advertisement page listing dated 31 December 2026 and Advertisement Notice PDF on opsc.gov.in."
+  ]
+ },
+ {
   "id": "osssc-junior-assistant-welfare-cre-2026",
   "title": "OSSSC Junior Assistant & Junior Assistant (Welfare) CRE-2026 — 1,712 Posts, Apply from 18 Jan 2027, Last Date 18 Feb 2027",
   "org": "Odisha Sub-ordinate Staff Selection Commission (OSSSC)",
