@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-30T08:15:00+05:30",
+ "updated": "2026-12-31T08:15:00+05:30",
  "items": [
+  {
+   "id": "osssc-junior-assistant-welfare-cre-2026",
+   "type": "job",
+   "title": "OSSSC Junior Assistant & Junior Assistant (Welfare) CRE-2026 — 1,712 Posts, Apply from 18 Jan 2027, Last Date 18 Feb 2027",
+   "org": "Odisha Sub-ordinate Staff Selection Commission (OSSSC)",
+   "last": "2027-02-18",
+   "added": "2026-12-31",
+   "important": true
+  },
+  {
+   "id": "osssc-pharmacy-officer-2026",
+   "type": "job",
+   "title": "OSSSC Pharmacy Officer Recruitment 2026 — 1,108 Posts, Apply from 22 Jan 2027, Last Date 22 Feb 2027",
+   "org": "Odisha Sub-ordinate Staff Selection Commission (OSSSC)",
+   "last": "2027-02-22",
+   "added": "2026-12-31",
+   "important": true
+  },
+  {
+   "id": "ossc-junior-executive-assistant-2026",
+   "type": "job",
+   "title": "OSSC Junior Executive Assistant Recruitment 2026 — Advertisement Out (Advt. No. 4718/OSSC dated 30.12.2026)",
+   "org": "Odisha Staff Selection Commission (OSSC)",
+   "last": null,
+   "added": "2026-12-31",
+   "important": true
+  },
+  {
+   "id": "opsc-assistant-horticulture-officer-2026-recommendation",
+   "type": "job",
+   "title": "OPSC Assistant Horticulture Officer 2026 — Recommendation List Out, 22 Candidates Recommended (Advt. No. 06 of 2026-27)",
+   "org": "Odisha Public Service Commission (OPSC)",
+   "last": null,
+   "added": "2026-12-31",
+   "important": true
+  },
+  {
+   "id": "opsc-assistant-fisheries-officer-2026-recommendation",
+   "type": "job",
+   "title": "OPSC Assistant Fisheries Officer 2026 — Recommendation List Out, 15 Candidates Recommended (Advt. No. 05 of 2026-27)",
+   "org": "Odisha Public Service Commission (OPSC)",
+   "last": null,
+   "added": "2026-12-31",
+   "important": true
+  },
   {
    "id": "opsc-scientific-officer-2026-category-breakup-rejection",
    "type": "job",
@@ -391,9 +436,9 @@
   {
    "id": "rrb-level1-group-d-2026",
    "type": "job",
-   "title": "Railway Level-1 (Group D) Recruitment 2026 — 35,600 Approved Vacancies, Notification Awaited",
+   "title": "RRB CEN 10/2026 Level-1 (Group D) — Indicative Notice Out, Approx. 35,600 Posts, Apply 5 Jan–3 Feb 2027",
    "org": "Ministry of Railways, Railway Board",
-   "last": null,
+   "last": "2027-02-03",
    "added": "2026-12-18",
    "important": true
   },
