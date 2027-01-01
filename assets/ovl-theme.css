@@ -465,3 +465,18 @@ html[data-theme=dark] body:has(main .tiles){background:#0f1622!important;color:#
 html[data-theme=dark] body:has(main .tiles) main h1{color:#e8eef7!important;-webkit-text-fill-color:#e8eef7!important}
 html[data-theme=dark] body:has(main .tiles) .tile,html[data-theme=dark] body:has(main .tiles) main .card{background:#182234!important;color:#e8eef7!important;border-color:#2b3a52!important}
 html[data-theme=dark] body:has(main .tiles) .tile b,html[data-theme=dark] body:has(main .tiles) main .card b,html[data-theme=dark] body:has(main .tiles) main .card summary{color:#e8eef7!important;-webkit-text-fill-color:#e8eef7!important}
+
+/* OVL letter-visibility fix 2027-01-01: no clipped letters mobile/desktop */
+html,body{overflow-x:clip!important;max-width:100%}
+body,p,li,td,th,button,a,span,div{overflow-wrap:break-word}
+h1,h2,h3,h4,.sec,.brand b,.card h3,.today h3{line-height:1.35!important;padding-top:.08em;padding-bottom:.08em;overflow:visible!important}
+p,li,.meta,.sub,.desc{line-height:1.55!important}
+.day p,.xtop b,.brand small{white-space:normal!important;text-overflow:clip!important;overflow:visible!important}
+.btn,button{white-space:normal!important;height:auto!important;min-height:40px;line-height:1.35!important}
+.card,.today,.promo,.day{min-width:0}
+.card *,.today *,.promo *{min-width:0;max-width:100%}
+img,canvas,video{max-width:100%}
+#ovl-newyear-2027 canvas{z-index:0!important;pointer-events:none!important}
+#ovl-newyear-2027 .ny-in{z-index:2!important}
+#ovl-newyear-2027 .ny-script,#ovl-newyear-2027 .ny-year,#ovl-newyear-2027 .ny-ovl{line-height:1.25!important;padding:.06em .04em;overflow:visible!important}
+@media(max-width:560px){.brand small{display:block!important;font-size:9px;line-height:1.3}h1,h2{font-size:clamp(22px,7vw,34px)!important}}
