@@ -70,7 +70,7 @@ window.OVL_ENC_BOOT=function(cfg){
    banner.style.cssText="position:relative;z-index:9999;margin:10px auto;max-width:760px;background:#fff8ec;border:2px solid #b8860b;border-radius:14px;padding:14px 16px;font-family:system-ui,sans-serif;color:#3a2a1a;text-align:center";
    banner.innerHTML='<div style="font-size:18px;font-weight:800">🔒 FREE Demo — Full content locked</div>'
     +'<p style="margin:6px 0">'+(cfg.demoText||"Free demo questions are open below. Full access unlocks after verified payment for this batch.")+'</p>'
-    +'<p style="margin:6px 0;font-size:13px">Already paid on this device? It opens automatically. New device / code mile to paste karo:</p>'
+    +'<p style="margin:6px 0;font-size:13px"><b>Already paid? Do NOT pay again.</b> It opens automatically on the paid device. New device hele unlock code paste karantu, nahale payment screenshot + Device ID Telegram ku pathaantu — FREE replacement miliba:</p>'
     +'<div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap"><input id="ovlEncCode" placeholder="Paste unlock code" autocomplete="off" style="flex:1;min-width:200px;max-width:420px;padding:10px;border:1px solid #c9a86a;border-radius:10px">'
     +'<button id="ovlEncBtn" style="padding:10px 18px;border:0;border-radius:10px;background:#7b1e1e;color:#fff;font-weight:700;cursor:pointer">Unlock</button></div>'
     +'<p style="margin:8px 0 2px;font-size:13px">Device ID: <b id="ovlEncDev">…</b> · <a href="'+(cfg.payBase!=null?cfg.payBase:(location.pathname.indexOf("/batch/")>=0?"../":""))+'index.html?pay='+batchId+'">Pay &amp; Unlock</a> · <a target="_blank" href="https://t.me/bunnytapas">Telegram @bunnytapas</a></p>'

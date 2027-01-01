@@ -25,12 +25,16 @@ const OVL_PAY_WORKER="https://ovl-payments.bunnytapas.workers.dev";
 /* Unlock sync (2026-12-15): website payment must open in app and vice versa.
    Identity = Gmail login (Firebase token, verified in Worker) or first-open
    form email/phone recorded at payment; /sync re-issues codes for THIS device. */
-function ovlIdentity(){try{const p=JSON.parse(localStorage.getItem("ovl_profile")||"null")||{};return{email:(p.email||"").toLowerCase(),phone:(p.phone||"").replace(/\D/g,"")}}catch(e){return{email:"",phone:""}}}
+function ovlIdentity(){let email="",phone="";try{const p=JSON.parse(localStorage.getItem("ovl_profile")||"null")||{};email=String(p.email||"").trim().toLowerCase();phone=String(p.phone||"").replace(/\D/g,"")}catch(e){}
+ if(!email||!phone){try{const u=JSON.parse(localStorage.getItem("ovl_user")||"null")||{};const id=String(u.id||u.email||u.phone||"");if(!email&&/@/.test(id))email=id.trim().toLowerCase();if(!phone)phone=String(u.phone||id).replace(/\D/g,"")}catch(e){}}
+ phone=phone.replace(/^91(?=\d{10}$)/,"");return{email,phone}}
 window.ovlIdentity=ovlIdentity;
 /* Restore fix 2026-12-16: mirror unlocks+payment ids in IndexedDB too, so
    clearing localStorage alone does not re-lock a paid student (same origin). */
+let _ovlQueue=Promise.resolve();
+function ovlSerial(fn){const p=_ovlQueue.then(()=>fn(),()=>fn());_ovlQueue=p.then(()=>{},()=>{});return p}
 function ovlBackupUnlocks(){try{idbSet("ovl_unlocked",localStorage.getItem("ovl_unlocked")||"{}");idbSet("ovl_payment_ids",localStorage.getItem("ovl_payment_ids")||"[]")}catch(e){}}
-async function ovlRestoreFromIdb(){try{
+async function _ovlRestoreFromIdb(){try{
  const cur=JSON.parse(localStorage.getItem("ovl_unlocked")||"{}");
  const bak=JSON.parse(await idbGet("ovl_unlocked")||"{}");let added=0;
  for(const b in bak){if(!cur[b]){cur[b]=bak[b];added++}}
@@ -42,27 +46,33 @@ async function ovlRestoreFromIdb(){try{
  if(added&&window.ovlSyncBatchFlags)ovlSyncBatchFlags();
  ovlBackupUnlocks();return added;
 }catch(e){return 0}}
-window.ovlRestoreFromIdb=ovlRestoreFromIdb;window.ovlBackupUnlocks=ovlBackupUnlocks;
-async function ovlSyncUnlocks(extra){try{
+const ovlRestoreFromIdb=()=>ovlSerial(_ovlRestoreFromIdb);window.ovlRestoreFromIdb=ovlRestoreFromIdb;window.ovlBackupUnlocks=ovlBackupUnlocks;
+async function _ovlSyncUnlocks(extra){try{
  const deviceId=await ovlDeviceId();let idToken="";
  try{if(window.ovlGetIdToken)idToken=await window.ovlGetIdToken()||""}catch(e){}
  const idn=ovlIdentity();
  const body=Object.assign({deviceId,idToken,email:idn.email,phone:idn.phone},extra||{});
  if(!idToken&&!body.paymentId){try{const _p=JSON.parse(localStorage.getItem("ovl_payment_ids")||"[]");if(_p.length)body.paymentId=_p[_p.length-1]}catch(e){}}
  if(!idToken&&!body.paymentId&&!body.email&&!body.phone)return{ok:false,error:"no identity yet"};
- let r=await ovlFetchTimeout(OVL_PAY_WORKER+"/sync",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)},15000);
- let out=await r.json().catch(()=>({}));
+ const attempts=[body];
+ if(body.phone&&/^\d{10}$/.test(body.phone))attempts.push(Object.assign({},body,{phone:"91"+body.phone}));
+ let r=null,out={};
+ for(const att of attempts){
+  r=await ovlFetchTimeout(OVL_PAY_WORKER+"/sync",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(att)},15000);
+  out=await r.json().catch(()=>({}));
+  if(r.ok&&out.codes&&Object.keys(out.codes).length)break;
+ }
   /* identity-matched claim only: no retry without email/phone (loophole fix 23 Dec) */
- if(!r.ok||!out.codes)return{ok:false,error:out.error||"sync failed"};
+ if(!r||!r.ok||!out.codes)return{ok:false,error:out.error||"sync failed"};
  const t=JSON.parse(localStorage.getItem("ovl_unlocked")||"{}");let added=0;
  for(const b in out.codes){if(t[b]!==out.codes[b])added++;t[b]=out.codes[b]}
  localStorage.setItem("ovl_unlocked",JSON.stringify(t));ovlBackupUnlocks();
- if(added&&window.ovlVerifyStored){try{await window.ovlVerifyStored()}catch(e){}}
+ if(added){try{await _ovlVerifyStored()}catch(e){}}
  for(const k in (out.contentCodes||{}))localStorage.setItem("ovl_pending_code_"+k,out.contentCodes[k]);
  if(window.ovlSyncBatchFlags)ovlSyncBatchFlags();
  return{ok:true,batches:out.batches||[],added};
 }catch(e){return{ok:false,error:"network"}}}
-window.ovlSyncUnlocks=ovlSyncUnlocks;
+const ovlSyncUnlocks=(extra)=>ovlSerial(()=>_ovlSyncUnlocks(extra));window.ovlSyncUnlocks=ovlSyncUnlocks;
 function ovlLoadCheckout(){return new Promise(res=>{if(typeof Razorpay!=="undefined")return res(true);let done=false;const fin=v=>{if(!done){done=true;res(v)}};setTimeout(()=>fin(typeof Razorpay!=="undefined"),15000);const sc=document.createElement("script");sc.src="https://checkout.razorpay.com/v1/checkout.js";sc.onload=()=>fin(typeof Razorpay!=="undefined");sc.onerror=()=>fin(false);document.head.appendChild(sc)})}
 async function ovlFetchTimeout(url,opts,ms){const ctl=("AbortController" in window)?new AbortController():null;const t=ctl?setTimeout(()=>ctl.abort(),ms||15000):null;try{return await fetch(url,Object.assign({},opts,ctl?{signal:ctl.signal}:{}))}finally{if(t)clearTimeout(t)}}
 async function ovlPayOnline(batch,msgEl){if(window.__ovlPaying)return;window.__ovlPaying=true;const _btn=document.getElementById("ovlPayBtn");if(_btn){_btn.disabled=true;_btn.style.opacity=".65"}const _done=()=>{window.__ovlPaying=false;window.__ovlPayDismissAt=Date.now();if(_btn){_btn.disabled=false;_btn.style.opacity="";_btn.textContent=_btn.textContent.replace("⏳ Opening payment…","💳 Pay Online — Automatic Unlock")}};if(!msgEl)msgEl={textContent:""};msgEl.textContent="Opening payment…";if(_btn)_btn.textContent="⏳ Opening payment…";try{msgEl.scrollIntoView&&msgEl.scrollIntoView({block:"center"})}catch(e){}
@@ -81,23 +91,23 @@ window.ovlPayOnline=ovlPayOnline;
 async function ovlVerify(deviceId,batchId,code){code=(code||"").trim().replace(/\s+/g,"");
  let okBatch=null;
  if(await ovlCheck(deviceId,batchId,code))okBatch=batchId;
- else if((batchId==="math-reasoning-english-set"||batchId==="computer-4007")&&await ovlCheck(deviceId,"mre-computer-combo",code))okBatch="mre-computer-combo"; else if(["aso-batch","si-batch","osssc-batch","peo-batch"].includes(batchId)&&await ovlCheck(deviceId,"combo-all",code))okBatch="combo-all"; else if(batchId!=="all-batch-combo"&&await ovlCheck(deviceId,"all-batch-combo",code))okBatch="all-batch-combo";
- if(okBatch){const t=JSON.parse(localStorage.getItem("ovl_unlocked")||"{}");t[okBatch]=code;if(okBatch==="combo-all"||okBatch==="all-batch-combo"||okBatch==="mre-computer-combo")t[batchId]=code;localStorage.setItem("ovl_unlocked",JSON.stringify(t));if(window.ovlBackupUnlocks)ovlBackupUnlocks();return true}
+ else if((batchId==="math-reasoning-english-set"||batchId==="computer-4007")&&await ovlCheck(deviceId,"mre-computer-combo",code))okBatch="mre-computer-combo"; else if(["aso-batch","si-batch","osssc-batch"].includes(batchId)&&await ovlCheck(deviceId,"combined-fresher",code))okBatch="combined-fresher"; else if(["aso-batch","si-batch","osssc-batch","peo-batch"].includes(batchId)&&await ovlCheck(deviceId,"combo-all",code))okBatch="combo-all"; else if(batchId!=="all-batch-combo"&&await ovlCheck(deviceId,"all-batch-combo",code))okBatch="all-batch-combo";
+ if(okBatch){const t=JSON.parse(localStorage.getItem("ovl_unlocked")||"{}");t[okBatch]=code;if(okBatch==="combo-all"||okBatch==="all-batch-combo"||okBatch==="mre-computer-combo"||okBatch==="combined-fresher")t[batchId]=code;localStorage.setItem("ovl_unlocked",JSON.stringify(t));if(window.ovlBackupUnlocks)ovlBackupUnlocks();return true}
  return false}
 /* TASK2 loophole fix 2026-12-19: stored codes are verified by ECDSA signature
    on load; fake localStorage values are purged and never unlock anything. */
 window.OVL_VERIFIED={};
-async function ovlVerifyStored(){try{if(window.ovlRestoreFromIdb){try{await window.ovlRestoreFromIdb()}catch(e){}}const deviceId=await ovlDeviceId();const t=JSON.parse(localStorage.getItem("ovl_unlocked")||"{}");const keep=Object.assign({},t);const verified={};
+async function _ovlVerifyStored(){try{try{await _ovlRestoreFromIdb()}catch(e){}const deviceId=await ovlDeviceId();const t=JSON.parse(localStorage.getItem("ovl_unlocked")||"{}");const keep=Object.assign({},t);const verified=Object.assign({},window.OVL_VERIFIED||{});
  for(const k in t){const code=String(t[k]||"").trim().replace(/\s+/g,"");if(!code)continue;let credited=null;
   for(const cand of [k,"combo-all","all-batch-combo","mre-computer-combo","combined-fresher"]){if(await ovlCheck(deviceId,cand,code)){credited=cand;break}}
   if(credited){verified[credited]=true;verified[k]=true;if(credited===k||credited==="combo-all"||credited==="all-batch-combo"||credited==="mre-computer-combo")keep[k]=code;if(!keep[credited])keep[credited]=code}}
  window.OVL_VERIFIED=verified;
- try{localStorage.setItem("ovl_unlocked",JSON.stringify(keep))}catch(e){}
+ try{const now=JSON.parse(localStorage.getItem("ovl_unlocked")||"{}");for(const k in now){if(now[k]&&!keep[k])keep[k]=now[k]}localStorage.setItem("ovl_unlocked",JSON.stringify(keep))}catch(e){}
  if(window.ovlBackupUnlocks)ovlBackupUnlocks();
  if(window.ovlSyncBatchFlags)ovlSyncBatchFlags();
  try{document.dispatchEvent(new CustomEvent("ovl-verified",{detail:Object.keys(verified)}))}catch(e){}
- return verified}catch(e){window.OVL_VERIFIED={};return{}}}
-window.ovlVerifyStored=ovlVerifyStored;window.ovlCheck=ovlCheck;
+ return verified}catch(e){return window.OVL_VERIFIED||{}}}
+const ovlVerifyStored=()=>ovlSerial(_ovlVerifyStored);window.ovlVerifyStored=ovlVerifyStored;window.ovlCheck=ovlCheck;
 window.OVL_VERIFIED_READY=ovlVerifyStored();
 window.OVL_RESTORE_READY=window.OVL_VERIFIED_READY.then(async()=>{try{const out=await ovlSyncUnlocks();if(out&&out.added)await ovlVerifyStored();return out}catch(e){return{ok:false}}});
 /* Fresh restore on every panel open (2027-01-01): OVL_RESTORE_READY is a
@@ -120,7 +130,17 @@ window.ovlRestoreFresh=ovlRestoreFresh;
 function ovlIsUnlocked(batchId){try{const v=window.OVL_VERIFIED||{};return !!(v[batchId]||v["all-batch-combo"]||(["aso-batch","si-batch","osssc-batch","peo-batch"].includes(batchId)&&v["combo-all"])||(["aso-batch","si-batch","osssc-batch"].includes(batchId)&&v["combined-fresher"])||((batchId==="math-reasoning-english-set"||batchId==="computer-4007")&&v["mre-computer-combo"]))}catch(e){return false}}
 async function ovlUnlockPanel(el,batch,onRestored){el.innerHTML='<div class="card" style="text-align:center;padding:28px 16px"><div style="font-size:34px">⏳</div><h2>Checking your unlock\u2026</h2><p>Already paid? Please wait a few seconds \u2014 <b>do not pay again</b>.</p></div>';try{await Promise.race([ovlRestoreFresh(),new Promise(r=>setTimeout(r,20000))])}catch(e){}if(typeof ovlIsUnlocked==="function"&&ovlIsUnlocked(batch.batchId)){el.innerHTML='<div class="card"><h2>\u2705 Unlock restored!</h2><p>Opening your batch\u2026</p></div>';setTimeout(()=>{if(typeof onRestored==="function")onRestored();else location.reload()},600);return}const id=await ovlDeviceId();
  const dispPrice=OVL_PRICES[batch.batchId]||batch.price;const price=dispPrice>0?("₹"+dispPrice):"Price: Contact @bunnytapas";
+ const _idn=ovlIdentity();const _esc=s=>String(s||"").replace(/["<>]/g,"");
  el.innerHTML=`<div class="card"><h2>🔒 ${batch.name}</h2>
+ <div style="background:#e8f7ee;border:2px solid #1e7b34;border-radius:14px;padding:14px;margin:10px 0;text-align:left">
+  <b style="color:#14532d">✅ Already paid for this batch? Do NOT pay again.</b>
+  <p style="font-size:14px;margin:6px 0">Payment bele deithiba Phone / Email dia, batch FREE re restore heba:</p>
+  <input type="tel" id="ovlRestorePhone" maxlength="13" placeholder="Mobile number (payment wala)" autocomplete="tel" value="${_esc(_idn.phone)}" style="width:100%;box-sizing:border-box;padding:11px;border:1px solid #9fc7ab;border-radius:10px;margin:4px 0">
+  <input type="email" id="ovlRestoreEmail" maxlength="80" placeholder="Email ID (payment wala)" autocomplete="email" value="${_esc(_idn.email)}" style="width:100%;box-sizing:border-box;padding:11px;border:1px solid #9fc7ab;border-radius:10px;margin:4px 0">
+  <div class="actions"><button type="button" class="btn" id="ovlRestoreBtn" style="background:#1e7b34;color:#fff">↻ Restore My Batch — FREE</button></div>
+  <p id="ovlRestoreMsg" style="font-size:14px;margin:6px 0"></p>
+ </div>
+ <p style="text-align:center;font-weight:800;margin:14px 0 4px">— New student? Pay below —</p>
  <p><b>${price}</b></p>
  ${dispPrice>0?`<div class="actions"><button type="button" class="btn gold" id="ovlPayBtn">💳 Pay Online ₹${dispPrice} — Automatic Unlock</button></div><p style="font-size:13px">UPI / Card / NetBanking — automatic unlock after payment.</p><p>— OR —</p>`:""}
  <p>Step 1 – Pay: Scan the QR and pay.</p>
@@ -133,6 +153,17 @@ async function ovlUnlockPanel(el,batch,onRestored){el.innerHTML='<div class="car
  <div class="actions"><button type="button" class="btn" id="ovlUnlockBtn">Unlock</button></div>
  <p id="ovlMsg"></p><p style="font-size:14px">1 code = 1 device. A shared code will not work.</p></div>`;
  const _pb=el.querySelector("#ovlPayBtn");if(_pb)_pb.onclick=()=>ovlPayOnline(batch,el.querySelector("#ovlMsg"));
+ const _rb=el.querySelector("#ovlRestoreBtn");
+ if(_rb)_rb.onclick=async()=>{const ph=el.querySelector("#ovlRestorePhone").value.replace(/\D/g,"").replace(/^91(?=\d{10}$)/,"");
+  const em=el.querySelector("#ovlRestoreEmail").value.trim().toLowerCase();
+  const rm=el.querySelector("#ovlRestoreMsg");
+  if(!ph&&!em){rm.textContent="Payment wala mobile number kimba email dia.";return}
+  _rb.disabled=true;rm.textContent="⏳ Checking your payment… do not pay again.";
+  try{const p=JSON.parse(localStorage.getItem("ovl_profile")||"{}")||{};if(ph)p.phone=ph;if(em)p.email=em;localStorage.setItem("ovl_profile",JSON.stringify(p))}catch(e){}
+  try{await ovlRestoreFresh()}catch(e){}
+  if(typeof ovlIsUnlocked==="function"&&ovlIsUnlocked(batch.batchId)){rm.textContent="✅ Unlock restored! Opening…";setTimeout(()=>{if(typeof onRestored==="function")onRestored();else location.reload()},600);return}
+  _rb.disabled=false;
+  rm.innerHTML="Ei phone/email re payment mililani. <b>Au thare payment karibani.</b> Payment screenshot + Device ID <b>"+id+"</b> Telegram <a target=\"_blank\" href=\""+OVL_CONFIG.telegram+"\">@bunnytapas</a> ku pathaantu — FREE replacement code miliba."};
  el.querySelector("#ovlCopy").onclick=()=>navigator.clipboard.writeText(id);
  el.querySelector("#ovlUnlockBtn").onclick=async()=>{const codeIn=el.querySelector("#ovlCodeIn").value;const ok=await window.ovlVerify(id,batch.batchId,codeIn);
   if(ok){el.querySelector("#ovlMsg").textContent="✅ Unlocked!";try{const r=await fetch(OVL_PAY_WORKER+"/content-code",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(Object.assign({deviceId:id,batchId:batch.batchId,code:(codeIn||"").trim().replace(/\s+/g,"")},ovlIdentity()))});const out=await r.json().catch(()=>({}));if(r.ok){for(const k in (out.contentCodes||{}))localStorage.setItem("ovl_pending_code_"+k,out.contentCodes[k])}}catch(e){}setTimeout(()=>location.reload(),800)}

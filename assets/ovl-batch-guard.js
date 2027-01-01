@@ -66,7 +66,7 @@
         'Unlock it once on this device and every day/mock of the batch will open directly — no second password.</p>' +
         '<p><a href="../index.html?pay=' + payId + '" style="display:inline-block;background:#7b1e2b;color:#fff;' +
         'padding:13px 26px;border-radius:10px;text-decoration:none;font-weight:bold">Pay &amp; Unlock</a></p>' +
-        '<p style="font-size:13px">Already paid on this device? Open the batch from the home page once so your unlock can restore, then reopen this link.</p>' +
+        '<p style="font-size:13px"><b>Already paid? Do NOT pay again.</b> Home page re batch kholantu, green “Restore My Batch — FREE” re payment wala phone/email dia. Na hele payment screenshot Telegram @bunnytapas ku pathaantu — FREE replacement code miliba.</p>' +
         '<p><a href="../index.html">◀ Odisha Virtual Library Home</a></p></main>';
       document.title = "🔒 Paid Batch Locked | OVL";
       show();
