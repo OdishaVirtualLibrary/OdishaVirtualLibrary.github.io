@@ -435,3 +435,67 @@ s.textContent='body.ovl-play-mode #view article.card .top,body.ovl-play-mode #tg
 /* OVL interface layer loader 2026-12-25 (skin/palette only) */
 (function(){try{if(window.__ovlIface)return;var c=document.currentScript&&document.currentScript.src||"";var base=c.replace(/ovl-[a-z-]+\.js.*$/,"");var s=document.createElement("script");s.src=(base||"assets/")+"ovl-interface.js?v=1";document.head.appendChild(s);}catch(e){}})();
 /* Fireworks/confetti removed 2027-01-01 on owner order. */
+
+/* fix17 2027-01-01: Quick access + exam chips dead-click fix (Tapas screenshot).
+   Root causes found by local headless click test:
+   (1) My Batch tile clicked tabbar [data-t=mybatch]; index go('mybatch')
+       has no such view, so it fell back to home -- tile did nothing.
+   (2) Tiles relied only on their own click listener; if that listener is
+       lost (stale cache / re-render), the tap is dead.
+   Fix: delegated document handler (bubble, so the paid-gate capture
+   interceptor still runs first for Odia/Computer/GK/Skill tiles and the
+   index exam-filter handler still runs for chips), My Batch/Results go to
+   #me and scroll to their section, plus a fallback timer that forces the
+   destination if the hash did not change. Tiles/chips forced tappable. */
+(function(){try{
+var DEST={'Daily Quiz':'#quiz','Mock Tests':'#tests','PYQ Papers':'pyq-papers.html','Current Affairs':'daily-current-affairs.html','Job Alert':'jobs.html','Live Test':'live/index.html','My Batch':'#me','Results':'#me','Odia Grammar':'odia-grammar.html','Computer':'computer-knowledge.html','GK eBooks':'odisha-gk-ebook.html','Skill Test':'osssc-skill-test-mock.html'};
+var PAID={'Odia Grammar':1,'Computer':1,'GK eBooks':1,'Skill Test':1};
+function scrollToSec(name){
+ var n=0;(function sc(){
+  var el=document.getElementById('ovl-my-batch');
+  if(name==='Results'||!el){
+   var els=document.querySelectorAll('#view *');
+   for(var i=0;i<els.length;i++){var t=(els[i].textContent||'');
+    if(name==='Results'&&/Test History|My Results/.test(t)&&els[i].children.length<3){el=els[i];break}
+    if(name==='My Batch'&&/MY BATCH/.test(t)&&els[i].children.length<3){el=els[i];break}}
+  }
+  if(el){el.scrollIntoView({block:'start'});return}
+  if(++n<15)setTimeout(sc,200);
+ })();
+}
+document.addEventListener('click',function(e){
+ var tile=e.target&&e.target.closest?e.target.closest('nav.qa .ovl-qa-tile'):null;
+ if(tile){
+  var name=tile.getAttribute('data-qa')||'';
+  var dest=DEST[name];
+  if(!dest)return;
+  if(name==='My Batch'||name==='Results'){
+   e.preventDefault();e.stopPropagation();
+   if(location.hash!=='#me')location.hash='#me';
+   else window.dispatchEvent(new HashChangeEvent('hashchange'));
+   setTimeout(function(){scrollToSec(name)},350);
+   return;
+  }
+  if(PAID[name])return; /* gate capture interceptor owns paid tiles */
+  var before=location.hash+location.pathname;
+  setTimeout(function(){
+   if(location.hash+location.pathname===before&&!document.getElementById('ovlGateModal')){
+    if(dest.charAt(0)==='#')location.hash=dest;else location.href=dest;
+   }
+  },450);
+  return;
+ }
+ var chip=e.target&&e.target.closest?e.target.closest('.exams .ex'):null;
+ if(chip){
+  var b4=location.hash;
+  setTimeout(function(){if(location.hash===b4)location.hash='#tests'},450);
+ }
+},false);
+var s=document.createElement('style');s.id='ovl-fix17-qa';
+s.textContent='html body #view nav.qa{position:relative!important;z-index:5!important;pointer-events:auto!important}'
++'html body #view nav.qa .ovl-qa-tile{pointer-events:auto!important;touch-action:manipulation!important;cursor:pointer!important;position:relative!important;z-index:6!important}'
++'html body #view nav.qa .ovl-qa-tile *{pointer-events:none!important}'
++'html body #view .exams{position:relative!important;z-index:5!important;pointer-events:auto!important}'
++'html body #view .exams .ex{pointer-events:auto!important;touch-action:manipulation!important;cursor:pointer!important;min-height:44px!important}';
+document.body.appendChild(s);
+}catch(e){}})();
