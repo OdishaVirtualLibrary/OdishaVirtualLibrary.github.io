@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>December 2026 Current Affairs PDF (1–28 Dec) — Odisha Virtual Library</title>
+<meta name="description" content="Download December 2026 Current Affairs PDF (1–28 December 2026), 1859 pages, free from Odisha Virtual Library. Useful for OPSC ASO, Odisha Police SI, OSSSC, OSSC and all Odisha govt job exams.">
+<style>
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:linear-gradient(135deg,#0b2a5b,#123f7b 55%,#f97316 160%);color:#fff;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px;box-sizing:border-box}
+.card{max-width:560px;width:100%;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.35);border-radius:20px;padding:28px 24px;text-align:center;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+h1{font-size:24px;line-height:1.3;margin:0 0 8px}
+p{opacity:.92;line-height:1.55;margin:6px 0}
+.btn{display:inline-block;margin-top:18px;background:#f97316;color:#fff;border:0;border-radius:999px;padding:14px 30px;font-size:17px;font-weight:700;cursor:pointer;text-decoration:none}
+.btn[disabled]{opacity:.55;cursor:wait}
+.small{font-size:13px;opacity:.8}
+a{color:#ffd9b3}
+</style>
+</head>
+<body>
+<div class="card">
+<h1>📄 December 2026 Current Affairs PDF</h1>
+<p>1 December – 28 December 2026 · 1859 pages · 12.4 MB</p>
+<p>Useful for OPSC ASO, Odisha Police SI, OSSSC, OSSC &amp; all Odisha govt job exams.</p>
+<button class="btn" id="dl" disabled>Preparing download…</button>
+<p class="small" id="msg">Your download will start automatically. If it does not, tap the button above.</p>
+<p class="small"><a href="../current-affairs.html">← Back to Current Affairs</a> · <a href="../">Odisha Virtual Library Home</a></p>
+</div>
+<script src="dec-2026-ca-part1.js"></script>
+<script src="dec-2026-ca-part2.js"></script>
+<script src="dec-2026-ca-part3.js"></script>
+<script src="dec-2026-ca-part4.js"></script>
+<script src="dec-2026-ca-part5.js"></script>
+<script>
+(function(){
+var btn=document.getElementById('dl'),msg=document.getElementById('msg');
+function download(){
+  try{
+    var b64=window.OVL_DEC_CA_B64||'';
+    if(b64.length<1000000)throw new Error('incomplete');
+    var bin=atob(b64),n=bin.length,bytes=new Uint8Array(n);
+    for(var i=0;i<n;i++)bytes[i]=bin.charCodeAt(i);
+    var url=URL.createObjectURL(new Blob([bytes],{type:'application/pdf'}));
+    var a=document.createElement('a');
+    a.href=url;a.download='OVL_December_2026_Current_Affairs_1-28_Dec.pdf';
+    document.body.appendChild(a);a.click();a.remove();
+    setTimeout(function(){URL.revokeObjectURL(url)},60000);
+    msg.textContent='Download started. Check your downloads folder.';
+  }catch(e){
+    msg.textContent='Download could not start. Please reload this page on a stable connection and try again.';
+  }
+}
+if((window.OVL_DEC_CA_B64||'').length>1000000){
+  btn.disabled=false;btn.textContent='⬇ Download PDF (12.4 MB)';
+  btn.onclick=download;
+  setTimeout(download,600);
+}else{
+  btn.textContent='Loading failed — reload page';
+  btn.disabled=false;btn.onclick=function(){location.reload()};
+}
+})();
+</script>
+</body>
+</html>
