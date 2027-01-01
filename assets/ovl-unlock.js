@@ -12,7 +12,7 @@ function ovlDeviceId(){if(_ovlDeviceP)return _ovlDeviceP;_ovlDeviceP=(async()=>{
  if(!id){try{id=await idbGet("ovl_device_id")}catch(e){}}
  if(!id){id="OVL-"+ovlRand(4)+"-"+ovlRand(4)}
  try{localStorage.setItem("ovl_device_id",id)}catch(e){}
- try{document.cookie="ovl_device_id="+encodeURIComponent(id)+";max-age=31536000;path=/;SameSite=Lax"}catch(e){}
+ try{var _dom=/(^|\.)odishavirtuallibrary\.in$/.test(location.hostname)?";domain=.odishavirtuallibrary.in":"";document.cookie="ovl_device_id="+encodeURIComponent(id)+";max-age=31536000;path=/;SameSite=Lax"+_dom}catch(e){}
  idbSet("ovl_device_id",id).catch(()=>{});return id})();return _ovlDeviceP}
 window.ovlDeviceId=ovlDeviceId;
 function ovlB64uToBytes(s){s=s.replace(/-/g,"+").replace(/_/g,"/");while(s.length%4)s+="=";const bin=atob(s);const out=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)out[i]=bin.charCodeAt(i);return out}
@@ -49,7 +49,7 @@ async function ovlSyncUnlocks(extra){try{
  const idn=ovlIdentity();
  const body=Object.assign({deviceId,idToken,email:idn.email,phone:idn.phone},extra||{});
  if(!idToken&&!body.paymentId){try{const _p=JSON.parse(localStorage.getItem("ovl_payment_ids")||"[]");if(_p.length)body.paymentId=_p[_p.length-1]}catch(e){}}
- if(!idToken&&!body.paymentId)return{ok:false,error:"no identity yet"};
+ if(!idToken&&!body.paymentId&&!body.email&&!body.phone)return{ok:false,error:"no identity yet"};
  let r=await ovlFetchTimeout(OVL_PAY_WORKER+"/sync",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)},15000);
  let out=await r.json().catch(()=>({}));
   /* identity-matched claim only: no retry without email/phone (loophole fix 23 Dec) */
@@ -89,8 +89,8 @@ async function ovlVerify(deviceId,batchId,code){code=(code||"").trim().replace(/
 window.OVL_VERIFIED={};
 async function ovlVerifyStored(){try{if(window.ovlRestoreFromIdb){try{await window.ovlRestoreFromIdb()}catch(e){}}const deviceId=await ovlDeviceId();const t=JSON.parse(localStorage.getItem("ovl_unlocked")||"{}");const keep=Object.assign({},t);const verified={};
  for(const k in t){const code=String(t[k]||"").trim().replace(/\s+/g,"");if(!code)continue;let credited=null;
-  for(const cand of [k,"combo-all","all-batch-combo","mre-computer-combo"]){if(await ovlCheck(deviceId,cand,code)){credited=cand;break}}
-  if(credited){verified[credited]=true;if(credited===k||credited==="combo-all"||credited==="all-batch-combo"||credited==="mre-computer-combo")keep[k]=code;if(!keep[credited])keep[credited]=code}}
+  for(const cand of [k,"combo-all","all-batch-combo","mre-computer-combo","combined-fresher"]){if(await ovlCheck(deviceId,cand,code)){credited=cand;break}}
+  if(credited){verified[credited]=true;verified[k]=true;if(credited===k||credited==="combo-all"||credited==="all-batch-combo"||credited==="mre-computer-combo")keep[k]=code;if(!keep[credited])keep[credited]=code}}
  window.OVL_VERIFIED=verified;
  try{localStorage.setItem("ovl_unlocked",JSON.stringify(keep))}catch(e){}
  if(window.ovlBackupUnlocks)ovlBackupUnlocks();
@@ -100,8 +100,8 @@ async function ovlVerifyStored(){try{if(window.ovlRestoreFromIdb){try{await wind
 window.ovlVerifyStored=ovlVerifyStored;window.ovlCheck=ovlCheck;
 window.OVL_VERIFIED_READY=ovlVerifyStored();
 window.OVL_RESTORE_READY=window.OVL_VERIFIED_READY.then(async()=>{try{const out=await ovlSyncUnlocks();if(out&&out.added)await ovlVerifyStored();return out}catch(e){return{ok:false}}});
-function ovlIsUnlocked(batchId){try{const v=window.OVL_VERIFIED||{};return !!(v[batchId]||v["all-batch-combo"]||(["aso-batch","si-batch","osssc-batch","peo-batch"].includes(batchId)&&v["combo-all"])||((batchId==="math-reasoning-english-set"||batchId==="computer-4007")&&v["mre-computer-combo"]))}catch(e){return false}}
-async function ovlUnlockPanel(el,batch){el.innerHTML='<div class="card"><h2>Checking your unlock\u2026</h2><p>Already paid? Please wait a few seconds \u2014 do not pay again.</p></div>';try{await Promise.race([window.OVL_RESTORE_READY||window.OVL_VERIFIED_READY,new Promise(r=>setTimeout(r,6000))])}catch(e){}if(typeof ovlIsUnlocked==="function"&&ovlIsUnlocked(batch.batchId)){el.innerHTML='<div class="card"><h2>\u2705 Unlock restored!</h2><p>Opening your batch\u2026</p></div>';setTimeout(()=>location.reload(),600);return}const id=await ovlDeviceId();
+function ovlIsUnlocked(batchId){try{const v=window.OVL_VERIFIED||{};return !!(v[batchId]||v["all-batch-combo"]||(["aso-batch","si-batch","osssc-batch","peo-batch"].includes(batchId)&&v["combo-all"])||(["aso-batch","si-batch","osssc-batch"].includes(batchId)&&v["combined-fresher"])||((batchId==="math-reasoning-english-set"||batchId==="computer-4007")&&v["mre-computer-combo"]))}catch(e){return false}}
+async function ovlUnlockPanel(el,batch){el.innerHTML='<div class="card"><h2>Checking your unlock\u2026</h2><p>Already paid? Please wait a few seconds \u2014 do not pay again.</p></div>';try{await Promise.race([window.OVL_RESTORE_READY||window.OVL_VERIFIED_READY,new Promise(r=>setTimeout(r,16000))])}catch(e){}if(typeof ovlIsUnlocked==="function"&&ovlIsUnlocked(batch.batchId)){el.innerHTML='<div class="card"><h2>\u2705 Unlock restored!</h2><p>Opening your batch\u2026</p></div>';setTimeout(()=>location.reload(),600);return}const id=await ovlDeviceId();
  const dispPrice=OVL_PRICES[batch.batchId]||batch.price;const price=dispPrice>0?("₹"+dispPrice):"Price: Contact @bunnytapas";
  el.innerHTML=`<div class="card"><h2>🔒 ${batch.name}</h2>
  <p><b>${price}</b></p>

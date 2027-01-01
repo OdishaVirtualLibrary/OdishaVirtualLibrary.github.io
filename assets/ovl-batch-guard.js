@@ -78,7 +78,7 @@
   async function verify() {
     try {
       if (typeof ovlCheck !== "function" || typeof ovlDeviceId !== "function") return false;
-      if (window.OVL_RESTORE_READY) { try { await Promise.race([window.OVL_RESTORE_READY, new Promise(function(r){setTimeout(r,6000)})]); } catch (e) {} }
+      if (window.OVL_RESTORE_READY) { try { await Promise.race([window.OVL_RESTORE_READY, new Promise(function(r){setTimeout(r,16000)})]); } catch (e) {} }
       else if (typeof ovlRestoreFromIdb === "function") { try { await ovlRestoreFromIdb(); } catch (e) {} }
       if (typeof ovlIsUnlocked === "function" && ovlIsUnlocked(payId)) return true;
       var deviceId = await ovlDeviceId();
@@ -95,6 +95,6 @@
   }
   // Never leave a paying student on a blank page if verification hangs:
   // after 8s still locked (fail closed) with the lock screen + restore hint.
-  var timer = setTimeout(lock, 8000);
+  var timer = setTimeout(lock, 18000);
   verify().then(function (ok) { clearTimeout(timer); if (ok) show(); else lock(); });
 })();
