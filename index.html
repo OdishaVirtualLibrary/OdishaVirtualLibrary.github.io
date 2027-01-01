@@ -417,7 +417,6 @@ input{min-height:42px;padding:8px 12px;font-size:15px}
 </script>
 <style id="ovl-newyear-2027-style">
 #ovl-newyear-2027{position:relative;overflow:hidden;margin:12px auto;max-width:1100px;border-radius:22px;background:radial-gradient(circle at 50% 78%,#7a1230 0,#4a071d 42%,#2b0212 100%);color:#ffe9a8;text-align:center;padding:26px 16px 30px;box-shadow:0 10px 34px rgba(74,7,29,.45);border:1px solid rgba(255,205,90,.45)}
-#ovl-newyear-2027 canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:3}
 #ovl-newyear-2027 .ny-in{position:relative;z-index:1}
 #ovl-newyear-2027 .ny-script{font-family:Georgia,'Times New Roman',serif;font-style:italic;font-size:clamp(26px,6vw,52px);line-height:1.1;color:#fff3c4;text-shadow:0 2px 18px rgba(255,190,60,.75)}
 #ovl-newyear-2027 .ny-year{font-family:Georgia,'Times New Roman',serif;font-weight:900;font-size:clamp(64px,16vw,150px);line-height:.95;letter-spacing:.02em;background:linear-gradient(180deg,#fff7cf,#ffd75e 38%,#c98a12 72%,#ffe98a);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 10px rgba(255,170,0,.45))}
@@ -425,7 +424,7 @@ input{min-height:42px;padding:8px 12px;font-size:15px}
 #ovl-newyear-2027 .ny-line{height:2px;margin:14px auto 0;max-width:560px;background:linear-gradient(90deg,transparent,#ffcf5a,#fff3c4,#ffcf5a,transparent);box-shadow:0 0 18px #ffb52e}
 @media(max-width:480px){#ovl-newyear-2027{margin:10px;border-radius:18px;padding:20px 10px 24px}}
 </style>
-<script id="ovl-newyear-2027-script">/* fireworks-firstpage-only-20270101 */
+<script id="ovl-newyear-2027-script">/* newyear-banner-static-only-20270101: static banner only, no animation */
 (function(){
  var now=new Date(),ist=new Date(now.getTime()+(now.getTimezoneOffset()+330)*60000);
  if(ist>new Date(2027,0,10,23,59,59))return;
@@ -435,27 +434,8 @@ input{min-height:42px;padding:8px 12px;font-size:15px}
   var view=document.getElementById('view');if(!view||!view.querySelector('.hero'))return;
   if(document.getElementById('ovl-newyear-2027'))return;
   var b=document.createElement('section');b.id='ovl-newyear-2027';b.setAttribute('aria-label','Happy New Year 2027');
-  b.innerHTML='<canvas aria-hidden="true"></canvas><div class="ny-in"><div class="ny-script">Happy New Year</div><div class="ny-year">2027</div><div class="ny-ovl">Odisha Virtual Library</div><div class="ny-line"></div></div>';
-  view.insertBefore(b,view.firstChild);start(b.querySelector('canvas'));
- }
- function start(cv){
-  if(!cv)return;
-  var ctx=cv.getContext('2d'),rockets=[],parts=[],run=true;
-  function size(){var w=cv.offsetWidth||cv.parentNode.offsetWidth||360,h=cv.offsetHeight||cv.parentNode.offsetHeight||260;cv.width=w*devicePixelRatio;cv.height=h*devicePixelRatio}
-  size();addEventListener('resize',size);
-  function launch(){rockets.push({x:cv.width*(.12+Math.random()*.76),y:cv.height,vy:-(cv.height*.012+Math.random()*cv.height*.006),ty:cv.height*(.12+Math.random()*.35)})}
-  for(var i=0;i<7;i++)setTimeout(launch,i*220);
-  var iv=setInterval(function(){if(!home()){clearInterval(iv);run=false;var b=document.getElementById('ovl-newyear-2027');if(b)b.remove();return}if(run&&document.body.contains(cv))launch()},480);
-  (function tick(){
-   if(!home()){ctx.clearRect(0,0,cv.width,cv.height);var b=document.getElementById('ovl-newyear-2027');if(b)b.remove();return}
-   if(!document.body.contains(cv))return;
-   ctx.clearRect(0,0,cv.width,cv.height);
-   rockets=rockets.filter(function(r){r.y+=r.vy;ctx.fillStyle='#ffd75e';ctx.beginPath();ctx.arc(r.x,r.y,3.6*devicePixelRatio,0,7);ctx.fill();
-    ctx.strokeStyle='rgba(255,190,60,.55)';ctx.beginPath();ctx.moveTo(r.x,r.y);ctx.lineTo(r.x,r.y+26*devicePixelRatio);ctx.stroke();
-    if(r.y<=r.ty){for(var i=0;i<75;i++){var a=Math.random()*Math.PI*2,sp=(1.4+Math.random()*4.2)*devicePixelRatio;parts.push({x:r.x,y:r.y,vx:Math.cos(a)*sp,vy:Math.sin(a)*sp,life:55+Math.random()*35})}return false}return true});
-   parts=parts.filter(function(p){p.x+=p.vx;p.y+=p.vy;p.vy+=.035*devicePixelRatio;p.life--;ctx.fillStyle='rgba(255,'+(190+Math.random()*50|0)+',70,'+Math.max(p.life/80,0)+')';ctx.beginPath();ctx.arc(p.x,p.y,2.8*devicePixelRatio,0,7);ctx.fill();return p.life>0});
-   requestAnimationFrame(tick);
-  })();
+  b.innerHTML='<div class="ny-in"><div class="ny-script">Happy New Year</div><div class="ny-year">2027</div><div class="ny-ovl">Odisha Virtual Library</div><div class="ny-line"></div></div>';
+  view.insertBefore(b,view.firstChild);
  }
  new MutationObserver(make).observe(document.documentElement,{childList:true,subtree:true,attributes:true,attributeFilter:['class']});addEventListener('hashchange',make);
  document.addEventListener('DOMContentLoaded',make);
