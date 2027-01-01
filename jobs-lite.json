@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-31T08:15:00+05:30",
+ "updated": "2027-01-01T08:15:00+05:30",
  "items": [
+  {
+   "id": "ibps-professor-deputy-manager-ai-2027",
+   "type": "job",
+   "title": "IBPS Professor & Deputy Manager (AI Application Developer) Recruitment 2027 — 2 Posts, Apply by 14 Jan 2027",
+   "org": "Institute of Banking Personnel Selection (IBPS)",
+   "last": "2027-01-14",
+   "added": "2027-01-01",
+   "important": true
+  },
+  {
+   "id": "ibps-executive-secretary-hindi-officer-contract-2027",
+   "type": "job",
+   "title": "IBPS Executive Secretary, Chief Hindi Officer & Hindi Officer (Contract) Recruitment 2027 — 3 Posts, Apply by 14 Jan 2027",
+   "org": "Institute of Banking Personnel Selection (IBPS)",
+   "last": "2027-01-14",
+   "added": "2027-01-01",
+   "important": true
+  },
+  {
+   "id": "oavs-principals-teachers-objection-2026",
+   "type": "answerkey",
+   "title": "OAVS Principals & Teachers (Advt. No. 01/2026) — CBT Question Objection Link Open 1–3 Jan 2027",
+   "org": "Odisha Adarsha Vidyalaya Sangathan (OAVS)",
+   "last": "2027-01-03",
+   "added": "2027-01-01",
+   "important": true
+  },
+  {
+   "id": "ibps-crp-rrb-xiv-reserve-list-oa-2026",
+   "type": "result",
+   "title": "IBPS CRP-RRBs-XIV Office Assistants (Multipurpose) — Reserve List Provisional Allotment Out (31 Dec 2026)",
+   "org": "Institute of Banking Personnel Selection (IBPS)",
+   "last": null,
+   "added": "2027-01-01",
+   "important": true
+  },
+  {
+   "id": "rrb-cen-06-2026-cbt2-schedule",
+   "type": "exam",
+   "title": "RRB CEN 06/2026 NTPC (Graduate) — CBT-2 Tentatively in Last Week of April 2027 (Notice 31 Dec 2026)",
+   "org": "Railway Recruitment Board (RRB)",
+   "last": null,
+   "added": "2027-01-01",
+   "important": true
+  },
+  {
+   "id": "opsc-ocs-2026",
+   "type": "job",
+   "title": "OPSC Odisha Civil Services Examination 2026 — 187 Posts, Apply from 18 Jan 2027, Last Date 10 Feb 2027",
+   "org": "Odisha Public Service Commission (OPSC)",
+   "last": "2027-02-10",
+   "added": "2026-12-31",
+   "important": true
+  },
   {
    "id": "osssc-junior-assistant-welfare-cre-2026",
    "type": "job",
