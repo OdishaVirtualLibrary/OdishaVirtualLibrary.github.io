@@ -225,7 +225,7 @@ document.addEventListener("keydown",function(e){var k=(e.key||"").toLowerCase();
 window.addEventListener("beforeprint",function(){if(!document.body.classList.contains("printing")){document.body.classList.add("blockprint")}});
 
 
-/* ---------- effects: flowers / fireworks on correct, warning on wrong ---------- */
+/* ---------- effects: flowers on correct, warning on wrong ---------- */
 var sound=LS.get("sound",true),AC=null;
 function sndBtn(){$("snd").textContent=sound?"🔊":"🔇"}
 $("snd").onclick=function(){sound=!sound;LS.set("sound",sound);sndBtn();toast(sound?"Sound ON":"Sound OFF")};sndBtn();
@@ -241,11 +241,9 @@ function loop(){cx.clearRect(0,0,innerWidth,innerHeight);parts=parts.filter(func
 function run(){if(!raf)raf=requestAnimationFrame(loop)}
 function flowers(x,y){for(var i=0;i<34;i++){var a=Math.random()*6.283,v=3+Math.random()*7;parts.push({e:FLOW[i%FLOW.length],x:x,y:y,vx:Math.cos(a)*v,vy:Math.sin(a)*v-5,g:.22,life:80+Math.random()*40,s:18+Math.random()*16,r:0,vr:(Math.random()-.5)*.25})}
   for(var j=0;j<22;j++)parts.push({e:FLOW[j%FLOW.length],x:Math.random()*innerWidth,y:-20-Math.random()*120,vx:(Math.random()-.5)*1.5,vy:2+Math.random()*2,g:.03,life:150,s:16+Math.random()*12,r:0,vr:(Math.random()-.5)*.1})}
-function firework(x,y){var c=COL[Math.floor(Math.random()*COL.length)];for(var i=0;i<70;i++){var a=i/70*6.283,v=2+Math.random()*5.5;parts.push({c:Math.random()<.3?COL[Math.floor(Math.random()*COL.length)]:c,x:x,y:y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,g:.06,life:60+Math.random()*30,s:2+Math.random()*2.2,r:0,vr:0,tr:1})}}
-function fireworks(n){for(var k=0;k<n;k++)(function(k){setTimeout(function(){firework(innerWidth*(.15+Math.random()*.7),innerHeight*(.15+Math.random()*.35));beep([[500+Math.random()*400,0,.25,"triangle"]]);run()},k*260)})(k)}
 var fxTurn=0;
 function celebrate(el){var r=el?el.getBoundingClientRect():{left:innerWidth/2,top:innerHeight/2,width:0,height:0};var x=r.left+r.width/2,y=r.top+r.height/2;
-  if(fxTurn++%2===0)flowers(x,y);else{firework(x,y);fireworks(2)}run();beep([[523,0,.15],[659,.12,.15],[784,.24,.3]]);if(navigator.vibrate)try{navigator.vibrate(30)}catch(e){}}
+  if(fxTurn++%2===0)flowers(x,y);else flowers(x,y);run();beep([[523,0,.15],[659,.12,.15],[784,.24,.3]]);if(navigator.vibrate)try{navigator.vibrate(30)}catch(e){}}
 function wrongFx(card){if(card){card.classList.remove("shake");void card.offsetWidth;card.classList.add("shake")}var f=document.createElement("div");f.className="flashbad";document.body.appendChild(f);setTimeout(function(){f.remove()},750);beep([[220,0,.18,"sawtooth"],[160,.16,.3,"sawtooth"]]);if(navigator.vibrate)try{navigator.vibrate([60,40,90])}catch(e){}}
 var PRAISE=["Excellent! 🎉","Perfect! 🌸","Superb! 🎆","Brilliant! ⭐","Well done! 👏","Correct! 💯"];
 
@@ -351,7 +349,7 @@ function learn(list,title,store){
     app.innerHTML=h;
     app.querySelectorAll(".opt").forEach(function(b){b.onclick=function(){if(prog[q.id])return;var i=+b.dataset.i;prog[q.id]={s:i,ok:i===q.a};LS.set(store,prog);
       S.streak=i===q.a?(S.streak||0)+1:0;draw();
-      if(i===q.a){celebrate(app.querySelector('.opt[data-i="'+i+'"]'));react("ok");if(S.streak>0&&S.streak%5===0){toast("🔥 "+S.streak+" in a row!");fireworks(4)}}else{wrongFx(app.querySelector(".qcard"));react("bad")}}});
+      if(i===q.a){celebrate(app.querySelector('.opt[data-i="'+i+'"]'));react("ok");if(S.streak>0&&S.streak%5===0){toast("🔥 "+S.streak+" in a row!")}}else{wrongFx(app.querySelector(".qcard"));react("bad")}}});
     app.querySelectorAll(".palette button").forEach(function(b){b.onclick=function(){S.i=+b.dataset.j;draw();window.scrollTo(0,0)}});
     $("pal").onclick=function(){S.pal=!S.pal;draw()};
     $("rst").onclick=function(){if(confirm("Reset your answers for this set?")){prog={};LS.set(store,prog);S.i=0;draw()}};
@@ -425,7 +423,7 @@ function mockResult(){
   h+='<div class="row" style="margin-top:10px">'+Object.keys(bym).map(function(k){return'<span class="chip">'+k+': '+bym[k][0]+'/'+bym[k][1]+'</span>'}).join("")+'</div></div><h3>Review answers</h3><div class="seg" id="flt"><button data-f="all" class="on">All</button><button data-f="no">Wrong</button><button data-f="sk">Skipped</button></div><div id="rvl"></div>';
   app.innerHTML=h;
   function list(f){$("rvl").innerHTML=S.mq.map(function(q,i){var a=S.ans[i];if(f==="no"&&!(a!=null&&a!==q.a))return"";if(f==="sk"&&a!=null)return"";return'<div style="margin:10px 0">'+qHTML(q,i+1,a==null?-1:a,"review")+'</div>'}).join("")||'<p>Nothing here.</p>'}
-  list("all");var acc=r.ok+r.no?r.ok/(r.ok+r.no):0;if(acc>=.6){fireworks(acc>=.8?7:4);flowers(innerWidth/2,innerHeight/3);run();react("ok")}else if(r.no){wrongFx(null);react("bad");toast("Review the wrong answers below ⚠")}
+  list("all");var acc=r.ok+r.no?r.ok/(r.ok+r.no):0;if(acc>=.6){flowers(innerWidth/2,innerHeight/3);run();react("ok")}else if(r.no){wrongFx(null);react("bad");toast("Review the wrong answers below ⚠")}
   app.querySelectorAll("#flt button").forEach(function(b){b.onclick=function(){app.querySelectorAll("#flt button").forEach(function(x){x.classList.remove("on")});b.classList.add("on");list(b.dataset.f)}});
   if(CFG.demo)app.insertAdjacentHTML("beforeend",unlockHTML());
   navBar([["↺ New Mock",true,function(){go("mocksetup")}],["⌂ Home",true,function(){go("home")},"p"]]);
