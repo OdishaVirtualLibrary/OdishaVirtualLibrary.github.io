@@ -126,12 +126,15 @@ window.OVL_ENC_BOOT=function(cfg){
      showBanner("✅ Code verified, but content code server se nahi mila. Internet check karke page refresh karo, ya Device ID Telegram par bhejo.");
      return}}catch(e){}}}
   showBanner("❌ Code ei device sahita mileuni. Device ID "+DEV+" @bunnytapas ku pathaantu.")}
- (async function boot(){DEV=await deviceId();showBanner("");
+ (async function boot(){DEV=await deviceId();
+  try{if(window.OVL_RESTORE_READY)await Promise.race([window.OVL_RESTORE_READY,new Promise(function(r){setTimeout(r,6000)})]);
+   else if(window.ovlRestoreFromIdb)await window.ovlRestoreFromIdb()}catch(e){}
+  showBanner("Checking your unlock\u2026 already paid? Do not pay again.");
   try{var S=localStorage.getItem("ovl_enc_s_"+batchId);
    if(S&&await trySecret(S))return}catch(e){}
-  try{var p=localStorage.getItem("ovl_pending_code_"+batchId);
-   if(p){localStorage.removeItem("ovl_pending_code_"+batchId);
-    if(await tryContentCode(p))return}}catch(e){}
+  try{var pendKeys=[batchId].concat(cfg.combos||[]).concat(["all-batch-combo","combo-all"]);
+   for(var pi=0;pi<pendKeys.length;pi++){var p=localStorage.getItem("ovl_pending_code_"+pendKeys[pi]);
+    if(p&&await tryContentCode(p)){try{localStorage.removeItem("ovl_pending_code_"+pendKeys[pi])}catch(e){}return}}}catch(e){}
   var codes=await verifiedStoredCodes();
   for(var i=0;i<codes.length;i++){if(await fetchContentCode(codes[i]))return}
   if(codes.length)showBanner("✅ Unlock verified hai, lekin full content load nahi hua. Page refresh karo; phir bhi na khule to Device ID Telegram par bhejo.");

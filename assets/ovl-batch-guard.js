@@ -78,13 +78,17 @@
   async function verify() {
     try {
       if (typeof ovlCheck !== "function" || typeof ovlDeviceId !== "function") return false;
-      if (typeof ovlRestoreFromIdb === "function") { try { await ovlRestoreFromIdb(); } catch (e) {} }
+      if (window.OVL_RESTORE_READY) { try { await Promise.race([window.OVL_RESTORE_READY, new Promise(function(r){setTimeout(r,6000)})]); } catch (e) {} }
+      else if (typeof ovlRestoreFromIdb === "function") { try { await ovlRestoreFromIdb(); } catch (e) {} }
+      if (typeof ovlIsUnlocked === "function" && ovlIsUnlocked(payId)) return true;
       var deviceId = await ovlDeviceId();
       var stored = {};
       try { stored = JSON.parse(localStorage.getItem("ovl_unlocked") || "{}"); } catch (e) {}
+      var codes = []; for (var k in stored) if (stored[k] && codes.indexOf(stored[k]) < 0) codes.push(stored[k]);
       for (var j = 0; j < accept.length; j++) {
-        var code = stored[accept[j]];
-        if (code && await ovlCheck(deviceId, accept[j], String(code).trim().replace(/\s+/g, ""))) return true;
+        for (var c = 0; c < codes.length; c++) {
+          if (await ovlCheck(deviceId, accept[j], String(codes[c]).trim().replace(/\s+/g, ""))) return true;
+        }
       }
       return false;
     } catch (e) { return false; }
