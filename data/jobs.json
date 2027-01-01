@@ -1,5 +1,485 @@
 [
  {
+  "id": "ibps-professor-deputy-manager-ai-2027",
+  "title": "IBPS Professor & Deputy Manager (AI Application Developer) Recruitment 2027 — 2 Posts, Apply by 14 Jan 2027",
+  "org": "Institute of Banking Personnel Selection (IBPS)",
+  "category": "Bank",
+  "status": "Apply Now",
+  "advtNo": "Advertisement dated 01.01.2027 (regular posts, Mumbai)",
+  "postedOn": "2027-01-01",
+  "lastChecked": "2027-01-01",
+  "posts": [
+   {
+    "name": "Professor",
+    "vacancies": 1,
+    "payLevel": "",
+    "payScale": "As per official advertisement"
+   },
+   {
+    "name": "Deputy Manager (AI Application Developer)",
+    "vacancies": 1,
+    "payLevel": "",
+    "payScale": "As per official advertisement"
+   }
+  ],
+  "totalVacancies": 2,
+  "vacancyBreakup": "Professor 1 (UR) and Deputy Manager (AI Application Developer) 1 (UR), Mumbai, as per the official advertisement dated 01.01.2027.",
+  "dates": {
+   "notification": "2027-01-01",
+   "applyStart": "",
+   "applyEnd": "2027-01-14",
+   "feeLastDate": "",
+   "correction": "",
+   "admitCard": "",
+   "exam": "",
+   "answerKey": "",
+   "result": ""
+  },
+  "fee": [],
+  "feeMode": "",
+  "age": {
+   "min": "23 years (Deputy Manager)",
+   "max": "55 years (Professor)",
+   "asOn": "2027-01-01",
+   "relaxation": "As per official advertisement"
+  },
+  "qualification": "Professor: PhD with 12 years experience as stated in the advertisement. Deputy Manager (AI Application Developer): B.E./B.Tech/MCA/M.Sc/M.Tech etc. as stated in the advertisement. Read the official PDF for exact eligibility.",
+  "qualificationShort": "Professor: PhD + 12 yrs; DM (AI): B.E./B.Tech/MCA/M.Sc/M.Tech",
+  "salary": "As per official notification — not announced yet",
+  "selectionProcess": [
+   "As per official advertisement"
+  ],
+  "examPattern": [],
+  "syllabus": [],
+  "howToApply": [
+   "Open ibps.in and read the advertisement dated 01.01.2027",
+   "Register/apply online for Professor or Deputy Manager (AI Application Developer)",
+   "Submit by 14.01.2027 and keep the application copy"
+  ],
+  "documents": [
+   "Photo",
+   "Signature",
+   "Educational certificates",
+   "Valid photo ID proof"
+  ],
+  "links": {
+   "officialNotificationPdf": "https://www.ibps.in/wp-content/uploads/1.ADVERTISEMENT_FOR_PROFESSOR_AND_DM-AI_APPLICATION_DEVELOPER.pdf",
+   "applyOnline": "https://www.ibps.in/",
+   "officialWebsite": "https://www.ibps.in/",
+   "syllabusPdf": "",
+   "admitCard": "",
+   "answerKey": "",
+   "result": ""
+  },
+  "ovlPractice": [
+   {
+    "label": "Free Daily Quiz",
+    "url": "/daily-quiz-odisha.html"
+   }
+  ],
+  "faq": [
+   {
+    "q": "How many posts?",
+    "a": "2 total — Professor 1 (UR) and Deputy Manager (AI Application Developer) 1 (UR), Mumbai."
+   },
+   {
+    "q": "Last date?",
+    "a": "14.01.2027 (online registration on ibps.in)."
+   },
+   {
+    "q": "Age limit?",
+    "a": "As on 01.01.2027: Professor max 55 years; Deputy Manager (AI) 23-30 years."
+   },
+   {
+    "q": "Qualification?",
+    "a": "Professor: PhD + 12 years. Deputy Manager (AI): B.E./B.Tech/MCA/M.Sc/M.Tech etc. See official PDF."
+   }
+  ],
+  "importantNotes": [
+   "Updated 1 Jan: IBPS advertisement dated 01.01.2027 for regular posts Professor (1 UR, Mumbai) and Deputy Manager - AI Application Developer (1 UR, Mumbai). Online registration last date 14.01.2027.",
+   "Age as on 01.01.2027: Professor maximum 55 years; Deputy Manager (AI Application Developer) 23-30 years. Fee and full eligibility are in the official advertisement PDF (link on this page).",
+   "Data source: Official IBPS homepage listing dated 01-01-2027 and advertisement PDF on ibps.in."
+  ]
+ },
+ {
+  "id": "ibps-executive-secretary-hindi-officer-contract-2027",
+  "title": "IBPS Executive Secretary, Chief Hindi Officer & Hindi Officer (Contract) Recruitment 2027 — 3 Posts, Apply by 14 Jan 2027",
+  "org": "Institute of Banking Personnel Selection (IBPS)",
+  "category": "Bank",
+  "status": "Apply Now",
+  "advtNo": "Advertisement dated 01.01.2027 (contract basis, Mumbai)",
+  "postedOn": "2027-01-01",
+  "lastChecked": "2027-01-01",
+  "posts": [
+   {
+    "name": "Executive Secretary",
+    "vacancies": 1,
+    "payLevel": "",
+    "payScale": "Contract, as per official advertisement"
+   },
+   {
+    "name": "Chief Hindi Officer",
+    "vacancies": 1,
+    "payLevel": "",
+    "payScale": "Contract, as per official advertisement"
+   },
+   {
+    "name": "Hindi Officer",
+    "vacancies": 1,
+    "payLevel": "",
+    "payScale": "Contract, as per official advertisement"
+   }
+  ],
+  "totalVacancies": 3,
+  "vacancyBreakup": "Executive Secretary 1, Chief Hindi Officer 1 and Hindi Officer 1 (all UR, Mumbai) on contract basis, as per the official advertisement dated 01.01.2027.",
+  "dates": {
+   "notification": "2027-01-01",
+   "applyStart": "",
+   "applyEnd": "2027-01-14",
+   "feeLastDate": "",
+   "correction": "",
+   "admitCard": "",
+   "exam": "",
+   "answerKey": "",
+   "result": ""
+  },
+  "fee": [],
+  "feeMode": "",
+  "age": {
+   "min": "",
+   "max": "50 / 62 / 45 years (post-wise)",
+   "asOn": "2027-01-01",
+   "relaxation": "As per official advertisement"
+  },
+  "qualification": "As per official advertisement dated 01.01.2027 on ibps.in — read the PDF for exact qualification and experience for each post.",
+  "qualificationShort": "As per official advertisement",
+  "salary": "As per official notification — not announced yet",
+  "selectionProcess": [
+   "As per official advertisement"
+  ],
+  "examPattern": [],
+  "syllabus": [],
+  "howToApply": [
+   "Open ibps.in and read the contract-posts advertisement dated 01.01.2027",
+   "Apply as directed in the advertisement",
+   "Submit by 14.01.2027"
+  ],
+  "documents": [
+   "Photo",
+   "Signature",
+   "Educational certificates",
+   "Valid photo ID proof"
+  ],
+  "links": {
+   "officialNotificationPdf": "https://www.ibps.in/wp-content/uploads/ADVERTISEMENT_FOR_EXEC_SECT__CH_HINDI_OFFICER_ON_CONTRACT_2.pdf",
+   "applyOnline": "https://www.ibps.in/",
+   "officialWebsite": "https://www.ibps.in/",
+   "syllabusPdf": "",
+   "admitCard": "",
+   "answerKey": "",
+   "result": ""
+  },
+  "ovlPractice": [
+   {
+    "label": "Free Daily Quiz",
+    "url": "/daily-quiz-odisha.html"
+   }
+  ],
+  "faq": [
+   {
+    "q": "How many posts?",
+    "a": "3 total — Executive Secretary 1, Chief Hindi Officer 1, Hindi Officer 1 (all UR, Mumbai, contract)."
+   },
+   {
+    "q": "Last date?",
+    "a": "14.01.2027."
+   },
+   {
+    "q": "Age limit?",
+    "a": "As on 01.01.2027: Executive Secretary max 50, Chief Hindi Officer max 62, Hindi Officer max 45 years."
+   },
+   {
+    "q": "Contract period?",
+    "a": "3 years, extendable, as stated in the advertisement."
+   }
+  ],
+  "importantNotes": [
+   "Updated 1 Jan: IBPS advertisement dated 01.01.2027 for Executive Secretary (1 UR), Chief Hindi Officer (1 UR) and Hindi Officer (1 UR) on contract basis at Mumbai. Contract period 3 years, extendable, as stated. Last date 14.01.2027.",
+   "Age as on 01.01.2027: Executive Secretary maximum 50 years; Chief Hindi Officer maximum 62 years; Hindi Officer maximum 45 years. Fee and full eligibility are in the official advertisement PDF (link on this page).",
+   "Data source: Official IBPS homepage listing dated 01-01-2027 and advertisement PDF on ibps.in."
+  ]
+ },
+ {
+  "id": "oavs-principals-teachers-objection-2026",
+  "title": "OAVS Principals & Teachers (Advt. No. 01/2026) — CBT Question Objection Link Open 1–3 Jan 2027",
+  "org": "Odisha Adarsha Vidyalaya Sangathan (OAVS)",
+  "category": "Teaching",
+  "status": "Answer Key",
+  "advtNo": "Notice No. 5481 dated 31.12.2026 (Advt. No. 01/2026)",
+  "postedOn": "2027-01-01",
+  "lastChecked": "2027-01-01",
+  "posts": [
+   {
+    "name": "Principals and Teachers in OAVs/OMAVs",
+    "vacancies": "",
+    "payLevel": "",
+    "payScale": ""
+   }
+  ],
+  "totalVacancies": 0,
+  "vacancyBreakup": "This notice is for candidates who appeared in the CBT under Advt. No. 01/2026 for Principals and Teachers in OAVs/OMAVs. Post-wise vacancies are as per Advt. No. 01/2026 on oav.edu.in.",
+  "dates": {
+   "notification": "2026-12-31",
+   "applyStart": "",
+   "applyEnd": "",
+   "feeLastDate": "",
+   "correction": "Objection link open 01.01.2027 to 03.01.2027",
+   "admitCard": "",
+   "exam": "CBT held 21-24.12.2026 and 29-30.12.2026",
+   "answerKey": "",
+   "result": ""
+  },
+  "fee": [],
+  "feeMode": "",
+  "age": {
+   "min": "",
+   "max": "",
+   "asOn": "",
+   "relaxation": "As per official notification"
+  },
+  "qualification": "Applications are closed. Only candidates who appeared in the CBT under Advt. No. 01/2026 can raise objections.",
+  "qualificationShort": "CBT-appeared candidates only",
+  "salary": "As per official notification — not announced yet",
+  "selectionProcess": [
+   "CBT held 21-24 and 29-30 Dec 2026",
+   "Question objection window 1-3 Jan 2027",
+   "Further stages as per OAVS notice"
+  ],
+  "examPattern": [],
+  "syllabus": [],
+  "howToApply": [
+   "Open oav.edu.in and read Notice No. 5481 dated 31.12.2026",
+   "Use the objection link on oav.edu.in between 01.01.2027 and 03.01.2027",
+   "Submit objections within the window; late objections will not be entertained"
+  ],
+  "documents": [
+   "Photo",
+   "Signature",
+   "Educational certificates",
+   "Valid photo ID proof"
+  ],
+  "links": {
+   "officialNotificationPdf": "https://oav.edu.in/uploads/OAVS/RECRUITMENT_OAVS_20261231151002.pdf",
+   "applyOnline": "",
+   "officialWebsite": "https://oav.edu.in/",
+   "syllabusPdf": "",
+   "admitCard": "",
+   "answerKey": "",
+   "result": ""
+  },
+  "ovlPractice": [
+   {
+    "label": "Free Daily Quiz",
+    "url": "/daily-quiz-odisha.html"
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is out?",
+    "a": "Notice No. 5481 dated 31.12.2026 inviting objections on the QA link in the CBT for Principals and Teachers (Advt. No. 01/2026)."
+   },
+   {
+    "q": "Objection dates?",
+    "a": "01.01.2027 to 03.01.2027 on oav.edu.in. No objection after closing."
+   },
+   {
+    "q": "Who can object?",
+    "a": "Candidates who appeared in the CBT held 21-24.12.2026 and 29-30.12.2026."
+   }
+  ],
+  "importantNotes": [
+   "Updated 1 Jan: OAVS Notice No. 5481 dated 31.12.2026 invites objections on the question/answer (QA) link in the CBT for Principals and Teachers in OAVs/OMAVs (Advt. No. 01/2026). CBT was held on 21-24.12.2026 and 29-30.12.2026.",
+   "The objection link on oav.edu.in is open from 01.01.2027 to 03.01.2027. No objection will be entertained after the closing date, as stated in the notice.",
+   "Data source: Official OAVS Recruitment tab listing dated 31-DEC-2026 and Notice No. 5481 PDF on oav.edu.in (link on this page)."
+  ]
+ },
+ {
+  "id": "ibps-crp-rrb-xiv-reserve-list-oa-2026",
+  "title": "IBPS CRP-RRBs-XIV Office Assistants (Multipurpose) — Reserve List Provisional Allotment Out (31 Dec 2026)",
+  "org": "Institute of Banking Personnel Selection (IBPS)",
+  "category": "Bank",
+  "status": "Result",
+  "advtNo": "CRP-RRBs-XIV reserve list provisional allotment dated 31.12.2026",
+  "postedOn": "2027-01-01",
+  "lastChecked": "2027-01-01",
+  "posts": [
+   {
+    "name": "Office Assistants (Multipurpose) — reserve list",
+    "vacancies": "",
+    "payLevel": "",
+    "payScale": ""
+   }
+  ],
+  "totalVacancies": 0,
+  "vacancyBreakup": "Reserve list provisional allotment for Office Assistants (Multipurpose) under CRP-RRBs-XIV, as per the official IBPS notice dated 31.12.2026.",
+  "dates": {
+   "notification": "2026-12-31",
+   "applyStart": "",
+   "applyEnd": "",
+   "feeLastDate": "",
+   "correction": "",
+   "admitCard": "",
+   "exam": "",
+   "answerKey": "",
+   "result": "2026-12-31"
+  },
+  "fee": [],
+  "feeMode": "",
+  "age": {
+   "min": "",
+   "max": "",
+   "asOn": "",
+   "relaxation": "As per official notification"
+  },
+  "qualification": "Applications are closed. This is for candidates under CRP-RRBs-XIV Office Assistants (Multipurpose).",
+  "qualificationShort": "CRP-RRBs-XIV candidates only",
+  "salary": "As per official notification — not announced yet",
+  "selectionProcess": [
+   "Reserve list provisional allotment out (31.12.2026)",
+   "Joining as per allotted RRB"
+  ],
+  "examPattern": [],
+  "syllabus": [],
+  "howToApply": [
+   "Open the official IBPS result PDF linked on this page",
+   "Check your registration/roll details in the reserve list allotment",
+   "Follow joining instructions of the allotted Regional Rural Bank"
+  ],
+  "documents": [
+   "Photo",
+   "Signature",
+   "Educational certificates",
+   "Valid photo ID proof"
+  ],
+  "links": {
+   "officialNotificationPdf": "https://www.ibps.in/wp-content/uploads/RESULT_RESERVE_LIST_OA_CRP_RRB_XIV_2.pdf",
+   "applyOnline": "",
+   "officialWebsite": "https://www.ibps.in/index.php/rural-bank-xiv/",
+   "syllabusPdf": "",
+   "admitCard": "",
+   "answerKey": "",
+   "result": "https://www.ibps.in/wp-content/uploads/RESULT_RESERVE_LIST_OA_CRP_RRB_XIV_2.pdf"
+  },
+  "ovlPractice": [
+   {
+    "label": "Free Daily Quiz",
+    "url": "/daily-quiz-odisha.html"
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is out?",
+    "a": "CRP-RRBs-XIV reserve list provisional allotment for Office Assistants (Multipurpose), dated 31.12.2026."
+   },
+   {
+    "q": "Where to check?",
+    "a": "Official IBPS result PDF linked on this page / Rural Bank XIV page on ibps.in."
+   }
+  ],
+  "importantNotes": [
+   "Updated 1 Jan: IBPS published on 31-12-2026 the CRP-RRBs-XIV reserve list provisional allotment for Office Assistants (Multipurpose). Check the official result PDF linked on this page.",
+   "Data source: Official IBPS Rural Bank XIV page listing dated 31-12-2026 and result PDF on ibps.in."
+  ]
+ },
+ {
+  "id": "rrb-cen-06-2026-cbt2-schedule",
+  "title": "RRB CEN 06/2026 NTPC (Graduate) — CBT-2 Tentatively in Last Week of April 2027 (Notice 31 Dec 2026)",
+  "org": "Railway Recruitment Board (RRB)",
+  "category": "Railway",
+  "status": "Upcoming",
+  "advtNo": "CEN No. 06/2026 · Indicative notice dated 31-12-2026 (CBT-2 tentative schedule)",
+  "postedOn": "2027-01-01",
+  "lastChecked": "2027-01-01",
+  "posts": [
+   {
+    "name": "NTPC (Graduate) posts under CEN 06/2026",
+    "vacancies": "",
+    "payLevel": "",
+    "payScale": ""
+   }
+  ],
+  "totalVacancies": 0,
+  "vacancyBreakup": "Second Stage CBT (CBT-2) under CEN 06/2026 is tentatively scheduled in the last week of April 2027, as per the official RRB notice dated 31-12-2026.",
+  "dates": {
+   "notification": "2026-12-31",
+   "applyStart": "",
+   "applyEnd": "",
+   "feeLastDate": "",
+   "correction": "",
+   "admitCard": "",
+   "exam": "CBT-2 tentatively last week of April 2027",
+   "answerKey": "",
+   "result": ""
+  },
+  "fee": [],
+  "feeMode": "",
+  "age": {
+   "min": "",
+   "max": "",
+   "asOn": "",
+   "relaxation": "As per official notification"
+  },
+  "qualification": "Applications are closed. This notice is for candidates under CEN 06/2026 NTPC (Graduate).",
+  "qualificationShort": "CEN 06/2026 candidates only",
+  "salary": "As per official notification — not announced yet",
+  "selectionProcess": [
+   "CBT-1 (as scheduled)",
+   "CBT-2 tentatively last week of April 2027",
+   "Further stages as per CEN 06/2026"
+  ],
+  "examPattern": [],
+  "syllabus": [],
+  "howToApply": [
+   "Open the official RRB notice PDF linked on this page",
+   "Keep checking your RRB website for CBT-2 date, city intimation and e-call letter"
+  ],
+  "documents": [
+   "Photo",
+   "Signature",
+   "Educational certificates",
+   "Valid photo ID proof"
+  ],
+  "links": {
+   "officialNotificationPdf": "https://rrb.indianrailways.gov.in/-/image/1798719598527Notice_regarding_tentative_schedule_of_CBT-2_exam_under_CEN_06_2026_(Eng).pdf/examsDocuments",
+   "applyOnline": "",
+   "officialWebsite": "https://rrb.indianrailways.gov.in/bhubaneswar",
+   "syllabusPdf": "",
+   "admitCard": "",
+   "answerKey": "",
+   "result": ""
+  },
+  "ovlPractice": [
+   {
+    "label": "Free Daily Quiz",
+    "url": "/daily-quiz-odisha.html"
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is out?",
+    "a": "Tentative CBT-2 schedule notice for CEN 06/2026 NTPC (Graduate), dated 31-12-2026."
+   },
+   {
+    "q": "CBT-2 date?",
+    "a": "Tentatively last week of April 2027. Exact date will be on RRB websites."
+   }
+  ],
+  "importantNotes": [
+   "Updated 1 Jan: RRB notice dated 31-12-2026 regarding tentative schedule of Second Stage CBT (CBT-2) under CEN 06/2026 (NTPC Graduate) — CBT-2 is tentatively scheduled in the last week of April 2027. Candidates are advised to check RRB websites regularly.",
+   "Data source: Official RRB Bhubaneswar and Kolkata listings dated 31-12-2026 and notice PDF on rrb.indianrailways.gov.in (link on this page)."
+  ]
+ },
+ {
   "id": "opsc-ocs-2026",
   "title": "OPSC Odisha Civil Services Examination 2026 — 187 Posts, Apply from 18 Jan 2027, Last Date 10 Feb 2027",
   "org": "Odisha Public Service Commission (OPSC)",
@@ -7,7 +487,7 @@
   "status": "Upcoming",
   "advtNo": "Advt. No. 17 of 2026-27 dated 31.12.2026 (Notice No. 7305/PSC)",
   "postedOn": "2026-12-31",
-  "lastChecked": "2026-12-31",
+  "lastChecked": "2027-01-01",
   "posts": [
    {
     "name": "Odisha Civil Services (various Group-A and Group-B services/posts)",
@@ -31,20 +511,20 @@
   },
   "fee": [
    {
-    "category": "General / Others",
+    "category": "Candidates other than SC, ST and PwD",
     "amount": "Rs.700"
    },
    {
-    "category": "SC / ST / PwD / Ex-servicemen",
-    "amount": "Exempted, as per official advertisement"
+    "category": "SC / ST / PwD",
+    "amount": "Exempted"
    }
   ],
-  "feeMode": "Online, as stated in the official advertisement",
+  "feeMode": "Online. Fee is refunded to candidates who appear in both Preliminary papers, as stated in the advertisement.",
   "age": {
    "min": "21 years",
    "max": "42 years",
    "asOn": "2026-01-01",
-   "relaxation": "As per rules stated in the official advertisement"
+   "relaxation": "Born not earlier than 02.01.1984 and not later than 01.01.2005; relaxations as per rules stated in the advertisement"
   },
   "qualification": "Bachelor's Degree in any discipline from a recognised University.",
   "qualificationShort": "Any Graduate",
@@ -110,6 +590,7 @@
    }
   ],
   "importantNotes": [
+   "Updated 1 Jan: Fee and age verified from the official advertisement PDF (Advt. No. 17 of 2026-27 dated 31.12.2026): fee Rs.700 for candidates other than SC, ST and PwD (SC/ST/PwD exempt; fee refunded to those who appear in both Preliminary papers); age 21-42 years as on 01.01.2026 (born not earlier than 02.01.1984 and not later than 01.01.2005); 187 posts including 58 for women; apply 18.01.2027 to 10.02.2027, closing 5:00 p.m. on 10.02.2027; Preliminary tentatively 06.06.2027.",
    "OPSC Advertisement No. 17 of 2026-27 dated 31.12.2026 invites online applications for Odisha Civil Services Examination 2026 — 187 vacancies (58 women).",
    "Apply online on opsc.gov.in from 18.01.2027 to 10.02.2027, 5.00 PM. Preliminary Examination is tentatively scheduled on 06.06.2027.",
    "Syllabi are available under the Syllabus section on opsc.gov.in.",
@@ -3736,7 +4217,7 @@
   "status": "Apply Now",
   "advtNo": "IIE-99/2026-3440/OSSSC dated 17.11.2026 · Extension Notification No. IIE-99/2026-3991/OSSSC dated 24.12.2026",
   "postedOn": "2026-12-12",
-  "lastChecked": "2026-12-25",
+  "lastChecked": "2027-01-01",
   "posts": [
    {
     "name": "OSSSC Medical Laboratory Technician Recruitment 2026",
@@ -3846,6 +4327,7 @@
    }
   ],
   "importantNotes": [
+   "Updated 1 Jan: OSSSC Corrigendum No. IIE-99/2026/4068/OSSSC dated 31.12.2026 revises the PwD/scribe clause for Medical Laboratory Technician (CRE-2026): candidates with benchmark disability of 40% or more (including blindness/low vision and locomotor/cerebral palsy affecting the dominant writing hand, with CMO/CDMO certificate) may use a scribe (whose qualification is not higher than the exam requirement) with compensatory time of 20 minutes per hour; revised PwD vacancy table and Annexures A/B/C are added. No apply-date change was read in the corrigendum. Corrigendum PDF opens via View Pdf on the OSSSC homepage: https://www.osssc.gov.in/Public/OSSSC/Default.aspx",
    "Updated 25 Dec: OSSSC Notification No. IIE-99/2026-3991/OSSSC dated 24.12.2026 extended the dateline for Medical Laboratory Technician-2026 (380 posts) — Online Registration/Re-registration 17.11.2026 to 04.01.2027 and Submission of Online Applications 17.11.2026 to 09.01.2027. Registration alone is not application; submit the online application by 09.01.2027.",
    "District-cadre Group-C posts in 13 districts. Data source: Official OSSSC Notification page (osssc.gov.in) listing dated 24.12.2026 and extension notice PDF read on the official site; Advertisement No. 3440/OSSSC dated 17.11.2026 and earlier extension Notice No. 3863 dated 14.12.2026. OSSSC serves the PDF by postback from its official listing, so the official website URL is given."
   ],
@@ -4578,7 +5060,7 @@
   "status": "Apply Now",
   "advtNo": "Advt. No. IIE-103/2026-3282/OSSSC dated 05.11.2026; Extension Notice No. IIE-103/2026-3945/OSSSC dated 22.12.2026",
   "postedOn": "2026-12-23",
-  "lastChecked": "2026-12-23",
+  "lastChecked": "2027-01-01",
   "posts": [
    {
     "name": "Ophthalmic Officer (District Cadre, Health & Family Welfare Department)",
@@ -4740,6 +5222,7 @@
    }
   ],
   "importantNotes": [
+   "Updated 1 Jan: OSSSC Corrigendum No. IIE-103/2026/4075/OSSSC dated 31.12.2026 revises the PwD/scribe clause for the Ophthalmic recruitment (CRE-2026): candidates with benchmark disability of 40% or more (including blindness/low vision and locomotor/cerebral palsy affecting the dominant writing hand, with CMO/CDMO certificate) may use a scribe (whose qualification is not higher than the exam requirement) with compensatory time of 20 minutes per hour; revised PwD vacancy table and Annexures A/B/C are added. No apply-date change was read in the corrigendum. Corrigendum PDF opens via View Pdf on the OSSSC homepage: https://www.osssc.gov.in/Public/OSSSC/Default.aspx",
    "Updated 23 Dec: OSSSC extended the dateline by Notice No. IIE-103/2026-3945/OSSSC dated 22.12.2026 — registration/re-registration till 27 Dec 2026 and online application submission till 31 Dec 2026. No other terms changed.",
    "Data source: Official OSSSC Advertisement No. IIE-103/2026-3282/OSSSC dated 05.11.2026 and Extension Notice No. IIE-103/2026-3945/OSSSC dated 22.12.2026, read on osssc.gov.in (PDFs served via postback from the official Notification page, so the official listing URL is given)."
   ]
@@ -7073,7 +7556,7 @@
   "status": "Result",
   "advtNo": "Engineering Services Examination, 2026",
   "postedOn": "2026-12-18",
-  "lastChecked": "2026-12-23",
+  "lastChecked": "2027-01-01",
   "posts": [
    {
     "name": "Civil",
@@ -7179,6 +7662,7 @@
    }
   ],
   "importantNotes": [
+   "Updated 1 Jan: UPSC What's New listing dated 30-12-2026 — Marks of Recommended Candidates: Engineering Services (Main) Examination, 2026 are out on upsc.gov.in. Check the official UPSC website.",
    "Updated 23 Dec: UPSC uploaded the Cut-off Marks for Engineering Services (Main) Examination, 2026 on 22 Dec 2026 on the official UPSC examination page.",
    "UPSC has declared the final result of the Engineering Services Examination, 2026. A total of 469 candidates have been recommended for appointment to various Services/Posts in the Ministries/Departments concerned, against 540 reported vacancies — Civil 216, Mechanical 84, Electrical 64 and Electronics & Telecommunication 105. The candidature of 117 recommended candidates is provisional, and a consolidated reserve list of 128 candidates is being maintained. Marks are likely to be made available on upsc.gov.in within fifteen days from the date of publication of the result. ଅଧିକାରିକ ୱେବସାଇଟରେ ଯାଞ୍ଚ କରି ଆବେଦନ / ଫଳାଫଳ ଦେଖନ୍ତୁ।",
    "469 recommended against 540 reported vacancies.",
