@@ -100,8 +100,25 @@ async function ovlVerifyStored(){try{if(window.ovlRestoreFromIdb){try{await wind
 window.ovlVerifyStored=ovlVerifyStored;window.ovlCheck=ovlCheck;
 window.OVL_VERIFIED_READY=ovlVerifyStored();
 window.OVL_RESTORE_READY=window.OVL_VERIFIED_READY.then(async()=>{try{const out=await ovlSyncUnlocks();if(out&&out.added)await ovlVerifyStored();return out}catch(e){return{ok:false}}});
+/* Fresh restore on every panel open (2027-01-01): OVL_RESTORE_READY is a
+   one-time page-load promise; if it settled before payment/identity existed,
+   the panel used to render Pay Online instantly and only then re-sync.
+   ovlRestoreFresh re-runs IDB restore + stored-code verify + /sync + verify,
+   deduped while in flight, so payment UI renders only after a real check. */
+let _ovlRestoreFreshP=null;
+function ovlRestoreFresh(){if(_ovlRestoreFreshP)return _ovlRestoreFreshP;
+ _ovlRestoreFreshP=(async()=>{try{await window.OVL_VERIFIED_READY}catch(e){}
+  try{if(window.ovlRestoreFromIdb)await ovlRestoreFromIdb()}catch(e){}
+  try{await ovlVerifyStored()}catch(e){}
+  let out={ok:false};try{out=await ovlSyncUnlocks()}catch(e){}
+  try{await ovlVerifyStored()}catch(e){}
+  if(window.ovlSyncBatchFlags)ovlSyncBatchFlags();
+  return out})();
+ _ovlRestoreFreshP.then(()=>{_ovlRestoreFreshP=null},()=>{_ovlRestoreFreshP=null});
+ return _ovlRestoreFreshP}
+window.ovlRestoreFresh=ovlRestoreFresh;
 function ovlIsUnlocked(batchId){try{const v=window.OVL_VERIFIED||{};return !!(v[batchId]||v["all-batch-combo"]||(["aso-batch","si-batch","osssc-batch","peo-batch"].includes(batchId)&&v["combo-all"])||(["aso-batch","si-batch","osssc-batch"].includes(batchId)&&v["combined-fresher"])||((batchId==="math-reasoning-english-set"||batchId==="computer-4007")&&v["mre-computer-combo"]))}catch(e){return false}}
-async function ovlUnlockPanel(el,batch){el.innerHTML='<div class="card"><h2>Checking your unlock\u2026</h2><p>Already paid? Please wait a few seconds \u2014 do not pay again.</p></div>';try{await Promise.race([window.OVL_RESTORE_READY||window.OVL_VERIFIED_READY,new Promise(r=>setTimeout(r,16000))])}catch(e){}if(typeof ovlIsUnlocked==="function"&&ovlIsUnlocked(batch.batchId)){el.innerHTML='<div class="card"><h2>\u2705 Unlock restored!</h2><p>Opening your batch\u2026</p></div>';setTimeout(()=>location.reload(),600);return}const id=await ovlDeviceId();
+async function ovlUnlockPanel(el,batch,onRestored){el.innerHTML='<div class="card" style="text-align:center;padding:28px 16px"><div style="font-size:34px">⏳</div><h2>Checking your unlock\u2026</h2><p>Already paid? Please wait a few seconds \u2014 <b>do not pay again</b>.</p></div>';try{await Promise.race([ovlRestoreFresh(),new Promise(r=>setTimeout(r,20000))])}catch(e){}if(typeof ovlIsUnlocked==="function"&&ovlIsUnlocked(batch.batchId)){el.innerHTML='<div class="card"><h2>\u2705 Unlock restored!</h2><p>Opening your batch\u2026</p></div>';setTimeout(()=>{if(typeof onRestored==="function")onRestored();else location.reload()},600);return}const id=await ovlDeviceId();
  const dispPrice=OVL_PRICES[batch.batchId]||batch.price;const price=dispPrice>0?("₹"+dispPrice):"Price: Contact @bunnytapas";
  el.innerHTML=`<div class="card"><h2>🔒 ${batch.name}</h2>
  <p><b>${price}</b></p>
@@ -117,7 +134,6 @@ async function ovlUnlockPanel(el,batch){el.innerHTML='<div class="card"><h2>Chec
  <p id="ovlMsg"></p><p style="font-size:14px">1 code = 1 device. A shared code will not work.</p></div>`;
  const _pb=el.querySelector("#ovlPayBtn");if(_pb)_pb.onclick=()=>ovlPayOnline(batch,el.querySelector("#ovlMsg"));
  el.querySelector("#ovlCopy").onclick=()=>navigator.clipboard.writeText(id);
- ovlSyncUnlocks().then(out=>{if(out.ok&&typeof ovlIsUnlocked==="function"&&ovlIsUnlocked(batch.batchId)){const m=el.querySelector("#ovlMsg");if(m)m.textContent="✅ Unlock restored!";setTimeout(()=>location.reload(),600)}}).catch(()=>{});
  el.querySelector("#ovlUnlockBtn").onclick=async()=>{const codeIn=el.querySelector("#ovlCodeIn").value;const ok=await window.ovlVerify(id,batch.batchId,codeIn);
   if(ok){el.querySelector("#ovlMsg").textContent="✅ Unlocked!";try{const r=await fetch(OVL_PAY_WORKER+"/content-code",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(Object.assign({deviceId:id,batchId:batch.batchId,code:(codeIn||"").trim().replace(/\s+/g,"")},ovlIdentity()))});const out=await r.json().catch(()=>({}));if(r.ok){for(const k in (out.contentCodes||{}))localStorage.setItem("ovl_pending_code_"+k,out.contentCodes[k])}}catch(e){}setTimeout(()=>location.reload(),800)}
   else el.querySelector("#ovlMsg").textContent="❌ Wrong code for this device. Check Device ID and try again."}}
