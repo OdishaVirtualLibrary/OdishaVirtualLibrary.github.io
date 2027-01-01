@@ -425,11 +425,13 @@ input{min-height:42px;padding:8px 12px;font-size:15px}
 #ovl-newyear-2027 .ny-line{height:2px;margin:14px auto 0;max-width:560px;background:linear-gradient(90deg,transparent,#ffcf5a,#fff3c4,#ffcf5a,transparent);box-shadow:0 0 18px #ffb52e}
 @media(max-width:480px){#ovl-newyear-2027{margin:10px;border-radius:18px;padding:20px 10px 24px}}
 </style>
-<script id="ovl-newyear-2027-script">
+<script id="ovl-newyear-2027-script">/* fireworks-firstpage-only-20270101 */
 (function(){
  var now=new Date(),ist=new Date(now.getTime()+(now.getTimezoneOffset()+330)*60000);
  if(ist>new Date(2027,0,10,23,59,59))return;
+ function home(){var h=location.hash;return (location.pathname==='/'||location.pathname==='/index.html')&&(!h||h==='#home')&&!(document.body&&(document.body.classList.contains('exam-on')||document.body.classList.contains('ovl-exam')))}
  function make(){
+  if(!home()){var old=document.getElementById('ovl-newyear-2027');if(old)old.remove();return}
   var view=document.getElementById('view');if(!view||!view.querySelector('.hero'))return;
   if(document.getElementById('ovl-newyear-2027'))return;
   var b=document.createElement('section');b.id='ovl-newyear-2027';b.setAttribute('aria-label','Happy New Year 2027');
@@ -443,8 +445,9 @@ input{min-height:42px;padding:8px 12px;font-size:15px}
   size();addEventListener('resize',size);
   function launch(){rockets.push({x:cv.width*(.12+Math.random()*.76),y:cv.height,vy:-(cv.height*.012+Math.random()*cv.height*.006),ty:cv.height*(.12+Math.random()*.35)})}
   for(var i=0;i<7;i++)setTimeout(launch,i*220);
-  setInterval(function(){if(run&&document.body.contains(cv))launch()},480);
+  var iv=setInterval(function(){if(!home()){clearInterval(iv);run=false;var b=document.getElementById('ovl-newyear-2027');if(b)b.remove();return}if(run&&document.body.contains(cv))launch()},480);
   (function tick(){
+   if(!home()){ctx.clearRect(0,0,cv.width,cv.height);var b=document.getElementById('ovl-newyear-2027');if(b)b.remove();return}
    if(!document.body.contains(cv))return;
    ctx.clearRect(0,0,cv.width,cv.height);
    rockets=rockets.filter(function(r){r.y+=r.vy;ctx.fillStyle='#ffd75e';ctx.beginPath();ctx.arc(r.x,r.y,3.6*devicePixelRatio,0,7);ctx.fill();
@@ -454,7 +457,7 @@ input{min-height:42px;padding:8px 12px;font-size:15px}
    requestAnimationFrame(tick);
   })();
  }
- new MutationObserver(make).observe(document.documentElement,{childList:true,subtree:true});
+ new MutationObserver(make).observe(document.documentElement,{childList:true,subtree:true,attributes:true,attributeFilter:['class']});addEventListener('hashchange',make);
  document.addEventListener('DOMContentLoaded',make);
 })();
 </script>
