@@ -1,49 +1,248 @@
 [
  {
-  "id": "ibps-professor-deputy-manager-ai-2027",
-  "title": "IBPS Professor & Deputy Manager (AI Application Developer) Recruitment 2027 — 2 Posts, Apply by 14 Jan 2027",
-  "org": "Institute of Banking Personnel Selection (IBPS)",
-  "category": "Bank",
-  "status": "Apply Now",
-  "advtNo": "Advertisement dated 01.01.2027 (regular posts, Mumbai)",
-  "postedOn": "2027-01-01",
-  "lastChecked": "2027-01-01",
+  "id": "upsc-combined-geo-scientist-prelim-2027-admit-card",
+  "title": "UPSC Combined Geo-Scientist (Preliminary) Examination 2027 — e-Admit Card Out, Exam 8 Feb 2027",
+  "org": "Union Public Service Commission (UPSC)",
+  "category": "Central Govt",
+  "status": "Admit Card",
+  "advtNo": "Notice F. No. 12/6/2026-EIA dated 01.01.2027",
+  "postedOn": "2027-01-02",
+  "lastChecked": "2027-01-02",
   "posts": [
    {
-    "name": "Professor",
-    "vacancies": 1,
+    "name": "Combined Geo-Scientist (Preliminary) Examination, 2027",
+    "vacancies": "",
     "payLevel": "",
-    "payScale": "As per official advertisement"
-   },
-   {
-    "name": "Deputy Manager (AI Application Developer)",
-    "vacancies": 1,
-    "payLevel": "",
-    "payScale": "As per official advertisement"
+    "payScale": ""
    }
   ],
-  "totalVacancies": 2,
-  "vacancyBreakup": "Professor 1 (UR) and Deputy Manager (AI Application Developer) 1 (UR), Mumbai, as per the official advertisement dated 01.01.2027.",
+  "totalVacancies": 0,
+  "vacancyBreakup": "e-Admit Card notice for candidates of the Combined Geo-Scientist (Preliminary) Examination, 2027. Vacancies are as per the original examination notification on upsc.gov.in.",
   "dates": {
    "notification": "2027-01-01",
    "applyStart": "",
-   "applyEnd": "2027-01-14",
+   "applyEnd": "",
    "feeLastDate": "",
    "correction": "",
-   "admitCard": "",
-   "exam": "",
+   "admitCard": "e-Admit Cards uploaded on upsconline.nic.in (notice dated 01.01.2027)",
+   "exam": "2027-02-08",
    "answerKey": "",
    "result": ""
   },
   "fee": [],
   "feeMode": "",
   "age": {
-   "min": "23 years (Deputy Manager)",
-   "max": "55 years (Professor)",
+   "min": "",
+   "max": "",
+   "asOn": "",
+   "relaxation": "As per official notification"
+  },
+  "qualification": "Applications are closed. This notice is for candidates of the Combined Geo-Scientist (Preliminary) Examination, 2027.",
+  "qualificationShort": "Exam candidates only",
+  "salary": "As per official notification — not announced yet",
+  "selectionProcess": [
+   "Preliminary Examination on 8 Feb 2027",
+   "Further stages as per UPSC notification"
+  ],
+  "examPattern": [],
+  "syllabus": [],
+  "howToApply": [
+   "Open the UPSC e-Admit Card link on this page",
+   "Download and print the e-Admit Card",
+   "Carry printout + photo ID to the exam centre; reach before entry closes (30 minutes before the session)"
+  ],
+  "documents": [
+   "Photo",
+   "Signature",
+   "Educational certificates",
+   "Valid photo ID proof"
+  ],
+  "links": {
+   "officialNotificationPdf": "",
+   "applyOnline": "",
+   "officialWebsite": "https://www.upsc.gov.in/home/",
+   "syllabusPdf": "",
+   "admitCard": "https://upsconline.nic.in/miscellaneous/2027/CGEO2027_Prelim/",
+   "answerKey": "",
+   "result": ""
+  },
+  "ovlPractice": [
+   {
+    "label": "Free Daily Quiz",
+    "url": "/daily-quiz-odisha.html"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Exam date?",
+    "a": "8 February 2027, as printed in the UPSC notice dated 01.01.2027."
+   },
+   {
+    "q": "Where to download e-Admit Card?",
+    "a": "upsconline.nic.in (link on this page)."
+   },
+   {
+    "q": "Download last date?",
+    "a": "Candidates who have not opted for Indian Language for Paper-I of Geology/Hydrogeology may download till 25.01.2027, 11:59 PM."
+   }
+  ],
+  "importantNotes": [
+   "Updated 2 Jan: UPSC notice dated 01.01.2027 — e-Admit Cards for the Combined Geo-Scientist (Preliminary) Examination, 2027 (exam on 8 February 2027, as printed in the notice) are uploaded on upsconline.nic.in.",
+   "Candidates who have not opted for Indian Language for Paper-I of Geology/Hydrogeology may download the e-Admit Card till 25.01.2027 (11:59 PM), as stated in the notice.",
+   "Carry a printout of the e-Admit Card with a photo ID (Aadhaar, Voter ID, PAN, Passport, Driving Licence or other Central/State Government photo ID). Entry closes 30 minutes before each session. If photo/signature is blank, carry the e-Admit Card with photo ID and two passport photographs.",
+   "Data source: Official UPSC What's New listing dated 01/01/2027 and notice read on upsc.gov.in."
+  ]
+ },
+ {
+  "id": "upsc-cisf-ac-exe-ldce-2027-timetable",
+  "title": "UPSC CISF AC(EXE) Limited Departmental Competitive Examination 2027 — Time Table Out, Exam 14 March 2027",
+  "org": "Union Public Service Commission (UPSC)",
+  "category": "Police/Defence",
+  "status": "Upcoming",
+  "advtNo": "Time Table File No. 19/01/2026-EIA dated 31.12.2026",
+  "postedOn": "2027-01-02",
+  "lastChecked": "2027-01-02",
+  "posts": [
+   {
+    "name": "Assistant Commandants (Executive) in CISF — LDCE 2027",
+    "vacancies": "",
+    "payLevel": "",
+    "payScale": ""
+   }
+  ],
+  "totalVacancies": 0,
+  "vacancyBreakup": "Time table for the Central Industrial Security Force AC(EXE) Limited Departmental Competitive Examination, 2027, as per the official UPSC time table dated 31.12.2026.",
+  "dates": {
+   "notification": "2026-12-31",
+   "applyStart": "",
+   "applyEnd": "",
+   "feeLastDate": "",
+   "correction": "",
+   "admitCard": "",
+   "exam": "2027-03-14",
+   "answerKey": "",
+   "result": ""
+  },
+  "fee": [],
+  "feeMode": "",
+  "age": {
+   "min": "",
+   "max": "",
+   "asOn": "",
+   "relaxation": "As per official notification"
+  },
+  "qualification": "Limited Departmental Competitive Examination — for eligible departmental candidates as per the official UPSC notification.",
+  "qualificationShort": "Departmental candidates only",
+  "salary": "As per official notification — not announced yet",
+  "selectionProcess": [
+   "Paper-I and Paper-II on 14 March 2027",
+   "Further stages as per UPSC notification"
+  ],
+  "examPattern": [
+   {
+    "stage": "Paper-I",
+    "subject": "General Ability and Intelligence and Professional Skill",
+    "questions": "",
+    "marks": 300,
+    "time": "10:00 AM - 12:00 Noon",
+    "negative": "As per official notification"
+   },
+   {
+    "stage": "Paper-II",
+    "subject": "Essay, Precis Writing and Comprehension",
+    "questions": "",
+    "marks": 100,
+    "time": "2:00 PM - 5:00 PM",
+    "negative": "As per official notification"
+   }
+  ],
+  "syllabus": [],
+  "howToApply": [
+   "Open upsc.gov.in and read the CISF AC(EXE) LDCE 2027 time table dated 31.12.2026",
+   "Prepare for Paper-I and Paper-II on 14 March 2027"
+  ],
+  "documents": [
+   "Photo",
+   "Signature",
+   "Educational certificates",
+   "Valid photo ID proof"
+  ],
+  "links": {
+   "officialNotificationPdf": "",
+   "applyOnline": "",
+   "officialWebsite": "https://www.upsc.gov.in/home/",
+   "syllabusPdf": "",
+   "admitCard": "",
+   "answerKey": "",
+   "result": ""
+  },
+  "ovlPractice": [
+   {
+    "label": "Free Daily Quiz",
+    "url": "/daily-quiz-odisha.html"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Exam date?",
+    "a": "Sunday, 14 March 2027."
+   },
+   {
+    "q": "Papers?",
+    "a": "Paper-I (300 marks) 10 AM-12 Noon; Paper-II (100 marks) 2-5 PM."
+   }
+  ],
+  "importantNotes": [
+   "Updated 2 Jan: UPSC time table dated 31.12.2026 for CISF AC(EXE) LDCE 2027 — examination on Sunday, 14 March 2027.",
+   "Paper-I: General Ability and Intelligence and Professional Skill, 10:00 AM to 12:00 Noon, 300 marks. Paper-II: Essay, Precis Writing and Comprehension, 2:00 PM to 5:00 PM, 100 marks.",
+   "Data source: Official UPSC listing dated 31/12/2026 and time table read on upsc.gov.in."
+  ]
+ },
+ {
+  "id": "ibps-professor-deputy-manager-ai-2027",
+  "title": "IBPS Professor & Deputy Manager (AI Application Developer) Recruitment 2027 — Apply by 14 Jan 2027",
+  "org": "Institute of Banking Personnel Selection (IBPS)",
+  "category": "Bank",
+  "status": "Apply Now",
+  "advtNo": "Advertisement No. IBPS/2026-27/07 dated 01.01.2027 (regular posts, Mumbai)",
+  "postedOn": "2027-01-01",
+  "lastChecked": "2027-01-02",
+  "posts": [
+   {
+    "name": "Professor",
+    "vacancies": "",
+    "payLevel": "",
+    "payScale": "As per official advertisement"
+   },
+   {
+    "name": "Deputy Manager - AI Application Developer",
+    "vacancies": "",
+    "payLevel": "",
+    "payScale": "As per official advertisement"
+   }
+  ],
+  "totalVacancies": 0,
+  "vacancyBreakup": "Posts: Professor and Deputy Manager - AI Application Developer (regular basis, IBPS Mumbai). Appointment will be against existing vacancies, as stated in the advertisement; vacancy count is not stated in the advertisement text read.",
+  "dates": {
+   "notification": "2027-01-01",
+   "applyStart": "2027-01-01",
+   "applyEnd": "2027-01-14",
+   "feeLastDate": "2027-01-14",
+   "correction": "",
+   "admitCard": "",
+   "exam": "Selection process January-February 2027",
+   "answerKey": "",
+   "result": ""
+  },
+  "fee": [],
+  "feeMode": "",
+  "age": {
+   "min": "47 years (Professor) / 23 years (Deputy Manager)",
+   "max": "55 years (Professor) / 30 years (Deputy Manager)",
    "asOn": "2027-01-01",
    "relaxation": "As per official advertisement"
   },
-  "qualification": "Professor: PhD with 12 years experience as stated in the advertisement. Deputy Manager (AI Application Developer): B.E./B.Tech/MCA/M.Sc/M.Tech etc. as stated in the advertisement. Read the official PDF for exact eligibility.",
+  "qualification": "Professor: Ph.D. or equivalent in Industrial/Organisational Psychology, Educational/Psychological Measurement or Psychometrics with at least 55% in Postgraduation, plus 12 years post-Ph.D. experience as stated. Deputy Manager (AI Application Developer): B.E./B.Tech (Computer Science/AI/Data Science/Machine Learning) / MCA / M.Sc. (Computer Science) or equivalent, plus 3 years experience as stated. Read the official PDF for exact eligibility.",
   "qualificationShort": "Professor: PhD + 12 yrs; DM (AI): B.E./B.Tech/MCA/M.Sc/M.Tech",
   "salary": "As per official notification — not announced yet",
   "selectionProcess": [
@@ -96,6 +295,7 @@
    }
   ],
   "importantNotes": [
+   "Corrected 2 Jan from the official advertisement PDF (No. IBPS/2026-27/07): online registration 01.01.2027 to 14.01.2027; Professor age 47-55 years and Deputy Manager (AI Application Developer) age 23-30 years as on 01.01.2027; appointment against existing vacancies (vacancy count not stated in the advertisement text read).",
    "Updated 1 Jan: IBPS advertisement dated 01.01.2027 for regular posts Professor (1 UR, Mumbai) and Deputy Manager - AI Application Developer (1 UR, Mumbai). Online registration last date 14.01.2027.",
    "Age as on 01.01.2027: Professor maximum 55 years; Deputy Manager (AI Application Developer) 23-30 years. Fee and full eligibility are in the official advertisement PDF (link on this page).",
    "Data source: Official IBPS homepage listing dated 01-01-2027 and advertisement PDF on ibps.in."
@@ -103,57 +303,51 @@
  },
  {
   "id": "ibps-executive-secretary-hindi-officer-contract-2027",
-  "title": "IBPS Executive Secretary, Chief Hindi Officer & Hindi Officer (Contract) Recruitment 2027 — 3 Posts, Apply by 14 Jan 2027",
+  "title": "IBPS Executive Secretary to Director & Chief Hindi Officer (Contract) Recruitment 2027 — Apply by 14 Jan 2027",
   "org": "Institute of Banking Personnel Selection (IBPS)",
   "category": "Bank",
   "status": "Apply Now",
-  "advtNo": "Advertisement dated 01.01.2027 (contract basis, Mumbai)",
+  "advtNo": "Advertisement No. IBPS/2026-27/08 dated 01.01.2027 (contract basis, Mumbai)",
   "postedOn": "2027-01-01",
-  "lastChecked": "2027-01-01",
+  "lastChecked": "2027-01-02",
   "posts": [
    {
-    "name": "Executive Secretary",
-    "vacancies": 1,
+    "name": "Executive Secretary to Director (contract)",
+    "vacancies": "",
     "payLevel": "",
-    "payScale": "Contract, as per official advertisement"
+    "payScale": "Rs.90,000/month as stated in the advertisement"
    },
    {
-    "name": "Chief Hindi Officer",
-    "vacancies": 1,
+    "name": "Chief Hindi Officer (contract)",
+    "vacancies": "",
     "payLevel": "",
-    "payScale": "Contract, as per official advertisement"
-   },
-   {
-    "name": "Hindi Officer",
-    "vacancies": 1,
-    "payLevel": "",
-    "payScale": "Contract, as per official advertisement"
+    "payScale": "Rs.90,000/month as stated in the advertisement"
    }
   ],
-  "totalVacancies": 3,
-  "vacancyBreakup": "Executive Secretary 1, Chief Hindi Officer 1 and Hindi Officer 1 (all UR, Mumbai) on contract basis, as per the official advertisement dated 01.01.2027.",
+  "totalVacancies": 0,
+  "vacancyBreakup": "Posts: Executive Secretary to Director and Chief Hindi Officer on fixed-term full-time contract basis (IBPS Mumbai), contract 3 years subject to yearly review. Appointment against existing vacancies; vacancy count is not stated in the advertisement text read.",
   "dates": {
    "notification": "2027-01-01",
-   "applyStart": "",
+   "applyStart": "2027-01-01",
    "applyEnd": "2027-01-14",
-   "feeLastDate": "",
+   "feeLastDate": "2027-01-14",
    "correction": "",
    "admitCard": "",
-   "exam": "",
+   "exam": "Selection process (interview) January/February 2027",
    "answerKey": "",
    "result": ""
   },
   "fee": [],
   "feeMode": "",
   "age": {
-   "min": "",
-   "max": "50 / 62 / 45 years (post-wise)",
+   "min": "45 years (Executive Secretary) / 56 years (Chief Hindi Officer)",
+   "max": "61 years (both posts)",
    "asOn": "2027-01-01",
    "relaxation": "As per official advertisement"
   },
-  "qualification": "As per official advertisement dated 01.01.2027 on ibps.in — read the PDF for exact qualification and experience for each post.",
+  "qualification": "Executive Secretary to Director: Graduate/Post Graduate in any discipline with computer experience, plus 3 years experience as stated in the advertisement. Chief Hindi Officer: Master's degree with Hindi/English combination as stated in the advertisement, retired officer criteria as stated. Read the official PDF for exact eligibility.",
   "qualificationShort": "As per official advertisement",
-  "salary": "As per official notification — not announced yet",
+  "salary": "Rs.90,000 per month (annual CTC Rs.20.21 lakhs) for both posts, as stated in the advertisement; contract 3 years subject to yearly review",
   "selectionProcess": [
    "As per official advertisement"
   ],
@@ -187,23 +381,20 @@
   ],
   "faq": [
    {
-    "q": "How many posts?",
-    "a": "3 total — Executive Secretary 1, Chief Hindi Officer 1, Hindi Officer 1 (all UR, Mumbai, contract)."
+    "q": "Which posts?",
+    "a": "Executive Secretary to Director and Chief Hindi Officer, both on contract at IBPS Mumbai."
    },
    {
     "q": "Last date?",
-    "a": "14.01.2027."
+    "a": "14.01.2027 (online registration on ibps.in)."
    },
    {
     "q": "Age limit?",
-    "a": "As on 01.01.2027: Executive Secretary max 50, Chief Hindi Officer max 62, Hindi Officer max 45 years."
-   },
-   {
-    "q": "Contract period?",
-    "a": "3 years, extendable, as stated in the advertisement."
+    "a": "As on 01.01.2027: Executive Secretary 45-61 years; Chief Hindi Officer 56-61 years."
    }
   ],
   "importantNotes": [
+   "Corrected 2 Jan from the official advertisement PDF (No. IBPS/2026-27/08): only two posts — Executive Secretary to Director (age 45-61) and Chief Hindi Officer (age 56-61) on contract, as on 01.01.2027; online registration 01.01.2027 to 14.01.2027; remuneration Rs.90,000/month, contract 3 years. Earlier entry mentioning a Hindi Officer post and different ages was wrong and is removed.",
    "Updated 1 Jan: IBPS advertisement dated 01.01.2027 for Executive Secretary (1 UR), Chief Hindi Officer (1 UR) and Hindi Officer (1 UR) on contract basis at Mumbai. Contract period 3 years, extendable, as stated. Last date 14.01.2027.",
    "Age as on 01.01.2027: Executive Secretary maximum 50 years; Chief Hindi Officer maximum 62 years; Hindi Officer maximum 45 years. Fee and full eligibility are in the official advertisement PDF (link on this page).",
    "Data source: Official IBPS homepage listing dated 01-01-2027 and advertisement PDF on ibps.in."
@@ -217,7 +408,7 @@
   "status": "Answer Key",
   "advtNo": "Notice No. 5481 dated 31.12.2026 (Advt. No. 01/2026)",
   "postedOn": "2027-01-01",
-  "lastChecked": "2027-01-01",
+  "lastChecked": "2027-01-02",
   "posts": [
    {
     "name": "Principals and Teachers in OAVs/OMAVs",
@@ -274,7 +465,7 @@
    "officialWebsite": "https://oav.edu.in/",
    "syllabusPdf": "",
    "admitCard": "",
-   "answerKey": "",
+   "answerKey": "https://oavsrect.cbtexam.in",
    "result": ""
   },
   "ovlPractice": [
@@ -298,6 +489,7 @@
    }
   ],
   "importantNotes": [
+   "Updated 2 Jan: Question paper with recorded responses and provisional answer keys are viewable, and objections can be raised, through the candidate login at https://oavsrect.cbtexam.in from 01.01.2027 to 03.01.2027. Objection fee Rs.200 per question objected (non-refundable, plus bank charges). Subject experts will examine objections and publish the final answer key; final result will be based on the final answer keys.",
    "Updated 1 Jan: OAVS Notice No. 5481 dated 31.12.2026 invites objections on the question/answer (QA) link in the CBT for Principals and Teachers in OAVs/OMAVs (Advt. No. 01/2026). CBT was held on 21-24.12.2026 and 29-30.12.2026.",
    "The objection link on oav.edu.in is open from 01.01.2027 to 03.01.2027. No objection will be entertained after the closing date, as stated in the notice.",
    "Data source: Official OAVS Recruitment tab listing dated 31-DEC-2026 and Notice No. 5481 PDF on oav.edu.in (link on this page)."
@@ -845,54 +1037,98 @@
  },
  {
   "id": "ossc-junior-executive-assistant-2026",
-  "title": "OSSC Junior Executive Assistant Recruitment 2026 — Advertisement Out (Advt. No. 4718/OSSC dated 30.12.2026)",
+  "title": "OSSC Junior Executive Assistant Recruitment 2026 — 128 Posts, Apply 18 Jan to 20 Feb 2027 (Advt. No. 4718/OSSC)",
   "org": "Odisha Staff Selection Commission (OSSC)",
   "category": "Odisha Govt",
   "status": "Upcoming",
   "advtNo": "Advt. No. 4718/OSSC dated 30.12.2026",
   "postedOn": "2026-12-31",
-  "lastChecked": "2026-12-31",
+  "lastChecked": "2027-01-02",
   "posts": [
    {
-    "name": "Junior Executive Assistant (Home Department and Gopabandhu Academy of Administration, Odisha, Bhubaneswar)",
-    "vacancies": "",
-    "payLevel": "",
-    "payScale": ""
+    "name": "Junior Executive Assistant — Home Department",
+    "vacancies": 126,
+    "payLevel": "Level-07, Cell-01",
+    "payScale": "As per 7th Pay Commission"
+   },
+   {
+    "name": "Junior Executive Assistant — Gopabandhu Academy of Administration",
+    "vacancies": 2,
+    "payLevel": "Level-07, Cell-01",
+    "payScale": "As per 7th Pay Commission"
    }
   ],
-  "totalVacancies": 0,
-  "vacancyBreakup": "Post count and category break-up are in the official advertisement PDF on ossc.gov.in (Advt. No. 4718/OSSC dated 30.12.2026) — not announced in the homepage listing.",
+  "totalVacancies": 128,
+  "vacancyBreakup": "Total 128 (Women 42): Home Department 126 (W-42) — UR 50 (W-17), SEBC 11 (W-4), SC 16 (W-05), ST 49 (W-16); Gopabandhu Academy of Administration 2 (UR, W-Nil). Special category (Home Dept.): Ex-Servicemen 04, Sports Person 01, PwD 5 (W-2).",
   "dates": {
    "notification": "2026-12-30",
-   "applyStart": "",
-   "applyEnd": "",
+   "applyStart": "2027-01-18",
+   "applyEnd": "2027-02-20",
    "feeLastDate": "",
-   "correction": "",
+   "correction": "Editing of online application form: 18.01.2027 to 23.02.2027; online registration closes 17.02.2027",
    "admitCard": "",
    "exam": "",
    "answerKey": "",
    "result": ""
   },
-  "fee": [],
-  "feeMode": "",
-  "age": {
-   "min": "",
-   "max": "",
-   "asOn": "",
-   "relaxation": "As per official notification"
-  },
-  "qualification": "As per official notification — see Advt. No. 4718/OSSC dated 30.12.2026 on ossc.gov.in for eligibility.",
-  "qualificationShort": "As per official advertisement",
-  "salary": "As per official notification — not announced yet",
-  "selectionProcess": [
-   "As per official advertisement"
+  "fee": [
+   {
+    "category": "Candidates other than SC, ST and PwD",
+    "amount": "Rs.500"
+   },
+   {
+    "category": "SC / ST / PwD",
+    "amount": "No examination fee (as stated in the advertisement)"
+   }
   ],
-  "examPattern": [],
+  "feeMode": "Online. Examination fee of Rs.500 is refunded to candidates who actually appear in the first stage of the recruitment examination, as stated in the advertisement.",
+  "age": {
+   "min": "21 years",
+   "max": "42 years",
+   "asOn": "2026-01-01",
+   "relaxation": "Upper age relaxable by 5 years for SEBC, SC, ST and all Women candidates, 10 years for PwD categories as stated in the advertisement (cumulative relaxation for SC/ST PwD as per rules in the advertisement)"
+  },
+  "qualification": "Bachelor's Degree in any discipline or equivalent from a recognised university, with Odia language requirement as stated in the advertisement (passed Middle School Examination with Odia as a language subject, or HSC/equivalent with Odia as medium in non-language subject, or passed Odia as language subject in Class-VII or above, etc. — read the advertisement for exact conditions).",
+  "qualificationShort": "Bachelor's Degree (any discipline)",
+  "salary": "Level-07, Cell-01 as per 7th Pay Commission (as stated in the advertisement)",
+  "selectionProcess": [
+   "Language Test in English and Odia (100 marks, qualifying)",
+   "Typing Test in English (50 marks)",
+   "Test in Computer Applications (70 marks)",
+   "Certificate Verification"
+  ],
+  "examPattern": [
+   {
+    "stage": "Language Test",
+    "subject": "English (50) + Odia (50), MCQ, working knowledge",
+    "questions": "",
+    "marks": 100,
+    "time": "60 minutes (30 + 30)",
+    "negative": "As per official advertisement"
+   },
+   {
+    "stage": "Typing Test in English",
+    "subject": "MS Word typing, 40 wpm, 400 words in 10 minutes; minimum qualifying 20 marks",
+    "questions": "",
+    "marks": 50,
+    "time": "10 minutes",
+    "negative": "—"
+   },
+   {
+    "stage": "Test in Computer Applications",
+    "subject": "MS Excel 25 + MS PowerPoint 25 + Internet and e-mail 20",
+    "questions": "",
+    "marks": 70,
+    "time": "60 minutes",
+    "negative": "As per official advertisement"
+   }
+  ],
   "syllabus": [],
   "howToApply": [
-   "Open ossc.gov.in and open Advt. No. 4718/OSSC dated 30.12.2026 (View Pdf)",
-   "Check vacancies, eligibility and application dates in the official PDF",
-   "Apply online on ossc.gov.in within the dates stated in the advertisement"
+   "Open www.ossc.gov.in and read Advt. No. 4718/OSSC dated 30.12.2026 (Post Code 229)",
+   "Register online 18.01.2027 to 17.02.2027",
+   "Submit the online application form 18.01.2027 to 20.02.2027 and pay fee online if applicable",
+   "Editing of the form is allowed 18.01.2027 to 23.02.2027; no hard copy needs to be submitted"
   ],
   "documents": [
    "Photo",
@@ -917,19 +1153,24 @@
   ],
   "faq": [
    {
-    "q": "What is out?",
-    "a": "Advertisement for Junior Executive Assistant (Home Department and Gopabandhu Academy of Administration) vide Advt. No. 4718/OSSC dated 30.12.2026."
+    "q": "How many posts?",
+    "a": "128 total — Home Department 126 and Gopabandhu Academy of Administration 2 (Women 42)."
    },
    {
-    "q": "How many posts and last date?",
-    "a": "Inside the official advertisement PDF on ossc.gov.in — check the View Pdf link on the OSSC homepage. Not stated in the homepage listing."
+    "q": "Apply dates?",
+    "a": "Registration 18.01.2027 to 17.02.2027; form submission 18.01.2027 to 20.02.2027; editing till 23.02.2027."
    },
    {
-    "q": "Where to apply?",
-    "a": "Through the official OSSC website ossc.gov.in, as stated in the advertisement."
+    "q": "Fee?",
+    "a": "Rs.500 for candidates other than SC/ST/PwD, refunded if they appear in the first stage."
+   },
+   {
+    "q": "Age and qualification?",
+    "a": "21-42 years as on 01.01.2026; Bachelor's Degree in any discipline with Odia requirement as in the advertisement."
    }
   ],
   "importantNotes": [
+   "Updated 2 Jan: Detailed advertisement read from the official PDF (Advt. No. 4718/OSSC dated 30.12.2026, Post Code 229): 128 posts (Home Department 126, Gopabandhu Academy of Administration 2; Women 42), Level-07 Cell-01. Online registration 18.01.2027-17.02.2027, submission of application form 18.01.2027-20.02.2027, editing till 23.02.2027 on www.ossc.gov.in. Fee Rs.500 for candidates other than SC/ST/PwD, refunded if they appear in the first stage. Age 21-42 as on 01.01.2026. Qualification: Bachelor's Degree in any discipline with Odia requirement as in the advertisement. Advertisement PDF opens via View Pdf on the OSSC homepage: https://ossc.gov.in/Public/OSSC/Default.aspx",
    "Updated 31 Dec: OSSC published on 30-Dec-2026 the advertisement for the post of Junior Executive Assistant under Home Department and Gopabandhu Academy of Administration, Odisha, Bhubaneswar vide Advt. No. 4718/OSSC dated 30.12.2026.",
    "Vacancies, application dates, age, qualification, fee and pay are inside the official advertisement PDF on the OSSC homepage (View Pdf) — read the PDF before applying; OVL will update this page when the details are verified from the official PDF.",
    "Data source: Official OSSC homepage listing dated 30-Dec-2026 on ossc.gov.in (link on this page)."
@@ -4840,7 +5081,7 @@
   "status": "Upcoming",
   "advtNo": "Indicative Advt. No. 4668/OSSC dated 23.12.2026",
   "postedOn": "2026-12-23",
-  "lastChecked": "2026-12-23",
+  "lastChecked": "2027-01-02",
   "posts": [
    {
     "name": "Tutor (Group-B), Directorate of Nursing, Odisha",
@@ -4865,7 +5106,7 @@
   "fee": [],
   "feeMode": "As per detailed advertisement — not announced yet",
   "age": {
-   "min": "21 years",
+   "min": "25 years",
    "max": "42 years",
    "asOn": "2026-01-01",
    "relaxation": "Usual relaxation for SC/ST/SEBC/Women/PwD/Ex-Servicemen as per prevailing rules"
@@ -4928,6 +5169,7 @@
    }
   ],
   "importantNotes": [
+   "Updated 2 Jan: OSSC Corrigendum No. 01/OSSC dated 01.01.2027 to Indicative Advertisement No. 4668/OSSC dated 23.12.2026 — minimum age for Tutor (Group-B) under the Directorate of Nursing may be read as 25 years instead of 21 years. All other terms and conditions remain unchanged. Corrigendum PDF opens via View Pdf on the OSSC homepage: https://ossc.gov.in/Public/OSSC/Default.aspx",
    "Indicative advertisement only — detailed advertisement & apply date coming soon on ossc.gov.in. Online application has NOT started yet; do not pay anyone for applying.",
    "197 Tutor (Group-B) vacancies under the Directorate of Nursing, including 65 posts reserved for women (W-65).",
    "Data source: Official OSSC indicative advertisement dated 23.12.2026 (Indicative Advt. No. 4668/OSSC dated 23.12.2026), ossc.gov.in."

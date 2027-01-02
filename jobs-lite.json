@@ -1,10 +1,28 @@
 {
- "updated": "2027-01-01T08:15:00+05:30",
+ "updated": "2027-01-02T08:15:00+05:30",
  "items": [
+  {
+   "id": "upsc-combined-geo-scientist-prelim-2027-admit-card",
+   "type": "admitcard",
+   "title": "UPSC Combined Geo-Scientist (Preliminary) Examination 2027 — e-Admit Card Out, Exam 8 Feb 2027",
+   "org": "Union Public Service Commission (UPSC)",
+   "last": "2027-01-25",
+   "added": "2027-01-02",
+   "important": true
+  },
+  {
+   "id": "upsc-cisf-ac-exe-ldce-2027-timetable",
+   "type": "exam",
+   "title": "UPSC CISF AC(EXE) Limited Departmental Competitive Examination 2027 — Time Table Out, Exam 14 March 2027",
+   "org": "Union Public Service Commission (UPSC)",
+   "last": null,
+   "added": "2027-01-02",
+   "important": true
+  },
   {
    "id": "ibps-professor-deputy-manager-ai-2027",
    "type": "job",
-   "title": "IBPS Professor & Deputy Manager (AI Application Developer) Recruitment 2027 — 2 Posts, Apply by 14 Jan 2027",
+   "title": "IBPS Professor & Deputy Manager (AI Application Developer) Recruitment 2027 — Apply by 14 Jan 2027",
    "org": "Institute of Banking Personnel Selection (IBPS)",
    "last": "2027-01-14",
    "added": "2027-01-01",
@@ -13,7 +31,7 @@
   {
    "id": "ibps-executive-secretary-hindi-officer-contract-2027",
    "type": "job",
-   "title": "IBPS Executive Secretary, Chief Hindi Officer & Hindi Officer (Contract) Recruitment 2027 — 3 Posts, Apply by 14 Jan 2027",
+   "title": "IBPS Executive Secretary to Director & Chief Hindi Officer (Contract) Recruitment 2027 — Apply by 14 Jan 2027",
    "org": "Institute of Banking Personnel Selection (IBPS)",
    "last": "2027-01-14",
    "added": "2027-01-01",
@@ -76,9 +94,9 @@
   {
    "id": "ossc-junior-executive-assistant-2026",
    "type": "job",
-   "title": "OSSC Junior Executive Assistant Recruitment 2026 — Advertisement Out (Advt. No. 4718/OSSC dated 30.12.2026)",
+   "title": "OSSC Junior Executive Assistant Recruitment 2026 — 128 Posts, Apply 18 Jan to 20 Feb 2027 (Advt. No. 4718/OSSC)",
    "org": "Odisha Staff Selection Commission (OSSC)",
-   "last": null,
+   "last": "2027-02-20",
    "added": "2026-12-31",
    "important": true
   },
